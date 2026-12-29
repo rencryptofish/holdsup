@@ -1,0 +1,29 @@
+{
+  "assume": [
+    "sustain",
+    "transfer",
+    "autonomy",
+    "deploy",
+    "compress",
+    "leap"
+  ],
+  "checks": {
+    "serial": {
+      "question": "Does the unimproved sequential fraction of the fixed critical path exceed ten percent?",
+      "kind": "measurement",
+      "cost": 5,
+      "feasible": true,
+      "favorable": {
+        "assume": [
+          "serial_limit"
+        ]
+      },
+      "unfavorable": {
+        "withdraw": [
+          "serial_limit"
+        ]
+      },
+      "unresolved": {}
+    }
+  }
+}

@@ -1,0 +1,22 @@
+digraph argument {
+  rankdir=LR;
+  label="Review unbound";
+  "load" [shape=box, penwidth=1, label="load [supported]\nConsider a cluster drawing 10 GW\ncontinuously."];
+  "hours" [shape=box, penwidth=1, label="hours [supported]\nA 365-day year has 8,760 hours."];
+  "energy" [shape=box, penwidth=1, label="energy [supported]\nA constant 10 GW load would consume 87.6\nTWh in a 365-day year."];
+  "oregon" [shape=box, penwidth=1, label="oregon [contradicted]\nThe Oregon profile linked by the author\ngives annual electricity use of about 27\nTWh."];
+  "washington" [shape=box, penwidth=1, label="washington [supported]\nThe Washington profile linked by the\nauthor gives annual electricity use of\nabout 92 TWh."];
+  "state_scale" [shape=box, penwidth=3, label="state_scale [supported]\nContinuous operation would consume\nelectricity on the scale of a US state."];
+  "convert" [shape=ellipse, label="convert [supported]\nDEDUCTION"];
+  "load" -> "convert";
+  "hours" -> "convert";
+  "convert" -> "energy" [style=solid];
+  "compare_oregon" [shape=ellipse, label="compare_oregon [blocked]\nDEDUCTION"];
+  "energy" -> "compare_oregon";
+  "oregon" -> "compare_oregon";
+  "compare_oregon" -> "state_scale" [style=dashed];
+  "compare_washington" [shape=ellipse, label="compare_washington [supported]\nDEDUCTION"];
+  "energy" -> "compare_washington";
+  "washington" -> "compare_washington";
+  "compare_washington" -> "state_scale" [style=solid];
+}

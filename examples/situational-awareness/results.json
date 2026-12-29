@@ -1,0 +1,768 @@
+{
+  "trajectory": {
+    "size": {
+      "claims": 22,
+      "steps": 10,
+      "objections": 3
+    },
+    "thesis": "super_2030",
+    "targets": {
+      "envelope": {
+        "status": "supported",
+        "via": [
+          "add_bands"
+        ],
+        "minimal_grants": [
+          []
+        ],
+        "pivotal_withdrawals": {
+          "add_bands": "out",
+          "algorithm_band": "out",
+          "hardware_band": "out"
+        },
+        "skipped": []
+      },
+      "agi_2027": {
+        "status": "unsupported",
+        "via": [],
+        "minimal_grants": [
+          [
+            "autonomy",
+            "sustain",
+            "transfer"
+          ]
+        ],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      },
+      "slots": {
+        "status": "supported",
+        "via": [
+          "count_slots"
+        ],
+        "minimal_grants": [
+          []
+        ],
+        "pivotal_withdrawals": {
+          "count_slots": "out",
+          "price": "out",
+          "reserve": "out",
+          "tokens": "out"
+        },
+        "skipped": []
+      },
+      "fast": {
+        "status": "unsupported",
+        "via": [],
+        "minimal_grants": [
+          [
+            "autonomy",
+            "compress",
+            "deploy",
+            "sustain",
+            "transfer"
+          ]
+        ],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      },
+      "super_2030": {
+        "status": "unsupported",
+        "via": [],
+        "minimal_grants": [
+          [
+            "autonomy",
+            "compress",
+            "deploy",
+            "leap",
+            "sustain",
+            "transfer"
+          ]
+        ],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      }
+    },
+    "logic": {
+      "add_bands": "entailed",
+      "count_slots": "entailed"
+    },
+    "warnings": [],
+    "probes": {
+      "bands_force_best_guess": {
+        "check": {
+          "symbols": {
+            "hardware": "real",
+            "efficiency": "real"
+          },
+          "premises": {
+            "hardware_band": "hardware >= 2 and hardware <= 3",
+            "algorithm_band": "efficiency >= 1 and efficiency <= 3"
+          },
+          "conclusion": "hardware + efficiency >= 5"
+        },
+        "result": {
+          "status": "counterexample",
+          "reason": "The premises admit both the conclusion and its negation.",
+          "feasibility": "possible_either_way",
+          "domain_only": false,
+          "witness": {
+            "efficiency": "2",
+            "hardware": "3"
+          },
+          "counterexample": {
+            "efficiency": "3/2",
+            "hardware": "3"
+          },
+          "core": [],
+          "warnings": []
+        }
+      },
+      "bands_match_past_minimum": {
+        "check": {
+          "symbols": {
+            "hardware": "real",
+            "efficiency": "real"
+          },
+          "premises": {
+            "hardware_band": "hardware >= 2 and hardware <= 3",
+            "algorithm_band": "efficiency >= 1 and efficiency <= 3"
+          },
+          "conclusion": "hardware + efficiency >= 4.5"
+        },
+        "result": {
+          "status": "counterexample",
+          "reason": "The premises admit both the conclusion and its negation.",
+          "feasibility": "possible_either_way",
+          "domain_only": false,
+          "witness": {
+            "efficiency": "3/2",
+            "hardware": "3"
+          },
+          "counterexample": {
+            "efficiency": "5/4",
+            "hardware": "3"
+          },
+          "core": [],
+          "warnings": []
+        }
+      },
+      "rounded_inputs_buy_100m_streams": {
+        "check": {
+          "symbols": {
+            "rate": "real",
+            "labor": "real",
+            "per_worker": "real"
+          },
+          "premises": {
+            "tokens": "rate == 1000000000000",
+            "reserve": "2 * labor == rate",
+            "price": "per_worker == 6000"
+          },
+          "conclusion": "labor >= 100000000 * per_worker"
+        },
+        "result": {
+          "status": "counterexample",
+          "reason": "The conclusion is impossible under the supplied constraints.",
+          "feasibility": "ruled_out",
+          "domain_only": false,
+          "witness": null,
+          "counterexample": {
+            "labor": "500000000000",
+            "per_worker": "6000",
+            "rate": "1000000000000"
+          },
+          "core": [
+            "price",
+            "reserve",
+            "tokens"
+          ],
+          "warnings": []
+        }
+      },
+      "serial_floor_exceeds_one_year": {
+        "check": {
+          "symbols": {
+            "fraction": "real",
+            "duration_years": "real"
+          },
+          "premises": {
+            "serial_limit": "fraction > 0.1 and fraction <= 1",
+            "fixed_work": "duration_years >= 10 * fraction"
+          },
+          "conclusion": "duration_years > 1"
+        },
+        "result": {
+          "status": "entailed",
+          "reason": "No counterexample exists under the supplied translation.",
+          "feasibility": "required",
+          "domain_only": false,
+          "witness": {
+            "duration_years": "11/2",
+            "fraction": "11/20"
+          },
+          "counterexample": null,
+          "core": [
+            "fixed_work",
+            "serial_limit"
+          ],
+          "warnings": []
+        }
+      },
+      "continuous_100gw": {
+        "check": {
+          "symbols": {
+            "hours": "int",
+            "twh": "real"
+          },
+          "premises": {
+            "year": "hours == 8760",
+            "load": "twh == 100 * hours / 1000"
+          },
+          "conclusion": "twh == 876"
+        },
+        "result": {
+          "status": "entailed",
+          "reason": "No counterexample exists under the supplied translation.",
+          "feasibility": "required",
+          "domain_only": false,
+          "witness": {
+            "hours": 8760,
+            "twh": "876"
+          },
+          "counterexample": null,
+          "core": [
+            "load",
+            "year"
+          ],
+          "warnings": []
+        }
+      },
+      "domestic_100gw_fits_iea_base_case": {
+        "check": {
+          "symbols": {
+            "hours": "int",
+            "us_total": "real"
+          },
+          "premises": {
+            "full_year": "hours == 8760",
+            "iea_2030_us_data_centres": "us_total == 426"
+          },
+          "conclusion": "100 * hours / 1000 <= us_total"
+        },
+        "result": {
+          "status": "counterexample",
+          "reason": "The conclusion is impossible under the supplied constraints.",
+          "feasibility": "ruled_out",
+          "domain_only": false,
+          "witness": null,
+          "counterexample": {
+            "hours": 8760,
+            "us_total": "426"
+          },
+          "core": [
+            "full_year",
+            "iea_2030_us_data_centres"
+          ],
+          "warnings": []
+        }
+      }
+    },
+    "scenarios": {
+      "inputs": [
+        "sustain",
+        "transfer",
+        "autonomy",
+        "deploy",
+        "compress",
+        "leap",
+        "data_wall",
+        "serial_limit"
+      ],
+      "outputs": [
+        "growth",
+        "expert",
+        "agent",
+        "agi_2027",
+        "fleet",
+        "fast",
+        "super_2030"
+      ],
+      "accepted_masks": [
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        63,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        127,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        15,
+        0,
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        31,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "role_alternatives": {
+      "without_later_task_evidence": [
+        [
+          "autonomy",
+          "sustain",
+          "transfer"
+        ]
+      ],
+      "require_integrated_demo": [
+        [
+          "autonomy",
+          "substitution",
+          "sustain",
+          "transfer"
+        ]
+      ]
+    },
+    "robustness": {
+      "agi_2027": {
+        "coverage": "some",
+        "conditions": [
+          {
+            "on": [
+              "autonomy",
+              "sustain",
+              "transfer"
+            ],
+            "off": [
+              "data_wall"
+            ]
+          }
+        ],
+        "population": "Synthetic reviews granting each named inference 80% of the time. Both optional objections remain off.",
+        "review_acceptance": {
+          "lower": "2/5",
+          "upper": "4/5",
+          "independent": "64/125"
+        }
+      },
+      "super_2030": {
+        "coverage": "some",
+        "conditions": [
+          {
+            "on": [
+              "autonomy",
+              "compress",
+              "deploy",
+              "leap",
+              "sustain",
+              "transfer"
+            ],
+            "off": [
+              "data_wall",
+              "serial_limit"
+            ]
+          }
+        ],
+        "population": "Synthetic reviews granting each named inference 80% of the time. Both optional objections remain off.",
+        "review_acceptance": {
+          "lower": "0",
+          "upper": "4/5",
+          "independent": "4096/15625"
+        }
+      }
+    },
+    "efficiency_boundary": {
+      "2": "3",
+      "3": "2"
+    }
+  },
+  "power": {
+    "size": {
+      "claims": 6,
+      "steps": 3,
+      "objections": 0
+    },
+    "thesis": "state_scale",
+    "targets": {
+      "energy": {
+        "status": "supported",
+        "via": [
+          "convert"
+        ],
+        "minimal_grants": [
+          []
+        ],
+        "pivotal_withdrawals": {
+          "convert": "out",
+          "hours": "out",
+          "load": "out"
+        },
+        "skipped": []
+      },
+      "oregon": {
+        "status": "contradicted",
+        "via": [],
+        "minimal_grants": [],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      },
+      "state_scale": {
+        "status": "supported",
+        "via": [
+          "compare_washington"
+        ],
+        "minimal_grants": [
+          []
+        ],
+        "pivotal_withdrawals": {
+          "compare_washington": "out",
+          "convert": "out",
+          "hours": "out",
+          "load": "out",
+          "washington": "out"
+        },
+        "skipped": []
+      }
+    },
+    "logic": {
+      "convert": "entailed",
+      "compare_oregon": "entailed",
+      "compare_washington": "entailed"
+    },
+    "warnings": [],
+    "repair_cost": "Uses the profile directly. This no longer tests the number printed in the essay.",
+    "precision": {
+      "90": {
+        "essay": "required",
+        "profile": "required"
+      },
+      "95": {
+        "essay": "required",
+        "profile": "ruled_out"
+      }
+    },
+    "after_correction": {
+      "status": "supported",
+      "via": [
+        "compare_oregon",
+        "compare_washington"
+      ]
+    }
+  },
+  "institutions": {
+    "size": {
+      "claims": 9,
+      "steps": 6,
+      "objections": 0
+    },
+    "thesis": "project_2028",
+    "targets": {
+      "engagement": {
+        "status": "supported",
+        "via": [
+          "science",
+          "defense"
+        ],
+        "minimal_grants": [
+          []
+        ],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      },
+      "project_2028": {
+        "status": "unsupported",
+        "via": [],
+        "minimal_grants": [
+          [
+            "exclusive",
+            "security_trigger"
+          ],
+          [
+            "mobilize",
+            "recognition",
+            "strategic"
+          ]
+        ],
+        "pivotal_withdrawals": {},
+        "skipped": []
+      }
+    },
+    "logic": {},
+    "warnings": [],
+    "joint_withdrawals": [
+      [
+        "defense",
+        "genesis"
+      ],
+      [
+        "defense",
+        "science"
+      ],
+      [
+        "genesis",
+        "partnership"
+      ],
+      [
+        "partnership",
+        "science"
+      ]
+    ]
+  },
+  "sources": {
+    "pages": 9,
+    "verified_anchors": 23,
+    "state_profiles": {
+      "oregon": {
+        "essay_twh": 27,
+        "profile_twh": 46.7,
+        "stance": "contradicts"
+      },
+      "washington": {
+        "essay_twh": 92,
+        "profile_twh": 92.3,
+        "stance": "supports"
+      }
+    }
+  }
+}

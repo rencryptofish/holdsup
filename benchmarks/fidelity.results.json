@@ -1,0 +1,67 @@
+{
+  "suite": "everyday_v1",
+  "split": "held_out",
+  "suite_revision": "69561a07f5d6d9711e60280a271bd9226f1390e0e2f8a026d6b184d21e3f9e57",
+  "scope": "Constructed stress tests on known readings. No extractor evaluated.",
+  "arguments": 18,
+  "interventions": 111,
+  "decisive": 73,
+  "negative_endpoints": 89,
+  "controls": {
+    "reference": {
+      "fidelity": 1.0,
+      "verdict_agreement": 1.0,
+      "passed": 111,
+      "both_verdicts_correct": 111,
+      "correct_verdict_wrong_path": 0,
+      "meaning_preserved": 111,
+      "false_supports": 0,
+      "unassessed": 0,
+      "decisive_recovered": 73
+    },
+    "unchanged": {
+      "fidelity": 0.0955026455026455,
+      "verdict_agreement": 0.32275132275132273,
+      "passed": 10,
+      "both_verdicts_correct": 36,
+      "correct_verdict_wrong_path": 26,
+      "meaning_preserved": 111,
+      "false_supports": 61,
+      "unassessed": 0,
+      "decisive_recovered": 0
+    },
+    "reversed": {
+      "fidelity": 0.0,
+      "verdict_agreement": 0.6301587301587301,
+      "passed": 0,
+      "both_verdicts_correct": 71,
+      "correct_verdict_wrong_path": 0,
+      "meaning_preserved": 0,
+      "false_supports": 0,
+      "unassessed": 69,
+      "decisive_recovered": 0
+    },
+    "no_objections": {
+      "fidelity": 0.5592592592592592,
+      "verdict_agreement": 0.6558201058201059,
+      "passed": 62,
+      "both_verdicts_correct": 73,
+      "correct_verdict_wrong_path": 11,
+      "meaning_preserved": 111,
+      "false_supports": 42,
+      "unassessed": 0,
+      "decisive_recovered": 39
+    },
+    "split_premises": {
+      "fidelity": 0.2777777777777778,
+      "verdict_agreement": 0.5015873015873016,
+      "passed": 30,
+      "both_verdicts_correct": 55,
+      "correct_verdict_wrong_path": 25,
+      "meaning_preserved": 111,
+      "false_supports": 58,
+      "unassessed": 0,
+      "decisive_recovered": 17
+    }
+  }
+}

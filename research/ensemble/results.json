@@ -1,0 +1,3694 @@
+{
+  "archive_sha256": "98750cd4a68750cc787a4bf6ff2e7da705f47fc9b982bb49d776bcc2c688a3d7",
+  "authored": {
+    "arguments": 30,
+    "contrasts": {
+      "local_to_detailed": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 37.77777777777778,
+        "losses": 0,
+        "paired_95_interval_points": [
+          21.111111111111107,
+          54.44444444444444
+        ],
+        "ties": 18,
+        "wins": 12
+      },
+      "local_to_worked": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 11.11111111111111,
+        "losses": 2,
+        "paired_95_interval_points": [
+          -4.444444444444445,
+          27.77777777777778
+        ],
+        "ties": 22,
+        "wins": 6
+      },
+      "outline_to_detailed": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 26.666666666666668,
+        "losses": 0,
+        "paired_95_interval_points": [
+          13.333333333333334,
+          43.33333333333333
+        ],
+        "ties": 22,
+        "wins": 8
+      },
+      "passage_to_detailed": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 26.666666666666668,
+        "losses": 0,
+        "paired_95_interval_points": [
+          13.333333333333334,
+          43.33333333333333
+        ],
+        "ties": 22,
+        "wins": 8
+      },
+      "passage_to_worked": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 30,
+        "wins": 0
+      },
+      "sentence_to_detailed": {
+        "arguments": 30,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 10,
+          "debate": 10,
+          "essay": 10
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 30,
+        "wins": 0
+      }
+    },
+    "decisive": 51,
+    "probes": 90,
+    "readers": {
+      "detailed": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9666666666666667,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 6,
+        "decisive_correct": 45,
+        "decisive_recall": 0.8823529411764706,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.9,
+        "negative_endpoints": 87,
+        "passages_with_additions": 3,
+        "passed": 81,
+        "prediction_revision": "79e760a7a8cb49619aebf8df9680f5573809a42eac6abd7919568441a559542c",
+        "unassessed": 0.1,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.9666666666666667
+      },
+      "local": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9361111111111111,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 18,
+        "decisive_correct": 24,
+        "decisive_recall": 0.47058823529411764,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.5222222222222223,
+        "negative_endpoints": 87,
+        "passages_with_additions": 16,
+        "passed": 43,
+        "prediction_revision": "72d6aee858349a850fd79b73d6400ba545a7bddc0fc9fa81b320e40ecc92b730",
+        "unassessed": 0.14444444444444443,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.7305555555555555
+      },
+      "outline": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9666666666666667,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 6,
+        "decisive_correct": 29,
+        "decisive_recall": 0.5686274509803921,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.6333333333333333,
+        "negative_endpoints": 87,
+        "passages_with_additions": 11,
+        "passed": 52,
+        "prediction_revision": "98bdccc4bf3ec649f54faefa9ca3de9e6ad52a6e4eeb91055c79f3c5bd186b44",
+        "unassessed": 0.4222222222222222,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.9666666666666667
+      },
+      "passage": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9666666666666667,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 6,
+        "decisive_correct": 29,
+        "decisive_recall": 0.5686274509803921,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.6333333333333333,
+        "negative_endpoints": 87,
+        "passages_with_additions": 11,
+        "passed": 52,
+        "prediction_revision": "98bdccc4bf3ec649f54faefa9ca3de9e6ad52a6e4eeb91055c79f3c5bd186b44",
+        "unassessed": 0.4222222222222222,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.9666666666666667
+      },
+      "sentence": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9666666666666667,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 6,
+        "decisive_correct": 45,
+        "decisive_recall": 0.8823529411764706,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.9,
+        "negative_endpoints": 87,
+        "passages_with_additions": 3,
+        "passed": 81,
+        "prediction_revision": "79e760a7a8cb49619aebf8df9680f5573809a42eac6abd7919568441a559542c",
+        "unassessed": 0.1,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.9666666666666667
+      },
+      "worked": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.9666666666666667,
+        "conservative_false_support": 0.034482758620689655,
+        "correct_verdict_wrong_path": 6,
+        "decisive_correct": 29,
+        "decisive_recall": 0.5686274509803921,
+        "false_acceptances": 3,
+        "false_support": 0.034482758620689655,
+        "macro_fidelity": 0.6333333333333333,
+        "negative_endpoints": 87,
+        "passages_with_additions": 11,
+        "passed": 52,
+        "prediction_revision": "98bdccc4bf3ec649f54faefa9ca3de9e6ad52a6e4eeb91055c79f3c5bd186b44",
+        "unassessed": 0.4222222222222222,
+        "valid_arguments": 30,
+        "verdict_agreement": 0.9666666666666667
+      }
+    },
+    "suite_revision": "b6f072e1b5ccb6a75581d9d18e1ae479286132e8b2f112111a820655f94a80aa"
+  },
+  "decision.md": "c14d7972f0e389e3a489818eeef9a0dc570d3e99e091612d42331ab9ea031949",
+  "existing": {
+    "arguments": 18,
+    "contrasts": {
+      "local_to_detailed": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 46.48148148148148,
+        "losses": 0,
+        "paired_95_interval_points": [
+          25.370370370370367,
+          68.51851851851852
+        ],
+        "ties": 8,
+        "wins": 10
+      },
+      "local_to_worked": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 49.81481481481482,
+        "losses": 0,
+        "paired_95_interval_points": [
+          28.333333333333325,
+          72.03703703703704
+        ],
+        "ties": 8,
+        "wins": 10
+      },
+      "outline_to_detailed": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 18,
+        "wins": 0
+      },
+      "passage_to_detailed": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 3.121693121693122,
+        "losses": 1,
+        "paired_95_interval_points": [
+          -1.481481481481482,
+          8.465608465608465
+        ],
+        "ties": 15,
+        "wins": 2
+      },
+      "passage_to_worked": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 6.455026455026455,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.9259259259259258,
+          12.75132275132275
+        ],
+        "ties": 14,
+        "wins": 4
+      },
+      "sentence_to_detailed": {
+        "arguments": 18,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "article": 6,
+          "debate": 6,
+          "essay": 6
+        },
+        "gain_points": 12.777777777777779,
+        "losses": 0,
+        "paired_95_interval_points": [
+          3.7037037037037033,
+          23.440476190476193
+        ],
+        "ties": 13,
+        "wins": 5
+      }
+    },
+    "decisive": 73,
+    "probes": 111,
+    "readers": {
+      "detailed": {
+        "answered_negatives": 89,
+        "claim_and_objection_coverage": 0.814484126984127,
+        "conservative_false_support": 0.15730337078651685,
+        "correct_verdict_wrong_path": 20,
+        "decisive_correct": 40,
+        "decisive_recall": 0.547945205479452,
+        "false_acceptances": 14,
+        "false_support": 0.15730337078651685,
+        "macro_fidelity": 0.5314814814814814,
+        "negative_endpoints": 89,
+        "passages_with_additions": 6,
+        "passed": 59,
+        "prediction_revision": "31a14fdc7272363b1bf430c9aee7819ef43a5d337f6ffec0add0a098b0121a80",
+        "unassessed": 0.35135135135135137,
+        "valid_arguments": 18,
+        "verdict_agreement": 0.8121693121693122
+      },
+      "local": {
+        "answered_negatives": 89,
+        "claim_and_objection_coverage": 0.7744708994708994,
+        "conservative_false_support": 0.2247191011235955,
+        "correct_verdict_wrong_path": 31,
+        "decisive_correct": 7,
+        "decisive_recall": 0.0958904109589041,
+        "false_acceptances": 20,
+        "false_support": 0.2247191011235955,
+        "macro_fidelity": 0.06666666666666667,
+        "negative_endpoints": 89,
+        "passages_with_additions": 18,
+        "passed": 7,
+        "prediction_revision": "b1185c0ada5c6c0db859f0d0e13c9c1cb2c8613b826f354ed53049e216f73108",
+        "unassessed": 0.3963963963963964,
+        "valid_arguments": 18,
+        "verdict_agreement": 0.3513227513227513
+      },
+      "outline": {
+        "answered_negatives": 89,
+        "claim_and_objection_coverage": 0.814484126984127,
+        "conservative_false_support": 0.15730337078651685,
+        "correct_verdict_wrong_path": 20,
+        "decisive_correct": 40,
+        "decisive_recall": 0.547945205479452,
+        "false_acceptances": 14,
+        "false_support": 0.15730337078651685,
+        "macro_fidelity": 0.5314814814814814,
+        "negative_endpoints": 89,
+        "passages_with_additions": 6,
+        "passed": 59,
+        "prediction_revision": "31a14fdc7272363b1bf430c9aee7819ef43a5d337f6ffec0add0a098b0121a80",
+        "unassessed": 0.35135135135135137,
+        "valid_arguments": 18,
+        "verdict_agreement": 0.8121693121693122
+      },
+      "passage": {
+        "answered_negatives": 89,
+        "claim_and_objection_coverage": 0.8152557319223986,
+        "conservative_false_support": 0.15730337078651685,
+        "correct_verdict_wrong_path": 27,
+        "decisive_correct": 36,
+        "decisive_recall": 0.4931506849315068,
+        "false_acceptances": 14,
+        "false_support": 0.15730337078651685,
+        "macro_fidelity": 0.5002645502645503,
+        "negative_endpoints": 89,
+        "passages_with_additions": 9,
+        "passed": 55,
+        "prediction_revision": "472f9496cd47b806176b7a6419403375be55b7512c322e8995ac5bebd5c2b163",
+        "unassessed": 0.34234234234234234,
+        "valid_arguments": 18,
+        "verdict_agreement": 0.8121693121693122
+      },
+      "sentence": {
+        "answered_negatives": 87,
+        "claim_and_objection_coverage": 0.7378747795414462,
+        "conservative_false_support": 0.1797752808988764,
+        "correct_verdict_wrong_path": 31,
+        "decisive_correct": 31,
+        "decisive_recall": 0.4246575342465753,
+        "false_acceptances": 14,
+        "false_support": 0.16091954022988506,
+        "macro_fidelity": 0.40370370370370373,
+        "negative_endpoints": 89,
+        "passages_with_additions": 12,
+        "passed": 45,
+        "prediction_revision": "cc3879f6d35ff455868cb63751308d9cc887cd3f88cb83ba4b5185599cd9a336",
+        "unassessed": 0.38738738738738737,
+        "valid_arguments": 17,
+        "verdict_agreement": 0.7486772486772487
+      },
+      "worked": {
+        "answered_negatives": 89,
+        "claim_and_objection_coverage": 0.8779761904761905,
+        "conservative_false_support": 0.15730337078651685,
+        "correct_verdict_wrong_path": 22,
+        "decisive_correct": 38,
+        "decisive_recall": 0.5205479452054794,
+        "false_acceptances": 14,
+        "false_support": 0.15730337078651685,
+        "macro_fidelity": 0.5648148148148148,
+        "negative_endpoints": 89,
+        "passages_with_additions": 7,
+        "passed": 62,
+        "prediction_revision": "8c06194e9d58d39459d218fd17460739d870b965257c0208b2eb7b1ea86c47a1",
+        "unassessed": 0.2882882882882883,
+        "valid_arguments": 18,
+        "verdict_agreement": 0.8121693121693122
+      }
+    },
+    "suite_revision": "69561a07f5d6d9711e60280a271bd9226f1390e0e2f8a026d6b184d21e3f9e57"
+  },
+  "extra": {
+    "arguments": 23,
+    "contrasts": {
+      "a_to_abc": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": -5.1388494412318275,
+        "losses": 3,
+        "paired_95_interval_points": [
+          -21.06741573033708,
+          10.033855365593674
+        ],
+        "ties": 18,
+        "wins": 2
+      },
+      "a_to_i_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": -5.1388494412318275,
+        "losses": 3,
+        "paired_95_interval_points": [
+          -21.06741573033708,
+          10.033855365593674
+        ],
+        "ties": 18,
+        "wins": 2
+      },
+      "abc_to_i_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 23,
+        "wins": 0
+      },
+      "i_stage1_to_i_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": -2.638006839276991,
+        "losses": 1,
+        "paired_95_interval_points": [
+          -8.6677367576244,
+          0.0
+        ],
+        "ties": 22,
+        "wins": 0
+      },
+      "i_to_i_stage1": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 23,
+        "wins": 0
+      },
+      "i_to_i_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": -2.638006839276991,
+        "losses": 1,
+        "paired_95_interval_points": [
+          -8.6677367576244,
+          0.0
+        ],
+        "ties": 22,
+        "wins": 0
+      },
+      "l_stage1_to_l_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": 0.0,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          0.0
+        ],
+        "ties": 23,
+        "wins": 0
+      },
+      "l_to_l_stage1": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": 7.562664970101832,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          17.121992857765004
+        ],
+        "ties": 20,
+        "wins": 3
+      },
+      "l_to_l_stage2": {
+        "arguments": 23,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 20
+        },
+        "gain_points": 7.562664970101832,
+        "losses": 0,
+        "paired_95_interval_points": [
+          0.0,
+          17.121992857765004
+        ],
+        "ties": 20,
+        "wins": 3
+      }
+    },
+    "decisive": 168,
+    "probes": 549,
+    "readers": {
+      "a": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.2867383512544803,
+        "correct_verdict_wrong_path": 89,
+        "decisive_correct": 107,
+        "decisive_recall": 0.6369047619047619,
+        "false_acceptances": 160,
+        "false_support": 0.2867383512544803,
+        "macro_fidelity": 0.5236148920173187,
+        "negative_endpoints": 558,
+        "passed": 316,
+        "prediction_revision": "31448d8dff9cd2a3e2e1e6595f64e167c344f68e9e773d9502a1d8129aead533",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 19,
+            "f1": 0.5405405405405406,
+            "matched": 10,
+            "predicted": 18,
+            "restored": 0
+          },
+          "correct_theses": 23,
+          "exact": 11,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.4,
+            "matched": 2,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 61,
+            "f1": 0.7751937984496124,
+            "matched": 50,
+            "predicted": 68,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.3076923076923077,
+            "matched": 2,
+            "predicted": 6,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.7165755545431987
+      },
+      "abc": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.18996415770609318,
+        "correct_verdict_wrong_path": 158,
+        "decisive_correct": 98,
+        "decisive_recall": 0.5833333333333334,
+        "false_acceptances": 106,
+        "false_support": 0.18996415770609318,
+        "macro_fidelity": 0.47222639760500046,
+        "negative_endpoints": 558,
+        "passed": 286,
+        "prediction_revision": "793b60927ef145f6989ea16f7bd93f977d020a75ad7f7499a62147f9bd5db9d6",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 19,
+            "f1": 0.5405405405405406,
+            "matched": 10,
+            "predicted": 18,
+            "restored": 1
+          },
+          "correct_theses": 23,
+          "exact": 10,
+          "linked": {
+            "broken": 1,
+            "expected": 7,
+            "f1": 0.2222222222222222,
+            "matched": 1,
+            "predicted": 2,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 4,
+            "expected": 61,
+            "f1": 0.7384615384615385,
+            "matched": 48,
+            "predicted": 69,
+            "restored": 2
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.2857142857142857,
+            "matched": 2,
+            "predicted": 7,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.6997169497169498
+      },
+      "i": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.2007168458781362,
+        "correct_verdict_wrong_path": 100,
+        "decisive_correct": 117,
+        "decisive_recall": 0.6964285714285714,
+        "false_acceptances": 112,
+        "false_support": 0.2007168458781362,
+        "macro_fidelity": 0.49860646599777037,
+        "negative_endpoints": 558,
+        "passed": 340,
+        "prediction_revision": "8cc6ff67527dd3cc6e709834360eaac30d01aeca3f2b050946c564db43668782",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 19,
+            "f1": 0.6486486486486487,
+            "matched": 12,
+            "predicted": 18,
+            "restored": 2
+          },
+          "correct_theses": 23,
+          "exact": 11,
+          "linked": {
+            "broken": 1,
+            "expected": 7,
+            "f1": 0.2,
+            "matched": 1,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 5,
+            "expected": 61,
+            "f1": 0.7286821705426356,
+            "matched": 47,
+            "predicted": 68,
+            "restored": 2
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.5,
+            "matched": 3,
+            "predicted": 5,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.7162800967148794
+      },
+      "i_stage1": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.1827956989247312,
+        "correct_verdict_wrong_path": 108,
+        "decisive_correct": 117,
+        "decisive_recall": 0.6964285714285714,
+        "false_acceptances": 102,
+        "false_support": 0.1827956989247312,
+        "macro_fidelity": 0.49860646599777037,
+        "negative_endpoints": 558,
+        "passed": 340,
+        "prediction_revision": "7c5dc80f83669bf5edd192e0884daeb28da83f6ad1e576a294d33ec1eb9ea5ae",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 19,
+            "f1": 0.631578947368421,
+            "matched": 12,
+            "predicted": 19,
+            "restored": 0
+          },
+          "correct_theses": 23,
+          "exact": 11,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.2,
+            "matched": 1,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 61,
+            "f1": 0.734375,
+            "matched": 47,
+            "predicted": 67,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.46153846153846156,
+            "matched": 3,
+            "predicted": 6,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.7431952105865149
+      },
+      "i_stage2": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.1827956989247312,
+        "correct_verdict_wrong_path": 162,
+        "decisive_correct": 98,
+        "decisive_recall": 0.5833333333333334,
+        "false_acceptances": 102,
+        "false_support": 0.1827956989247312,
+        "macro_fidelity": 0.47222639760500046,
+        "negative_endpoints": 558,
+        "passed": 286,
+        "prediction_revision": "c4661625123e40ec8698024698de1330b8e30cb41e349dba1456617ef59857b2",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 19,
+            "f1": 0.5789473684210527,
+            "matched": 11,
+            "predicted": 19,
+            "restored": 0
+          },
+          "correct_theses": 23,
+          "exact": 10,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.2,
+            "matched": 1,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 61,
+            "f1": 0.734375,
+            "matched": 47,
+            "predicted": 67,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.42857142857142855,
+            "matched": 3,
+            "predicted": 7,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.7431952105865149
+      },
+      "l": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.37992831541218636,
+        "correct_verdict_wrong_path": 109,
+        "decisive_correct": 84,
+        "decisive_recall": 0.5,
+        "false_acceptances": 212,
+        "false_support": 0.37992831541218636,
+        "macro_fidelity": 0.46645807716631726,
+        "negative_endpoints": 558,
+        "passed": 255,
+        "prediction_revision": "a4e833c17ceaee78e628b011e62465f566ae4db9f56e74f4d9a63eb7ce56e71c",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 19,
+            "f1": 0.5555555555555556,
+            "matched": 10,
+            "predicted": 17,
+            "restored": 1
+          },
+          "correct_theses": 23,
+          "exact": 9,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.4,
+            "matched": 2,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 61,
+            "f1": 0.7230769230769231,
+            "matched": 47,
+            "predicted": 69,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.5,
+            "matched": 3,
+            "predicted": 5,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.6783346064341509
+      },
+      "l_stage1": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.1827956989247312,
+        "correct_verdict_wrong_path": 99,
+        "decisive_correct": 119,
+        "decisive_recall": 0.7083333333333334,
+        "false_acceptances": 102,
+        "false_support": 0.1827956989247312,
+        "macro_fidelity": 0.5420847268673356,
+        "negative_endpoints": 558,
+        "passed": 344,
+        "prediction_revision": "34612366a78c9eccc126da6a58a8c7b5a245af0107e8f5fa0604ba27f526b64f",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 19,
+            "f1": 0.6486486486486487,
+            "matched": 12,
+            "predicted": 18,
+            "restored": 2
+          },
+          "correct_theses": 23,
+          "exact": 12,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.4,
+            "matched": 2,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 61,
+            "f1": 0.7441860465116279,
+            "matched": 48,
+            "predicted": 68,
+            "restored": 1
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.46153846153846156,
+            "matched": 3,
+            "predicted": 6,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.727667260275956
+      },
+      "l_stage2": {
+        "answered_negatives": 558,
+        "conservative_false_support": 0.1827956989247312,
+        "correct_verdict_wrong_path": 99,
+        "decisive_correct": 119,
+        "decisive_recall": 0.7083333333333334,
+        "false_acceptances": 102,
+        "false_support": 0.1827956989247312,
+        "macro_fidelity": 0.5420847268673356,
+        "negative_endpoints": 558,
+        "passed": 344,
+        "prediction_revision": "4f2478b552e060df725cc1aabbb8b0e385d5cfa5ca04e191f3a144926d20f76f",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 19,
+            "f1": 0.631578947368421,
+            "matched": 12,
+            "predicted": 19,
+            "restored": 2
+          },
+          "correct_theses": 23,
+          "exact": 12,
+          "linked": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.4,
+            "matched": 2,
+            "predicted": 3,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 1,
+            "expected": 61,
+            "f1": 0.734375,
+            "matched": 47,
+            "predicted": 67,
+            "restored": 1
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 7,
+            "f1": 0.46153846153846156,
+            "matched": 3,
+            "predicted": 6,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 23,
+        "verdict_agreement": 0.727667260275956
+      }
+    },
+    "suite_revision": "08ebd0e270942a34a28073e816ff6e4335b1ef53da02afd439d4b9698165de4c",
+    "topics_or_documents": 20,
+    "usage": {
+      "i": {
+        "additional_readings": 129,
+        "changed": 4,
+        "drafts": 23,
+        "first_proposed": 3,
+        "first_retained_by_guard": 0,
+        "second_panels": 20,
+        "second_proposed": 1,
+        "second_retained_by_guard": 0
+      },
+      "l": {
+        "additional_readings": 120,
+        "changed": 7,
+        "drafts": 23,
+        "first_proposed": 6,
+        "first_retained_by_guard": 0,
+        "second_panels": 17,
+        "second_proposed": 1,
+        "second_retained_by_guard": 0
+      }
+    }
+  },
+  "new": {
+    "arguments": 114,
+    "contrasts": {
+      "a_to_abc": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": -0.7203777596563388,
+        "losses": 5,
+        "paired_95_interval_points": [
+          -3.629771911706816,
+          1.83895348691721
+        ],
+        "ties": 101,
+        "wins": 8
+      },
+      "a_to_x": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": 1.3851167575163623,
+        "losses": 10,
+        "paired_95_interval_points": [
+          -5.103736947429803,
+          8.759881719259372
+        ],
+        "ties": 90,
+        "wins": 14
+      },
+      "a_to_y": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": 1.9139618451028493,
+        "losses": 13,
+        "paired_95_interval_points": [
+          -3.8077117902929465,
+          8.039175782443564
+        ],
+        "ties": 89,
+        "wins": 12
+      },
+      "i_stage1_to_i_stage2": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": 0.14333586775928586,
+        "losses": 2,
+        "paired_95_interval_points": [
+          -2.1450478360590726,
+          2.6392709626223363
+        ],
+        "ties": 110,
+        "wins": 2
+      },
+      "i_to_i_stage1": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": -0.20004879581263785,
+        "losses": 3,
+        "paired_95_interval_points": [
+          -3.0398544646366963,
+          2.427560232064967
+        ],
+        "ties": 107,
+        "wins": 4
+      },
+      "i_to_i_stage2": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": -0.05671292805335199,
+        "losses": 5,
+        "paired_95_interval_points": [
+          -3.602389934647453,
+          3.4715057056239944
+        ],
+        "ties": 103,
+        "wins": 6
+      },
+      "l_stage1_to_l_stage2": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": 0.6425884057463005,
+        "losses": 1,
+        "paired_95_interval_points": [
+          -0.5107014197923287,
+          2.5460393609759326
+        ],
+        "ties": 111,
+        "wins": 2
+      },
+      "l_to_l_stage1": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": -0.6625652214778118,
+        "losses": 5,
+        "paired_95_interval_points": [
+          -3.60311021404941,
+          1.9888501557260372
+        ],
+        "ties": 103,
+        "wins": 6
+      },
+      "l_to_l_stage2": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": -0.019976815731511388,
+        "losses": 6,
+        "paired_95_interval_points": [
+          -3.2410660647453353,
+          3.176325331550664
+        ],
+        "ties": 100,
+        "wins": 8
+      },
+      "local_to_i_stage2": {
+        "arguments": 114,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 34
+        },
+        "gain_points": 22.091102929689782,
+        "losses": 10,
+        "paired_95_interval_points": [
+          14.597444432259483,
+          29.511766399926245
+        ],
+        "ties": 59,
+        "wins": 45
+      }
+    },
+    "decisive": 1850,
+    "probes": 6153,
+    "readers": {
+      "a": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.24210946863763483,
+        "correct_verdict_wrong_path": 2679,
+        "decisive_correct": 610,
+        "decisive_recall": 0.32972972972972975,
+        "false_acceptances": 1212,
+        "false_support": 0.24210946863763483,
+        "macro_fidelity": 0.405813609937872,
+        "negative_endpoints": 5006,
+        "passed": 1902,
+        "prediction_revision": "ac48bb696c141335558e19701c98f12f2a49bdc31e4dbcd07b360a7ebeb548ee",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 144,
+            "f1": 0.753731343283582,
+            "matched": 101,
+            "predicted": 124,
+            "restored": 0
+          },
+          "correct_theses": 105,
+          "exact": 41,
+          "linked": {
+            "broken": 0,
+            "expected": 31,
+            "f1": 0.17777777777777778,
+            "matched": 4,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 340,
+            "f1": 0.6620305980528511,
+            "matched": 238,
+            "predicted": 379,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.631578947368421,
+            "matched": 30,
+            "predicted": 44,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7609630151048211
+      },
+      "abc": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.21574111066719937,
+        "correct_verdict_wrong_path": 2697,
+        "decisive_correct": 601,
+        "decisive_recall": 0.3248648648648649,
+        "false_acceptances": 1080,
+        "false_support": 0.21574111066719937,
+        "macro_fidelity": 0.39860983234130865,
+        "negative_endpoints": 5006,
+        "passed": 1873,
+        "prediction_revision": "12f3df9b02eb75067dd21eaf22ebec34b32b760b7974360d5bd7d739aa6bcee1",
+        "relations": {
+          "attacks": {
+            "broken": 4,
+            "expected": 144,
+            "f1": 0.7675276752767528,
+            "matched": 104,
+            "predicted": 127,
+            "restored": 7
+          },
+          "correct_theses": 105,
+          "exact": 41,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.15384615384615385,
+            "matched": 3,
+            "predicted": 8,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 6,
+            "expected": 340,
+            "f1": 0.667590027700831,
+            "matched": 241,
+            "predicted": 382,
+            "restored": 9
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6736842105263158,
+            "matched": 32,
+            "predicted": 44,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7620588696641287
+      },
+      "b": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.1965641230523372,
+        "correct_verdict_wrong_path": 2904,
+        "decisive_correct": 632,
+        "decisive_recall": 0.34162162162162163,
+        "false_acceptances": 984,
+        "false_support": 0.1965641230523372,
+        "macro_fidelity": 0.3951341703645651,
+        "negative_endpoints": 5006,
+        "passed": 1968,
+        "prediction_revision": "7e1665fc6e15fc8a9005ec22f0f0504cc80fd546d9b82a9050231f995e9c895f",
+        "relations": {
+          "attacks": {
+            "broken": 9,
+            "expected": 144,
+            "f1": 0.7352941176470589,
+            "matched": 100,
+            "predicted": 128,
+            "restored": 8
+          },
+          "correct_theses": 103,
+          "exact": 40,
+          "linked": {
+            "broken": 3,
+            "expected": 31,
+            "f1": 0.05555555555555555,
+            "matched": 1,
+            "predicted": 5,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 11,
+            "expected": 340,
+            "f1": 0.6657458563535912,
+            "matched": 241,
+            "predicted": 384,
+            "restored": 14
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.6526315789473685,
+            "matched": 31,
+            "predicted": 44,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7648952269016609
+      },
+      "c": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.23531761885737115,
+        "correct_verdict_wrong_path": 2711,
+        "decisive_correct": 621,
+        "decisive_recall": 0.3356756756756757,
+        "false_acceptances": 1178,
+        "false_support": 0.23531761885737115,
+        "macro_fidelity": 0.41900723660968064,
+        "negative_endpoints": 5006,
+        "passed": 1917,
+        "prediction_revision": "4074cfb4d13ed4d660692f6dfb5716975fc18b8790db4e6d00d3202fb0357ad7",
+        "relations": {
+          "attacks": {
+            "broken": 9,
+            "expected": 144,
+            "f1": 0.72,
+            "matched": 99,
+            "predicted": 131,
+            "restored": 7
+          },
+          "correct_theses": 105,
+          "exact": 44,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.1951219512195122,
+            "matched": 4,
+            "predicted": 10,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 8,
+            "expected": 340,
+            "f1": 0.6759776536312849,
+            "matched": 242,
+            "predicted": 376,
+            "restored": 12
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.6138613861386139,
+            "matched": 31,
+            "predicted": 50,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7649596397559744
+      },
+      "d": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.1855773072313224,
+        "correct_verdict_wrong_path": 3095,
+        "decisive_correct": 565,
+        "decisive_recall": 0.3054054054054054,
+        "false_acceptances": 929,
+        "false_support": 0.1855773072313224,
+        "macro_fidelity": 0.38301845179515215,
+        "negative_endpoints": 5006,
+        "passed": 1813,
+        "prediction_revision": "56c1a171bffbe12f5261a565dd9146cb47bd70a3f323eed98a47de927c23036f",
+        "relations": {
+          "attacks": {
+            "broken": 11,
+            "expected": 144,
+            "f1": 0.708029197080292,
+            "matched": 97,
+            "predicted": 130,
+            "restored": 7
+          },
+          "correct_theses": 105,
+          "exact": 39,
+          "linked": {
+            "broken": 2,
+            "expected": 31,
+            "f1": 0.10526315789473684,
+            "matched": 2,
+            "predicted": 7,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 11,
+            "expected": 340,
+            "f1": 0.6694444444444444,
+            "matched": 241,
+            "predicted": 380,
+            "restored": 14
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.5918367346938775,
+            "matched": 29,
+            "predicted": 47,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7647921633903323
+      },
+      "e": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.2291250499400719,
+        "correct_verdict_wrong_path": 2792,
+        "decisive_correct": 594,
+        "decisive_recall": 0.3210810810810811,
+        "false_acceptances": 1147,
+        "false_support": 0.2291250499400719,
+        "macro_fidelity": 0.3987852445394634,
+        "negative_endpoints": 5006,
+        "passed": 1851,
+        "prediction_revision": "62409ee4c024f71be100dcb4db1a05d0a2a3389fb3f974f283e199138b544cd9",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 144,
+            "f1": 0.7352941176470589,
+            "matched": 100,
+            "predicted": 128,
+            "restored": 5
+          },
+          "correct_theses": 104,
+          "exact": 41,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.14634146341463414,
+            "matched": 3,
+            "predicted": 10,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 7,
+            "expected": 340,
+            "f1": 0.6592489568845619,
+            "matched": 237,
+            "predicted": 379,
+            "restored": 6
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6464646464646465,
+            "matched": 32,
+            "predicted": 48,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7617188848628327
+      },
+      "f": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.19876148621654016,
+        "correct_verdict_wrong_path": 3093,
+        "decisive_correct": 566,
+        "decisive_recall": 0.30594594594594593,
+        "false_acceptances": 995,
+        "false_support": 0.19876148621654016,
+        "macro_fidelity": 0.37467526842657345,
+        "negative_endpoints": 5006,
+        "passed": 1772,
+        "prediction_revision": "c9c514036548ee61c4fd83e3b9d2f80b766d5389fc091c7278227bc4a342bede",
+        "relations": {
+          "attacks": {
+            "broken": 12,
+            "expected": 144,
+            "f1": 0.7063197026022305,
+            "matched": 95,
+            "predicted": 125,
+            "restored": 6
+          },
+          "correct_theses": 105,
+          "exact": 38,
+          "linked": {
+            "broken": 3,
+            "expected": 31,
+            "f1": 0.047619047619047616,
+            "matched": 1,
+            "predicted": 11,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 10,
+            "expected": 340,
+            "f1": 0.6463245492371706,
+            "matched": 233,
+            "predicted": 381,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.5773195876288659,
+            "matched": 28,
+            "predicted": 46,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7545229613448144
+      },
+      "g": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.21414302836596086,
+        "correct_verdict_wrong_path": 2679,
+        "decisive_correct": 613,
+        "decisive_recall": 0.33135135135135135,
+        "false_acceptances": 1072,
+        "false_support": 0.21414302836596086,
+        "macro_fidelity": 0.40612862933378985,
+        "negative_endpoints": 5006,
+        "passed": 1903,
+        "prediction_revision": "2da0c4c44e66fa875d6aa99451de8c2fd8494f79ec06246d8a5a9754500a1067",
+        "relations": {
+          "attacks": {
+            "broken": 4,
+            "expected": 144,
+            "f1": 0.7749077490774908,
+            "matched": 105,
+            "predicted": 127,
+            "restored": 8
+          },
+          "correct_theses": 105,
+          "exact": 42,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.15384615384615385,
+            "matched": 3,
+            "predicted": 8,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 7,
+            "expected": 340,
+            "f1": 0.6648199445983379,
+            "matched": 240,
+            "predicted": 382,
+            "restored": 9
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6736842105263158,
+            "matched": 32,
+            "predicted": 44,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7650663884611212
+      },
+      "i": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.18517778665601278,
+        "correct_verdict_wrong_path": 3015,
+        "decisive_correct": 594,
+        "decisive_recall": 0.3210810810810811,
+        "false_acceptances": 927,
+        "false_support": 0.18517778665601278,
+        "macro_fidelity": 0.39305772169766745,
+        "negative_endpoints": 5006,
+        "passed": 1856,
+        "prediction_revision": "08b91782df1ae41012d504b75ef942da52f7f70d8a7ad5bc9a70829771d6921f",
+        "relations": {
+          "attacks": {
+            "broken": 9,
+            "expected": 144,
+            "f1": 0.7388059701492538,
+            "matched": 99,
+            "predicted": 124,
+            "restored": 7
+          },
+          "correct_theses": 105,
+          "exact": 41,
+          "linked": {
+            "broken": 3,
+            "expected": 31,
+            "f1": 0.18181818181818182,
+            "matched": 4,
+            "predicted": 13,
+            "restored": 3
+          },
+          "supports": {
+            "broken": 14,
+            "expected": 340,
+            "f1": 0.6555555555555556,
+            "matched": 236,
+            "predicted": 380,
+            "restored": 12
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.6304347826086957,
+            "matched": 29,
+            "predicted": 41,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7748490027158375
+      },
+      "i_stage1": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.18318018377946466,
+        "correct_verdict_wrong_path": 3105,
+        "decisive_correct": 592,
+        "decisive_recall": 0.32,
+        "false_acceptances": 917,
+        "false_support": 0.18318018377946466,
+        "macro_fidelity": 0.3910572337395411,
+        "negative_endpoints": 5006,
+        "passed": 1845,
+        "prediction_revision": "30f5a7a3d6e7b97f8094f2e7a334ce301a2ed617c6924488d2e496a2b6c7180c",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 144,
+            "f1": 0.75,
+            "matched": 102,
+            "predicted": 128,
+            "restored": 4
+          },
+          "correct_theses": 105,
+          "exact": 40,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.13636363636363635,
+            "matched": 3,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 340,
+            "f1": 0.6564245810055865,
+            "matched": 235,
+            "predicted": 376,
+            "restored": 2
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.6595744680851063,
+            "matched": 31,
+            "predicted": 43,
+            "restored": 2
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7835460479582389
+      },
+      "i_stage2": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.18657610866959648,
+        "correct_verdict_wrong_path": 3164,
+        "decisive_correct": 565,
+        "decisive_recall": 0.3054054054054054,
+        "false_acceptances": 934,
+        "false_support": 0.18657610866959648,
+        "macro_fidelity": 0.3924905924171339,
+        "negative_endpoints": 5006,
+        "passed": 1781,
+        "prediction_revision": "36ebc80dba94a3baa62680aee921dc42a0f01960c8bc9a87bba4469a63ee7047",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 144,
+            "f1": 0.75,
+            "matched": 102,
+            "predicted": 128,
+            "restored": 4
+          },
+          "correct_theses": 105,
+          "exact": 40,
+          "linked": {
+            "broken": 2,
+            "expected": 31,
+            "f1": 0.14285714285714285,
+            "matched": 3,
+            "predicted": 11,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 5,
+            "expected": 340,
+            "f1": 0.6573816155988857,
+            "matched": 236,
+            "predicted": 378,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.6595744680851063,
+            "matched": 31,
+            "predicted": 43,
+            "restored": 2
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7805963660611885
+      },
+      "j": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.21534159009188975,
+        "correct_verdict_wrong_path": 2668,
+        "decisive_correct": 647,
+        "decisive_recall": 0.3497297297297297,
+        "false_acceptances": 1078,
+        "false_support": 0.21534159009188975,
+        "macro_fidelity": 0.4045418102832402,
+        "negative_endpoints": 5006,
+        "passed": 2007,
+        "prediction_revision": "28f492aad88e9942ff3a689e7f4b7b4d8a8fd46584386745a63ed609fac3fc39",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 144,
+            "f1": 0.7472527472527473,
+            "matched": 102,
+            "predicted": 129,
+            "restored": 7
+          },
+          "correct_theses": 104,
+          "exact": 42,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.18181818181818182,
+            "matched": 4,
+            "predicted": 13,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 12,
+            "expected": 340,
+            "f1": 0.6433566433566433,
+            "matched": 230,
+            "predicted": 375,
+            "restored": 4
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6464646464646465,
+            "matched": 32,
+            "predicted": 48,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7570970652419949
+      },
+      "k": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.22033559728326008,
+        "correct_verdict_wrong_path": 2551,
+        "decisive_correct": 627,
+        "decisive_recall": 0.3389189189189189,
+        "false_acceptances": 1103,
+        "false_support": 0.22033559728326008,
+        "macro_fidelity": 0.4163423949913507,
+        "negative_endpoints": 5006,
+        "passed": 2054,
+        "prediction_revision": "27f9e3978f246c3e2be021b79cd8b6064e91a916eff674db0d1b2525d823b1ec",
+        "relations": {
+          "attacks": {
+            "broken": 8,
+            "expected": 144,
+            "f1": 0.7292418772563177,
+            "matched": 101,
+            "predicted": 133,
+            "restored": 8
+          },
+          "correct_theses": 105,
+          "exact": 43,
+          "linked": {
+            "broken": 2,
+            "expected": 31,
+            "f1": 0.09302325581395349,
+            "matched": 2,
+            "predicted": 12,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 10,
+            "expected": 340,
+            "f1": 0.651685393258427,
+            "matched": 232,
+            "predicted": 372,
+            "restored": 4
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6274509803921569,
+            "matched": 32,
+            "predicted": 51,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7565678468170578
+      },
+      "l": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.210747103475829,
+        "correct_verdict_wrong_path": 3011,
+        "decisive_correct": 594,
+        "decisive_recall": 0.3210810810810811,
+        "false_acceptances": 1055,
+        "false_support": 0.210747103475829,
+        "macro_fidelity": 0.3853409663063054,
+        "negative_endpoints": 5006,
+        "passed": 1807,
+        "prediction_revision": "4b4c9df08d040b099edecf649083c1d3698cec3f2275bcc2fe3af0392ce5184e",
+        "relations": {
+          "attacks": {
+            "broken": 11,
+            "expected": 144,
+            "f1": 0.7037037037037037,
+            "matched": 95,
+            "predicted": 126,
+            "restored": 5
+          },
+          "correct_theses": 103,
+          "exact": 39,
+          "linked": {
+            "broken": 2,
+            "expected": 31,
+            "f1": 0.09302325581395349,
+            "matched": 2,
+            "predicted": 12,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 15,
+            "expected": 340,
+            "f1": 0.650904033379694,
+            "matched": 234,
+            "predicted": 379,
+            "restored": 11
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.6105263157894737,
+            "matched": 29,
+            "predicted": 44,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7387816073526082
+      },
+      "l_stage1": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.19476628046344388,
+        "correct_verdict_wrong_path": 3082,
+        "decisive_correct": 580,
+        "decisive_recall": 0.31351351351351353,
+        "false_acceptances": 975,
+        "false_support": 0.19476628046344388,
+        "macro_fidelity": 0.37871531409152726,
+        "negative_endpoints": 5006,
+        "passed": 1792,
+        "prediction_revision": "8de4c285ab67cf9b35cf1d7ce0b8cd585eedb47ab39cc7757929bef4c830a31f",
+        "relations": {
+          "attacks": {
+            "broken": 3,
+            "expected": 144,
+            "f1": 0.7299270072992701,
+            "matched": 100,
+            "predicted": 130,
+            "restored": 8
+          },
+          "correct_theses": 103,
+          "exact": 39,
+          "linked": {
+            "broken": 0,
+            "expected": 31,
+            "f1": 0.09523809523809523,
+            "matched": 2,
+            "predicted": 11,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 4,
+            "expected": 340,
+            "f1": 0.6508379888268156,
+            "matched": 233,
+            "predicted": 376,
+            "restored": 3
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6526315789473685,
+            "matched": 31,
+            "predicted": 44,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7536596332034031
+      },
+      "l_stage2": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.19596484218937274,
+        "correct_verdict_wrong_path": 3031,
+        "decisive_correct": 592,
+        "decisive_recall": 0.32,
+        "false_acceptances": 981,
+        "false_support": 0.19596484218937274,
+        "macro_fidelity": 0.3851411981489902,
+        "negative_endpoints": 5006,
+        "passed": 1841,
+        "prediction_revision": "720d49302c2e1de3dc762d1bc7ab25a8c1442abd0176318e17f089ac9c863896",
+        "relations": {
+          "attacks": {
+            "broken": 3,
+            "expected": 144,
+            "f1": 0.73992673992674,
+            "matched": 101,
+            "predicted": 129,
+            "restored": 9
+          },
+          "correct_theses": 103,
+          "exact": 40,
+          "linked": {
+            "broken": 0,
+            "expected": 31,
+            "f1": 0.0975609756097561,
+            "matched": 2,
+            "predicted": 10,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 4,
+            "expected": 340,
+            "f1": 0.6518105849582173,
+            "matched": 234,
+            "predicted": 378,
+            "restored": 4
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6595744680851063,
+            "matched": 31,
+            "predicted": 43,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7535182541146556
+      },
+      "local": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.25888933280063925,
+        "correct_verdict_wrong_path": 2653,
+        "decisive_correct": 240,
+        "decisive_recall": 0.12972972972972974,
+        "false_acceptances": 1296,
+        "false_support": 0.25888933280063925,
+        "macro_fidelity": 0.1715795631202361,
+        "negative_endpoints": 5006,
+        "passed": 761,
+        "prediction_revision": "21a70049c93df664907aa05d4e5077924e1fe99753f7620459d407d1879fbfc7",
+        "relations": {
+          "attacks": {
+            "broken": 59,
+            "expected": 144,
+            "f1": 0.3560606060606061,
+            "matched": 47,
+            "predicted": 120,
+            "restored": 5
+          },
+          "correct_theses": 82,
+          "exact": 16,
+          "linked": {
+            "broken": 3,
+            "expected": 31,
+            "f1": 0.12,
+            "matched": 3,
+            "predicted": 19,
+            "restored": 2
+          },
+          "supports": {
+            "broken": 81,
+            "expected": 340,
+            "f1": 0.499302649930265,
+            "matched": 179,
+            "predicted": 377,
+            "restored": 22
+          },
+          "undercuts": {
+            "broken": 17,
+            "expected": 51,
+            "f1": 0.28865979381443296,
+            "matched": 14,
+            "predicted": 46,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.552733976083557
+      },
+      "r": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.2275269676388334,
+        "correct_verdict_wrong_path": 2774,
+        "decisive_correct": 606,
+        "decisive_recall": 0.32756756756756755,
+        "false_acceptances": 1139,
+        "false_support": 0.2275269676388334,
+        "macro_fidelity": 0.4063040415319446,
+        "negative_endpoints": 5006,
+        "passed": 1881,
+        "prediction_revision": "8dd4d265d634524e8776ffed58b27de22d8124159309d4a61c2d4572de8efdee",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 144,
+            "f1": 0.7426470588235294,
+            "matched": 101,
+            "predicted": 128,
+            "restored": 6
+          },
+          "correct_theses": 104,
+          "exact": 42,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.14634146341463414,
+            "matched": 3,
+            "predicted": 10,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 8,
+            "expected": 340,
+            "f1": 0.6564673157162726,
+            "matched": 236,
+            "predicted": 379,
+            "restored": 6
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.6464646464646465,
+            "matched": 32,
+            "predicted": 48,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7647264036598251
+      },
+      "x": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.1823811426288454,
+        "correct_verdict_wrong_path": 2245,
+        "decisive_correct": 716,
+        "decisive_recall": 0.387027027027027,
+        "false_acceptances": 913,
+        "false_support": 0.1823811426288454,
+        "macro_fidelity": 0.41966477751303566,
+        "negative_endpoints": 5006,
+        "passed": 2415,
+        "prediction_revision": "66d73409c1c9d7a4cd7a3ce914b3eeb629209cbe1914b8f34c2e58e8e2b1dc11",
+        "relations": {
+          "attacks": {
+            "broken": 7,
+            "expected": 144,
+            "f1": 0.7758007117437722,
+            "matched": 109,
+            "predicted": 137,
+            "restored": 15
+          },
+          "correct_theses": 105,
+          "exact": 43,
+          "linked": {
+            "broken": 1,
+            "expected": 31,
+            "f1": 0.23728813559322035,
+            "matched": 7,
+            "predicted": 28,
+            "restored": 4
+          },
+          "supports": {
+            "broken": 25,
+            "expected": 340,
+            "f1": 0.6358381502890174,
+            "matched": 220,
+            "predicted": 352,
+            "restored": 7
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7326732673267327,
+            "matched": 37,
+            "predicted": 50,
+            "restored": 9
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7679636936980003
+      },
+      "y": {
+        "answered_negatives": 5006,
+        "conservative_false_support": 0.1673991210547343,
+        "correct_verdict_wrong_path": 2908,
+        "decisive_correct": 690,
+        "decisive_recall": 0.372972972972973,
+        "false_acceptances": 838,
+        "false_support": 0.1673991210547343,
+        "macro_fidelity": 0.42495322838890054,
+        "negative_endpoints": 5006,
+        "passed": 2143,
+        "prediction_revision": "34403b651864d5f09fa473b072aeec7fb1dd7f7670a6923c9c82e772130576e0",
+        "relations": {
+          "attacks": {
+            "broken": 7,
+            "expected": 144,
+            "f1": 0.7832167832167832,
+            "matched": 112,
+            "predicted": 142,
+            "restored": 18
+          },
+          "correct_theses": 107,
+          "exact": 43,
+          "linked": {
+            "broken": 2,
+            "expected": 31,
+            "f1": 0.13636363636363635,
+            "matched": 3,
+            "predicted": 13,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 16,
+            "expected": 340,
+            "f1": 0.6638176638176638,
+            "matched": 233,
+            "predicted": 362,
+            "restored": 11
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7428571428571429,
+            "matched": 39,
+            "predicted": 54,
+            "restored": 11
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 114,
+        "verdict_agreement": 0.7934947279498078
+      }
+    },
+    "suite_revision": "c064656bd7af7d3d8fddeac454c7e2270d22c663ee451379f77839f31cd101e2",
+    "topics_or_documents": 34,
+    "usage": {
+      "i": {
+        "additional_readings": 651,
+        "changed": 19,
+        "drafts": 114,
+        "first_proposed": 12,
+        "first_retained_by_guard": 1,
+        "second_panels": 103,
+        "second_proposed": 9,
+        "second_retained_by_guard": 1
+      },
+      "l": {
+        "additional_readings": 630,
+        "changed": 24,
+        "drafts": 114,
+        "first_proposed": 22,
+        "first_retained_by_guard": 4,
+        "second_panels": 96,
+        "second_proposed": 9,
+        "second_retained_by_guard": 3
+      }
+    }
+  },
+  "old": {
+    "arguments": 94,
+    "contrasts": {
+      "a_to_abc": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 1.177879012327826,
+        "losses": 6,
+        "paired_95_interval_points": [
+          -3.74971228583182,
+          6.089018386405969
+        ],
+        "ties": 80,
+        "wins": 8
+      },
+      "h_stage1_to_h_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 1.385933806146572,
+        "losses": 2,
+        "paired_95_interval_points": [
+          -2.2501736111111112,
+          5.645544987094283
+        ],
+        "ties": 89,
+        "wins": 3
+      },
+      "h_to_abc": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 1.6362962943276473,
+        "losses": 10,
+        "paired_95_interval_points": [
+          -6.649419593735303,
+          10.37774382693622
+        ],
+        "ties": 69,
+        "wins": 15
+      },
+      "h_to_h_stage1": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 8.93993431384778,
+        "losses": 2,
+        "paired_95_interval_points": [
+          4.760754802056821,
+          13.052207839850286
+        ],
+        "ties": 79,
+        "wins": 13
+      },
+      "h_to_h_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 10.325868119994354,
+        "losses": 4,
+        "paired_95_interval_points": [
+          4.822109756591098,
+          16.079776446829232
+        ],
+        "ties": 74,
+        "wins": 16
+      },
+      "h_to_h_stage2_teaching_cluster": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 18
+        },
+        "gain_points": 10.325868119994354,
+        "losses": 4,
+        "paired_95_interval_points": [
+          5.508562072520151,
+          15.894116039050099
+        ],
+        "ties": 74,
+        "wins": 16
+      },
+      "h_to_i_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 7.593683047383749,
+        "losses": 7,
+        "paired_95_interval_points": [
+          0.9136221162509022,
+          14.452766041111659
+        ],
+        "ties": 70,
+        "wins": 17
+      },
+      "h_to_l_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 4.2906859455246975,
+        "losses": 9,
+        "paired_95_interval_points": [
+          -2.0950089161997894,
+          10.853687438933665
+        ],
+        "ties": 70,
+        "wins": 15
+      },
+      "i_stage1_to_i_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 1.914049307666329,
+        "losses": 1,
+        "paired_95_interval_points": [
+          -0.9534807082275437,
+          5.5469576719576725
+        ],
+        "ties": 90,
+        "wins": 3
+      },
+      "i_to_i_stage1": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 7.9370666285558436,
+        "losses": 3,
+        "paired_95_interval_points": [
+          1.070137313856065,
+          14.449390720225619
+        ],
+        "ties": 79,
+        "wins": 12
+      },
+      "i_to_i_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 9.851115936222174,
+        "losses": 4,
+        "paired_95_interval_points": [
+          1.7661406483246356,
+          17.99035321564194
+        ],
+        "ties": 75,
+        "wins": 15
+      },
+      "l_stage1_to_l_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 1.5269334684228302,
+        "losses": 2,
+        "paired_95_interval_points": [
+          -1.6996020946726045,
+          5.313070436507935
+        ],
+        "ties": 89,
+        "wins": 3
+      },
+      "l_to_l_stage1": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 6.154772236356196,
+        "losses": 4,
+        "paired_95_interval_points": [
+          1.3868127070295357,
+          10.11161492453949
+        ],
+        "ties": 82,
+        "wins": 8
+      },
+      "l_to_l_stage2": {
+        "arguments": 94,
+        "bootstrap_draws": 10000,
+        "bootstrap_seed": 1789,
+        "clusters_by_genre": {
+          "microtext": 40
+        },
+        "gain_points": 7.681705704779026,
+        "losses": 6,
+        "paired_95_interval_points": [
+          1.6176506748192216,
+          12.986594861694702
+        ],
+        "ties": 77,
+        "wins": 11
+      }
+    },
+    "decisive": 950,
+    "probes": 2708,
+    "readers": {
+      "a": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.10627836611195159,
+        "correct_verdict_wrong_path": 744,
+        "decisive_correct": 499,
+        "decisive_recall": 0.5252631578947369,
+        "false_acceptances": 281,
+        "false_support": 0.10627836611195159,
+        "macro_fidelity": 0.5744702600885211,
+        "negative_endpoints": 2644,
+        "passed": 1466,
+        "prediction_revision": "9f26964aed04a63f80c5c2aaa623c03358f5ca616ccb74247e95778fc0f9aed3",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 140,
+            "f1": 0.8205128205128205,
+            "matched": 112,
+            "predicted": 133,
+            "restored": 0
+          },
+          "correct_theses": 93,
+          "exact": 49,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7586206896551724,
+            "matched": 11,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 0,
+            "expected": 237,
+            "f1": 0.845360824742268,
+            "matched": 205,
+            "predicted": 248,
+            "restored": 0
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.7096774193548387,
+            "matched": 33,
+            "predicted": 42,
+            "restored": 0
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8201327671380838
+      },
+      "abc": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.1115733736762481,
+        "correct_verdict_wrong_path": 636,
+        "decisive_correct": 515,
+        "decisive_recall": 0.5421052631578948,
+        "false_acceptances": 295,
+        "false_support": 0.1115733736762481,
+        "macro_fidelity": 0.5862490502117994,
+        "negative_endpoints": 2644,
+        "passed": 1536,
+        "prediction_revision": "70571f36f656e2f3d53b1ea237c14b8b7f13e174208cd810804a24dda0121c1f",
+        "relations": {
+          "attacks": {
+            "broken": 4,
+            "expected": 140,
+            "f1": 0.8188405797101449,
+            "matched": 113,
+            "predicted": 136,
+            "restored": 5
+          },
+          "correct_theses": 92,
+          "exact": 50,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 237,
+            "f1": 0.8607068607068608,
+            "matched": 207,
+            "predicted": 244,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.7096774193548387,
+            "matched": 33,
+            "predicted": 42,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8016989886350326
+      },
+      "b": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.09417549167927383,
+        "correct_verdict_wrong_path": 564,
+        "decisive_correct": 566,
+        "decisive_recall": 0.5957894736842105,
+        "false_acceptances": 249,
+        "false_support": 0.09417549167927383,
+        "macro_fidelity": 0.6121611159397867,
+        "negative_endpoints": 2644,
+        "passed": 1669,
+        "prediction_revision": "2cc6c3da2cd47bf200ace2a19378e8237462e2535e351928732eff4adf3e4ac8",
+        "relations": {
+          "attacks": {
+            "broken": 5,
+            "expected": 140,
+            "f1": 0.8387096774193549,
+            "matched": 117,
+            "predicted": 139,
+            "restored": 10
+          },
+          "correct_theses": 92,
+          "exact": 53,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 6,
+            "expected": 237,
+            "f1": 0.8619246861924686,
+            "matched": 206,
+            "predicted": 241,
+            "restored": 7
+          },
+          "undercuts": {
+            "broken": 4,
+            "expected": 51,
+            "f1": 0.7526881720430108,
+            "matched": 35,
+            "predicted": 42,
+            "restored": 6
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8197413979217641
+      },
+      "c": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.09682299546142209,
+        "correct_verdict_wrong_path": 628,
+        "decisive_correct": 521,
+        "decisive_recall": 0.5484210526315789,
+        "false_acceptances": 256,
+        "false_support": 0.09682299546142209,
+        "macro_fidelity": 0.5640698403308768,
+        "negative_endpoints": 2644,
+        "passed": 1519,
+        "prediction_revision": "f0bc981cc3fc3f36293cfa183dd59bfdeac4b9a10dc0111d169faadfa9890a26",
+        "relations": {
+          "attacks": {
+            "broken": 8,
+            "expected": 140,
+            "f1": 0.8014440433212996,
+            "matched": 111,
+            "predicted": 137,
+            "restored": 7
+          },
+          "correct_theses": 92,
+          "exact": 48,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 5,
+            "expected": 237,
+            "f1": 0.8523908523908524,
+            "matched": 205,
+            "predicted": 244,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 4,
+            "expected": 51,
+            "f1": 0.673469387755102,
+            "matched": 33,
+            "predicted": 47,
+            "restored": 4
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7828182318543392
+      },
+      "d": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.1251891074130106,
+        "correct_verdict_wrong_path": 604,
+        "decisive_correct": 523,
+        "decisive_recall": 0.5505263157894736,
+        "false_acceptances": 331,
+        "false_support": 0.1251891074130106,
+        "macro_fidelity": 0.5619877618760318,
+        "negative_endpoints": 2644,
+        "passed": 1558,
+        "prediction_revision": "039831e2e6387449eaede9d647c9d23359c6a511de125ba8ca143a1e110c0f5e",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 140,
+            "f1": 0.8161764705882353,
+            "matched": 111,
+            "predicted": 132,
+            "restored": 5
+          },
+          "correct_theses": 92,
+          "exact": 48,
+          "linked": {
+            "broken": 2,
+            "expected": 16,
+            "f1": 0.6666666666666666,
+            "matched": 9,
+            "predicted": 11,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 8,
+            "expected": 237,
+            "f1": 0.8442622950819673,
+            "matched": 206,
+            "predicted": 251,
+            "restored": 9
+          },
+          "undercuts": {
+            "broken": 4,
+            "expected": 51,
+            "f1": 0.6741573033707865,
+            "matched": 30,
+            "predicted": 38,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7846282136358312
+      },
+      "e": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11875945537065052,
+        "correct_verdict_wrong_path": 636,
+        "decisive_correct": 518,
+        "decisive_recall": 0.5452631578947369,
+        "false_acceptances": 314,
+        "false_support": 0.11875945537065052,
+        "macro_fidelity": 0.5779549758072794,
+        "negative_endpoints": 2644,
+        "passed": 1523,
+        "prediction_revision": "1040a4a09c819ecb24657d5b4af100204ce27c6fdc831da252e6303da64371bb",
+        "relations": {
+          "attacks": {
+            "broken": 2,
+            "expected": 140,
+            "f1": 0.8285714285714286,
+            "matched": 116,
+            "predicted": 140,
+            "restored": 6
+          },
+          "correct_theses": 93,
+          "exact": 49,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 6,
+            "expected": 237,
+            "f1": 0.8410041841004184,
+            "matched": 201,
+            "predicted": 241,
+            "restored": 2
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7346938775510204,
+            "matched": 36,
+            "predicted": 47,
+            "restored": 5
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8030024258721042
+      },
+      "f": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.08472012102874432,
+        "correct_verdict_wrong_path": 623,
+        "decisive_correct": 541,
+        "decisive_recall": 0.5694736842105264,
+        "false_acceptances": 224,
+        "false_support": 0.08472012102874432,
+        "macro_fidelity": 0.5939025839949018,
+        "negative_endpoints": 2644,
+        "passed": 1605,
+        "prediction_revision": "7cbc7cfa7b4aa35bd22e75d631c8733ed5cb50a4a56c78bbb7bc5336b1e76496",
+        "relations": {
+          "attacks": {
+            "broken": 7,
+            "expected": 140,
+            "f1": 0.837037037037037,
+            "matched": 113,
+            "predicted": 130,
+            "restored": 8
+          },
+          "correct_theses": 93,
+          "exact": 52,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 237,
+            "f1": 0.860655737704918,
+            "matched": 210,
+            "predicted": 251,
+            "restored": 8
+          },
+          "undercuts": {
+            "broken": 5,
+            "expected": 51,
+            "f1": 0.6818181818181818,
+            "matched": 30,
+            "predicted": 37,
+            "restored": 2
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8159909603848974
+      },
+      "g": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.1115733736762481,
+        "correct_verdict_wrong_path": 620,
+        "decisive_correct": 521,
+        "decisive_recall": 0.5484210526315789,
+        "false_acceptances": 295,
+        "false_support": 0.1115733736762481,
+        "macro_fidelity": 0.5955575608500973,
+        "negative_endpoints": 2644,
+        "passed": 1564,
+        "prediction_revision": "a15f06aa93a9bdaaf72f8374caa87d3b9c756bac06d4868c5b17ef8b6288c771",
+        "relations": {
+          "attacks": {
+            "broken": 4,
+            "expected": 140,
+            "f1": 0.8260869565217391,
+            "matched": 114,
+            "predicted": 136,
+            "restored": 6
+          },
+          "correct_theses": 92,
+          "exact": 51,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 237,
+            "f1": 0.8607068607068608,
+            "matched": 207,
+            "predicted": 244,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.7096774193548387,
+            "matched": 33,
+            "predicted": 42,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8056883503371602
+      },
+      "h": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.08131618759455371,
+        "correct_verdict_wrong_path": 731,
+        "decisive_correct": 523,
+        "decisive_recall": 0.5505263157894736,
+        "false_acceptances": 215,
+        "false_support": 0.08131618759455371,
+        "macro_fidelity": 0.5698860872685229,
+        "negative_endpoints": 2644,
+        "passed": 1499,
+        "prediction_revision": "25756e1b37faf76579bad29b6fbb4303eedb26fa53e3e8dfdb3b9213edaf3b76",
+        "relations": {
+          "attacks": {
+            "broken": 4,
+            "expected": 140,
+            "f1": 0.8436363636363636,
+            "matched": 116,
+            "predicted": 135,
+            "restored": 8
+          },
+          "correct_theses": 93,
+          "exact": 50,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.625,
+            "matched": 10,
+            "predicted": 16,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 11,
+            "expected": 237,
+            "f1": 0.825,
+            "matched": 198,
+            "predicted": 243,
+            "restored": 4
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.723404255319149,
+            "matched": 34,
+            "predicted": 43,
+            "restored": 4
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8133471212015948
+      },
+      "h_stage1": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.05521936459909228,
+        "correct_verdict_wrong_path": 556,
+        "decisive_correct": 608,
+        "decisive_recall": 0.64,
+        "false_acceptances": 146,
+        "false_support": 0.05521936459909228,
+        "macro_fidelity": 0.6592854304070007,
+        "negative_endpoints": 2644,
+        "passed": 1728,
+        "prediction_revision": "9bc2ffea673b58d689820e29a4c6ec8085b1633db2182294907738033e6b640c",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 140,
+            "f1": 0.8794326241134752,
+            "matched": 124,
+            "predicted": 142,
+            "restored": 8
+          },
+          "correct_theses": 93,
+          "exact": 59,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7096774193548387,
+            "matched": 11,
+            "predicted": 15,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 2,
+            "expected": 237,
+            "f1": 0.8607594936708861,
+            "matched": 204,
+            "predicted": 237,
+            "restored": 8
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.8080808080808081,
+            "matched": 40,
+            "predicted": 48,
+            "restored": 6
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8421154530271404
+      },
+      "h_stage2": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.05635400907715583,
+        "correct_verdict_wrong_path": 455,
+        "decisive_correct": 634,
+        "decisive_recall": 0.6673684210526316,
+        "false_acceptances": 149,
+        "false_support": 0.05635400907715583,
+        "macro_fidelity": 0.6731447684684664,
+        "negative_endpoints": 2644,
+        "passed": 1852,
+        "prediction_revision": "df29f7b794c744208e036df15137bf63c00533ed2e305fc027e9a5053e8cfd18",
+        "relations": {
+          "attacks": {
+            "broken": 2,
+            "expected": 140,
+            "f1": 0.8825622775800712,
+            "matched": 124,
+            "predicted": 141,
+            "restored": 10
+          },
+          "correct_theses": 93,
+          "exact": 60,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 1
+          },
+          "supports": {
+            "broken": 2,
+            "expected": 237,
+            "f1": 0.865546218487395,
+            "matched": 206,
+            "predicted": 239,
+            "restored": 10
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7959183673469388,
+            "matched": 39,
+            "predicted": 47,
+            "restored": 7
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8404901575188661
+      },
+      "i": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.09152798789712557,
+        "correct_verdict_wrong_path": 712,
+        "decisive_correct": 504,
+        "decisive_recall": 0.5305263157894737,
+        "false_acceptances": 242,
+        "false_support": 0.09152798789712557,
+        "macro_fidelity": 0.5473117583801387,
+        "negative_endpoints": 2644,
+        "passed": 1438,
+        "prediction_revision": "032f01c18993ecdb698690c30d0c066f250ffb23eb3d48b52fcbc1f09818bb2d",
+        "relations": {
+          "attacks": {
+            "broken": 11,
+            "expected": 140,
+            "f1": 0.7881040892193308,
+            "matched": 106,
+            "predicted": 129,
+            "restored": 5
+          },
+          "correct_theses": 92,
+          "exact": 47,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7096774193548387,
+            "matched": 11,
+            "predicted": 15,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 4,
+            "expected": 237,
+            "f1": 0.837782340862423,
+            "matched": 204,
+            "predicted": 250,
+            "restored": 3
+          },
+          "undercuts": {
+            "broken": 6,
+            "expected": 51,
+            "f1": 0.6436781609195402,
+            "matched": 28,
+            "predicted": 36,
+            "restored": 1
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7939266538868328
+      },
+      "i_stage1": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.054841149773071106,
+        "correct_verdict_wrong_path": 588,
+        "decisive_correct": 594,
+        "decisive_recall": 0.6252631578947369,
+        "false_acceptances": 145,
+        "false_support": 0.054841149773071106,
+        "macro_fidelity": 0.6266824246656971,
+        "negative_endpoints": 2644,
+        "passed": 1702,
+        "prediction_revision": "6e13796fba6059f5a4fa8d4f307487f9ce857ff21b89e84418746f5b0afc8b38",
+        "relations": {
+          "attacks": {
+            "broken": 0,
+            "expected": 140,
+            "f1": 0.8439716312056738,
+            "matched": 119,
+            "predicted": 142,
+            "restored": 13
+          },
+          "correct_theses": 92,
+          "exact": 55,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 237,
+            "f1": 0.8589473684210527,
+            "matched": 204,
+            "predicted": 238,
+            "restored": 3
+          },
+          "undercuts": {
+            "broken": 0,
+            "expected": 51,
+            "f1": 0.75,
+            "matched": 36,
+            "predicted": 45,
+            "restored": 8
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8297252132432836
+      },
+      "i_stage2": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.054841149773071106,
+        "correct_verdict_wrong_path": 500,
+        "decisive_correct": 614,
+        "decisive_recall": 0.6463157894736842,
+        "false_acceptances": 145,
+        "false_support": 0.054841149773071106,
+        "macro_fidelity": 0.6458229177423603,
+        "negative_endpoints": 2644,
+        "passed": 1800,
+        "prediction_revision": "c5a8c3a51873e9f73e9d85860a0816381819275987466ef36edfa5b661a88761",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 140,
+            "f1": 0.851063829787234,
+            "matched": 120,
+            "predicted": 142,
+            "restored": 15
+          },
+          "correct_theses": 92,
+          "exact": 57,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7333333333333333,
+            "matched": 11,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 4,
+            "expected": 237,
+            "f1": 0.8631578947368421,
+            "matched": 205,
+            "predicted": 238,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.75,
+            "matched": 36,
+            "predicted": 45,
+            "restored": 9
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8307974861240671
+      },
+      "j": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.1157337367624811,
+        "correct_verdict_wrong_path": 668,
+        "decisive_correct": 504,
+        "decisive_recall": 0.5305263157894737,
+        "false_acceptances": 306,
+        "false_support": 0.1157337367624811,
+        "macro_fidelity": 0.5347448128245721,
+        "negative_endpoints": 2644,
+        "passed": 1452,
+        "prediction_revision": "e92f26163f4259dccf36c2506f2c1da816d7535ed2c61ee3c59053e5a66eb906",
+        "relations": {
+          "attacks": {
+            "broken": 7,
+            "expected": 140,
+            "f1": 0.7913669064748201,
+            "matched": 110,
+            "predicted": 138,
+            "restored": 5
+          },
+          "correct_theses": 92,
+          "exact": 45,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6451612903225806,
+            "matched": 10,
+            "predicted": 15,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 10,
+            "expected": 237,
+            "f1": 0.8410041841004184,
+            "matched": 201,
+            "predicted": 241,
+            "restored": 6
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.6666666666666666,
+            "matched": 33,
+            "predicted": 48,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7740530961927539
+      },
+      "k": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.12065052950075643,
+        "correct_verdict_wrong_path": 703,
+        "decisive_correct": 495,
+        "decisive_recall": 0.5210526315789473,
+        "false_acceptances": 319,
+        "false_support": 0.12065052950075643,
+        "macro_fidelity": 0.5355325385910324,
+        "negative_endpoints": 2644,
+        "passed": 1430,
+        "prediction_revision": "8537dd5f3bbbcfe4ebd249e03133a0eacbae1b1ce05d6c9597dc97a4394952b7",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 140,
+            "f1": 0.8014440433212996,
+            "matched": 111,
+            "predicted": 137,
+            "restored": 5
+          },
+          "correct_theses": 92,
+          "exact": 45,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6451612903225806,
+            "matched": 10,
+            "predicted": 15,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 10,
+            "expected": 237,
+            "f1": 0.8308977035490606,
+            "matched": 199,
+            "predicted": 242,
+            "restored": 4
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.6868686868686869,
+            "matched": 34,
+            "predicted": 48,
+            "restored": 3
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7800641739816009
+      },
+      "l": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.12745839636913767,
+        "correct_verdict_wrong_path": 756,
+        "decisive_correct": 479,
+        "decisive_recall": 0.5042105263157894,
+        "false_acceptances": 337,
+        "false_support": 0.12745839636913767,
+        "macro_fidelity": 0.5359758896759796,
+        "negative_endpoints": 2644,
+        "passed": 1416,
+        "prediction_revision": "1c53c27536aad3f3f4610048ef81de404605e64db5cf35c32b25d9d1dfeca40b",
+        "relations": {
+          "attacks": {
+            "broken": 6,
+            "expected": 140,
+            "f1": 0.8118081180811808,
+            "matched": 110,
+            "predicted": 131,
+            "restored": 4
+          },
+          "correct_theses": 91,
+          "exact": 46,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.7142857142857143,
+            "matched": 10,
+            "predicted": 12,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 6,
+            "expected": 237,
+            "f1": 0.8278688524590164,
+            "matched": 202,
+            "predicted": 251,
+            "restored": 3
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.7032967032967034,
+            "matched": 32,
+            "predicted": 40,
+            "restored": 2
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7972028454498234
+      },
+      "l_stage1": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11081694402420575,
+        "correct_verdict_wrong_path": 628,
+        "decisive_correct": 553,
+        "decisive_recall": 0.5821052631578948,
+        "false_acceptances": 293,
+        "false_support": 0.11081694402420575,
+        "macro_fidelity": 0.5975236120395415,
+        "negative_endpoints": 2644,
+        "passed": 1599,
+        "prediction_revision": "6a082c0ae74b212afca297956469476f66d481b69effa78434eca47b79a277b1",
+        "relations": {
+          "attacks": {
+            "broken": 1,
+            "expected": 140,
+            "f1": 0.8357142857142857,
+            "matched": 117,
+            "predicted": 140,
+            "restored": 8
+          },
+          "correct_theses": 91,
+          "exact": 52,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.7142857142857143,
+            "matched": 10,
+            "predicted": 12,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 2,
+            "expected": 237,
+            "f1": 0.8559498956158664,
+            "matched": 205,
+            "predicted": 242,
+            "restored": 5
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.7755102040816326,
+            "matched": 38,
+            "predicted": 47,
+            "restored": 7
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8191743652032594
+      },
+      "l_stage2": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11081694402420575,
+        "correct_verdict_wrong_path": 548,
+        "decisive_correct": 567,
+        "decisive_recall": 0.5968421052631578,
+        "false_acceptances": 293,
+        "false_support": 0.11081694402420575,
+        "macro_fidelity": 0.6127929467237698,
+        "negative_endpoints": 2644,
+        "passed": 1673,
+        "prediction_revision": "3541402fe8de572055cf9556b78db605539c22df9eb22dd4d0d75e069753a0e5",
+        "relations": {
+          "attacks": {
+            "broken": 3,
+            "expected": 140,
+            "f1": 0.8357142857142857,
+            "matched": 117,
+            "predicted": 140,
+            "restored": 10
+          },
+          "correct_theses": 91,
+          "exact": 53,
+          "linked": {
+            "broken": 0,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 3,
+            "expected": 237,
+            "f1": 0.8577405857740585,
+            "matched": 205,
+            "predicted": 241,
+            "restored": 6
+          },
+          "undercuts": {
+            "broken": 3,
+            "expected": 51,
+            "f1": 0.75,
+            "matched": 36,
+            "predicted": 45,
+            "restored": 7
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8147797350107568
+      },
+      "r": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11875945537065052,
+        "correct_verdict_wrong_path": 620,
+        "decisive_correct": 524,
+        "decisive_recall": 0.5515789473684211,
+        "false_acceptances": 314,
+        "false_support": 0.11875945537065052,
+        "macro_fidelity": 0.5872634864455772,
+        "negative_endpoints": 2644,
+        "passed": 1551,
+        "prediction_revision": "092092fe180c398106f7e878717d38de562a1af314b0563db28a2bfaa330b03f",
+        "relations": {
+          "attacks": {
+            "broken": 2,
+            "expected": 140,
+            "f1": 0.8357142857142857,
+            "matched": 117,
+            "predicted": 140,
+            "restored": 7
+          },
+          "correct_theses": 93,
+          "exact": 50,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 6,
+            "expected": 237,
+            "f1": 0.8410041841004184,
+            "matched": 201,
+            "predicted": 241,
+            "restored": 2
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7346938775510204,
+            "matched": 36,
+            "predicted": 47,
+            "restored": 5
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8069917875742318
+      },
+      "x": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11686838124054463,
+        "correct_verdict_wrong_path": 625,
+        "decisive_correct": 531,
+        "decisive_recall": 0.5589473684210526,
+        "false_acceptances": 309,
+        "false_support": 0.11686838124054463,
+        "macro_fidelity": 0.5943033256522697,
+        "negative_endpoints": 2644,
+        "passed": 1524,
+        "prediction_revision": "4abba924a24e2fccc6272ce7d44a6a91b4cb5145f4c52893d1552553e6d68438",
+        "relations": {
+          "attacks": {
+            "broken": 3,
+            "expected": 140,
+            "f1": 0.8321678321678322,
+            "matched": 119,
+            "predicted": 146,
+            "restored": 10
+          },
+          "correct_theses": 93,
+          "exact": 52,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6896551724137931,
+            "matched": 10,
+            "predicted": 13,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 11,
+            "expected": 237,
+            "f1": 0.8559322033898306,
+            "matched": 202,
+            "predicted": 235,
+            "restored": 8
+          },
+          "undercuts": {
+            "broken": 1,
+            "expected": 51,
+            "f1": 0.7592592592592593,
+            "matched": 41,
+            "predicted": 57,
+            "restored": 9
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.8119767657444416
+      },
+      "y": {
+        "answered_negatives": 2644,
+        "conservative_false_support": 0.11989409984871408,
+        "correct_verdict_wrong_path": 826,
+        "decisive_correct": 439,
+        "decisive_recall": 0.46210526315789474,
+        "false_acceptances": 317,
+        "false_support": 0.11989409984871408,
+        "macro_fidelity": 0.5213306219267682,
+        "negative_endpoints": 2644,
+        "passed": 1321,
+        "prediction_revision": "160b757b4b3cf74c5dd5f57ec2cd7b35f409ece887713a94901cfcc7cd9f6ce0",
+        "relations": {
+          "attacks": {
+            "broken": 8,
+            "expected": 140,
+            "f1": 0.8056537102473498,
+            "matched": 114,
+            "predicted": 143,
+            "restored": 10
+          },
+          "correct_theses": 92,
+          "exact": 43,
+          "linked": {
+            "broken": 1,
+            "expected": 16,
+            "f1": 0.6666666666666666,
+            "matched": 10,
+            "predicted": 14,
+            "restored": 0
+          },
+          "supports": {
+            "broken": 17,
+            "expected": 237,
+            "f1": 0.8270042194092827,
+            "matched": 196,
+            "predicted": 237,
+            "restored": 8
+          },
+          "undercuts": {
+            "broken": 2,
+            "expected": 51,
+            "f1": 0.7254901960784313,
+            "matched": 37,
+            "predicted": 51,
+            "restored": 6
+          }
+        },
+        "unassessed": 0.0,
+        "valid_arguments": 94,
+        "verdict_agreement": 0.7937537506842839
+      }
+    },
+    "suite_revision": "6f9e8e61fbae343ee7b58be4e378da83d7082573ca3ecf15a0755966e8e1d6db",
+    "topics_or_documents": 40,
+    "usage": {
+      "h": {
+        "additional_readings": 513,
+        "changed": 22,
+        "drafts": 94,
+        "first_proposed": 19,
+        "first_retained_by_guard": 2,
+        "second_panels": 77,
+        "second_proposed": 8,
+        "second_retained_by_guard": 3
+      },
+      "i": {
+        "additional_readings": 519,
+        "changed": 19,
+        "drafts": 94,
+        "first_proposed": 16,
+        "first_retained_by_guard": 1,
+        "second_panels": 79,
+        "second_proposed": 7,
+        "second_retained_by_guard": 3
+      },
+      "l": {
+        "additional_readings": 522,
+        "changed": 19,
+        "drafts": 94,
+        "first_proposed": 15,
+        "first_retained_by_guard": 1,
+        "second_panels": 80,
+        "second_proposed": 7,
+        "second_retained_by_guard": 2
+      }
+    }
+  },
+  "protocol.md": "479eef661b001cf85bffedcdbce4a199c8e2d4e6e79679713f9f6322d2aeee93"
+}

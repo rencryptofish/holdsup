@@ -1,0 +1,462 @@
+{
+  "cases": {
+    "trail": {
+      "source_id": "fictional_trail",
+      "topic": "footpaths",
+      "genre": "article",
+      "split": "development",
+      "source": {
+        "text": "The trail has its permit.\nA crew is available.\nTogether these make a June opening possible.",
+        "published_on": "2024-01-15",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "Together requires both inputs. Possible preserves uncertainty.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "permit": {
+              "speaker": "Desk",
+              "quote": "The trail has its permit.",
+              "proposition": "The trail has its permit."
+            },
+            "crew": {
+              "speaker": "Desk",
+              "quote": "A crew is available.",
+              "proposition": "A crew is available."
+            },
+            "conclusion": {
+              "speaker": "Desk",
+              "quote": "Together these make a June opening possible.",
+              "proposition": "Together these make a June opening possible.",
+              "meaning": {
+                "modality": "possible"
+              }
+            }
+          },
+          "steps": {
+            "opening": {
+              "premises": [
+                "permit",
+                "crew"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {}
+        }
+      },
+      "interventions": [
+        {
+          "before": [
+            "permit"
+          ],
+          "after": [
+            "permit",
+            "crew"
+          ]
+        },
+        {
+          "before": [
+            "crew"
+          ],
+          "after": []
+        }
+      ]
+    },
+    "garden": {
+      "source_id": "fictional_garden",
+      "topic": "allotments",
+      "genre": "essay",
+      "split": "development",
+      "source": {
+        "text": "Seeds are inexpensive.\nThe vines give shade.\nEither benefit alone justifies a garden.",
+        "published_on": "2024-05-23",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "Either alone gives two independent arguments.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "cost": {
+              "speaker": "Jo",
+              "quote": "Seeds are inexpensive.",
+              "proposition": "Seeds are inexpensive."
+            },
+            "shade": {
+              "speaker": "Jo",
+              "quote": "The vines give shade.",
+              "proposition": "The vines give shade."
+            },
+            "conclusion": {
+              "speaker": "Jo",
+              "quote": "Either benefit alone justifies a garden.",
+              "proposition": "Either benefit alone justifies a garden."
+            }
+          },
+          "steps": {
+            "price": {
+              "premises": [
+                "cost"
+              ],
+              "conclusion": "conclusion"
+            },
+            "shelter": {
+              "premises": [
+                "shade"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {}
+        }
+      },
+      "interventions": [
+        {
+          "before": [],
+          "after": [
+            "cost"
+          ]
+        },
+        {
+          "before": [
+            "cost",
+            "shade"
+          ],
+          "after": [
+            "shade"
+          ]
+        }
+      ]
+    },
+    "bus": {
+      "source_id": "fictional_bus",
+      "topic": "transit",
+      "genre": "debate",
+      "split": "development",
+      "source": {
+        "text": "Ari: The survey found many regular riders.\nAri: The whole district probably wants more buses.\nTess: Only riders were surveyed.",
+        "published_on": "2024-09-08",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "Tess disputes the sample's relevance to district opinion. She does not assert opposition.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "sample": {
+              "speaker": "Ari",
+              "quote": "The survey found many regular riders.",
+              "proposition": "The survey found many regular riders."
+            },
+            "conclusion": {
+              "speaker": "Ari",
+              "quote": "The whole district probably wants more buses.",
+              "proposition": "The whole district probably wants more buses.",
+              "meaning": {
+                "modality": "likely",
+                "population": "whole district"
+              }
+            },
+            "limit": {
+              "speaker": "Tess",
+              "quote": "Only riders were surveyed.",
+              "proposition": "Only riders were surveyed."
+            }
+          },
+          "steps": {
+            "generalize": {
+              "premises": [
+                "sample"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {
+            "biased": {
+              "by": "limit",
+              "kind": "undercut",
+              "target": "generalize"
+            }
+          }
+        }
+      },
+      "interventions": [
+        {
+          "before": [
+            "sample"
+          ],
+          "after": [
+            "sample",
+            "limit"
+          ]
+        }
+      ]
+    },
+    "schedule": {
+      "source_id": "fictional_schedule",
+      "topic": "scheduling",
+      "genre": "article",
+      "split": "held_out",
+      "source": {
+        "text": "Some workshops filled on Sundays.\nWeekend staffing is available.\nWith those two conditions, the Sunday series may expand.",
+        "published_on": "2025-02-06",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "Both conditions are required. Preserve the Sunday restriction, some, and may.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "data": {
+              "speaker": "Daily Ledger",
+              "quote": "Some workshops filled on Sundays.",
+              "proposition": "Some workshops filled on Sundays.",
+              "meaning": {
+                "quantifier": "some",
+                "period": "Sundays"
+              }
+            },
+            "staff": {
+              "speaker": "Daily Ledger",
+              "quote": "Weekend staffing is available.",
+              "proposition": "Weekend staffing is available."
+            },
+            "conclusion": {
+              "speaker": "Daily Ledger",
+              "quote": "With those two conditions, the Sunday series may expand.",
+              "proposition": "With those two conditions, the Sunday series may expand.",
+              "meaning": {
+                "modality": "possible",
+                "period": "Sundays"
+              }
+            }
+          },
+          "steps": {
+            "expand": {
+              "premises": [
+                "data",
+                "staff"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {}
+        }
+      },
+      "interventions": [
+        {
+          "before": [
+            "data"
+          ],
+          "after": [
+            "data",
+            "staff"
+          ]
+        },
+        {
+          "before": [
+            "staff"
+          ],
+          "after": [
+            "data",
+            "staff"
+          ]
+        }
+      ]
+    },
+    "canopy": {
+      "source_id": "fictional_canopy",
+      "topic": "urban_trees",
+      "genre": "essay",
+      "split": "held_out",
+      "source": {
+        "text": "Street trees cool the schoolyard.\nThey give children a place to rest.\nFor these reasons we should plant trees.",
+        "published_on": "2025-04-09",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "The plural reasons allow a joint reading or two independent reasons. Score both separately.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "cooling": {
+              "speaker": "Paz",
+              "quote": "Street trees cool the schoolyard.",
+              "proposition": "Street trees cool the schoolyard."
+            },
+            "rest": {
+              "speaker": "Paz",
+              "quote": "They give children a place to rest.",
+              "proposition": "They give children a place to rest."
+            },
+            "conclusion": {
+              "speaker": "Paz",
+              "quote": "For these reasons we should plant trees.",
+              "proposition": "For these reasons we should plant trees.",
+              "meaning": {
+                "modality": "recommended"
+              }
+            }
+          },
+          "steps": {
+            "plant": {
+              "premises": [
+                "cooling",
+                "rest"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {}
+        },
+        "alternative": {
+          "thesis": "conclusion",
+          "claims": {
+            "cooling": {
+              "speaker": "Paz",
+              "quote": "Street trees cool the schoolyard.",
+              "proposition": "Street trees cool the schoolyard."
+            },
+            "rest": {
+              "speaker": "Paz",
+              "quote": "They give children a place to rest.",
+              "proposition": "They give children a place to rest."
+            },
+            "conclusion": {
+              "speaker": "Paz",
+              "quote": "For these reasons we should plant trees.",
+              "proposition": "For these reasons we should plant trees.",
+              "meaning": {
+                "modality": "recommended"
+              }
+            }
+          },
+          "steps": {
+            "temperature": {
+              "premises": [
+                "cooling"
+              ],
+              "conclusion": "conclusion"
+            },
+            "breaks": {
+              "premises": [
+                "rest"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {}
+        }
+      },
+      "interventions": [
+        {
+          "before": [],
+          "after": [
+            "rest"
+          ]
+        },
+        {
+          "before": [
+            "cooling",
+            "rest"
+          ],
+          "after": [
+            "cooling"
+          ]
+        }
+      ]
+    },
+    "rooms": {
+      "source_id": "fictional_rooms",
+      "topic": "arts",
+      "genre": "debate",
+      "split": "held_out",
+      "source": {
+        "text": "Lena: Most members asked for more rehearsal rooms.\nLena: The rooms will be used.\nLena: So we should rent them.\nSam: That survey only reached orchestra members.",
+        "published_on": "2025-09-04",
+        "context": "Fictional passage constructed for the regression suite."
+      },
+      "adjudication": "Sam challenges the survey inference. He never asserts that rooms will be empty.",
+      "readings": {
+        "primary": {
+          "thesis": "conclusion",
+          "claims": {
+            "survey": {
+              "speaker": "Lena",
+              "quote": "Most members asked for more rehearsal rooms.",
+              "proposition": "Most members asked for more rehearsal rooms.",
+              "meaning": {
+                "population": "members",
+                "quantifier": "most"
+              }
+            },
+            "demand": {
+              "speaker": "Lena",
+              "quote": "The rooms will be used.",
+              "proposition": "The rooms will be used.",
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "conclusion": {
+              "speaker": "Lena",
+              "quote": "So we should rent them.",
+              "proposition": "So we should rent them.",
+              "meaning": {
+                "modality": "recommended"
+              }
+            },
+            "objection": {
+              "speaker": "Sam",
+              "quote": "That survey only reached orchestra members.",
+              "proposition": "That survey only reached orchestra members.",
+              "meaning": {
+                "population": "orchestra members"
+              }
+            }
+          },
+          "steps": {
+            "forecast": {
+              "premises": [
+                "survey"
+              ],
+              "conclusion": "demand"
+            },
+            "rent": {
+              "premises": [
+                "demand"
+              ],
+              "conclusion": "conclusion"
+            }
+          },
+          "objections": {
+            "sample": {
+              "by": "objection",
+              "kind": "undercut",
+              "target": "forecast"
+            }
+          }
+        }
+      },
+      "interventions": [
+        {
+          "before": [
+            "survey"
+          ],
+          "after": [
+            "survey",
+            "objection"
+          ]
+        },
+        {
+          "before": [],
+          "after": [
+            "survey"
+          ]
+        }
+      ]
+    }
+  }
+}

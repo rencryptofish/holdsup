@@ -1,0 +1,126 @@
+{
+  "thesis": "project_2028",
+  "claims": {
+    "genesis": {
+      "kind": "later observation",
+      "proposition": "The US established a national effort using AI for scientific research, with public and private partners.",
+      "origin": "reconstructed",
+      "speaker": "Case reviewer",
+      "layer": "external",
+      "available_on": "2025-11-24"
+    },
+    "partnership": {
+      "kind": "later observation",
+      "proposition": "US policy calls for national security agencies to work closely with frontier AI providers.",
+      "origin": "reconstructed",
+      "speaker": "Case reviewer",
+      "layer": "external",
+      "available_on": "2026-06-05"
+    },
+    "engagement": {
+      "kind": "institutional observation",
+      "proposition": "The federal government has formally taken an active role in advanced AI coordination.",
+      "origin": "reconstructed",
+      "speaker": "Case reviewer"
+    },
+    "theft": {
+      "kind": "risk",
+      "proposition": "State-backed theft of frontier model weights warrants serious attention.",
+      "quote": "model weights",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "oversight": {
+      "kind": "risk",
+      "proposition": "Reliably controlling far more capable AI remains an open challenge.",
+      "quote": "unsolved technical problem",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "strategic": {
+      "kind": "forecast",
+      "proposition": "Leading in superintelligence would confer a decisive advantage in military and economic competition.",
+      "quote": "decisive economic and military advantage",
+      "speaker": "Leopold Aschenbrenner",
+      "question": "Would a lead survive diffusion, bottlenecks in deployment and countermeasures?"
+    },
+    "security_need": {
+      "kind": "necessity claim",
+      "proposition": "The security problem alone makes a government AGI project necessary.",
+      "quote": "security alone is sufficient",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "alarm": {
+      "kind": "forecast",
+      "proposition": "US decision makers will converge soon enough on the urgency of imminent AGI and its strategic consequences.",
+      "quote": "a consensus will form",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "project_2028": {
+      "kind": "forecast",
+      "proposition": "By 2027–28 the US government will orchestrate a dedicated national effort to develop AGI.",
+      "quote": "government AGI project",
+      "speaker": "Leopold Aschenbrenner",
+      "qualifier": "The author allows partnerships and contracts. A dedicated AGI development mandate is the reviewer's criterion."
+    }
+  },
+  "steps": {
+    "science": {
+      "premises": [
+        "genesis"
+      ],
+      "conclusion": "engagement",
+      "scheme": "GENERAL",
+      "warrant": "A federal program coordinating AI research across government and industry is an instance of federal engagement.",
+      "question": "Is the scope AI applied to science, or the development of AGI?",
+      "layer": "external"
+    },
+    "defense": {
+      "premises": [
+        "partnership"
+      ],
+      "conclusion": "engagement",
+      "scheme": "GENERAL",
+      "warrant": "An explicit national security policy on agency cooperation with frontier labs counts as formal engagement.",
+      "question": "Does this policy concern access to models or responsibility for developing them?",
+      "layer": "external"
+    },
+    "exclusive": {
+      "premises": [
+        "theft"
+      ],
+      "conclusion": "security_need",
+      "scheme": "PRACTICAL_REASONING",
+      "warrant": "Lighter arrangements such as standards, procurement or assistance cannot provide adequate protection.",
+      "question": "Which protections require a dedicated government development effort?"
+    },
+    "security_trigger": {
+      "premises": [
+        "engagement",
+        "security_need"
+      ],
+      "conclusion": "project_2028",
+      "scheme": "CAUSE_TO_EFFECT",
+      "warrant": "Officials recognize the security need and translate it into an operational program by 2028.",
+      "question": "What mandate, funding or public decision places a joint AGI effort on that timetable?"
+    },
+    "recognition": {
+      "premises": [
+        "oversight",
+        "strategic"
+      ],
+      "conclusion": "alarm",
+      "scheme": "CAUSE_TO_EFFECT",
+      "warrant": "Expected strategic stakes and oversight challenges will become visible to senior decision makers in time.",
+      "question": "What evidence shows a shared timetable in government rather than concern about AI in general?"
+    },
+    "mobilize": {
+      "premises": [
+        "engagement",
+        "alarm"
+      ],
+      "conclusion": "project_2028",
+      "scheme": "ANALOGY",
+      "warrant": "As in past emergencies, a shift in perceived urgency triggers a coordinated development program quickly.",
+      "question": "Why should this response take the form of a new AGI development effort by 2028?"
+    }
+  }
+}

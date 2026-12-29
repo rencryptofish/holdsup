@@ -1,0 +1,9 @@
+# Locked exploratory comparison
+
+This plan was written after the 18 development texts and before generating Part 2 predictions. It replaces the proposed second-pass comparison for this run. Neither full-graph target review justified the extra call. The strongest development link vote depended on one document. Separating the sides of the argument cost fidelity relative to the descriptive reading.
+
+Compare the [symbolic control](transfer-explicit.json) and [descriptive challenger](transfer-descriptive.json) once each on the same exported 114 explicit, bijective texts. Use D only. Both get the numbered passage, a single 1,024-token response, the same legal relation choices, temperature zero, no thinking mode and no retries. Use the local MLX runner with Qwen3.5-9B-4bit at revision `8b2b98c00a6b4d291155e4890773ca8f769aee53`. The challenger changes the whole prompt, including wording, invented examples, data layout and names for relations. This experiment cannot isolate those ingredients. Count tokens separately.
+
+Freeze both submissions before scoring. Use unchanged counterfactual fidelity v1 and 10,000 paired topic bootstrap draws with seed 1789, preserving all documents in each selected topic and recomputing the document-weighted gain. Report links broken and restored, valid submissions, decisive recall, unanswered negatives, conservative false support, unassessed probes and cost. Missing or invalid graphs score zero. The conservative measure counts unanswered negatives as false support.
+
+A positive lower bound, a gain of at least five percentage points and no point-estimate deterioration in any guardrail would justify a larger, independently reviewed study. Any increase in false support blocks that recommendation. Development raised that specific concern. This one public slice cannot certify live prose performance. Keep the 94 original submissions separate. No subsequent adjustment based on Part 2 will count as a fresh test here.

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "text": "Ari: Keep the evening shuttle.\nBo: It gives night staff a ride home.\nKai: The driver says the bus is full.\nAri: That count includes a daytime tour."
+  },
+  "reviews": [],
+  "responses": {
+    "D": {
+      "thesis": "c1",
+      "roles": {
+        "c2": "reason",
+        "c3": "objection",
+        "c4": "objection"
+      },
+      "steps": [
+        {
+          "premises": [
+            "c2"
+          ],
+          "conclusion": "c1"
+        }
+      ],
+      "objections": [
+        {
+          "by": "c3",
+          "kind": "rebut",
+          "target": "c1"
+        },
+        {
+          "by": "c4",
+          "kind": "rebut",
+          "target": "c3"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "goals": [
+    "Preserve access at a sustainable staffing cost."
+  ],
+  "affected": [
+    "Sunday readers",
+    "Library staff"
+  ],
+  "utility_unit": "Fictional value points",
+  "states": {
+    "need": "1/4",
+    "other": "3/4"
+  },
+  "actions": {
+    "keep": {
+      "payoffs": {
+        "need": 8,
+        "other": -2
+      },
+      "rationale": "Access benefits offset staffing costs when readers have no alternative."
+    },
+    "change": {
+      "payoffs": {
+        "need": 0,
+        "other": 0
+      },
+      "rationale": "Reassign staff to weekdays."
+    }
+  },
+  "tests": {
+    "survey": {
+      "description": "Illustrative survey with a ten percent inconclusive rate.",
+      "cost": "1/4",
+      "likelihoods": {
+        "need": {
+          "yes": "4/5",
+          "no": "1/10",
+          "unsure": "1/10"
+        },
+        "other": {
+          "yes": "1/10",
+          "no": "4/5",
+          "unsure": "1/10"
+        }
+      }
+    },
+    "coin": {
+      "description": "Uninformative random response.",
+      "cost": "1/10",
+      "likelihoods": {
+        "need": {
+          "yes": "1/2",
+          "no": "1/2"
+        },
+        "other": {
+          "yes": "1/2",
+          "no": "1/2"
+        }
+      }
+    }
+  }
+}

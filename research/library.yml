@@ -1,0 +1,35 @@
+# The same invented editorial in Carneades 4. Toggle the assumptions below.
+# "witness" undercuts the use of Sunday counts alone, not the claim "total".
+statements:
+  expanded: Sunday hours expanded.
+  sundays: Sunday visits rose by 50%.
+  total: Visits rose overall.
+  caused: The expansion caused the increase.
+  access: Some residents can only visit on Sundays.
+  keep: The library should keep opening on Sundays.
+  witness: A fall on other days could fully offset the gain.
+  ¬app(scope): The Sunday statistic alone cannot prove net growth.
+  causal_ok: Other plausible causes have been ruled out.
+  usage_value: Additional visits would justify the expense.
+  access_value: Access for Sunday-only readers would justify the expense.
+
+arguments:
+  scope:
+    premises: [sundays]
+    conclusion: total
+    undercutter: ¬app(scope)
+  challenge:
+    premises: [witness]
+    conclusion: ¬app(scope)
+  attribution:
+    premises: [expanded, total, causal_ok]
+    conclusion: caused
+  usage:
+    premises: [caused, usage_value]
+    conclusion: keep
+  inclusion:
+    premises: [access, access_value]
+    conclusion: keep
+
+# Scenario 2 in check.py. Each assumption here is a scenario input.
+assumptions: [expanded, sundays, usage_value, access_value, access, witness, causal_ok]

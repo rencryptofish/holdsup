@@ -1,0 +1,175 @@
+{
+  "registered_on": "2024-12-01",
+  "training_through": "2024-12-31",
+  "holdout_from": "2025-01-01",
+  "as_of": "2025-10-01",
+  "baseline_rule": "Fixed one-half probability for every synthetic event.",
+  "bins": 5,
+  "forecasts": {
+    "month0": {
+      "issued_on": "2024-01-02",
+      "evidence_cutoff": "2024-01-01",
+      "probability": "0.9",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2024-01.",
+        "deadline": "2024-01-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2024-01"
+      },
+      "resolution": {
+        "resolved_on": "2024-01-28",
+        "occurred": true,
+        "observation": "Synthetic count above threshold."
+      }
+    },
+    "month1": {
+      "issued_on": "2025-01-02",
+      "evidence_cutoff": "2025-01-01",
+      "probability": "0.1",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-01.",
+        "deadline": "2025-01-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-01"
+      },
+      "resolution": {
+        "resolved_on": "2025-01-28",
+        "occurred": false,
+        "observation": "Synthetic count below threshold."
+      }
+    },
+    "month2": {
+      "issued_on": "2025-02-02",
+      "evidence_cutoff": "2025-02-01",
+      "probability": "0.3",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-02.",
+        "deadline": "2025-02-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-02"
+      },
+      "resolution": {
+        "resolved_on": "2025-02-28",
+        "occurred": true,
+        "observation": "Synthetic count above threshold."
+      }
+    },
+    "month3": {
+      "issued_on": "2025-03-02",
+      "evidence_cutoff": "2025-03-01",
+      "probability": "0.8",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-03.",
+        "deadline": "2025-03-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-03"
+      },
+      "resolution": {
+        "resolved_on": "2025-03-28",
+        "occurred": true,
+        "observation": "Synthetic count above threshold."
+      }
+    },
+    "month4": {
+      "issued_on": "2025-04-02",
+      "evidence_cutoff": "2025-04-01",
+      "probability": "0.7",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-04.",
+        "deadline": "2025-04-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-04"
+      },
+      "resolution": {
+        "resolved_on": "2025-04-28",
+        "occurred": false,
+        "observation": "Synthetic count below threshold."
+      }
+    },
+    "month5": {
+      "issued_on": "2025-05-02",
+      "evidence_cutoff": "2025-05-01",
+      "probability": "0.45",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-05.",
+        "deadline": "2025-05-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-05"
+      },
+      "resolution": {
+        "resolved_on": "2025-05-28",
+        "occurred": false,
+        "observation": "Synthetic count below threshold."
+      }
+    },
+    "month6": {
+      "issued_on": "2025-06-02",
+      "evidence_cutoff": "2025-06-01",
+      "probability": "0.6",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-06.",
+        "deadline": "2025-06-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-06"
+      },
+      "resolution": {
+        "resolved_on": "2025-06-28",
+        "occurred": true,
+        "observation": "Synthetic count above threshold."
+      }
+    },
+    "month7": {
+      "issued_on": "2025-07-02",
+      "evidence_cutoff": "2025-07-01",
+      "probability": "0.95",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-07.",
+        "deadline": "2025-07-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-07"
+      },
+      "resolution": {
+        "resolved_on": "2025-07-28",
+        "occurred": true,
+        "observation": "Synthetic count above threshold."
+      }
+    },
+    "month8": {
+      "issued_on": "2025-08-02",
+      "evidence_cutoff": "2025-08-01",
+      "probability": "0.2",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-08.",
+        "deadline": "2025-08-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-08"
+      },
+      "resolution": {
+        "resolved_on": "2025-08-28",
+        "occurred": false,
+        "observation": "Synthetic count below threshold."
+      }
+    },
+    "month9": {
+      "issued_on": "2025-09-02",
+      "evidence_cutoff": "2025-09-01",
+      "probability": "0.65",
+      "baseline": "1/2",
+      "event": {
+        "definition": "At least 20 Sunday visits at the imaginary branch by the 28th of 2025-09.",
+        "deadline": "2025-09-28",
+        "protocol": "Count recorded entries on Sundays from the third through the 28th, inclusive.",
+        "resolution_source": "Synthetic branch log for 2025-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,1664 @@
+{
+  "predictions": {
+    "a01": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The city approved a parking bay for the library van.",
+          "quote": "The city approved a parking bay for the library van."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The housing association approved entry to the courtyard.",
+          "quote": "The housing association approved entry to the courtyard."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The council has also leased a reading room nearby.",
+          "quote": "The council has also leased a reading room nearby."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The mobile library has somewhere to run the session.",
+          "quote": "The mobile library has somewhere to run the session."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A librarian is available on Thursday evening.",
+          "quote": "A librarian is available on Thursday evening."
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Thursday evening's library session can go ahead.",
+          "quote": "Thursday evening's library session can go ahead."
+        }
+      },
+      "objections": {},
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c6",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c4",
+            "c5"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c6"
+    },
+    "a02": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A buoy near the harbor has triggered its alarm.",
+          "quote": "A buoy near the harbor has triggered its alarm."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The harbor office expects a warning to be issued.",
+          "quote": "The harbor office expects a warning to be issued."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The alarm came from the scheduled equipment test.",
+          "quote": "The alarm came from the scheduled equipment test."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The maintenance log places the test on a different day.",
+          "quote": "The maintenance log places the test on a different day."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The crew repainted the buoy last month.",
+          "quote": "The crew repainted the buoy last month."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c3",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        },
+        "o2": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c2"
+    },
+    "a03": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The counter logged 800 pedestrians last Saturday.",
+          "quote": "The counter logged 800 pedestrians last Saturday."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Last Saturday was the annual street festival.",
+          "quote": "Last Saturday was the annual street festival."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Residents have separately petitioned to close the plaza to cars.",
+          "quote": "Residents have separately petitioned to close the plaza to cars."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The committee recommends a weekend closure.",
+          "quote": "The committee recommends a weekend closure."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c2",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c4"
+    },
+    "a04": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The shipment reached the shop.",
+          "quote": "The shipment reached the shop."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The receiving dock scanned the shipment.",
+          "quote": "The receiving dock scanned the shipment."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The shop had enough stock for every order.",
+          "quote": "The shop had enough stock for every order."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The shop can fill all the orders today.",
+          "quote": "The shop can fill all the orders today."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The delivery docket bears a forged signature.",
+          "quote": "The delivery docket bears a forged signature."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "undermine",
+          "layer": "author",
+          "target": "c1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c1",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant": "Stock on hand and completed delivery make same-day fulfillment feasible.",
+          "warrant_origin": "stated",
+          "warrant_quote": "Stock on hand and completed delivery make same-day fulfillment feasible."
+        }
+      },
+      "thesis": "c4"
+    },
+    "a05": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The choir can rehearse on Monday.",
+          "quote": "The choir can rehearse on Monday."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The choir can rehearse on Tuesday.",
+          "quote": "The choir can rehearse on Tuesday."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The choir should accept the invitation to perform.",
+          "quote": "The choir should accept the invitation to perform."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The host canceled the performance.",
+          "quote": "The host canceled the performance."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The host confirmed that a different performance was canceled.",
+          "quote": "The host confirmed that a different performance was canceled."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3"
+        },
+        "o2": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c4"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c3"
+    },
+    "a06": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A crew is available for the new ferry.",
+          "quote": "A crew is available for the new ferry."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The wharf is ready.",
+          "quote": "The wharf is ready."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The ferry route is operational.",
+          "quote": "The ferry route is operational."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The council approved the operating budget.",
+          "quote": "The council approved the operating budget."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "meaning": {
+            "modality": "possible",
+            "unresolved": []
+          },
+          "origin": "stated",
+          "proposition": "The new ferry may start in June.",
+          "quote": "The new ferry may start in June."
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The wharf is submerged at boarding time.",
+          "quote": "The wharf is submerged at boarding time."
+        },
+        "c7": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A local tour operator has ordered new brochures.",
+          "quote": "A local tour operator has ordered new brochures."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c6",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c2"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c5",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3",
+            "c4"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c5"
+    },
+    "b01": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We have a drum kit.",
+          "quote": "We have a drum kit.",
+          "speaker": "Noor"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We have a room for rehearsals.",
+          "quote": "We have a room for rehearsals.",
+          "speaker": "Noor"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "With both in place we can restart the school band.",
+          "quote": "With both in place we can restart the school band.",
+          "speaker": "Noor"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The school has banned evening rehearsals.",
+          "quote": "The school has banned evening rehearsals.",
+          "speaker": "Bea"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The band has a written exemption from the ban.",
+          "quote": "The band has a written exemption from the ban.",
+          "speaker": "Noor"
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The winter concert has been postponed.",
+          "quote": "The winter concert has been postponed.",
+          "speaker": "Bea"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3"
+        },
+        "o2": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c4"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c3"
+    },
+    "b02": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The line outside the café stretched around the corner on Friday.",
+          "quote": "The line outside the café stretched around the corner on Friday.",
+          "speaker": "Sol"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "There is enough regular demand for an early shift.",
+          "quote": "There is enough regular demand for an early shift.",
+          "speaker": "Sol"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I want the café to open an hour earlier.",
+          "quote": "I want the café to open an hour earlier.",
+          "speaker": "Sol"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Friday was the only day of the film festival.",
+          "quote": "Friday was the only day of the film festival.",
+          "speaker": "May"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Prepaid breakfast orders would cover the entire early shift anyway.",
+          "quote": "Prepaid breakfast orders would cover the entire early shift anyway.",
+          "speaker": "Sol"
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The café should change its background music.",
+          "quote": "The café should change its background music.",
+          "speaker": "May"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c5"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c3"
+    },
+    "b03": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The committee approved the grant.",
+          "quote": "The committee approved the grant.",
+          "speaker": "Kai"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We can release the grant money.",
+          "quote": "We can release the grant money.",
+          "speaker": "Kai"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The committee rejected the grant.",
+          "quote": "The committee rejected the grant.",
+          "speaker": "Luz"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The official recording rules out a rejection.",
+          "quote": "The official recording rules out a rejection.",
+          "speaker": "Kai"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The meeting room is empty now.",
+          "quote": "The meeting room is empty now.",
+          "speaker": "Luz"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c3",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c1"
+        },
+        "o2": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c2"
+    },
+    "b04": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The parcel was delivered.",
+          "quote": "The parcel was delivered.",
+          "speaker": "Mia"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We should close the delivery ticket.",
+          "quote": "We should close the delivery ticket.",
+          "speaker": "Mia"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The app screenshot is a forgery.",
+          "quote": "The app screenshot is a forgery.",
+          "speaker": "Chen"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We also have a signed delivery slip.",
+          "quote": "We also have a signed delivery slip.",
+          "speaker": "Mia"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The package went to a different address.",
+          "quote": "The package went to a different address.",
+          "speaker": "Chen"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c3",
+          "depends_on": [],
+          "kind": "undermine",
+          "layer": "author",
+          "target": "c1"
+        },
+        "o2": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c1",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c4"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c2"
+    },
+    "b05": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The photographer gave us permission to publish the parade photograph.",
+          "quote": "The photographer gave us permission to publish the parade photograph.",
+          "speaker": "Jo"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The residents pictured in it signed consent forms.",
+          "quote": "The residents pictured in it signed consent forms.",
+          "speaker": "Jo"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We can put the parade photograph in the archive.",
+          "quote": "We can put the parade photograph in the archive.",
+          "speaker": "Jo"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A resident withdrew consent yesterday.",
+          "quote": "A resident withdrew consent yesterday.",
+          "speaker": "Tao"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "That withdrawal concerned the team photograph.",
+          "quote": "That withdrawal concerned the team photograph.",
+          "speaker": "Jo"
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The team photograph has the wrong caption.",
+          "quote": "The team photograph has the wrong caption.",
+          "speaker": "Tao"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        },
+        "o2": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c4"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant": "Publication requires permission from both the photographer and the residents shown.",
+          "warrant_origin": "stated",
+          "warrant_quote": "Publication requires permission from both the photographer and the residents shown."
+        }
+      },
+      "thesis": "c3"
+    },
+    "b06": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A local business has offered to sponsor the exhibition.",
+          "quote": "A local business has offered to sponsor the exhibition.",
+          "speaker": "Ali"
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Advance tickets alone would pay the bill.",
+          "quote": "Advance tickets alone would pay the bill.",
+          "speaker": "Ali"
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The exhibition can be funded.",
+          "quote": "The exhibition can be funded.",
+          "speaker": "Ali"
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We have a curator for the exhibition.",
+          "quote": "We have a curator for the exhibition.",
+          "speaker": "Ali"
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We should book the gallery.",
+          "quote": "We should book the gallery.",
+          "speaker": "Ali"
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The curator has to work elsewhere that week.",
+          "quote": "The curator has to work elsewhere that week.",
+          "speaker": "Kim"
+        },
+        "c7": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A volunteer will cover the curator's other job.",
+          "quote": "A volunteer will cover the curator's other job.",
+          "speaker": "Ali"
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c6",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c4"
+        },
+        "o2": {
+          "by": "c7",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c6"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c5",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3",
+            "c4"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c5"
+    },
+    "e01": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Every seat was filled on opening night.",
+          "quote": "Every seat was filled on opening night."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I expect strong attendance throughout the season.",
+          "quote": "I expect strong attendance throughout the season."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Subscribers have pledged enough to cover a second show.",
+          "quote": "Subscribers have pledged enough to cover a second show."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We should schedule a second performance.",
+          "quote": "We should schedule a second performance."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Admission was free on opening night.",
+          "quote": "Admission was free on opening night."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c4"
+    },
+    "e02": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A donor will underwrite our first repair café.",
+          "quote": "A donor will underwrite our first repair café."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The projected entry fees would also pay the full cost.",
+          "quote": "The projected entry fees would also pay the full cost."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We can cover the cost.",
+          "quote": "We can cover the cost."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The venue has liability insurance.",
+          "quote": "The venue has liability insurance."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I propose that we hold the repair café.",
+          "quote": "I propose that we hold the repair café."
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I also want to reuse last year's poster.",
+          "quote": "I also want to reuse last year's poster."
+        },
+        "c7": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The poster lists the wrong month.",
+          "quote": "The poster lists the wrong month."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c7",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c6"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c5",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3",
+            "c4"
+          ],
+          "scheme": "GENERAL",
+          "warrant": "Covering costs and liability is enough to justify holding this event.",
+          "warrant_origin": "stated",
+          "warrant_quote": "Covering costs and liability is enough to justify holding this event."
+        }
+      },
+      "thesis": "c5"
+    },
+    "e03": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The orchard produced twice as much fruit this year.",
+          "quote": "The orchard produced twice as much fruit this year."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "meaning": {
+            "modality": "likely",
+            "unresolved": []
+          },
+          "origin": "stated",
+          "proposition": "The new pruning method probably improved the yield.",
+          "quote": "The new pruning method probably improved the yield."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The team weighed the fruit much later this year.",
+          "quote": "The team weighed the fruit much later this year."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The dated slips show identical harvest dates in both years.",
+          "quote": "The dated slips show identical harvest dates in both years."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Next year's pruning calendar has already been printed.",
+          "quote": "Next year's pruning calendar has already been printed."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c3",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        },
+        "o2": {
+          "by": "c4",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c2",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c2"
+    },
+    "e04": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The surveyor says the roof can carry the extra weight.",
+          "quote": "The surveyor says the roof can carry the extra weight."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Residents want a rooftop garden.",
+          "quote": "Residents want a rooftop garden."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "Residents also need somewhere quiet to sit outdoors.",
+          "quote": "Residents also need somewhere quiet to sit outdoors."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "We should open the rooftop to residents.",
+          "quote": "We should open the rooftop to residents."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The new tower blocks direct sunlight for most of the day.",
+          "quote": "The new tower blocks direct sunlight for most of the day."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1",
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c4"
+    },
+    "e05": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "My source puts local circulation above 500 copies.",
+          "quote": "My source puts local circulation above 500 copies."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The distributor counted 540 signed receipts.",
+          "quote": "The distributor counted 540 signed receipts."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The magazine reaches more than 500 local readers.",
+          "quote": "The magazine reaches more than 500 local readers."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I would keep the magazine on the neighborhood advertising list.",
+          "quote": "I would keep the magazine on the neighborhood advertising list."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "My source owns shares in the magazine.",
+          "quote": "My source owns shares in the magazine."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "undermine",
+          "layer": "author",
+          "target": "c1"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c4",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c3"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c4"
+    },
+    "e06": {
+      "claims": {
+        "c1": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The proposed footbridge would shorten the walk to school.",
+          "quote": "The proposed footbridge would shorten the walk to school."
+        },
+        "c2": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "It would also shorten the walk to the railway station.",
+          "quote": "It would also shorten the walk to the railway station."
+        },
+        "c3": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "I favor building the footbridge.",
+          "quote": "I favor building the footbridge."
+        },
+        "c4": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "A reviewer measured the gradient on the plans.",
+          "quote": "A reviewer measured the gradient on the plans."
+        },
+        "c5": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The approach is too steep for a public crossing.",
+          "quote": "The approach is too steep for a public crossing."
+        },
+        "c6": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "stated",
+          "proposition": "The reviewer used a superseded drawing.",
+          "quote": "The reviewer used a superseded drawing."
+        }
+      },
+      "objections": {
+        "o1": {
+          "by": "c5",
+          "depends_on": [],
+          "kind": "rebut",
+          "layer": "author",
+          "target": "c3",
+          "via": "s3"
+        },
+        "o2": {
+          "by": "c6",
+          "depends_on": [],
+          "kind": "undercut",
+          "layer": "author",
+          "target": "s3"
+        }
+      },
+      "steps": {
+        "s1": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c1"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s2": {
+          "backing": [],
+          "conclusion": "c3",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c2"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        },
+        "s3": {
+          "backing": [],
+          "conclusion": "c5",
+          "depends_on": [],
+          "force": "defeasible",
+          "layer": "author",
+          "premises": [
+            "c4"
+          ],
+          "scheme": "GENERAL",
+          "warrant_origin": "reconstructed"
+        }
+      },
+      "thesis": "c3"
+    }
+  }
+}

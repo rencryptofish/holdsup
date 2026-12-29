@@ -1,0 +1,19 @@
+{
+  "source": {
+    "text": "The workshop recorded 120 visitors in 2024. The new exhibit will probably attract visitors."
+  },
+  "thesis": "forecast",
+  "claims": {
+    "count": {
+      "proposition": "The workshop recorded 120 visitors in 2024.",
+      "quote": "The workshop recorded 120 visitors in 2024."
+    },
+    "forecast": {
+      "proposition": "The new exhibit will probably attract visitors.",
+      "quote": "The new exhibit will probably attract visitors."
+    }
+  },
+  "steps": {
+    "estimate": {"premises": ["count"], "conclusion": "forecast"}
+  }
+}

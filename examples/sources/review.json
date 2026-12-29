@@ -1,0 +1,21 @@
+{
+  "evidence": [
+    {
+      "id": "count",
+      "claim": "full",
+      "stance": "supports",
+      "source": "ledger",
+      "quote": "The hall reached capacity on two evenings.",
+      "snapshot": "trial-1",
+      "reviewed_on": "2026-09-05"
+    }
+  ],
+  "assessments": {
+    "rule": {
+      "relevance": "pass",
+      "sufficiency": "pass",
+      "warrant": "pass",
+      "reason": "The trial rule uses the count of capacity evenings as its sole threshold."
+    }
+  }
+}

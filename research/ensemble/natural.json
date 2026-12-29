@@ -1,0 +1,4247 @@
+{
+  "cases": {
+    "a01": {
+      "genre": "article",
+      "probes": {
+        "crop_again": {
+          "after": "two_errors",
+          "before": "wrong_boat",
+          "kind": "partial_support"
+        },
+        "lose_debut": {
+          "after": "lost_minutes",
+          "before": "catalogue",
+          "kind": "joint_input"
+        },
+        "misidentified_ferry": {
+          "after": "wrong_boat",
+          "before": "catalogue",
+          "kind": "reversal"
+        },
+        "one_date": {
+          "after": "lost_minutes",
+          "before": "no_dates",
+          "kind": "partial_support"
+        },
+        "recover_yard_records": {
+          "after": "catalogue",
+          "before": "missing_ledger",
+          "kind": "joint_input"
+        },
+        "reveal_box": {
+          "after": "catalogue",
+          "before": "cropped",
+          "kind": "joint_input"
+        }
+      },
+      "rationale": "Dating the print requires the two bounds together. Each bound comes from identifying a feature in the picture and knowing an event in its history.",
+      "reference": {
+        "claims": {
+          "box": {
+            "proposition": "In the museum’s undated photograph of a summer regatta, a striped starter’s box peeps out between two straw hats.",
+            "quote": "In the museum’s undated photograph of a summer regatta, a striped starter’s box peeps out between two straw hats."
+          },
+          "date": {
+            "proposition": "Taken together, the two clues date the photograph to 1932.",
+            "quote": "Taken together, the two clues date the photograph to 1932."
+          },
+          "debut": {
+            "proposition": "The club put up that box for the first time in 1932.",
+            "quote": "The club put up that box for the first time in 1932."
+          },
+          "early": {
+            "proposition": "That makes 1932 the earliest possible year for the photograph.",
+            "quote": "That makes 1932 the earliest possible year for the photograph."
+          },
+          "late": {
+            "proposition": "The ferry evidence puts the latest possible date in 1932.",
+            "quote": "The ferry evidence puts the latest possible date in 1932."
+          },
+          "wheel": {
+            "proposition": "Over by the landing, the ferry still sports a paddle wheel in the picture.",
+            "quote": "Over by the landing, the ferry still sports a paddle wheel in the picture."
+          },
+          "yard": {
+            "proposition": "The yard removed the wheel for good in November 1932.",
+            "quote": "The yard removed the wheel for good in November 1932."
+          }
+        },
+        "source": {
+          "text": "In the museum’s undated photograph of a summer regatta, a striped starter’s box peeps out between two straw hats. The club put up that box for the first time in 1932. That makes 1932 the earliest possible year for the photograph. Over by the landing, the ferry still sports a paddle wheel in the picture. The yard removed the wheel for good in November 1932. The ferry evidence puts the latest possible date in 1932. Taken together, the two clues date the photograph to 1932."
+        },
+        "steps": {
+          "coincide": {
+            "conclusion": "date",
+            "premises": [
+              "early",
+              "late"
+            ]
+          },
+          "terminus_ante": {
+            "conclusion": "late",
+            "premises": [
+              "wheel",
+              "yard"
+            ]
+          },
+          "terminus_post": {
+            "conclusion": "early",
+            "premises": [
+              "box",
+              "debut"
+            ]
+          }
+        },
+        "thesis": "date"
+      },
+      "split": "held_out",
+      "states": {
+        "catalogue": {
+          "expected": "conditional",
+          "grants": [
+            "box",
+            "debut",
+            "wheel",
+            "yard"
+          ]
+        },
+        "cropped": {
+          "expected": "unsupported",
+          "grants": [
+            "debut",
+            "wheel",
+            "yard"
+          ]
+        },
+        "lost_minutes": {
+          "expected": "unsupported",
+          "grants": [
+            "box",
+            "wheel",
+            "yard"
+          ]
+        },
+        "missing_ledger": {
+          "expected": "unsupported",
+          "grants": [
+            "box",
+            "debut",
+            "wheel"
+          ]
+        },
+        "no_dates": {
+          "expected": "unsupported",
+          "grants": [
+            "box",
+            "wheel"
+          ]
+        },
+        "two_errors": {
+          "contradicts": [
+            "wheel"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "debut",
+            "yard"
+          ]
+        },
+        "wrong_boat": {
+          "contradicts": [
+            "wheel"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "box",
+            "debut",
+            "yard"
+          ]
+        }
+      },
+      "topic": "quay_museum_regatta"
+    },
+    "a02": {
+      "genre": "essay",
+      "probes": {
+        "contest": {
+          "after": "challenged",
+          "before": "archive",
+          "kind": "premise_attack"
+        },
+        "date_photo": {
+          "after": "defended",
+          "before": "challenged",
+          "kind": "defense"
+        },
+        "disputed_record": {
+          "after": "fallback",
+          "before": "combined",
+          "kind": "shielded_attack"
+        },
+        "independent_use": {
+          "after": "fallback",
+          "before": "challenged",
+          "kind": "alternative"
+        },
+        "no_artist": {
+          "after": "photo_only",
+          "before": "defended",
+          "kind": "defense_limit"
+        },
+        "practical_reason": {
+          "after": "workshop",
+          "before": "combined",
+          "kind": "redundancy"
+        }
+      },
+      "rationale": "The author values the handwriting as a historical record and separately draws a teaching lesson from a class. A photograph answers the cousin’s account of the marks without establishing authorship by itself.",
+      "reference": {
+        "claims": {
+          "dispute": {
+            "proposition": "My cousin insists a collector added them after June died.",
+            "quote": "My cousin insists a collector added them after June died."
+          },
+          "history": {
+            "proposition": "Those figures are the only surviving specimen of June’s musical handwriting.",
+            "quote": "Those figures are the only surviving specimen of June’s musical handwriting."
+          },
+          "keep": {
+            "proposition": "I’m keeping the pencilled finger numbers in the facsimile of June’s fiddle book.",
+            "quote": "I’m keeping the pencilled finger numbers in the facsimile of June’s fiddle book."
+          },
+          "lesson": {
+            "proposition": "Following the numbers got all six of my beginners through the awkward shift in the last bar on their first try.",
+            "quote": "Following the numbers got all six of my beginners through the awkward shift in the last bar on their first try."
+          },
+          "photo": {
+            "proposition": "Yet there they are, down to the backward four, in a photograph of the page taken on June’s fiftieth birthday.",
+            "quote": "Yet there they are, down to the backward four, in a photograph of the page taken on June’s fiftieth birthday."
+          },
+          "value": {
+            "proposition": "That makes the figures a teaching aid worth passing on to the next class.",
+            "quote": "That makes the figures a teaching aid worth passing on to the next class."
+          }
+        },
+        "objections": {
+          "attribution": {
+            "by": "dispute",
+            "kind": "undermine",
+            "target": "history"
+          },
+          "chronology": {
+            "by": "photo",
+            "kind": "undermine",
+            "target": "dispute"
+          }
+        },
+        "source": {
+          "text": "I’m keeping the pencilled finger numbers in the facsimile of June’s fiddle book. Those figures are the only surviving specimen of June’s musical handwriting. My cousin insists a collector added them after June died. Yet there they are, down to the backward four, in a photograph of the page taken on June’s fiftieth birthday. There’s a practical case for keeping them even if we set the question of handwriting aside. Following the numbers got all six of my beginners through the awkward shift in the last bar on their first try. That makes the figures a teaching aid worth passing on to the next class."
+        },
+        "steps": {
+          "classroom": {
+            "conclusion": "value",
+            "premises": [
+              "lesson"
+            ]
+          },
+          "preserve": {
+            "conclusion": "keep",
+            "premises": [
+              "history"
+            ]
+          },
+          "teach": {
+            "conclusion": "keep",
+            "premises": [
+              "value"
+            ]
+          }
+        },
+        "thesis": "keep"
+      },
+      "split": "held_out",
+      "states": {
+        "archive": {
+          "expected": "conditional",
+          "grants": [
+            "history"
+          ]
+        },
+        "challenged": {
+          "expected": "unsupported",
+          "grants": [
+            "history",
+            "dispute"
+          ]
+        },
+        "combined": {
+          "expected": "conditional",
+          "grants": [
+            "history",
+            "lesson"
+          ]
+        },
+        "defended": {
+          "expected": "conditional",
+          "grants": [
+            "history",
+            "dispute",
+            "photo"
+          ]
+        },
+        "fallback": {
+          "expected": "conditional",
+          "grants": [
+            "history",
+            "lesson",
+            "dispute"
+          ]
+        },
+        "photo_only": {
+          "expected": "unsupported",
+          "grants": [
+            "photo",
+            "dispute"
+          ]
+        },
+        "workshop": {
+          "expected": "conditional",
+          "grants": [
+            "lesson"
+          ]
+        }
+      },
+      "topic": "fiddle_book_facsimile"
+    },
+    "a03": {
+      "genre": "debate",
+      "probes": {
+        "defense_first": {
+          "after": "reply",
+          "before": "spare",
+          "kind": "shielded_attack"
+        },
+        "freewheel": {
+          "after": "reply",
+          "before": "opposition",
+          "kind": "defense"
+        },
+        "scope_of_reply": {
+          "after": "reply",
+          "before": "no_promise",
+          "kind": "defense_limit"
+        },
+        "teacher_power": {
+          "after": "opposition",
+          "before": "opposed_alone",
+          "kind": "standing_rebuttal"
+        },
+        "timing": {
+          "after": "opposition",
+          "before": "agreement",
+          "kind": "derived_rebuttal"
+        },
+        "undertaking": {
+          "after": "agreement",
+          "before": "request",
+          "kind": "joint_input"
+        }
+      },
+      "rationale": "The promise gives the teachers’ request its force. Bea uses a predicted timing error to argue for the opposite decision. Rafi’s last turn contests the inference from the motor’s motion to the error.",
+      "reference": {
+        "claims": {
+          "ask": {
+            "proposition": "The teachers have asked for an interval at Saturday’s school matinee.",
+            "quote": "The teachers have asked for an interval at Saturday’s school matinee.",
+            "speaker": "Rafi"
+          },
+          "belt": {
+            "proposition": "You can slip the belt off for a break while the motor keeps turning.",
+            "quote": "You can slip the belt off for a break while the motor keeps turning.",
+            "speaker": "Rafi"
+          },
+          "mismatch": {
+            "proposition": "A break would put the sunset ahead of the puppets when we came back.",
+            "quote": "A break would put the sunset ahead of the puppets when we came back.",
+            "speaker": "Bea"
+          },
+          "motor": {
+            "proposition": "The motor that drives the painted sun runs continuously from curtain up to curtain down.",
+            "quote": "The motor that drives the painted sun runs continuously from curtain up to curtain down.",
+            "speaker": "Bea"
+          },
+          "pause": {
+            "proposition": "So we should give Saturday’s matinee an interval.",
+            "quote": "So we should give Saturday’s matinee an interval.",
+            "speaker": "Rafi"
+          },
+          "promise": {
+            "proposition": "We promised them the last word on breaks.",
+            "quote": "We promised them the last word on breaks.",
+            "speaker": "Rafi"
+          },
+          "straight": {
+            "proposition": "On those grounds I say we should play straight through on Saturday.",
+            "quote": "On those grounds I say we should play straight through on Saturday.",
+            "speaker": "Bea"
+          }
+        },
+        "objections": {
+          "counterproposal": {
+            "by": "straight",
+            "kind": "rebut",
+            "target": "pause"
+          },
+          "disconnect": {
+            "by": "belt",
+            "kind": "undercut",
+            "target": "drift"
+          }
+        },
+        "source": {
+          "text": "Rafi: The teachers have asked for an interval at Saturday’s school matinee.\nBea: Since when do the teachers plan a puppet show?\nRafi: We promised them the last word on breaks. So we should give Saturday’s matinee an interval.\nBea: The motor that drives the painted sun runs continuously from curtain up to curtain down. A break would put the sunset ahead of the puppets when we came back. On those grounds I say we should play straight through on Saturday.\nRafi: You can slip the belt off for a break while the motor keeps turning."
+        },
+        "steps": {
+          "avoid": {
+            "conclusion": "straight",
+            "premises": [
+              "mismatch"
+            ]
+          },
+          "drift": {
+            "conclusion": "mismatch",
+            "premises": [
+              "motor"
+            ]
+          },
+          "honor": {
+            "conclusion": "pause",
+            "premises": [
+              "ask",
+              "promise"
+            ]
+          }
+        },
+        "thesis": "pause"
+      },
+      "split": "held_out",
+      "states": {
+        "agreement": {
+          "expected": "conditional",
+          "grants": [
+            "ask",
+            "promise"
+          ]
+        },
+        "no_promise": {
+          "expected": "unsupported",
+          "grants": [
+            "ask",
+            "motor",
+            "belt"
+          ]
+        },
+        "opposed_alone": {
+          "expected": "defeated",
+          "grants": [
+            "ask",
+            "motor"
+          ]
+        },
+        "opposition": {
+          "expected": "defeated",
+          "grants": [
+            "ask",
+            "promise",
+            "motor"
+          ]
+        },
+        "reply": {
+          "expected": "conditional",
+          "grants": [
+            "ask",
+            "promise",
+            "motor",
+            "belt"
+          ]
+        },
+        "request": {
+          "expected": "unsupported",
+          "grants": [
+            "ask"
+          ]
+        },
+        "spare": {
+          "expected": "conditional",
+          "grants": [
+            "ask",
+            "promise",
+            "belt"
+          ]
+        }
+      },
+      "topic": "puppet_matinee"
+    },
+    "a04": {
+      "genre": "article",
+      "probes": {
+        "drop_count": {
+          "after": "record_error",
+          "before": "interviewed",
+          "kind": "redundancy"
+        },
+        "limit": {
+          "after": "interviewed",
+          "before": "both",
+          "kind": "shielded_attack"
+        },
+        "listen": {
+          "after": "interviewed",
+          "before": "transfer_possible",
+          "kind": "alternative"
+        },
+        "malfunction": {
+          "after": "outage",
+          "before": "count",
+          "kind": "partial_attack"
+        },
+        "other_studio": {
+          "after": "transfer_possible",
+          "before": "agreement",
+          "kind": "derived_undercut"
+        },
+        "pact_applies": {
+          "after": "transfer_possible",
+          "before": "outage",
+          "kind": "derived_undercut"
+        }
+      },
+      "rationale": "A rival explanation weakens the inference from the increased count while leaving the count intact. The beginners’ accounts independently support the trustees’ tentative view.",
+      "reference": {
+        "claims": {
+          "beginners": {
+            "proposition": "Five beginners, interviewed as they pulled their first prints at Cinder Lane, said Sunday was the only day they could come.",
+            "quote": "Five beginners, interviewed as they pulled their first prints at Cinder Lane, said Sunday was the only day they could come."
+          },
+          "cause": {
+            "meaning": {
+              "modality": "likely"
+            },
+            "proposition": "On the strength of that jump, the trustees reckon the Sunday hours probably attracted some first-time printmakers.",
+            "quote": "On the strength of that jump, the trustees reckon the Sunday hours probably attracted some first-time printmakers."
+          },
+          "jump": {
+            "proposition": "Cinder Lane Print Room gained thirty names in the month it began opening on Sundays.",
+            "quote": "Cinder Lane Print Room gained thirty names in the month it began opening on Sundays."
+          },
+          "pact": {
+            "proposition": "By long custom, each studio puts the other’s entire membership on its own roll for the duration of a breakdown.",
+            "quote": "By long custom, each studio puts the other’s entire membership on its own roll for the duration of a breakdown."
+          },
+          "press": {
+            "proposition": "The press at Dock Lane, a studio with thirty regulars, broke down that same month.",
+            "quote": "The press at Dock Lane, a studio with thirty regulars, broke down that same month."
+          },
+          "rival": {
+            "proposition": "A temporary transfer could therefore explain the whole jump without a single beginner walking in.",
+            "quote": "A temporary transfer could therefore explain the whole jump without a single beginner walking in."
+          }
+        },
+        "objections": {
+          "confounder": {
+            "by": "rival",
+            "kind": "undercut",
+            "target": "growth"
+          }
+        },
+        "source": {
+          "text": "Cinder Lane Print Room gained thirty names in the month it began opening on Sundays. On the strength of that jump, the trustees reckon the Sunday hours probably attracted some first-time printmakers. There’s a wrinkle in the figures. The press at Dock Lane, a studio with thirty regulars, broke down that same month. By long custom, each studio puts the other’s entire membership on its own roll for the duration of a breakdown. A temporary transfer could therefore explain the whole jump without a single beginner walking in. The trustees have a separate reason for their hunch. Five beginners, interviewed as they pulled their first prints at Cinder Lane, said Sunday was the only day they could come."
+        },
+        "steps": {
+          "growth": {
+            "conclusion": "cause",
+            "premises": [
+              "jump"
+            ]
+          },
+          "interviews": {
+            "conclusion": "cause",
+            "premises": [
+              "beginners"
+            ]
+          },
+          "transfer": {
+            "conclusion": "rival",
+            "premises": [
+              "press",
+              "pact"
+            ]
+          }
+        },
+        "thesis": "cause"
+      },
+      "split": "held_out",
+      "states": {
+        "agreement": {
+          "expected": "conditional",
+          "grants": [
+            "jump",
+            "pact"
+          ]
+        },
+        "both": {
+          "expected": "conditional",
+          "grants": [
+            "jump",
+            "press",
+            "beginners"
+          ]
+        },
+        "count": {
+          "expected": "conditional",
+          "grants": [
+            "jump"
+          ]
+        },
+        "interviewed": {
+          "expected": "conditional",
+          "grants": [
+            "jump",
+            "press",
+            "pact",
+            "beginners"
+          ]
+        },
+        "outage": {
+          "expected": "conditional",
+          "grants": [
+            "jump",
+            "press"
+          ]
+        },
+        "record_error": {
+          "contradicts": [
+            "jump"
+          ],
+          "expected": "conditional",
+          "grants": [
+            "press",
+            "pact",
+            "beginners"
+          ]
+        },
+        "transfer_possible": {
+          "expected": "unsupported",
+          "grants": [
+            "jump",
+            "press",
+            "pact"
+          ]
+        }
+      },
+      "topic": "print_room_sundays"
+    },
+    "a05": {
+      "genre": "essay",
+      "probes": {
+        "extra_copy": {
+          "after": "no_rule",
+          "before": "uncatalogued",
+          "kind": "partial_support"
+        },
+        "forget_code": {
+          "after": "no_code",
+          "before": "complete",
+          "kind": "redundancy"
+        },
+        "lose_formula": {
+          "after": "no_recipe",
+          "before": "no_code",
+          "kind": "last_route"
+        },
+        "lose_journal": {
+          "after": "no_book",
+          "before": "complete",
+          "kind": "redundancy"
+        },
+        "mother_practice": {
+          "after": "no_rule",
+          "before": "complete",
+          "kind": "joint_input"
+        },
+        "read_mark": {
+          "after": "no_book",
+          "before": "no_recipe",
+          "kind": "alternative"
+        },
+        "shelf_number": {
+          "after": "no_shelf",
+          "before": "complete",
+          "kind": "joint_input"
+        }
+      },
+      "rationale": "The shorthand and the notebook each establish that the recipe can be recovered. The mother’s filing practice needs that information together with the position in the kiln.",
+      "reference": {
+        "claims": {
+          "classify": {
+            "proposition": "By her own reckoning, then, the green bowl belongs with the glaze trials.",
+            "quote": "By her own reckoning, then, the green bowl belongs with the glaze trials."
+          },
+          "code": {
+            "proposition": "The letters PV scratched into the foot were her shorthand for pine over violet.",
+            "quote": "The letters PV scratched into the foot were her shorthand for pine over violet."
+          },
+          "recipe": {
+            "proposition": "That gives me the recipe.",
+            "quote": "That gives me the recipe."
+          },
+          "rubbing": {
+            "proposition": "Her mixing book gives the full formula alongside a rubbing of this very foot.",
+            "quote": "Her mixing book gives the full formula alongside a rubbing of this very foot."
+          },
+          "rule": {
+            "proposition": "In her cupboards a pot qualified as a glaze trial if you could recover both the recipe and the shelf it occupied in the kiln.",
+            "quote": "In her cupboards a pot qualified as a glaze trial if you could recover both the recipe and the shelf it occupied in the kiln."
+          },
+          "shelf": {
+            "proposition": "The solitary three inside the rim is her usual sign for the third shelf.",
+            "quote": "The solitary three inside the rim is her usual sign for the third shelf."
+          }
+        },
+        "source": {
+          "text": "For years the little green bowl from my mother’s bench has rattled around in my button tin. In her cupboards a pot qualified as a glaze trial if you could recover both the recipe and the shelf it occupied in the kiln. The letters PV scratched into the foot were her shorthand for pine over violet. That gives me the recipe. I could have got it another way, too. Her mixing book gives the full formula alongside a rubbing of this very foot. The solitary three inside the rim is her usual sign for the third shelf. By her own reckoning, then, the green bowl belongs with the glaze trials."
+        },
+        "steps": {
+          "decode": {
+            "conclusion": "recipe",
+            "premises": [
+              "code"
+            ]
+          },
+          "file": {
+            "conclusion": "classify",
+            "premises": [
+              "recipe",
+              "shelf",
+              "rule"
+            ]
+          },
+          "lookup": {
+            "conclusion": "recipe",
+            "premises": [
+              "rubbing"
+            ]
+          }
+        },
+        "thesis": "classify"
+      },
+      "split": "held_out",
+      "states": {
+        "complete": {
+          "expected": "conditional",
+          "grants": [
+            "code",
+            "rubbing",
+            "shelf",
+            "rule"
+          ]
+        },
+        "no_book": {
+          "expected": "conditional",
+          "grants": [
+            "code",
+            "shelf",
+            "rule"
+          ]
+        },
+        "no_code": {
+          "expected": "conditional",
+          "grants": [
+            "rubbing",
+            "shelf",
+            "rule"
+          ]
+        },
+        "no_recipe": {
+          "expected": "unsupported",
+          "grants": [
+            "shelf",
+            "rule"
+          ]
+        },
+        "no_rule": {
+          "expected": "unsupported",
+          "grants": [
+            "code",
+            "rubbing",
+            "shelf"
+          ]
+        },
+        "no_shelf": {
+          "expected": "unsupported",
+          "grants": [
+            "code",
+            "rubbing",
+            "rule"
+          ]
+        },
+        "uncatalogued": {
+          "expected": "unsupported",
+          "grants": [
+            "code",
+            "shelf"
+          ]
+        }
+      },
+      "topic": "potters_test_bowl"
+    },
+    "a06": {
+      "genre": "debate",
+      "probes": {
+        "award_standard": {
+          "after": "no_rule",
+          "before": "witness",
+          "kind": "joint_input"
+        },
+        "check_colors": {
+          "after": "witness",
+          "before": "tie",
+          "kind": "defense"
+        },
+        "count_needed": {
+          "after": "witness",
+          "before": "owen_error",
+          "kind": "defense_limit"
+        },
+        "field_size": {
+          "after": "other_entrants",
+          "before": "witness",
+          "kind": "reversal"
+        },
+        "nia_disagrees": {
+          "after": "tie",
+          "before": "owen",
+          "kind": "mutual_attack"
+        },
+        "no_other_count": {
+          "after": "owen_error",
+          "before": "owen",
+          "kind": "partial_support"
+        },
+        "owen_disagrees": {
+          "after": "tie",
+          "before": "nia",
+          "kind": "mutual_attack"
+        }
+      },
+      "rationale": "Two counters explicitly reject each other’s incompatible tallies. With both tallies provisionally granted, neither can settle the matter until a third speaker challenges Owen’s method. The award also requires the rule and the field of entrants.",
+      "reference": {
+        "claims": {
+          "choose": {
+            "proposition": "The guild bulletin should name Kit as the winner of the miniature quilt class.",
+            "quote": "The guild bulletin should name Kit as the winner of the miniature quilt class.",
+            "speaker": "Nia"
+          },
+          "field": {
+            "proposition": "Kit and Leon were the only entrants.",
+            "quote": "Kit and Leon were the only entrants.",
+            "speaker": "Nia"
+          },
+          "kit": {
+            "proposition": "By my count Kit’s quilt had more blue pins than Leon’s.",
+            "quote": "By my count Kit’s quilt had more blue pins than Leon’s.",
+            "speaker": "Nia"
+          },
+          "leon": {
+            "proposition": "By my count Leon’s quilt had more blue pins than Kit’s.",
+            "quote": "By my count Leon’s quilt had more blue pins than Kit’s.",
+            "speaker": "Owen"
+          },
+          "mixed": {
+            "proposition": "Owen, I watched you include the green pins in your tally.",
+            "quote": "Owen, I watched you include the green pins in your tally.",
+            "speaker": "Pat"
+          },
+          "rule": {
+            "proposition": "The prize goes to the quilt with the most blue pins.",
+            "quote": "The prize goes to the quilt with the most blue pins.",
+            "speaker": "Nia"
+          }
+        },
+        "objections": {
+          "colors": {
+            "by": "mixed",
+            "kind": "undermine",
+            "target": "leon"
+          },
+          "reject_nia": {
+            "by": "leon",
+            "kind": "undermine",
+            "target": "kit"
+          },
+          "reject_owen": {
+            "by": "kit",
+            "kind": "undermine",
+            "target": "leon"
+          }
+        },
+        "source": {
+          "text": "Nia: The guild bulletin should name Kit as the winner of the miniature quilt class. The prize goes to the quilt with the most blue pins. Kit and Leon were the only entrants.\nPat: How do you square that with Owen’s count?\nNia: I dispute his result. By my count Kit’s quilt had more blue pins than Leon’s.\nOwen: And I dispute yours. By my count Leon’s quilt had more blue pins than Kit’s.\nPat: Owen, I watched you include the green pins in your tally."
+        },
+        "steps": {
+          "award": {
+            "conclusion": "choose",
+            "premises": [
+              "rule",
+              "field",
+              "kit"
+            ]
+          }
+        },
+        "thesis": "choose"
+      },
+      "split": "held_out",
+      "states": {
+        "nia": {
+          "expected": "conditional",
+          "grants": [
+            "rule",
+            "field",
+            "kit"
+          ]
+        },
+        "no_rule": {
+          "expected": "unsupported",
+          "grants": [
+            "field",
+            "kit",
+            "leon",
+            "mixed"
+          ]
+        },
+        "other_entrants": {
+          "contradicts": [
+            "field"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "kit",
+            "leon",
+            "mixed"
+          ]
+        },
+        "owen": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "field",
+            "leon"
+          ]
+        },
+        "owen_error": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "field",
+            "leon",
+            "mixed"
+          ]
+        },
+        "tie": {
+          "expected": "undecided",
+          "grants": [
+            "rule",
+            "field",
+            "kit",
+            "leon"
+          ]
+        },
+        "witness": {
+          "expected": "conditional",
+          "grants": [
+            "rule",
+            "field",
+            "kit",
+            "leon",
+            "mixed"
+          ]
+        }
+      },
+      "topic": "miniature_quilt_ballot"
+    },
+    "a07": {
+      "genre": "article",
+      "probes": {
+        "clock_scope": {
+          "after": "width_question",
+          "before": "no_width",
+          "kind": "partial_attack"
+        },
+        "conditions": {
+          "after": "no_rule",
+          "before": "application",
+          "kind": "joint_input"
+        },
+        "demonstration": {
+          "after": "inspection",
+          "before": "application",
+          "kind": "undercut"
+        },
+        "independent_hurdles": {
+          "after": "inspection",
+          "before": "width_question",
+          "kind": "partial_support"
+        },
+        "measure": {
+          "after": "application",
+          "before": "no_width",
+          "kind": "joint_input"
+        },
+        "rehearse": {
+          "after": "application",
+          "before": "no_rate",
+          "kind": "joint_input"
+        },
+        "shared_count": {
+          "after": "unknown_count",
+          "before": "application",
+          "kind": "shared_input"
+        }
+      },
+      "rationale": "Both size and time calculations use the number of sections. The steward identifies an omitted task in the time estimate without disputing the assembly rate or the fit.",
+      "reference": {
+        "claims": {
+          "admission": {
+            "proposition": "The fair accepts any layout that fits a six-foot table and is ready for inspection in half an hour.",
+            "quote": "The fair accepts any layout that fits a six-foot table and is ready for inspection in half an hour."
+          },
+          "eligible": {
+            "proposition": "Canal Street, a model railway complete with a lock keeper’s vegetable patch, qualifies for the autumn fair, its builders say.",
+            "quote": "Canal Street, a model railway complete with a lock keeper’s vegetable patch, qualifies for the autumn fair, its builders say."
+          },
+          "fits": {
+            "proposition": "So the whole railway will fit.",
+            "quote": "So the whole railway will fit."
+          },
+          "lap": {
+            "proposition": "His clock includes a full demonstration run on top of the assembly time.",
+            "quote": "His clock includes a full demonstration run on top of the assembly time."
+          },
+          "length": {
+            "proposition": "Each section occupies just under two feet of table.",
+            "quote": "Each section occupies just under two feet of table."
+          },
+          "pieces": {
+            "proposition": "The railway consists of three identical sections laid end to end.",
+            "quote": "The railway consists of three identical sections laid end to end."
+          },
+          "ready": {
+            "proposition": "At that rate, the builders figure, they’ll be ready for inspection with six minutes to spare.",
+            "quote": "At that rate, the builders figure, they’ll be ready for inspection with six minutes to spare."
+          },
+          "time": {
+            "proposition": "In rehearsals the crew wired and assembled one section every eight minutes.",
+            "quote": "In rehearsals the crew wired and assembled one section every eight minutes."
+          }
+        },
+        "objections": {
+          "extra_time": {
+            "by": "lap",
+            "kind": "undercut",
+            "target": "clock"
+          }
+        },
+        "source": {
+          "text": "Canal Street, a model railway complete with a lock keeper’s vegetable patch, qualifies for the autumn fair, its builders say. The fair accepts any layout that fits a six-foot table and is ready for inspection in half an hour. The railway consists of three identical sections laid end to end. Each section occupies just under two feet of table. So the whole railway will fit. In rehearsals the crew wired and assembled one section every eight minutes. At that rate, the builders figure, they’ll be ready for inspection with six minutes to spare. The chief steward has one reservation about their arithmetic. His clock includes a full demonstration run on top of the assembly time."
+        },
+        "steps": {
+          "clock": {
+            "conclusion": "ready",
+            "premises": [
+              "pieces",
+              "time"
+            ]
+          },
+          "entry": {
+            "conclusion": "eligible",
+            "premises": [
+              "admission",
+              "fits",
+              "ready"
+            ]
+          },
+          "footprint": {
+            "conclusion": "fits",
+            "premises": [
+              "pieces",
+              "length"
+            ]
+          }
+        },
+        "thesis": "eligible"
+      },
+      "split": "held_out",
+      "states": {
+        "application": {
+          "expected": "conditional",
+          "grants": [
+            "admission",
+            "pieces",
+            "length",
+            "time"
+          ]
+        },
+        "inspection": {
+          "expected": "unsupported",
+          "grants": [
+            "admission",
+            "pieces",
+            "length",
+            "time",
+            "lap"
+          ]
+        },
+        "no_rate": {
+          "expected": "unsupported",
+          "grants": [
+            "admission",
+            "pieces",
+            "length"
+          ]
+        },
+        "no_rule": {
+          "expected": "unsupported",
+          "grants": [
+            "pieces",
+            "length",
+            "time"
+          ]
+        },
+        "no_width": {
+          "expected": "unsupported",
+          "grants": [
+            "admission",
+            "pieces",
+            "time"
+          ]
+        },
+        "unknown_count": {
+          "expected": "unsupported",
+          "grants": [
+            "admission",
+            "length",
+            "time"
+          ]
+        },
+        "width_question": {
+          "expected": "unsupported",
+          "grants": [
+            "admission",
+            "pieces",
+            "time",
+            "lap"
+          ]
+        }
+      },
+      "topic": "canal_street_model_railway"
+    },
+    "a08": {
+      "genre": "essay",
+      "probes": {
+        "answer_alone": {
+          "after": "lost_fleck",
+          "before": "only_receipt",
+          "kind": "partial_support"
+        },
+        "contrary_color": {
+          "after": "brother",
+          "before": "restorer",
+          "kind": "intermediate_rebuttal"
+        },
+        "initial_evidence": {
+          "after": "lost_fleck",
+          "before": "heading",
+          "kind": "defense_limit"
+        },
+        "other_purchase": {
+          "after": "heading",
+          "before": "brother",
+          "kind": "defense"
+        },
+        "undertaking": {
+          "after": "no_promise",
+          "before": "heading",
+          "kind": "joint_input"
+        },
+        "wrong_heading": {
+          "after": "misread",
+          "before": "heading",
+          "kind": "reversal"
+        }
+      },
+      "rationale": "The brother contests the historical colour, an intermediate conclusion. The heading breaks the link between a genuine receipt and his identification. Restoring the bird according to the historical finding also requires the promise to Gran.",
+      "reference": {
+        "claims": {
+          "blue": {
+            "proposition": "That’s why I think the bird was originally blue.",
+            "quote": "That’s why I think the bird was originally blue."
+          },
+          "chairs": {
+            "proposition": "He overlooks the heading on the receipt, which reads ‘Garden chairs’.",
+            "quote": "He overlooks the heading on the receipt, which reads ‘Garden chairs’."
+          },
+          "fleck": {
+            "proposition": "A fleck of blue paint survives deep in a crease under the tin wing.",
+            "quote": "A fleck of blue paint survives deep in a crease under the tin wing."
+          },
+          "green": {
+            "proposition": "From that he concludes that the bird was originally green.",
+            "quote": "From that he concludes that the bird was originally green."
+          },
+          "promise": {
+            "proposition": "I promised Gran I’d put the bird back in its original colour.",
+            "quote": "I promised Gran I’d put the bird back in its original colour."
+          },
+          "receipt": {
+            "proposition": "My brother found a receipt for green enamel in the clockmaker’s papers.",
+            "quote": "My brother found a receipt for green enamel in the clockmaker’s papers."
+          },
+          "restore": {
+            "proposition": "So I’m going to paint it blue.",
+            "quote": "So I’m going to paint it blue."
+          }
+        },
+        "objections": {
+          "competing_color": {
+            "by": "green",
+            "kind": "rebut",
+            "target": "blue"
+          },
+          "other_job": {
+            "by": "chairs",
+            "kind": "undercut",
+            "target": "purchase"
+          }
+        },
+        "source": {
+          "text": "An argument over a bird the size of my thumb has kept the parlour clock in pieces all winter. A fleck of blue paint survives deep in a crease under the tin wing. That’s why I think the bird was originally blue. My brother found a receipt for green enamel in the clockmaker’s papers. From that he concludes that the bird was originally green. He overlooks the heading on the receipt, which reads ‘Garden chairs’. I promised Gran I’d put the bird back in its original colour. So I’m going to paint it blue."
+        },
+        "steps": {
+          "honor": {
+            "conclusion": "restore",
+            "premises": [
+              "promise",
+              "blue"
+            ]
+          },
+          "purchase": {
+            "conclusion": "green",
+            "premises": [
+              "receipt"
+            ]
+          },
+          "trace_paint": {
+            "conclusion": "blue",
+            "premises": [
+              "fleck"
+            ]
+          }
+        },
+        "thesis": "restore"
+      },
+      "split": "held_out",
+      "states": {
+        "brother": {
+          "expected": "unsupported",
+          "grants": [
+            "fleck",
+            "promise",
+            "receipt"
+          ]
+        },
+        "heading": {
+          "expected": "conditional",
+          "grants": [
+            "fleck",
+            "promise",
+            "receipt",
+            "chairs"
+          ]
+        },
+        "lost_fleck": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "receipt",
+            "chairs"
+          ]
+        },
+        "misread": {
+          "contradicts": [
+            "chairs"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "fleck",
+            "promise",
+            "receipt"
+          ]
+        },
+        "no_promise": {
+          "expected": "unsupported",
+          "grants": [
+            "fleck",
+            "receipt",
+            "chairs"
+          ]
+        },
+        "only_receipt": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "receipt"
+          ]
+        },
+        "restorer": {
+          "expected": "conditional",
+          "grants": [
+            "fleck",
+            "promise"
+          ]
+        }
+      },
+      "topic": "painted_clock_bird"
+    },
+    "a09": {
+      "genre": "debate",
+      "probes": {
+        "contest_poll": {
+          "after": "poll_defended",
+          "before": "both",
+          "kind": "standing_rebuttal"
+        },
+        "invite_weekenders": {
+          "after": "answers",
+          "before": "gate_defended",
+          "kind": "defense"
+        },
+        "lock": {
+          "after": "access_only",
+          "before": "partial",
+          "kind": "derived_rebuttal"
+        },
+        "overlap": {
+          "after": "both",
+          "before": "access_only",
+          "kind": "standing_rebuttal"
+        },
+        "read_sign": {
+          "after": "answers",
+          "before": "poll_defended",
+          "kind": "defense"
+        },
+        "sample": {
+          "after": "unrepresentative",
+          "before": "vote_only",
+          "kind": "undercut"
+        },
+        "set_destination": {
+          "after": "partial",
+          "before": "vote_only",
+          "kind": "partial_attack"
+        }
+      },
+      "rationale": "The ballot supports the choice, subject to a representativeness objection. The access argument reaches a separate negative conclusion. Jo answers the two objections with different facts.",
+      "reference": {
+        "claims": {
+          "ballot": {
+            "proposition": "And the café ballot was open to the weekday group and the weekend group alike.",
+            "quote": "And the café ballot was open to the weekday group and the weekend group alike.",
+            "speaker": "Jo"
+          },
+          "bias": {
+            "proposition": "That was a poll of the weekday group alone, so it tells us little about what the whole club wants.",
+            "quote": "That was a poll of the weekday group alone, so it tells us little about what the whole club wants.",
+            "speaker": "Wes"
+          },
+          "choose": {
+            "proposition": "I’d let that result decide it and hold the club’s sketch walk on Sunday.",
+            "quote": "I’d let that result decide it and hold the club’s sketch walk on Sunday.",
+            "speaker": "Jo"
+          },
+          "closed": {
+            "proposition": "In any case, our only destination is the sculpture court.",
+            "quote": "In any case, our only destination is the sculpture court.",
+            "speaker": "Liv"
+          },
+          "locked": {
+            "proposition": "The court is locked on Sundays.",
+            "quote": "The court is locked on Sundays.",
+            "speaker": "Liv"
+          },
+          "poll": {
+            "proposition": "Sunday beat Saturday fourteen to three in the café ballot.",
+            "quote": "Sunday beat Saturday fourteen to three in the café ballot.",
+            "speaker": "Jo"
+          },
+          "reject": {
+            "proposition": "That rules out Sunday for the walk.",
+            "quote": "That rules out Sunday for the walk.",
+            "speaker": "Liv"
+          },
+          "sign": {
+            "proposition": "The new sign on the gate lists Sunday opening hours from ten till four.",
+            "quote": "The new sign on the gate lists Sunday opening hours from ten till four.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "gate": {
+            "by": "sign",
+            "kind": "undermine",
+            "target": "locked"
+          },
+          "participation": {
+            "by": "ballot",
+            "kind": "undermine",
+            "target": "bias"
+          },
+          "sampling": {
+            "by": "bias",
+            "kind": "undercut",
+            "target": "vote"
+          },
+          "schedule": {
+            "by": "reject",
+            "kind": "rebut",
+            "target": "choose"
+          }
+        },
+        "source": {
+          "text": "Jo: Sunday beat Saturday fourteen to three in the café ballot. I’d let that result decide it and hold the club’s sketch walk on Sunday.\nWes: That was a poll of the weekday group alone, so it tells us little about what the whole club wants.\nLiv: In any case, our only destination is the sculpture court. The court is locked on Sundays. That rules out Sunday for the walk.\nJo: The new sign on the gate lists Sunday opening hours from ten till four. And the café ballot was open to the weekday group and the weekend group alike."
+        },
+        "steps": {
+          "access": {
+            "conclusion": "reject",
+            "premises": [
+              "closed",
+              "locked"
+            ]
+          },
+          "vote": {
+            "conclusion": "choose",
+            "premises": [
+              "poll"
+            ]
+          }
+        },
+        "thesis": "choose"
+      },
+      "split": "held_out",
+      "states": {
+        "access_only": {
+          "expected": "defeated",
+          "grants": [
+            "poll",
+            "closed",
+            "locked"
+          ]
+        },
+        "answers": {
+          "expected": "conditional",
+          "grants": [
+            "poll",
+            "bias",
+            "closed",
+            "locked",
+            "sign",
+            "ballot"
+          ]
+        },
+        "both": {
+          "expected": "defeated",
+          "grants": [
+            "poll",
+            "bias",
+            "closed",
+            "locked"
+          ]
+        },
+        "gate_defended": {
+          "expected": "unsupported",
+          "grants": [
+            "poll",
+            "bias",
+            "closed",
+            "locked",
+            "sign"
+          ]
+        },
+        "partial": {
+          "expected": "conditional",
+          "grants": [
+            "poll",
+            "closed"
+          ]
+        },
+        "poll_defended": {
+          "expected": "defeated",
+          "grants": [
+            "poll",
+            "bias",
+            "closed",
+            "locked",
+            "ballot"
+          ]
+        },
+        "unrepresentative": {
+          "expected": "unsupported",
+          "grants": [
+            "poll",
+            "bias"
+          ]
+        },
+        "vote_only": {
+          "expected": "conditional",
+          "grants": [
+            "poll"
+          ]
+        }
+      },
+      "topic": "sculpture_court_sketch_walk"
+    },
+    "a10": {
+      "genre": "article",
+      "probes": {
+        "at_sea": {
+          "after": "inspection",
+          "before": "no_voyage",
+          "kind": "joint_input"
+        },
+        "challenge_uncovered": {
+          "after": "no_ledger",
+          "before": "two_sources",
+          "kind": "premise_attack"
+        },
+        "dating": {
+          "after": "without_time",
+          "before": "inspection",
+          "kind": "joint_input"
+        },
+        "disqualified_letter": {
+          "after": "forgery",
+          "before": "letter_only",
+          "kind": "premise_attack"
+        },
+        "only_twins": {
+          "after": "no_ledger",
+          "before": "inspection",
+          "kind": "joint_input"
+        },
+        "specialist": {
+          "after": "inspection",
+          "before": "full",
+          "kind": "shielded_attack"
+        },
+        "two_accounts": {
+          "after": "full",
+          "before": "two_sources",
+          "kind": "redundancy"
+        }
+      },
+      "rationale": "An exhaustive pair of candidates and the exclusion of Edie identify Lou by elimination. The letter provides separate testimony for the same attribution, subject to the challenge to its authenticity.",
+      "reference": {
+        "claims": {
+          "credit": {
+            "proposition": "The carver, the town archivist concludes, was her twin Lou Bell.",
+            "quote": "The carver, the town archivist concludes, was her twin Lou Bell."
+          },
+          "excluded": {
+            "proposition": "That rules out Edie.",
+            "quote": "That rules out Edie."
+          },
+          "fake": {
+            "proposition": "The historical society’s paper specialist, however, calls the letter a modern forgery.",
+            "quote": "The historical society’s paper specialist, however, calls the letter a modern forgery."
+          },
+          "letter": {
+            "proposition": "Quite independently, a letter from the first librarian names Lou as the carver of the oak fox.",
+            "quote": "Quite independently, a letter from the first librarian names Lou as the carver of the oak fox."
+          },
+          "ship": {
+            "proposition": "Edie Bell was at sea throughout that week.",
+            "quote": "Edie Bell was at sea throughout that week."
+          },
+          "site": {
+            "proposition": "The fox was carved on site in the first week of May.",
+            "quote": "The fox was carved on site in the first week of May."
+          },
+          "twins": {
+            "proposition": "The workshop ledger assigns the job to one of the Bell twins without saying which.",
+            "quote": "The workshop ledger assigns the job to one of the Bell twins without saying which."
+          }
+        },
+        "objections": {
+          "authenticity": {
+            "by": "fake",
+            "kind": "undermine",
+            "target": "letter"
+          }
+        },
+        "source": {
+          "text": "There may finally be a name for the carver of the reading room’s oak fox. The workshop ledger assigns the job to one of the Bell twins without saying which. The fox was carved on site in the first week of May. Edie Bell was at sea throughout that week. That rules out Edie. The carver, the town archivist concludes, was her twin Lou Bell. Quite independently, a letter from the first librarian names Lou as the carver of the oak fox. The historical society’s paper specialist, however, calls the letter a modern forgery."
+        },
+        "steps": {
+          "away": {
+            "conclusion": "excluded",
+            "premises": [
+              "site",
+              "ship"
+            ]
+          },
+          "elimination": {
+            "conclusion": "credit",
+            "premises": [
+              "twins",
+              "excluded"
+            ]
+          },
+          "testimony": {
+            "conclusion": "credit",
+            "premises": [
+              "letter"
+            ]
+          }
+        },
+        "thesis": "credit"
+      },
+      "split": "held_out",
+      "states": {
+        "forgery": {
+          "expected": "unsupported",
+          "grants": [
+            "letter",
+            "fake"
+          ]
+        },
+        "full": {
+          "expected": "conditional",
+          "grants": [
+            "twins",
+            "site",
+            "ship",
+            "letter"
+          ]
+        },
+        "inspection": {
+          "expected": "conditional",
+          "grants": [
+            "twins",
+            "site",
+            "ship",
+            "letter",
+            "fake"
+          ]
+        },
+        "letter_only": {
+          "expected": "conditional",
+          "grants": [
+            "letter"
+          ]
+        },
+        "no_ledger": {
+          "expected": "unsupported",
+          "grants": [
+            "site",
+            "ship",
+            "letter",
+            "fake"
+          ]
+        },
+        "no_voyage": {
+          "expected": "unsupported",
+          "grants": [
+            "twins",
+            "site",
+            "letter",
+            "fake"
+          ]
+        },
+        "two_sources": {
+          "expected": "conditional",
+          "grants": [
+            "site",
+            "ship",
+            "letter"
+          ]
+        },
+        "without_time": {
+          "expected": "unsupported",
+          "grants": [
+            "twins",
+            "ship",
+            "letter",
+            "fake"
+          ]
+        }
+      },
+      "topic": "oak_fox_carving"
+    },
+    "a11": {
+      "genre": "essay",
+      "probes": {
+        "first_event": {
+          "after": "no_sky",
+          "before": "program",
+          "kind": "joint_input"
+        },
+        "guest_status": {
+          "after": "guest",
+          "before": "visitor",
+          "kind": "partial_attack"
+        },
+        "join": {
+          "after": "teacher",
+          "before": "visitor",
+          "kind": "implicit_premise"
+        },
+        "membership": {
+          "after": "nonmember",
+          "before": "program",
+          "kind": "reversal"
+        },
+        "read_program": {
+          "after": "program",
+          "before": "demonstration",
+          "kind": "defense"
+        },
+        "reclassify": {
+          "after": "demonstration",
+          "before": "teacher",
+          "kind": "premise_attack"
+        },
+        "single_class": {
+          "after": "no_sky",
+          "before": "one",
+          "kind": "defense_limit"
+        }
+      },
+      "rationale": "The two events meet the teaching threshold if the January event was a workshop. The exchange also requires membership. Neither bringing prints to the exchange nor teaching there explicitly establishes that the writer is a member.",
+      "reference": {
+        "claims": {
+          "doubt": {
+            "proposition": "Our secretary remembers the snow session as a demonstration, which wouldn’t count.",
+            "quote": "Our secretary remembers the snow session as a demonstration, which wouldn’t count."
+          },
+          "entitle": {
+            "proposition": "This time I reckon I qualify for a free loan of the little green press.",
+            "quote": "This time I reckon I qualify for a free loan of the little green press."
+          },
+          "listing": {
+            "proposition": "The printed programme, though, lists it under hands-on workshops.",
+            "quote": "The printed programme, though, lists it under hands-on workshops."
+          },
+          "member": {
+            "origin": "reconstructed",
+            "proposition": "The writer is a member of the print exchange."
+          },
+          "rule": {
+            "proposition": "The exchange lends it free to any member who has taught two workshops there in the past year.",
+            "quote": "The exchange lends it free to any member who has taught two workshops there in the past year."
+          },
+          "sky": {
+            "proposition": "Last October I taught a workshop there on cutting skies.",
+            "quote": "Last October I taught a workshop there on cutting skies."
+          },
+          "snow": {
+            "proposition": "In January I taught another there on printing snow.",
+            "quote": "In January I taught another there on printing snow."
+          },
+          "total": {
+            "proposition": "That makes two workshops in the past year.",
+            "quote": "That makes two workshops in the past year."
+          }
+        },
+        "objections": {
+          "classification": {
+            "by": "doubt",
+            "kind": "undermine",
+            "target": "snow"
+          },
+          "printed_record": {
+            "by": "listing",
+            "kind": "undermine",
+            "target": "doubt"
+          }
+        },
+        "source": {
+          "text": "It’s March again, and I’ve carried my latest linocut to the print exchange in a cake tin. This time I reckon I qualify for a free loan of the little green press. The exchange lends it free to any member who has taught two workshops there in the past year. Last October I taught a workshop there on cutting skies. In January I taught another there on printing snow. That makes two workshops in the past year. Our secretary remembers the snow session as a demonstration, which wouldn’t count. The printed programme, though, lists it under hands-on workshops."
+        },
+        "steps": {
+          "count": {
+            "conclusion": "total",
+            "premises": [
+              "sky",
+              "snow"
+            ]
+          },
+          "qualify": {
+            "conclusion": "entitle",
+            "premises": [
+              "rule",
+              "member",
+              "total"
+            ]
+          }
+        },
+        "thesis": "entitle"
+      },
+      "split": "held_out",
+      "states": {
+        "demonstration": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "member",
+            "sky",
+            "snow",
+            "doubt"
+          ]
+        },
+        "guest": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "sky",
+            "snow",
+            "doubt"
+          ]
+        },
+        "no_sky": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "member",
+            "snow",
+            "doubt",
+            "listing"
+          ]
+        },
+        "nonmember": {
+          "contradicts": [
+            "member"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "sky",
+            "snow",
+            "doubt",
+            "listing"
+          ]
+        },
+        "one": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "member",
+            "snow",
+            "doubt"
+          ]
+        },
+        "program": {
+          "expected": "conditional",
+          "grants": [
+            "rule",
+            "member",
+            "sky",
+            "snow",
+            "doubt",
+            "listing"
+          ]
+        },
+        "teacher": {
+          "expected": "conditional",
+          "grants": [
+            "rule",
+            "member",
+            "sky",
+            "snow"
+          ]
+        },
+        "visitor": {
+          "expected": "unsupported",
+          "grants": [
+            "rule",
+            "sky",
+            "snow"
+          ]
+        }
+      },
+      "topic": "green_press_loan"
+    },
+    "a12": {
+      "genre": "debate",
+      "probes": {
+        "artistic_reason": {
+          "after": "two_reasons",
+          "before": "consent",
+          "kind": "alternative"
+        },
+        "hear_tide": {
+          "after": "answer",
+          "before": "condition",
+          "kind": "defense"
+        },
+        "need_condition": {
+          "after": "answer",
+          "before": "water",
+          "kind": "defense"
+        },
+        "one_path": {
+          "after": "one_answer",
+          "before": "answer",
+          "kind": "redundancy"
+        },
+        "overrule": {
+          "after": "threat",
+          "before": "two_reasons",
+          "kind": "derived_rebuttal"
+        },
+        "speaker_wish": {
+          "after": "two_reasons",
+          "before": "art",
+          "kind": "redundancy"
+        },
+        "waves_alone": {
+          "after": "water",
+          "before": "threat",
+          "kind": "partial_defense"
+        }
+      },
+      "rationale": "Rae makes an artistic case and also cites Alf’s own request. Kit reaches an opposing editorial decision from a prediction about listeners. The condition for that prediction and the recording together challenge it.",
+      "reference": {
+        "claims": {
+          "audible": {
+            "proposition": "So nobody’s going to mistake this pause for a breakdown.",
+            "quote": "So nobody’s going to mistake this pause for a breakdown.",
+            "speaker": "Rae"
+          },
+          "count": {
+            "proposition": "You could see him counting the boats on his fingers as he tried to remember the last one in the harbour.",
+            "quote": "You could see him counting the boats on his fingers as he tried to remember the last one in the harbour.",
+            "speaker": "Rae"
+          },
+          "cut": {
+            "proposition": "For that reason I’d cut the pause altogether.",
+            "quote": "For that reason I’d cut the pause altogether.",
+            "speaker": "Kit"
+          },
+          "effect": {
+            "proposition": "People only suspect a fault when the sound drops out completely.",
+            "quote": "People only suspect a fault when the sound drops out completely.",
+            "speaker": "Rae"
+          },
+          "failure": {
+            "proposition": "People will take the pause for a transmitter failure.",
+            "quote": "People will take the pause for a transmitter failure.",
+            "speaker": "Kit"
+          },
+          "keep": {
+            "proposition": "I’d keep the twelve-second pause in our radio portrait of Alf.",
+            "quote": "I’d keep the twelve-second pause in our radio portrait of Alf.",
+            "speaker": "Rae"
+          },
+          "memory": {
+            "proposition": "Leaving him that time lets the audience feel the effort it took to remember.",
+            "quote": "Leaving him that time lets the audience feel the effort it took to remember.",
+            "speaker": "Rae"
+          },
+          "request": {
+            "proposition": "Quite apart from that, Alf himself asked us to leave the pause in.",
+            "quote": "Quite apart from that, Alf himself asked us to leave the pause in.",
+            "speaker": "Rae"
+          },
+          "waves": {
+            "proposition": "You can hear the wash of the tide under every second of that pause.",
+            "quote": "You can hear the wash of the tide under every second of that pause.",
+            "speaker": "Rae"
+          }
+        },
+        "objections": {
+          "listen": {
+            "by": "audible",
+            "kind": "undermine",
+            "target": "failure"
+          },
+          "remove": {
+            "by": "cut",
+            "kind": "rebut",
+            "target": "keep"
+          }
+        },
+        "source": {
+          "text": "Rae: I’d keep the twelve-second pause in our radio portrait of Alf. You could see him counting the boats on his fingers as he tried to remember the last one in the harbour. Leaving him that time lets the audience feel the effort it took to remember. Quite apart from that, Alf himself asked us to leave the pause in.\nKit: People will take the pause for a transmitter failure. For that reason I’d cut the pause altogether.\nRae: People only suspect a fault when the sound drops out completely. You can hear the wash of the tide under every second of that pause. So nobody’s going to mistake this pause for a breakdown."
+        },
+        "steps": {
+          "ambient_sound": {
+            "conclusion": "audible",
+            "premises": [
+              "effect",
+              "waves"
+            ]
+          },
+          "avoid_fault": {
+            "conclusion": "cut",
+            "premises": [
+              "failure"
+            ]
+          },
+          "portray": {
+            "conclusion": "keep",
+            "premises": [
+              "memory"
+            ]
+          },
+          "preference": {
+            "conclusion": "keep",
+            "premises": [
+              "request"
+            ]
+          },
+          "recollection": {
+            "conclusion": "memory",
+            "premises": [
+              "count"
+            ]
+          }
+        },
+        "thesis": "keep"
+      },
+      "split": "held_out",
+      "states": {
+        "answer": {
+          "expected": "conditional",
+          "grants": [
+            "count",
+            "request",
+            "failure",
+            "waves",
+            "effect"
+          ]
+        },
+        "art": {
+          "expected": "conditional",
+          "grants": [
+            "count"
+          ]
+        },
+        "condition": {
+          "expected": "defeated",
+          "grants": [
+            "count",
+            "request",
+            "failure",
+            "effect"
+          ]
+        },
+        "consent": {
+          "expected": "conditional",
+          "grants": [
+            "request"
+          ]
+        },
+        "one_answer": {
+          "expected": "conditional",
+          "grants": [
+            "request",
+            "failure",
+            "waves",
+            "effect"
+          ]
+        },
+        "threat": {
+          "expected": "defeated",
+          "grants": [
+            "count",
+            "request",
+            "failure"
+          ]
+        },
+        "two_reasons": {
+          "expected": "conditional",
+          "grants": [
+            "count",
+            "request"
+          ]
+        },
+        "water": {
+          "expected": "defeated",
+          "grants": [
+            "count",
+            "request",
+            "failure",
+            "waves"
+          ]
+        }
+      },
+      "topic": "harbour_radio_portrait"
+    },
+    "b01": {
+      "genre": "article",
+      "probes": {
+        "confirm_lock": {
+          "after": "delay",
+          "before": "bridge",
+          "kind": "defense"
+        },
+        "drop_arrival": {
+          "after": "no_arrival",
+          "before": "delay",
+          "kind": "withdraw_premise"
+        },
+        "drop_departure": {
+          "after": "no_departure",
+          "before": "delay",
+          "kind": "withdraw_premise"
+        },
+        "no_measurement": {
+          "after": "unverified",
+          "before": "clock",
+          "kind": "inactive_challenge"
+        },
+        "open_bridge": {
+          "after": "bridge",
+          "before": "trial",
+          "kind": "undercut"
+        },
+        "settled": {
+          "after": "seawall",
+          "before": "delay",
+          "kind": "answered_challenge"
+        },
+        "time_walk": {
+          "after": "trial",
+          "before": "clock",
+          "kind": "add_premise"
+        }
+      },
+      "rationale": "The two published times fix the length of the transfer. Comparing it with the timed walk supports the forecast unless a shortcut changes the route. The contractor disputes the availability of that shortcut.",
+      "reference": {
+        "claims": {
+          "boat": {
+            "proposition": "The crew pulls up the gangway at 6:45 sharp.",
+            "quote": "The crew pulls up the gangway at 6:45 sharp."
+          },
+          "bus": {
+            "proposition": "The revised timetable puts the first bus at the quay at 6:43 each morning.",
+            "quote": "The revised timetable puts the first bus at the quay at 6:43 each morning."
+          },
+          "interval": {
+            "proposition": "That leaves two minutes to get from the stop to the boat.",
+            "quote": "That leaves two minutes to get from the stop to the boat."
+          },
+          "lock": {
+            "proposition": "But the contractor says the bridge will stay padlocked all next week.",
+            "quote": "But the contractor says the bridge will stay padlocked all next week."
+          },
+          "miss": {
+            "meaning": {
+              "modality": "likely"
+            },
+            "proposition": "Mill Street commuters will probably miss the first ferry next week.",
+            "quote": "Mill Street commuters will probably miss the first ferry next week."
+          },
+          "shortcut": {
+            "proposition": "The harbor office says the opening of a footbridge next week makes the reporter’s walk a poor guide to the journey.",
+            "quote": "The harbor office says the opening of a footbridge next week makes the reporter’s walk a poor guide to the journey."
+          },
+          "walk": {
+            "proposition": "Walking briskly along the old seawall, a Gazette reporter clocked four minutes and ten seconds on Tuesday.",
+            "quote": "Walking briskly along the old seawall, a Gazette reporter clocked four minutes and ten seconds on Tuesday."
+          }
+        },
+        "objections": {
+          "closed": {
+            "by": "lock",
+            "kind": "undermine",
+            "target": "shortcut"
+          },
+          "route": {
+            "by": "shortcut",
+            "kind": "undercut",
+            "target": "compare"
+          }
+        },
+        "source": {
+          "text": "Mill Street commuters will probably miss the first ferry next week. The revised timetable puts the first bus at the quay at 6:43 each morning. The crew pulls up the gangway at 6:45 sharp. That leaves two minutes to get from the stop to the boat. Walking briskly along the old seawall, a Gazette reporter clocked four minutes and ten seconds on Tuesday. The harbor office says the opening of a footbridge next week makes the reporter’s walk a poor guide to the journey. But the contractor says the bridge will stay padlocked all next week."
+        },
+        "steps": {
+          "compare": {
+            "conclusion": "miss",
+            "premises": [
+              "interval",
+              "walk"
+            ]
+          },
+          "elapsed": {
+            "conclusion": "interval",
+            "premises": [
+              "bus",
+              "boat"
+            ]
+          }
+        },
+        "thesis": "miss"
+      },
+      "split": "held_out",
+      "states": {
+        "bridge": {
+          "expected": "unsupported",
+          "grants": [
+            "bus",
+            "boat",
+            "walk",
+            "shortcut"
+          ]
+        },
+        "clock": {
+          "expected": "unsupported",
+          "grants": [
+            "bus",
+            "boat"
+          ]
+        },
+        "delay": {
+          "expected": "conditional",
+          "grants": [
+            "bus",
+            "boat",
+            "walk",
+            "shortcut",
+            "lock"
+          ]
+        },
+        "no_arrival": {
+          "expected": "unsupported",
+          "grants": [
+            "boat",
+            "walk",
+            "shortcut",
+            "lock"
+          ]
+        },
+        "no_departure": {
+          "expected": "unsupported",
+          "grants": [
+            "bus",
+            "walk",
+            "shortcut",
+            "lock"
+          ]
+        },
+        "seawall": {
+          "expected": "conditional",
+          "grants": [
+            "bus",
+            "boat",
+            "walk",
+            "lock"
+          ]
+        },
+        "trial": {
+          "expected": "conditional",
+          "grants": [
+            "bus",
+            "boat",
+            "walk"
+          ]
+        },
+        "unverified": {
+          "expected": "unsupported",
+          "grants": [
+            "bus",
+            "boat",
+            "shortcut"
+          ]
+        }
+      },
+      "topic": "quayside_connection"
+    },
+    "b02": {
+      "genre": "article",
+      "probes": {
+        "check_slip": {
+          "after": "challenged",
+          "before": "both",
+          "kind": "alternative_survives"
+        },
+        "dismiss": {
+          "after": "slip",
+          "before": "no_grant",
+          "kind": "remove_challenge"
+        },
+        "ignore_slip": {
+          "after": "grant_only",
+          "before": "challenged",
+          "kind": "redundant_input"
+        },
+        "lose_award": {
+          "after": "no_grant",
+          "before": "challenged",
+          "kind": "withdraw_premise"
+        },
+        "remove_funding_rule": {
+          "after": "no_exception",
+          "before": "challenged",
+          "kind": "withdraw_rule"
+        },
+        "remove_threshold": {
+          "after": "unruled",
+          "before": "slip",
+          "kind": "withdraw_rule"
+        },
+        "secure_grant": {
+          "after": "both",
+          "before": "slip",
+          "kind": "additional_route"
+        }
+      },
+      "rationale": "The arts center recognizes two sufficient grounds, each with its own eligibility rule and corresponding evidence. The parent contests only the count of Saturday refunds.",
+      "reference": {
+        "claims": {
+          "award": {
+            "proposition": "On Tuesday the ceramics teacher won a guild grant covering the entire cost of a second Saturday section.",
+            "quote": "On Tuesday the ceramics teacher won a guild grant covering the entire cost of a second Saturday section."
+          },
+          "demand": {
+            "proposition": "At Crow Hill Arts Center, a class qualifies for an extra section if it turns away at least ten paying customers.",
+            "quote": "At Crow Hill Arts Center, a class qualifies for an extra section if it turns away at least ten paying customers."
+          },
+          "funding": {
+            "proposition": "The center also grants a second section to any class whose instructor secures full outside funding for it.",
+            "quote": "The center also grants a second section to any class whose instructor secures full outside funding for it."
+          },
+          "mixed": {
+            "proposition": "One parent disputes that tally, saying four of the twelve were turned away from the Friday class.",
+            "quote": "One parent disputes that tally, saying four of the twelve were turned away from the Friday class."
+          },
+          "qualifies": {
+            "proposition": "Saturday ceramics still qualifies for an extra section.",
+            "quote": "Saturday ceramics still qualifies for an extra section."
+          },
+          "refunds": {
+            "proposition": "The cashier’s tally puts the number of paying customers turned away from Saturday ceramics at twelve.",
+            "quote": "The cashier’s tally puts the number of paying customers turned away from Saturday ceramics at twelve."
+          }
+        },
+        "objections": {
+          "wrong_day": {
+            "by": "mixed",
+            "kind": "undermine",
+            "target": "refunds"
+          }
+        },
+        "source": {
+          "text": "At Crow Hill Arts Center, a class qualifies for an extra section if it turns away at least ten paying customers. The cashier’s tally puts the number of paying customers turned away from Saturday ceramics at twelve. One parent disputes that tally, saying four of the twelve were turned away from the Friday class. Saturday ceramics still qualifies for an extra section. The center also grants a second section to any class whose instructor secures full outside funding for it. On Tuesday the ceramics teacher won a guild grant covering the entire cost of a second Saturday section."
+        },
+        "steps": {
+          "endowment": {
+            "conclusion": "qualifies",
+            "premises": [
+              "funding",
+              "award"
+            ]
+          },
+          "turnaways": {
+            "conclusion": "qualifies",
+            "premises": [
+              "demand",
+              "refunds"
+            ]
+          }
+        },
+        "thesis": "qualifies"
+      },
+      "split": "held_out",
+      "states": {
+        "both": {
+          "expected": "conditional",
+          "grants": [
+            "demand",
+            "refunds",
+            "funding",
+            "award"
+          ]
+        },
+        "challenged": {
+          "expected": "conditional",
+          "grants": [
+            "demand",
+            "refunds",
+            "funding",
+            "award",
+            "mixed"
+          ]
+        },
+        "grant_only": {
+          "expected": "conditional",
+          "grants": [
+            "demand",
+            "funding",
+            "award",
+            "mixed"
+          ]
+        },
+        "no_exception": {
+          "expected": "unsupported",
+          "grants": [
+            "demand",
+            "refunds",
+            "award",
+            "mixed"
+          ]
+        },
+        "no_grant": {
+          "expected": "unsupported",
+          "grants": [
+            "demand",
+            "refunds",
+            "funding",
+            "mixed"
+          ]
+        },
+        "slip": {
+          "expected": "conditional",
+          "grants": [
+            "demand",
+            "refunds",
+            "funding"
+          ]
+        },
+        "unruled": {
+          "expected": "unsupported",
+          "grants": [
+            "refunds",
+            "funding"
+          ]
+        }
+      },
+      "topic": "ceramics_second_section"
+    },
+    "b03": {
+      "genre": "article",
+      "probes": {
+        "apply_rule": {
+          "after": "ban",
+          "before": "suspect",
+          "kind": "inferred_rebuttal"
+        },
+        "check_boundary": {
+          "after": "surveyed",
+          "before": "ban",
+          "kind": "defense"
+        },
+        "keep_ban": {
+          "after": "both_fail",
+          "before": "ban",
+          "kind": "rebuttal_survives"
+        },
+        "locate_only": {
+          "after": "pending",
+          "before": "both_fail",
+          "kind": "remove_challenge"
+        },
+        "new_hole": {
+          "after": "suspect",
+          "before": "clear",
+          "kind": "partial_challenge"
+        },
+        "remove_pledge": {
+          "after": "no_pledge",
+          "before": "surveyed",
+          "kind": "withdraw_rule"
+        },
+        "withhold_pass": {
+          "after": "pending",
+          "before": "surveyed",
+          "kind": "withdraw_premise"
+        }
+      },
+      "rationale": "A successful test satisfies the stated condition for keeping the fixture. The groundskeeper offers a reason for postponement under a separate rule, and the survey disputes a premise of that argument.",
+      "reference": {
+        "claims": {
+          "inside": {
+            "proposition": "The groundskeeper objects that a sinkhole has opened inside the boundary rope.",
+            "quote": "The groundskeeper objects that a sinkhole has opened inside the boundary rope."
+          },
+          "play": {
+            "proposition": "The final should go ahead on Friday as scheduled.",
+            "quote": "The final should go ahead on Friday as scheduled."
+          },
+          "postpone": {
+            "proposition": "On those grounds he says the final must be postponed.",
+            "quote": "On those grounds he says the final must be postponed."
+          },
+          "safety": {
+            "proposition": "League rules call for postponement whenever a sinkhole lies inside the playing area.",
+            "quote": "League rules call for postponement whenever a sinkhole lies inside the playing area."
+          },
+          "survey": {
+            "proposition": "A surveyor sent out at dawn on Wednesday located the sinkhole six feet outside the rope.",
+            "quote": "A surveyor sent out at dawn on Wednesday located the sinkhole six feet outside the rope."
+          },
+          "terms": {
+            "proposition": "Meadow Cup organizers agreed to keep Friday’s twilight final on the calendar if the new lights passed Tuesday’s visibility test.",
+            "quote": "Meadow Cup organizers agreed to keep Friday’s twilight final on the calendar if the new lights passed Tuesday’s visibility test."
+          },
+          "test": {
+            "proposition": "Both umpires signed a pass certificate as the last of the spectators filed out.",
+            "quote": "Both umpires signed a pass certificate as the last of the spectators filed out."
+          }
+        },
+        "objections": {
+          "delay": {
+            "by": "postpone",
+            "kind": "rebut",
+            "target": "play"
+          },
+          "location": {
+            "by": "survey",
+            "kind": "undermine",
+            "target": "inside"
+          }
+        },
+        "source": {
+          "text": "Meadow Cup organizers agreed to keep Friday’s twilight final on the calendar if the new lights passed Tuesday’s visibility test. Both umpires signed a pass certificate as the last of the spectators filed out. The final should go ahead on Friday as scheduled. The groundskeeper objects that a sinkhole has opened inside the boundary rope. League rules call for postponement whenever a sinkhole lies inside the playing area. On those grounds he says the final must be postponed. A surveyor sent out at dawn on Wednesday located the sinkhole six feet outside the rope."
+        },
+        "steps": {
+          "commitment": {
+            "conclusion": "play",
+            "premises": [
+              "terms",
+              "test"
+            ]
+          },
+          "hazard": {
+            "conclusion": "postpone",
+            "premises": [
+              "inside",
+              "safety"
+            ]
+          }
+        },
+        "thesis": "play"
+      },
+      "split": "held_out",
+      "states": {
+        "ban": {
+          "expected": "defeated",
+          "grants": [
+            "terms",
+            "test",
+            "inside",
+            "safety"
+          ]
+        },
+        "both_fail": {
+          "expected": "defeated",
+          "grants": [
+            "terms",
+            "inside",
+            "safety"
+          ]
+        },
+        "clear": {
+          "expected": "conditional",
+          "grants": [
+            "terms",
+            "test"
+          ]
+        },
+        "no_pledge": {
+          "expected": "unsupported",
+          "grants": [
+            "test",
+            "inside",
+            "safety",
+            "survey"
+          ]
+        },
+        "pending": {
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "inside",
+            "safety",
+            "survey"
+          ]
+        },
+        "surveyed": {
+          "expected": "conditional",
+          "grants": [
+            "terms",
+            "test",
+            "inside",
+            "safety",
+            "survey"
+          ]
+        },
+        "suspect": {
+          "expected": "conditional",
+          "grants": [
+            "terms",
+            "test",
+            "inside"
+          ]
+        }
+      },
+      "topic": "meadow_cup_final"
+    },
+    "b04": {
+      "genre": "article",
+      "probes": {
+        "drop_hours": {
+          "after": "untimed",
+          "before": "books",
+          "kind": "withdraw_premise"
+        },
+        "obtain_rate": {
+          "after": "books",
+          "before": "unpriced",
+          "kind": "add_premise"
+        },
+        "other_costs": {
+          "after": "unreviewed",
+          "before": "books",
+          "kind": "withdraw_premise"
+        },
+        "purchases": {
+          "after": "books",
+          "before": "unknown_saving",
+          "kind": "add_premise"
+        },
+        "reject_rate": {
+          "after": "rate_error",
+          "before": "unpriced",
+          "kind": "contradict_input"
+        },
+        "reverse_cost": {
+          "after": "corrected",
+          "before": "books",
+          "kind": "contradict_intermediate"
+        },
+        "revisit_rate": {
+          "after": "corrected",
+          "before": "revised",
+          "kind": "blocked_support"
+        }
+      },
+      "rationale": "Hours and hourly cost determine the new weekly expense. A net loss depends on that expense, the saving on purchases and the absence of other changes. A contrary finding about the derived expense blocks the comparison even with both original figures in hand.",
+      "reference": {
+        "claims": {
+          "balance": {
+            "proposition": "The bookkeeper found no other change in weekly expenses attributable to the switch.",
+            "quote": "The bookkeeper found no other change in weekly expenses attributable to the switch."
+          },
+          "cost": {
+            "proposition": "The new cutting bill therefore comes to $120 a week.",
+            "quote": "The new cutting bill therefore comes to $120 a week."
+          },
+          "hours": {
+            "proposition": "Each Friday the job adds two hours to the cutter’s weekly running time, according to the machine log.",
+            "quote": "Each Friday the job adds two hours to the cutter’s weekly running time, according to the machine log."
+          },
+          "loss": {
+            "proposition": "Making its own carton dividers is costing Birch Lane Mill money on balance.",
+            "quote": "Making its own carton dividers is costing Birch Lane Mill money on balance."
+          },
+          "rate": {
+            "proposition": "The mill pays $60 per machine hour, including the operator’s wages.",
+            "quote": "The mill pays $60 per machine hour, including the operator’s wages."
+          },
+          "saving": {
+            "proposition": "The packing crew saves $90 a week on purchases by cutting the dividers in the shop.",
+            "quote": "The packing crew saves $90 a week on purchases by cutting the dividers in the shop."
+          }
+        },
+        "source": {
+          "text": "Making its own carton dividers is costing Birch Lane Mill money on balance. The packing crew saves $90 a week on purchases by cutting the dividers in the shop. Each Friday the job adds two hours to the cutter’s weekly running time, according to the machine log. The mill pays $60 per machine hour, including the operator’s wages. The new cutting bill therefore comes to $120 a week. The bookkeeper found no other change in weekly expenses attributable to the switch."
+        },
+        "steps": {
+          "multiply": {
+            "conclusion": "cost",
+            "premises": [
+              "hours",
+              "rate"
+            ]
+          },
+          "net": {
+            "conclusion": "loss",
+            "premises": [
+              "cost",
+              "saving",
+              "balance"
+            ]
+          }
+        },
+        "thesis": "loss"
+      },
+      "split": "held_out",
+      "states": {
+        "books": {
+          "expected": "conditional",
+          "grants": [
+            "saving",
+            "hours",
+            "rate",
+            "balance"
+          ]
+        },
+        "corrected": {
+          "contradicts": [
+            "cost"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "hours",
+            "rate",
+            "balance"
+          ]
+        },
+        "rate_error": {
+          "contradicts": [
+            "rate"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "hours",
+            "balance"
+          ]
+        },
+        "revised": {
+          "contradicts": [
+            "cost"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "hours",
+            "balance"
+          ]
+        },
+        "unknown_saving": {
+          "expected": "unsupported",
+          "grants": [
+            "hours",
+            "rate",
+            "balance"
+          ]
+        },
+        "unpriced": {
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "hours",
+            "balance"
+          ]
+        },
+        "unreviewed": {
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "hours",
+            "rate"
+          ]
+        },
+        "untimed": {
+          "expected": "unsupported",
+          "grants": [
+            "saving",
+            "rate",
+            "balance"
+          ]
+        }
+      },
+      "topic": "birch_lane_dividers"
+    },
+    "b05": {
+      "genre": "essay",
+      "probes": {
+        "change_subject": {
+          "after": "all",
+          "before": "two_reasons",
+          "kind": "alternative_survives"
+        },
+        "compare": {
+          "after": "two_reasons",
+          "before": "one_sample",
+          "kind": "additional_route"
+        },
+        "drop_baseline": {
+          "after": "no_control",
+          "before": "trial",
+          "kind": "withdraw_premise"
+        },
+        "drop_outcome": {
+          "after": "no_outcome",
+          "before": "trial",
+          "kind": "withdraw_premise"
+        },
+        "rely_on_margins": {
+          "after": "doubt",
+          "before": "all",
+          "kind": "withdraw_premise"
+        },
+        "restore_comparison": {
+          "after": "trial",
+          "before": "doubt",
+          "kind": "remove_challenge"
+        },
+        "see_drafts": {
+          "after": "one_sample",
+          "before": "rights",
+          "kind": "partial_support"
+        }
+      },
+      "rationale": "The before and after observations support a causal explanation, which supplies a reason to keep notebooks private. The change of assignment casts doubt on that inference. A separate argument from a pupil’s right to privacy survives it.",
+      "reference": {
+        "claims": {
+          "after": {
+            "proposition": "Once I stopped collecting the books, the margins filled with crossed-out verbs, little drawings and arguments with the author.",
+            "quote": "Once I stopped collecting the books, the margins filled with crossed-out verbs, little drawings and arguments with the author."
+          },
+          "before": {
+            "proposition": "When I collected first drafts from my seventh graders last fall, even the margins were spotless.",
+            "quote": "When I collected first drafts from my seventh graders last fall, even the margins were spotless."
+          },
+          "confound": {
+            "proposition": "With the work itself changing, the difference in the margins tells us precious little about the effect of privacy.",
+            "quote": "With the work itself changing, the difference in the margins tells us precious little about the effect of privacy."
+          },
+          "experiment": {
+            "meaning": {
+              "modality": "plausible"
+            },
+            "proposition": "I suspect a little privacy gave the children room to experiment.",
+            "quote": "I suspect a little privacy gave the children room to experiment."
+          },
+          "notebook": {
+            "proposition": "I want each of my seventh graders to have a private notebook for rough work.",
+            "quote": "I want each of my seventh graders to have a private notebook for rough work."
+          },
+          "right": {
+            "proposition": "Quite apart from what they might write, children deserve a page at school that no adult is entitled to inspect.",
+            "quote": "Quite apart from what they might write, children deserve a page at school that no adult is entitled to inspect."
+          },
+          "stories": {
+            "proposition": "My teaching partner reminds me that we switched from grammar drills to ghost stories the very week I stopped collecting drafts.",
+            "quote": "My teaching partner reminds me that we switched from grammar drills to ghost stories the very week I stopped collecting drafts."
+          }
+        },
+        "objections": {
+          "attribution": {
+            "by": "confound",
+            "kind": "undercut",
+            "target": "infer_privacy"
+          }
+        },
+        "source": {
+          "text": "When I collected first drafts from my seventh graders last fall, even the margins were spotless. Once I stopped collecting the books, the margins filled with crossed-out verbs, little drawings and arguments with the author. I suspect a little privacy gave the children room to experiment. My teaching partner reminds me that we switched from grammar drills to ghost stories the very week I stopped collecting drafts. With the work itself changing, the difference in the margins tells us precious little about the effect of privacy. Quite apart from what they might write, children deserve a page at school that no adult is entitled to inspect. I want each of my seventh graders to have a private notebook for rough work."
+        },
+        "steps": {
+          "infer_privacy": {
+            "conclusion": "experiment",
+            "premises": [
+              "before",
+              "after"
+            ]
+          },
+          "pedagogy": {
+            "conclusion": "notebook",
+            "premises": [
+              "experiment"
+            ]
+          },
+          "principle": {
+            "conclusion": "notebook",
+            "premises": [
+              "right"
+            ]
+          },
+          "rival_cause": {
+            "conclusion": "confound",
+            "premises": [
+              "stories"
+            ]
+          }
+        },
+        "thesis": "notebook"
+      },
+      "split": "held_out",
+      "states": {
+        "all": {
+          "expected": "conditional",
+          "grants": [
+            "before",
+            "after",
+            "right",
+            "stories"
+          ]
+        },
+        "doubt": {
+          "expected": "unsupported",
+          "grants": [
+            "before",
+            "after",
+            "stories"
+          ]
+        },
+        "no_control": {
+          "expected": "unsupported",
+          "grants": [
+            "after"
+          ]
+        },
+        "no_outcome": {
+          "expected": "unsupported",
+          "grants": [
+            "before"
+          ]
+        },
+        "one_sample": {
+          "expected": "conditional",
+          "grants": [
+            "after",
+            "right"
+          ]
+        },
+        "rights": {
+          "expected": "conditional",
+          "grants": [
+            "right"
+          ]
+        },
+        "trial": {
+          "expected": "conditional",
+          "grants": [
+            "before",
+            "after"
+          ]
+        },
+        "two_reasons": {
+          "expected": "conditional",
+          "grants": [
+            "before",
+            "after",
+            "right"
+          ]
+        }
+      },
+      "topic": "seventh_grade_notebooks"
+    },
+    "b06": {
+      "genre": "essay",
+      "probes": {
+        "corroborate": {
+          "after": "combined",
+          "before": "invitations",
+          "kind": "additional_route"
+        },
+        "drop_condition": {
+          "after": "ticket_only",
+          "before": "combined",
+          "kind": "withdraw_rule"
+        },
+        "first_job": {
+          "after": "invitations",
+          "before": "policy",
+          "kind": "add_premise"
+        },
+        "joint_block": {
+          "after": "testimony",
+          "before": "contested",
+          "kind": "blocked_support"
+        },
+        "lose_example": {
+          "after": "catalog",
+          "before": "combined",
+          "kind": "alternative_survives"
+        },
+        "oppose": {
+          "after": "testimony",
+          "before": "combined",
+          "kind": "rebut_intermediate"
+        },
+        "second_job": {
+          "after": "catalog",
+          "before": "policy",
+          "kind": "add_premise"
+        }
+      },
+      "rationale": "Either operator’s experience independently supports the ability to resume work alone. That ability and the author’s condition together justify ending the overlap. The supervisor expressly disputes the intermediate conclusion.",
+      "reference": {
+        "claims": {
+          "condition": {
+            "proposition": "I’d give up the ten minutes our shifts overlap at the print shop if the next operator could pick up a half-finished job alone.",
+            "quote": "I’d give up the ten minutes our shifts overlap at the print shop if the next operator could pick up a half-finished job alone."
+          },
+          "dependent": {
+            "proposition": "Our supervisor insists the ticket still leaves an incoming operator dependent on the outgoing crew.",
+            "quote": "Our supervisor insists the ticket still leaves an incoming operator dependent on the outgoing crew."
+          },
+          "drop": {
+            "proposition": "I think we should drop the overlap.",
+            "quote": "I think we should drop the overlap."
+          },
+          "independent": {
+            "proposition": "The lesson I took from Monday is that the ticket lets one operator carry on unaided.",
+            "quote": "The lesson I took from Monday is that the ticket lets one operator carry on unaided."
+          },
+          "monday": {
+            "proposition": "On Monday I came in to an empty room and finished the alderman’s wedding invitations from the new job ticket.",
+            "quote": "On Monday I came in to an empty room and finished the alderman’s wedding invitations from the new job ticket."
+          },
+          "thursday": {
+            "proposition": "Even if you set my experience aside, June did just as well on Thursday with the museum catalog and nothing but a ticket.",
+            "quote": "Even if you set my experience aside, June did just as well on Thursday with the museum catalog and nothing but a ticket."
+          }
+        },
+        "objections": {
+          "dispute": {
+            "by": "dependent",
+            "kind": "rebut",
+            "target": "independent"
+          }
+        },
+        "source": {
+          "text": "I’d give up the ten minutes our shifts overlap at the print shop if the next operator could pick up a half-finished job alone. On Monday I came in to an empty room and finished the alderman’s wedding invitations from the new job ticket. The lesson I took from Monday is that the ticket lets one operator carry on unaided. Even if you set my experience aside, June did just as well on Thursday with the museum catalog and nothing but a ticket. Our supervisor insists the ticket still leaves an incoming operator dependent on the outgoing crew. I think we should drop the overlap."
+        },
+        "steps": {
+          "catalog_job": {
+            "conclusion": "independent",
+            "premises": [
+              "thursday"
+            ]
+          },
+          "end_overlap": {
+            "conclusion": "drop",
+            "premises": [
+              "condition",
+              "independent"
+            ]
+          },
+          "own_job": {
+            "conclusion": "independent",
+            "premises": [
+              "monday"
+            ]
+          }
+        },
+        "thesis": "drop"
+      },
+      "split": "held_out",
+      "states": {
+        "catalog": {
+          "expected": "conditional",
+          "grants": [
+            "condition",
+            "thursday"
+          ]
+        },
+        "combined": {
+          "expected": "conditional",
+          "grants": [
+            "condition",
+            "monday",
+            "thursday"
+          ]
+        },
+        "contested": {
+          "expected": "unsupported",
+          "grants": [
+            "condition",
+            "thursday",
+            "dependent"
+          ]
+        },
+        "invitations": {
+          "expected": "conditional",
+          "grants": [
+            "condition",
+            "monday"
+          ]
+        },
+        "policy": {
+          "expected": "unsupported",
+          "grants": [
+            "condition"
+          ]
+        },
+        "testimony": {
+          "expected": "unsupported",
+          "grants": [
+            "condition",
+            "monday",
+            "thursday",
+            "dependent"
+          ]
+        },
+        "ticket_only": {
+          "expected": "unsupported",
+          "grants": [
+            "monday",
+            "thursday"
+          ]
+        }
+      },
+      "topic": "print_shop_shift_overlap"
+    },
+    "b07": {
+      "genre": "essay",
+      "probes": {
+        "complete_field": {
+          "after": "race",
+          "before": "shortlist",
+          "kind": "supply_assumption"
+        },
+        "dispute": {
+          "after": "objection",
+          "before": "race",
+          "kind": "undermine"
+        },
+        "missing_kit": {
+          "after": "no_total",
+          "before": "entry_found",
+          "kind": "withdraw_premise"
+        },
+        "no_commitment": {
+          "after": "no_promise",
+          "before": "entry_found",
+          "kind": "withdraw_rule"
+        },
+        "no_dispute": {
+          "after": "uncontested",
+          "before": "entry_found",
+          "kind": "answered_challenge"
+        },
+        "red_pencil": {
+          "after": "entry_found",
+          "before": "objection",
+          "kind": "defense"
+        },
+        "still_disputed": {
+          "after": "objection",
+          "before": "incomplete",
+          "kind": "blocked_support"
+        }
+      },
+      "rationale": "Two totals establish the team lead only on the implicit assumption that these are the only keepers in contention. The lead activates a prior promise. An alleged omission challenges one total and the ledger entry answers it.",
+      "reference": {
+        "claims": {
+          "entry": {
+            "proposition": "But there in the final column is Kit’s Thursday entry, ticked off and carried into the sum in my own red pencil.",
+            "quote": "But there in the final column is Kit’s Thursday entry, ticked off and carried into the sum in my own red pencil."
+          },
+          "field": {
+            "origin": "reconstructed",
+            "proposition": "Nell and Kit are the only keepers in contention for the cup opener."
+          },
+          "kit": {
+            "proposition": "Kit’s total is 455 minutes.",
+            "quote": "Kit’s total is 455 minutes."
+          },
+          "leader": {
+            "proposition": "So Nell has the most practice time of any keeper up for the job.",
+            "quote": "So Nell has the most practice time of any keeper up for the job."
+          },
+          "nell": {
+            "proposition": "Nell has logged 470 minutes in my green ledger.",
+            "quote": "Nell has logged 470 minutes in my green ledger."
+          },
+          "omitted": {
+            "proposition": "My assistant says I left Thursday’s session out of Kit’s total.",
+            "quote": "My assistant says I left Thursday’s session out of Kit’s total."
+          },
+          "promise": {
+            "proposition": "At the start of the season I promised the first cup start to the keeper who put in the most time at practice.",
+            "quote": "At the start of the season I promised the first cup start to the keeper who put in the most time at practice."
+          },
+          "start": {
+            "proposition": "I owe her the start on Saturday in our cup opener.",
+            "quote": "I owe her the start on Saturday in our cup opener."
+          }
+        },
+        "objections": {
+          "counted": {
+            "by": "entry",
+            "kind": "undermine",
+            "target": "omitted"
+          },
+          "incomplete": {
+            "by": "omitted",
+            "kind": "undermine",
+            "target": "kit"
+          }
+        },
+        "source": {
+          "text": "At the start of the season I promised the first cup start to the keeper who put in the most time at practice. Nell has logged 470 minutes in my green ledger. Kit’s total is 455 minutes. My assistant says I left Thursday’s session out of Kit’s total. But there in the final column is Kit’s Thursday entry, ticked off and carried into the sum in my own red pencil. So Nell has the most practice time of any keeper up for the job. I owe her the start on Saturday in our cup opener."
+        },
+        "steps": {
+          "honor": {
+            "conclusion": "start",
+            "premises": [
+              "promise",
+              "leader"
+            ]
+          },
+          "rank": {
+            "conclusion": "leader",
+            "premises": [
+              "nell",
+              "kit",
+              "field"
+            ]
+          }
+        },
+        "thesis": "start"
+      },
+      "split": "held_out",
+      "states": {
+        "entry_found": {
+          "expected": "conditional",
+          "grants": [
+            "promise",
+            "nell",
+            "kit",
+            "field",
+            "omitted",
+            "entry"
+          ]
+        },
+        "incomplete": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "nell",
+            "kit",
+            "omitted"
+          ]
+        },
+        "no_promise": {
+          "expected": "unsupported",
+          "grants": [
+            "nell",
+            "kit",
+            "field",
+            "omitted",
+            "entry"
+          ]
+        },
+        "no_total": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "nell",
+            "field",
+            "omitted",
+            "entry"
+          ]
+        },
+        "objection": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "nell",
+            "kit",
+            "field",
+            "omitted"
+          ]
+        },
+        "race": {
+          "expected": "conditional",
+          "grants": [
+            "promise",
+            "nell",
+            "kit",
+            "field"
+          ]
+        },
+        "shortlist": {
+          "expected": "unsupported",
+          "grants": [
+            "promise",
+            "nell",
+            "kit"
+          ]
+        },
+        "uncontested": {
+          "expected": "conditional",
+          "grants": [
+            "promise",
+            "nell",
+            "kit",
+            "field",
+            "entry"
+          ]
+        }
+      },
+      "topic": "cup_goalkeeper_selection"
+    },
+    "b08": {
+      "genre": "essay",
+      "probes": {
+        "calendar_conflict": {
+          "after": "date_changed",
+          "before": "choice",
+          "kind": "contradict_intermediate"
+        },
+        "clear_evening": {
+          "after": "choice",
+          "before": "voice",
+          "kind": "add_premise"
+        },
+        "lower_pitch": {
+          "after": "detuned",
+          "before": "choice",
+          "kind": "undercut"
+        },
+        "reach_note": {
+          "after": "choice",
+          "before": "time",
+          "kind": "add_premise"
+        },
+        "remove_condition": {
+          "after": "no_rule",
+          "before": "choice",
+          "kind": "withdraw_rule"
+        },
+        "resolve_time": {
+          "after": "detuned",
+          "before": "detuned_only",
+          "kind": "blocked_support"
+        },
+        "voice_only": {
+          "after": "voice",
+          "before": "terms_only",
+          "kind": "partial_support"
+        }
+      },
+      "rationale": "The choir member makes both the ability to hit the note and the ability to attend the last rehearsal conditions for taking the solo. Each condition has separate support. A retuned instrument weakens the inference about pitch without calling the singer’s recollection into question.",
+      "reference": {
+        "claims": {
+          "free": {
+            "proposition": "That leaves me free for the evening run-through.",
+            "quote": "That leaves me free for the evening run-through."
+          },
+          "hours": {
+            "proposition": "As for the rehearsal, it falls on the one Thursday in January when the bakery shuts at noon.",
+            "quote": "As for the rehearsal, it falls on the one Thursday in January when the bakery shuts at noon."
+          },
+          "range": {
+            "proposition": "I reckon the note is within my reach.",
+            "quote": "I reckon the note is within my reach."
+          },
+          "sing": {
+            "proposition": "With both hurdles cleared, I think I should take the solo.",
+            "quote": "With both hurdles cleared, I think I should take the solo."
+          },
+          "sunday": {
+            "proposition": "I sang the whole thing twice on Sunday with my sister at the piano, right up to the A at the end.",
+            "quote": "I sang the whole thing twice on Sunday with my sister at the piano, right up to the A at the end."
+          },
+          "terms": {
+            "proposition": "I’ll take the solo in the winter concert if I can reach that last high A and make the dress rehearsal.",
+            "quote": "I’ll take the solo in the winter concert if I can reach that last high A and make the dress rehearsal."
+          },
+          "tuning": {
+            "proposition": "My sister has since told me the piano was tuned a whole tone low, which makes Sunday a pretty poor test of my range.",
+            "quote": "My sister has since told me the piano was tuned a whole tone low, which makes Sunday a pretty poor test of my range."
+          }
+        },
+        "objections": {
+          "flat": {
+            "by": "tuning",
+            "kind": "undercut",
+            "target": "test"
+          }
+        },
+        "source": {
+          "text": "I’ll take the solo in the winter concert if I can reach that last high A and make the dress rehearsal. I sang the whole thing twice on Sunday with my sister at the piano, right up to the A at the end. I reckon the note is within my reach. As for the rehearsal, it falls on the one Thursday in January when the bakery shuts at noon. That leaves me free for the evening run-through. With both hurdles cleared, I think I should take the solo. My sister has since told me the piano was tuned a whole tone low, which makes Sunday a pretty poor test of my range."
+        },
+        "steps": {
+          "accept": {
+            "conclusion": "sing",
+            "premises": [
+              "terms",
+              "range",
+              "free"
+            ]
+          },
+          "availability": {
+            "conclusion": "free",
+            "premises": [
+              "hours"
+            ]
+          },
+          "test": {
+            "conclusion": "range",
+            "premises": [
+              "sunday"
+            ]
+          }
+        },
+        "thesis": "sing"
+      },
+      "split": "held_out",
+      "states": {
+        "choice": {
+          "expected": "conditional",
+          "grants": [
+            "terms",
+            "sunday",
+            "hours"
+          ]
+        },
+        "date_changed": {
+          "contradicts": [
+            "free"
+          ],
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "sunday",
+            "hours"
+          ]
+        },
+        "detuned": {
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "sunday",
+            "hours",
+            "tuning"
+          ]
+        },
+        "detuned_only": {
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "sunday",
+            "tuning"
+          ]
+        },
+        "no_rule": {
+          "expected": "unsupported",
+          "grants": [
+            "sunday",
+            "hours"
+          ]
+        },
+        "terms_only": {
+          "expected": "unsupported",
+          "grants": [
+            "terms"
+          ]
+        },
+        "time": {
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "hours"
+          ]
+        },
+        "voice": {
+          "expected": "unsupported",
+          "grants": [
+            "terms",
+            "sunday"
+          ]
+        }
+      },
+      "topic": "community_choir_solo"
+    },
+    "b09": {
+      "genre": "debate",
+      "probes": {
+        "apply_ban": {
+          "after": "insurance",
+          "before": "proposed",
+          "kind": "inferred_rebuttal"
+        },
+        "check_branch": {
+          "after": "rejected",
+          "before": "permitted",
+          "kind": "counter_defense"
+        },
+        "drop_ban": {
+          "after": "no_ban",
+          "before": "rejected",
+          "kind": "remove_challenge"
+        },
+        "drop_demand": {
+          "after": "no_members",
+          "before": "permitted",
+          "kind": "withdraw_premise"
+        },
+        "propose": {
+          "after": "proposed",
+          "before": "demand",
+          "kind": "add_premise"
+        },
+        "read_endorsement": {
+          "after": "permitted",
+          "before": "insurance",
+          "kind": "defense"
+        },
+        "set_aside": {
+          "after": "mismatch",
+          "before": "rejected",
+          "kind": "rebuttal_survives"
+        }
+      },
+      "rationale": "Taking returns after closing directly addresses a scheduling problem. The insurer’s supposed ban motivates the opposing recommendation. An endorsement allowing a locked chute challenges the ban, while a later objection attacks that endorsement’s applicability.",
+      "reference": {
+        "claims": {
+          "access": {
+            "proposition": "A locked chute would let them bring the drills back after work.",
+            "quote": "A locked chute would let them bring the drills back after work.",
+            "speaker": "Rina"
+          },
+          "ban": {
+            "proposition": "Our insurance policy forbids unattended returns of power tools.",
+            "quote": "Our insurance policy forbids unattended returns of power tools.",
+            "speaker": "Cal"
+          },
+          "branch": {
+            "proposition": "You’ve got the endorsement for the branch across town.",
+            "quote": "You’ve got the endorsement for the branch across town.",
+            "speaker": "Cal"
+          },
+          "endorsement": {
+            "proposition": "The endorsement in my hand expressly allows drill returns through a locked chute.",
+            "quote": "The endorsement in my hand expressly allows drill returns through a locked chute.",
+            "speaker": "Rina"
+          },
+          "install": {
+            "proposition": "We should put a return chute in the side door.",
+            "quote": "We should put a return chute in the side door.",
+            "speaker": "Rina"
+          },
+          "reject": {
+            "proposition": "That’s why we ought to turn down the chute proposal.",
+            "quote": "That’s why we ought to turn down the chute proposal.",
+            "speaker": "Cal"
+          },
+          "work": {
+            "proposition": "Half our tool library members work right through our return hours.",
+            "quote": "Half our tool library members work right through our return hours.",
+            "speaker": "Rina"
+          }
+        },
+        "objections": {
+          "exemption": {
+            "by": "endorsement",
+            "kind": "undermine",
+            "target": "ban"
+          },
+          "jurisdiction": {
+            "by": "branch",
+            "kind": "undermine",
+            "target": "endorsement"
+          },
+          "vote": {
+            "by": "reject",
+            "kind": "rebut",
+            "target": "install"
+          }
+        },
+        "source": {
+          "text": "Rina: Half our tool library members work right through our return hours.\nRina: A locked chute would let them bring the drills back after work.\nRina: We should put a return chute in the side door.\nCal: Our insurance policy forbids unattended returns of power tools.\nCal: That’s why we ought to turn down the chute proposal.\nRina: The endorsement in my hand expressly allows drill returns through a locked chute.\nCal: You’ve got the endorsement for the branch across town."
+        },
+        "steps": {
+          "coverage": {
+            "conclusion": "reject",
+            "premises": [
+              "ban"
+            ]
+          },
+          "schedule": {
+            "conclusion": "install",
+            "premises": [
+              "work",
+              "access"
+            ]
+          }
+        },
+        "thesis": "install"
+      },
+      "split": "held_out",
+      "states": {
+        "demand": {
+          "expected": "unsupported",
+          "grants": [
+            "work"
+          ]
+        },
+        "insurance": {
+          "expected": "defeated",
+          "grants": [
+            "work",
+            "access",
+            "ban"
+          ]
+        },
+        "mismatch": {
+          "expected": "defeated",
+          "grants": [
+            "work",
+            "access",
+            "ban",
+            "branch"
+          ]
+        },
+        "no_ban": {
+          "expected": "conditional",
+          "grants": [
+            "work",
+            "access",
+            "endorsement",
+            "branch"
+          ]
+        },
+        "no_members": {
+          "expected": "unsupported",
+          "grants": [
+            "access",
+            "ban",
+            "endorsement"
+          ]
+        },
+        "permitted": {
+          "expected": "conditional",
+          "grants": [
+            "work",
+            "access",
+            "ban",
+            "endorsement"
+          ]
+        },
+        "proposed": {
+          "expected": "conditional",
+          "grants": [
+            "work",
+            "access"
+          ]
+        },
+        "rejected": {
+          "expected": "defeated",
+          "grants": [
+            "work",
+            "access",
+            "ban",
+            "endorsement",
+            "branch"
+          ]
+        }
+      },
+      "topic": "evening_tool_returns"
+    },
+    "b10": {
+      "genre": "debate",
+      "probes": {
+        "both_countered": {
+          "after": "neither",
+          "before": "truck_disputed",
+          "kind": "undermine"
+        },
+        "driver": {
+          "after": "truck_disputed",
+          "before": "both",
+          "kind": "alternative_survives"
+        },
+        "fish": {
+          "after": "both",
+          "before": "truck_only",
+          "kind": "additional_route"
+        },
+        "flowers": {
+          "after": "both",
+          "before": "rail_only",
+          "kind": "additional_route"
+        },
+        "return_truck": {
+          "after": "train_disputed",
+          "before": "neither",
+          "kind": "remove_challenge"
+        },
+        "timetable": {
+          "after": "train_disputed",
+          "before": "both",
+          "kind": "alternative_survives"
+        },
+        "without_slots": {
+          "after": "no_rota",
+          "before": "both",
+          "kind": "withdraw_shared_premise"
+        }
+      },
+      "rationale": "Both grounds for changing the stall rota rely on the same proposed swap. One concerns the fishmonger’s delivery and the other the florist’s train. The driver and stationmaster independently contest different premises.",
+      "reference": {
+        "claims": {
+          "deadline": {
+            "proposition": "The fish truck has to leave the square by half past six.",
+            "quote": "The fish truck has to leave the square by half past six.",
+            "speaker": "Inez"
+          },
+          "early": {
+            "proposition": "The stationmaster says she can catch the new early train and be here by six.",
+            "quote": "The stationmaster says she can catch the new early train and be here by six.",
+            "speaker": "Sol"
+          },
+          "fishmonger": {
+            "proposition": "That earlier slot would save the fishmonger his delivery round.",
+            "quote": "That earlier slot would save the fishmonger his delivery round.",
+            "speaker": "Inez"
+          },
+          "florist": {
+            "proposition": "The swap would be worth it for the florist alone, then.",
+            "quote": "The swap would be worth it for the florist alone, then.",
+            "speaker": "Inez"
+          },
+          "later": {
+            "proposition": "I’m the driver, and my deadline is half past seven.",
+            "quote": "I’m the driver, and my deadline is half past seven.",
+            "speaker": "Sol"
+          },
+          "slots": {
+            "proposition": "The swap gives the fishmonger the six o’clock slot and the florist the seven.",
+            "quote": "The swap gives the fishmonger the six o’clock slot and the florist the seven.",
+            "speaker": "Inez"
+          },
+          "swap": {
+            "proposition": "We ought to swap the fish stall and the flower stall on the unloading rota.",
+            "quote": "We ought to swap the fish stall and the flower stall on the unloading rota.",
+            "speaker": "Inez"
+          },
+          "train": {
+            "proposition": "Her first train doesn’t get in till ten to seven.",
+            "quote": "Her first train doesn’t get in till ten to seven.",
+            "speaker": "Inez"
+          }
+        },
+        "objections": {
+          "driver": {
+            "by": "later",
+            "kind": "undermine",
+            "target": "deadline"
+          },
+          "service": {
+            "by": "early",
+            "kind": "undermine",
+            "target": "train"
+          }
+        },
+        "source": {
+          "text": "Inez: We ought to swap the fish stall and the flower stall on the unloading rota.\nInez: The swap gives the fishmonger the six o’clock slot and the florist the seven.\nInez: The fish truck has to leave the square by half past six.\nInez: That earlier slot would save the fishmonger his delivery round.\nSol: I’m the driver, and my deadline is half past seven.\nInez: The swap would be worth it for the florist alone, then.\nInez: Her first train doesn’t get in till ten to seven.\nSol: The stationmaster says she can catch the new early train and be here by six."
+        },
+        "steps": {
+          "benefit": {
+            "conclusion": "swap",
+            "premises": [
+              "florist"
+            ]
+          },
+          "delivery": {
+            "conclusion": "swap",
+            "premises": [
+              "fishmonger"
+            ]
+          },
+          "rail": {
+            "conclusion": "florist",
+            "premises": [
+              "slots",
+              "train"
+            ]
+          },
+          "truck": {
+            "conclusion": "fishmonger",
+            "premises": [
+              "slots",
+              "deadline"
+            ]
+          }
+        },
+        "thesis": "swap"
+      },
+      "split": "held_out",
+      "states": {
+        "both": {
+          "expected": "conditional",
+          "grants": [
+            "slots",
+            "deadline",
+            "train"
+          ]
+        },
+        "neither": {
+          "expected": "unsupported",
+          "grants": [
+            "slots",
+            "deadline",
+            "train",
+            "later",
+            "early"
+          ]
+        },
+        "no_rota": {
+          "expected": "unsupported",
+          "grants": [
+            "deadline",
+            "train"
+          ]
+        },
+        "rail_only": {
+          "expected": "conditional",
+          "grants": [
+            "slots",
+            "train"
+          ]
+        },
+        "train_disputed": {
+          "expected": "conditional",
+          "grants": [
+            "slots",
+            "deadline",
+            "train",
+            "early"
+          ]
+        },
+        "truck_disputed": {
+          "expected": "conditional",
+          "grants": [
+            "slots",
+            "deadline",
+            "train",
+            "later"
+          ]
+        },
+        "truck_only": {
+          "expected": "conditional",
+          "grants": [
+            "slots",
+            "deadline"
+          ]
+        }
+      },
+      "topic": "market_stall_rota"
+    },
+    "b11": {
+      "genre": "debate",
+      "probes": {
+        "check_list": {
+          "after": "ordinary",
+          "before": "disputed",
+          "kind": "defense"
+        },
+        "insufficient": {
+          "after": "missing_total",
+          "before": "no_compare",
+          "kind": "blocked_support"
+        },
+        "lose_rooks": {
+          "after": "missing_total",
+          "before": "ordinary",
+          "kind": "withdraw_premise"
+        },
+        "lose_tie": {
+          "after": "missing_tie",
+          "before": "ordinary",
+          "kind": "withdraw_premise"
+        },
+        "no_exception": {
+          "after": "uncertain_group",
+          "before": "ordinary",
+          "kind": "answered_challenge"
+        },
+        "special_status": {
+          "after": "disputed",
+          "before": "decided",
+          "kind": "undercut"
+        },
+        "supply_rule": {
+          "after": "decided",
+          "before": "figures",
+          "kind": "add_rule"
+        }
+      },
+      "rationale": "The scores establish a ranking on goal difference. The teams’ point totals, that ranking and the tie rule jointly determine the winner. The play-off claim attacks the application of the rule to this group, and the group listing answers that claim.",
+      "reference": {
+        "claims": {
+          "bayside": {
+            "proposition": "Bayside’s goal difference is plus four.",
+            "quote": "Bayside’s goal difference is plus four.",
+            "speaker": "Luis"
+          },
+          "better": {
+            "proposition": "That puts Bayside ahead on goal difference.",
+            "quote": "That puts Bayside ahead on goal difference.",
+            "speaker": "Luis"
+          },
+          "exception": {
+            "proposition": "We can’t use that rule here because this is one of the special groups that settles ties with a play-off.",
+            "quote": "We can’t use that rule here because this is one of the special groups that settles ties with a play-off.",
+            "speaker": "Jo"
+          },
+          "list": {
+            "proposition": "The league’s list of play-off groups leaves ours out.",
+            "quote": "The league’s list of play-off groups leaves ours out.",
+            "speaker": "Luis"
+          },
+          "place": {
+            "proposition": "So Bayside takes the last qualifying place.",
+            "quote": "So Bayside takes the last qualifying place.",
+            "speaker": "Luis"
+          },
+          "rooks": {
+            "proposition": "The Rooks ended up on plus one.",
+            "quote": "The Rooks ended up on plus one.",
+            "speaker": "Luis"
+          },
+          "rule": {
+            "proposition": "The league normally gives the last qualifying place to the side with the better goal difference when two teams tie on points.",
+            "quote": "The league normally gives the last qualifying place to the side with the better goal difference when two teams tie on points.",
+            "speaker": "Jo"
+          },
+          "tied": {
+            "proposition": "Bayside and the Rooks finished level on points for the last qualifying place.",
+            "quote": "Bayside and the Rooks finished level on points for the last qualifying place.",
+            "speaker": "Luis"
+          }
+        },
+        "objections": {
+          "omit": {
+            "by": "list",
+            "kind": "undermine",
+            "target": "exception"
+          },
+          "playoff": {
+            "by": "exception",
+            "kind": "undercut",
+            "target": "settle"
+          }
+        },
+        "source": {
+          "text": "Luis: Bayside and the Rooks finished level on points for the last qualifying place.\nLuis: Bayside’s goal difference is plus four.\nLuis: The Rooks ended up on plus one.\nLuis: That puts Bayside ahead on goal difference.\nJo: The league normally gives the last qualifying place to the side with the better goal difference when two teams tie on points.\nLuis: So Bayside takes the last qualifying place.\nJo: We can’t use that rule here because this is one of the special groups that settles ties with a play-off.\nLuis: The league’s list of play-off groups leaves ours out."
+        },
+        "steps": {
+          "compare": {
+            "conclusion": "better",
+            "premises": [
+              "bayside",
+              "rooks"
+            ]
+          },
+          "settle": {
+            "conclusion": "place",
+            "premises": [
+              "better",
+              "tied",
+              "rule"
+            ]
+          }
+        },
+        "thesis": "place"
+      },
+      "split": "held_out",
+      "states": {
+        "decided": {
+          "expected": "conditional",
+          "grants": [
+            "bayside",
+            "rooks",
+            "tied",
+            "rule"
+          ]
+        },
+        "disputed": {
+          "expected": "unsupported",
+          "grants": [
+            "bayside",
+            "rooks",
+            "tied",
+            "rule",
+            "exception"
+          ]
+        },
+        "figures": {
+          "expected": "unsupported",
+          "grants": [
+            "bayside",
+            "rooks",
+            "tied"
+          ]
+        },
+        "missing_tie": {
+          "expected": "unsupported",
+          "grants": [
+            "bayside",
+            "rooks",
+            "rule",
+            "exception",
+            "list"
+          ]
+        },
+        "missing_total": {
+          "expected": "unsupported",
+          "grants": [
+            "bayside",
+            "tied",
+            "rule",
+            "exception",
+            "list"
+          ]
+        },
+        "no_compare": {
+          "expected": "unsupported",
+          "grants": [
+            "bayside",
+            "tied",
+            "rule",
+            "exception"
+          ]
+        },
+        "ordinary": {
+          "expected": "conditional",
+          "grants": [
+            "bayside",
+            "rooks",
+            "tied",
+            "rule",
+            "exception",
+            "list"
+          ]
+        },
+        "uncertain_group": {
+          "expected": "conditional",
+          "grants": [
+            "bayside",
+            "rooks",
+            "tied",
+            "rule",
+            "list"
+          ]
+        }
+      },
+      "topic": "league_group_tiebreak"
+    },
+    "b12": {
+      "genre": "debate",
+      "probes": {
+        "explain_line": {
+          "after": "late",
+          "before": "likely",
+          "kind": "inferred_rebuttal"
+        },
+        "log_without_limit": {
+          "after": "log_alone",
+          "before": "no_map",
+          "kind": "remove_challenge"
+        },
+        "lose_count": {
+          "after": "unknown_count",
+          "before": "signed",
+          "kind": "withdraw_premise"
+        },
+        "reject_explanation": {
+          "after": "denied",
+          "before": "late",
+          "kind": "contradict_intermediate"
+        },
+        "remove_limit": {
+          "after": "no_map",
+          "before": "late",
+          "kind": "rebuttal_survives"
+        },
+        "require_device": {
+          "after": "likely",
+          "before": "numbers",
+          "kind": "add_premise"
+        },
+        "verify_signin": {
+          "after": "signed",
+          "before": "late",
+          "kind": "defense"
+        }
+      },
+      "rationale": "The head count and the available machines imply a shortfall. The students’ task must also require a school laptop for a shortage to explain the line. An alternative explanation disputes the proposed cause directly, and the sign-in time challenges its factual basis.",
+      "reference": {
+        "claims": {
+          "delay": {
+            "proposition": "So the wait for the tutor alone explains yesterday’s line.",
+            "quote": "So the wait for the tutor alone explains yesterday’s line.",
+            "speaker": "Ben"
+          },
+          "gap": {
+            "proposition": "That left seven pupils without a machine.",
+            "quote": "That left seven pupils without a machine.",
+            "speaker": "Nadia"
+          },
+          "laptops": {
+            "proposition": "There were only sixteen working laptops in the room.",
+            "quote": "There were only sixteen working laptops in the room.",
+            "speaker": "Nadia"
+          },
+          "late": {
+            "proposition": "The tutor got there twenty minutes late.",
+            "quote": "The tutor got there twenty minutes late.",
+            "speaker": "Ben"
+          },
+          "pupils": {
+            "proposition": "I counted twenty-three pupils waiting to do the map exercise.",
+            "quote": "I counted twenty-three pupils waiting to do the map exercise.",
+            "speaker": "Nadia"
+          },
+          "restricted": {
+            "proposition": "Each pupil had to open the map exercise on a separate laptop from that room.",
+            "quote": "Each pupil had to open the map exercise on a separate laptop from that room.",
+            "speaker": "Nadia"
+          },
+          "shortage": {
+            "meaning": {
+              "modality": "likely"
+            },
+            "proposition": "I think a shortage of laptops probably caused yesterday’s line outside the homework room.",
+            "quote": "I think a shortage of laptops probably caused yesterday’s line outside the homework room.",
+            "speaker": "Nadia"
+          },
+          "sign_in": {
+            "proposition": "The tutor signed in at the homework room five minutes before it opened.",
+            "quote": "The tutor signed in at the homework room five minutes before it opened.",
+            "speaker": "Nadia"
+          }
+        },
+        "objections": {
+          "log": {
+            "by": "sign_in",
+            "kind": "undermine",
+            "target": "late"
+          },
+          "rival": {
+            "by": "delay",
+            "kind": "rebut",
+            "target": "shortage"
+          }
+        },
+        "source": {
+          "text": "Nadia: I think a shortage of laptops probably caused yesterday’s line outside the homework room.\nBen: The tutor got there twenty minutes late.\nBen: So the wait for the tutor alone explains yesterday’s line.\nNadia: The tutor signed in at the homework room five minutes before it opened.\nNadia: I counted twenty-three pupils waiting to do the map exercise.\nNadia: There were only sixteen working laptops in the room.\nNadia: That left seven pupils without a machine.\nNadia: Each pupil had to open the map exercise on a separate laptop from that room."
+        },
+        "steps": {
+          "arrival": {
+            "conclusion": "delay",
+            "premises": [
+              "late"
+            ]
+          },
+          "cause": {
+            "conclusion": "shortage",
+            "premises": [
+              "gap",
+              "restricted"
+            ]
+          },
+          "difference": {
+            "conclusion": "gap",
+            "premises": [
+              "pupils",
+              "laptops"
+            ]
+          }
+        },
+        "thesis": "shortage"
+      },
+      "split": "held_out",
+      "states": {
+        "denied": {
+          "contradicts": [
+            "delay"
+          ],
+          "expected": "conditional",
+          "grants": [
+            "pupils",
+            "laptops",
+            "restricted",
+            "late"
+          ]
+        },
+        "late": {
+          "expected": "defeated",
+          "grants": [
+            "pupils",
+            "laptops",
+            "restricted",
+            "late"
+          ]
+        },
+        "likely": {
+          "expected": "conditional",
+          "grants": [
+            "pupils",
+            "laptops",
+            "restricted"
+          ]
+        },
+        "log_alone": {
+          "expected": "unsupported",
+          "grants": [
+            "pupils",
+            "laptops",
+            "late",
+            "sign_in"
+          ]
+        },
+        "no_map": {
+          "expected": "defeated",
+          "grants": [
+            "pupils",
+            "laptops",
+            "late"
+          ]
+        },
+        "numbers": {
+          "expected": "unsupported",
+          "grants": [
+            "pupils",
+            "laptops"
+          ]
+        },
+        "signed": {
+          "expected": "conditional",
+          "grants": [
+            "pupils",
+            "laptops",
+            "restricted",
+            "late",
+            "sign_in"
+          ]
+        },
+        "unknown_count": {
+          "expected": "unsupported",
+          "grants": [
+            "laptops",
+            "restricted",
+            "late",
+            "sign_in"
+          ]
+        }
+      },
+      "topic": "school_laptop_queue"
+    }
+  },
+  "name": "natural",
+  "provenance": "Two independent assistant sessions wrote twelve original passages each, plus reference graphs, state judgments and interventions. Written for the blind test of focused passage edits. No third-party or human adjudication."
+}

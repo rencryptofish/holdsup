@@ -1,0 +1,76 @@
+{
+  "thesis": "adopt",
+  "claims": {
+    "testimony": {
+      "speaker": "Mina",
+      "kind": "attribution",
+      "proposition": "The principal said putting phones away improves focus.",
+      "quote": "Our principal says putting phones away improves focus."
+    },
+    "pilot": {
+      "speaker": "Mina",
+      "proposition": "In the four-week school pilot teachers recorded fewer interruptions in phone-free lessons.",
+      "quote": "In our four-week pilot, teachers recorded fewer interruptions during phone-free lessons."
+    },
+    "focus": {
+      "speaker": "Mina",
+      "kind": "prediction",
+      "qualifier": "probably",
+      "proposition": "This school's students would probably focus better with the rule next term.",
+      "quote": "Our students would probably focus better next term."
+    },
+    "adopt": {
+      "speaker": "Mina",
+      "kind": "recommendation",
+      "proposition": "The school should keep the phone rule for another term.",
+      "quote": "We should keep the rule for another term."
+    },
+    "sample": {
+      "speaker": "Ravi",
+      "proposition": "The principal's study covered only adults in evening classes.",
+      "quote": "The principal only studied adults in evening classes."
+    },
+    "mismatch": {
+      "speaker": "Ravi",
+      "kind": "objection",
+      "proposition": "The principal's advice is an unreliable basis for this school's prediction.",
+      "quote": "That advice doesn't tell us how our students will respond."
+    }
+  },
+  "steps": {
+    "expert": {
+      "premises": ["testimony"],
+      "conclusion": "focus",
+      "scheme": "EXPERT_OPINION",
+      "warrant": "The principal has applicable expertise about our students' attention."
+    },
+    "local": {
+      "premises": ["pilot"],
+      "conclusion": "focus",
+      "scheme": "GENERALIZATION",
+      "warrant": "Interruptions are a useful proxy for attention and next term will resemble the pilot.",
+      "question": "Did teachers use the same definition of interruption in both groups?"
+    },
+    "transfer": {
+      "premises": ["sample"],
+      "conclusion": "mismatch",
+      "scheme": "ANALOGY",
+      "warrant": "Age and the classroom setting can change the effect of the rule."
+    },
+    "decision": {
+      "premises": ["focus"],
+      "conclusion": "adopt",
+      "scheme": "PRACTICAL_REASONING",
+      "warrant": "The expected improvement is worth the costs and inconvenience for another term.",
+      "question": "Would the benefit justify another term of enforcement and exceptions?"
+    }
+  },
+  "objections": {
+    "scope": {
+      "by": "mismatch",
+      "kind": "undercut",
+      "target": "expert",
+      "reason": "Ravi challenges the applicability of the advice. The school pilot is independent."
+    }
+  }
+}

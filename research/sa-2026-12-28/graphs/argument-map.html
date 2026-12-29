@@ -1,0 +1,430 @@
+<div id="hu-sa-argument">
+  <style>
+    #hu-sa-argument {
+      --ink: var(--foreground);
+      --paper: var(--background);
+      --edge: color-mix(in srgb,var(--foreground) 70%,var(--background));
+      --faint: color-mix(in srgb,var(--foreground) 34%,var(--background));
+      --good: color-mix(in srgb,var(--viz-series-1) 57%,var(--foreground));
+      --notice: color-mix(in srgb,var(--viz-series-2) 53%,var(--foreground));
+      --bad: color-mix(in srgb,var(--red) 70%,var(--foreground));
+      --step: color-mix(in srgb,var(--foreground) 7%,var(--background));
+      --evidence: color-mix(in srgb,var(--viz-series-1) 8%,var(--background));
+      --forecast: color-mix(in srgb,var(--viz-series-2) 10%,var(--background));
+      --objection: color-mix(in srgb,var(--red) 6%,var(--background));
+    }
+    #hu-sa-argument .hu-head {display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-right:85px}
+    #hu-sa-argument .hu-title {flex:1 0 max-content}
+    #hu-sa-argument .hu-choice {flex:1 1 215px;min-width:0;max-width:285px}
+    #hu-sa-argument .hu-key {display:flex;align-items:center;flex-wrap:wrap;gap:4px 15px;margin:14px 0 10px}
+    #hu-sa-argument .hu-key > span {display:inline-flex;align-items:center;gap:5px}
+    #hu-sa-argument .hu-key svg {display:block;flex-shrink:0}
+    #hu-sa-argument .hu-drawing {width:100%;display:block;overflow:visible}
+    #hu-sa-argument .hu-drawing text {font-family:inherit;fill:var(--ink);text-anchor:middle}
+    #hu-sa-argument .hu-drawing path {stroke-linecap:round;stroke-linejoin:round}
+    @media (max-width:490px) {
+      #hu-sa-argument .hu-head {margin-right:0;gap:9px}
+      #hu-sa-argument .hu-choice {max-width:none;flex-basis:100%}
+    }
+  </style>
+  <div class="hu-head">
+    <div class="hu-title">
+      <h3>Situational Awareness</h3>
+      <div class="text-muted text-small" id="hu-sa-scope"></div>
+    </div>
+    <div class="hu-choice">
+      <label class="form-label"><span class="sr-only">Argument or inference group</span>
+        <select class="form-select" id="hu-sa-view">
+          <option value="overview">Forecast overview</option>
+          <optgroup label="Forecast in detail">
+            <option value="scaling">Compute and scaling</option>
+            <option value="direct">Direct route to 2027</option>
+            <option value="proxy">Coding and autonomy</option>
+            <option value="evidence">Early productivity gains</option>
+            <option value="staged">Staged route to 2028–29</option>
+            <option value="capacity">Deployment at scale</option>
+            <option value="speed">Research speed and 2030</option>
+          </optgroup>
+          <optgroup label="Related arguments">
+            <option value="electricity">Electricity use</option>
+            <option value="federal">Federal involvement</option>
+            <option value="project">A dedicated US project</option>
+          </optgroup>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="hu-key text-small" id="hu-sa-key"></div>
+  <div aria-live="polite" aria-atomic="true">
+    <svg class="hu-drawing" role="img" aria-label="Argument graph"></svg>
+    <div class="sr-only" id="hu-sa-detail"></div>
+  </div>
+  <script>
+  (() => {
+    const root = document.getElementById("hu-sa-argument")
+    const find = q => root.querySelector(q)
+    const select = find("#hu-sa-view")
+    const graph = find(".hu-drawing")
+    const legend = find("#hu-sa-key")
+    const details = find("#hu-sa-detail")
+    const scope = find("#hu-sa-scope")
+    // From HoldsUp's 28 Dec 2026 reports. Claims carry status and proposition.
+    // An inference carries status, joint inputs, result, warrant, objections and local review.
+    const report = {
+      hardware_band: ["supported","The chart allows 2 to 3 orders of magnitude of extra physical compute from GPT-4 to 2027."],
+      algorithm_band: ["supported","The projection allows 1 to 3 orders of magnitude of algorithmic efficiency gains over the same period."],
+      envelope: ["supported","Adding the two log gains puts the projected base increase between 3 and 6 orders of magnitude."],
+      compute_record: ["supported","Training compute grew severalfold per year in historical frontier-model estimates."],
+      efficiency_record: ["supported","On two language benchmarks, the estimated compute needed to attain a fixed performance level fell rapidly over 2012–2023."],
+      exam_record: ["supported","GPT-4 attained human-level performance on a number of professional and academic exams."],
+      tool_record: ["supported","Connecting language models to actions improved results on some interactive tasks before 2024."],
+      growth: ["unsupported","Through 2027, the two gains plausibly compound within the proposed range on comparable frontier workloads."],
+      expert: ["unsupported","The next jump could bring performance above that of experts in difficult intellectual work."],
+      agent: ["unsupported","By 2027, an agent could plausibly plan, recover from errors and work independently for weeks."],
+      agi_2027: ["unsupported","By the end of 2027 a model doing the full job of an AI researcher or engineer is a serious possibility."],
+      data_wall: ["unsupported","Suppose useful training data bind so tightly that the projected trend cannot continue."],
+      tasks: ["supported","In METR's 2026 evaluation, models often matched or surpassed skilled people on coding and optimization tasks."],
+      gap: ["supported","On tasks with sparse feedback, METR found weaker model judgment than expert human judgment."],
+      tokens: ["supported","Use the footnote's rounded generation budget of one trillion tokens per hour."],
+      reserve: ["supported","Reserve half the budget for running experiments."],
+      price: ["supported","Use 6,000 generated tokens per hour as one human-equivalent token budget."],
+      slots: ["supported","These rates allow between 80 and 90 million simultaneous token budgets, before measuring research quality."],
+      fleet: ["unsupported","The technology and infrastructure could deliver millions of productive AI research workers in time for the forecast."],
+      fast: ["unsupported","Automated research could fit a decade's worth of algorithmic gains into a year or less."],
+      serial_limit: ["unsupported","Suppose over 10% of the original research schedule remains sequential, unimproved and on the critical path."],
+      super_2030: ["unsupported","By the end of the decade AI systems will greatly surpass humans across many fields."],
+      early: ["unsupported","A first generation of engineering agents could accelerate work by roughly 1.5 to 2 times in 2026 or 2027."],
+      near: ["unsupported","In 2027 or 2028 a research agent could automate more than 90% of the work."],
+      three: ["unsupported","The rate of progress could at least triple in 2027 or 2028."],
+      ready: ["unsupported","Complete research automation is a serious possibility in time to attempt the 2028 or 2029 acceleration."],
+      supervised: ["supported","By late November 2026, about half of Anthropic's measured AI research work was led by agents under human supervision."],
+      oversight_gap: ["supported","In that index none of the 542 research workflows met the full autonomy category, although individual tasks sometimes did."],
+      experiments: ["supported","In late November 2026 OpenAI logged 2.83 times its 2025 baseline number of experiments per active experimenter."],
+      pace: ["supported","METR estimated a 1.9-fold change in the rate of growth of Anthropic's capabilities index after October 2025."],
+      add_bands: ["supported",["hardware_band","algorithm_band"],"envelope","If the factors multiply on a common workload, their base-10 logarithms add.",[],"entailed"],
+      sustain: ["open",["compute_record","efficiency_record","envelope"],"growth","Historical training and efficiency trends continue, apply to frontier work and remain separately countable.",[["data_wall","inactive"]],"open"],
+      transfer: ["blocked",["growth","exam_record"],"expert","A similar log-scale increase produces a comparable qualitative jump as tasks move from exams to original research.",[],"open"],
+      autonomy: ["blocked",["growth","tool_record"],"agent","Better tool use, post-training and error correction can sustain long, changing projects.",[],"open"],
+      proxy: ["defeated",["tasks"],"agent","Reviewer stress test only. Strong coding tasks might stand in for autonomous work over weeks.",[["gap","active"],["oversight_gap","active"]],"approved"],
+      substitution: ["blocked",["expert","agent"],"agi_2027","Expert-level research reasoning combined with reliable, independent execution would make whole-role substitution credible.",[],"approved"],
+      count_slots: ["supported",["tokens","reserve","price"],"slots","With a half allocation, compare the total rate with twice the number of streams times their individual rate.",[],"entailed"],
+      deploy: ["blocked",["ready","slots"],"fleet","The role capability arrives in time, the fleet materializes and a token budget buys roughly human-quality research output.",[],"open"],
+      compress: ["blocked",["fleet"],"fast","Better experimental design, cheaper validation and enough parallelizable work allow a tenfold end-to-end speedup.",[["serial_limit","inactive"]],"open"],
+      leap: ["blocked",["fast"],"super_2030","Enough iteration cycles fit before the deadline and the next gains transfer broadly beyond human ability.",[],"open"],
+      ahead: ["blocked",["agi_2027"],"ready","Meeting the earlier date for the same research role would also meet the later one.",[],"approved"],
+      start: ["open",["tool_record"],"early","Early gains from tools could translate into a substantial increase in useful output despite continuing human supervision.",[],"open"],
+      expand: ["blocked",["early","growth"],"near","Incremental improvements and continued scaling could extend automation into the hardest remaining tasks.",[],"open"],
+      triple: ["blocked",["near"],"three","The automated tasks remove enough delay from actual research to triple the pace of progress.",[],"open"],
+      finish: ["blocked",["near","three"],"ready","The faster research process could solve the residual problems of autonomy and coordination in time for the next stage.",[],"open"],
+      read_across: ["blocked",["supervised","experiments","pace"],"early","Reviewer sensitivity test. Treat supervision, experiment counts and capability trends as enough to accept the early productivity milestone.",[],"rejected"],
+      load: ["supported","Consider a cluster drawing 10 GW continuously."],
+      hours: ["supported","A 365-day year has 8,760 hours."],
+      energy: ["supported","A constant 10 GW load would consume 87.6 TWh in a 365-day year."],
+      oregon: ["contradicted","The Oregon profile linked by the author gives annual electricity use of about 27 TWh."],
+      washington: ["supported","The Washington profile linked by the author gives annual electricity use of about 92 TWh."],
+      state_scale: ["supported","Continuous operation would consume electricity on the scale of a US state."],
+      convert: ["supported",["load","hours"],"energy","GW times hours divided by 1,000 gives TWh. Substitute the fixed 10 GW load to keep this check linear.",[],"entailed"],
+      compare_oregon: ["blocked",["energy","oregon"],"state_scale","For this test the cluster must consume at least 90% of the comparison state's annual electricity. Use the essay's rounded value.",[],"entailed"],
+      compare_washington: ["supported",["energy","washington"],"state_scale","For this test the cluster must consume at least 90% of the comparison state's annual electricity. Use the essay's rounded value.",[],"entailed"],
+      genesis: ["supported","The US established a national effort using AI for scientific research, with public and private partners."],
+      partnership: ["supported","US policy calls for national security agencies to work closely with frontier AI providers."],
+      engagement: ["supported","The federal government has formally taken an active role in advanced AI coordination."],
+      theft: ["supported","State-backed theft of frontier model weights warrants serious attention."],
+      oversight: ["supported","Reliably controlling far more capable AI remains an open challenge."],
+      strategic: ["unsupported","Leading in superintelligence would confer a decisive advantage in military and economic competition."],
+      security_need: ["unsupported","The security problem alone makes a government AGI project necessary."],
+      alarm: ["unsupported","US decision makers will converge soon enough on the urgency of imminent AGI and its strategic consequences."],
+      project_2028: ["unsupported","By 2027–28 the US government will orchestrate a dedicated national effort to develop AGI."],
+      science: ["supported",["genesis"],"engagement","A federal program coordinating AI research across government and industry is an instance of federal engagement.",[],"approved"],
+      defense: ["supported",["partnership"],"engagement","An explicit national security policy on agency cooperation with frontier labs counts as formal engagement.",[],"approved"],
+      exclusive: ["open",["theft"],"security_need","Lighter arrangements such as standards, procurement or assistance cannot provide adequate protection.",[],"open"],
+      security_trigger: ["blocked",["engagement","security_need"],"project_2028","Officials recognize the security need and translate it into an operational program by 2028.",[],"open"],
+      recognition: ["blocked",["oversight","strategic"],"alarm","Expected strategic stakes and oversight challenges will become visible to senior decision makers in time.",[],"open"],
+      mobilize: ["blocked",["engagement","alarm"],"project_2028","As in past emergencies, a shift in perceived urgency triggers a coordinated development program quickly.",[],"open"]
+    }
+    const names = {
+      hardware_band:"100–1,000× physical compute", algorithm_band:"10–1,000× algorithmic efficiency",
+      add_bands:"Multiply the two gains", envelope:"1,000× to 1 million× total",
+      compute_record:"Past growth in compute", efficiency_record:"Past efficiency gains",
+      data_wall:"Training data run out", sustain:"Project both trends", growth:"Both gains compound through 2027",
+      exam_record:"GPT-4 exam scores", tool_record:"Early gains from tools",
+      transfer:"Infer judgment", autonomy:"Infer autonomy", expert:"Expert research judgment", agent:"Weeks of independent work",
+      substitution:"Combine both abilities", agi_2027:"Full research role plausible by 2027",
+      ahead:"Meet the later deadline", ready:"Full automation plausible by 2028–29",
+      tasks:"Strong coding and optimization results", proxy:"Infer autonomy from coding",
+      gap:"Weaker judgment with slow feedback", oversight_gap:"0 of 542 workflows fully autonomous",
+      supervised:"Humans oversee agent work", experiments:"2.83× as many experiments", pace:"1.9× faster benchmark gains",
+      read_across:"Infer overall productivity", start:"Infer early gains", early:"Engineering work speeds up 1.5–2×",
+      expand:"Extend to harder tasks", near:"Over 90% of research automated",
+      triple:"Infer faster progress", three:"Research progress at least triples", finish:"Automate the last tasks",
+      tokens:"1 trillion tokens per hour", reserve:"Half for experiments", price:"6,000 tokens per worker-hour",
+      count_slots:"Divide available tokens by usage", slots:"83.3 million token streams",
+      deploy:"Deploy capable copies at scale", fleet:"Millions of productive AI researchers",
+      serial_limit:"Over 10% of the critical path stays at its old speed", compress:"Speed up research tenfold",
+      fast:"A decade of progress in one year", leap:"Generalize across fields", super_2030:"Superintelligence by 2030",
+      load:"Continuous 10 GW load", hours:"8,760 hours per year", convert:"Multiply power by time",
+      energy:"87.6 TWh per year", oregon:"Oregon cited at 27 TWh", washington:"Washington cited at 92 TWh",
+      compare_oregon:"Test against Oregon", compare_washington:"Test against Washington",
+      state_scale:"At least 90% of one cited state’s annual electricity use",
+      genesis:"Genesis Mission coordinates AI research", partnership:"US policy directs agencies to work with AI labs",
+      science:"Science policy", defense:"Security policy", engagement:"Active US government role in AI",
+      theft:"Serious risk of model theft", oversight:"AI control unresolved", strategic:"An AI lead is decisive",
+      exclusive:"Rule out lighter measures", recognition:"Infer consensus",
+      security_need:"Security requires a US project", alarm:"Officials agree on urgency",
+      security_trigger:"Act on security needs", mobilize:"Mobilize as in past crises",
+      project_2028:"A dedicated US project to develop AGI by 2027–28"
+    }
+    // Each detail view only fixes row order. The evaluator supplies all connections.
+    const rows = {
+      scaling:[["hardware_band","algorithm_band"],["add_bands"],["compute_record","envelope","efficiency_record"],["sustain","data_wall"],["growth"]],
+      direct:[["exam_record","growth","tool_record"],["transfer","autonomy"],["expert","agent"],["substitution"],["agi_2027"],["ahead"],["ready"]],
+      proxy:[["tasks"],["gap","proxy","oversight_gap"],["agent"]],
+      evidence:[["supervised","experiments","pace"],["read_across","tool_record"],["early","start"]],
+      staged:[["growth","early"],["expand"],["near"],["triple"],["three"],["finish"],["ready"]],
+      capacity:[["tokens","reserve","price"],["count_slots"],["ready","slots"],["deploy"],["fleet"]],
+      speed:[["fleet"],["compress","serial_limit"],["fast"],["leap"],["super_2030"]],
+      electricity:[["load","hours"],["convert"],["oregon","energy","washington"],["compare_oregon","compare_washington"],["state_scale"]],
+      federal:[["genesis","partnership"],["science","defense"],["engagement"]],
+      project:[["theft","oversight","strategic"],["exclusive","recognition"],["security_need","engagement","alarm"],["security_trigger","mobilize"],["project_2028"]]
+    }
+    const overview = [
+      ["growth","early"],["skills","near"],["agi_2027","three"],
+      ["ready","slots"],["fleet","serial_limit"],["fast","super_2030"]
+    ]
+    const short = {
+      growth:"Compute and efficiency keep scaling", skills:"Expert judgment and weeks of autonomy",
+      early:"Engineering gets 1.5–2× faster", near:"Over 90% of research automated", three:"At least 3× faster progress",
+      agi_2027:"Full research role plausible by 2027", ready:"Full automation plausible by 2028–29",
+      slots:"83.3 million token streams", fleet:"Millions of productive AI researchers",
+      serial_limit:"Over 10% of elapsed time cannot be shortened", fast:"10 years of progress in 1 year"
+    }
+    const tags = {
+      growth:"Shared premise", early:"Early gain", skills:"Direct · 2027", near:"Staged · 2027–28",
+      slots:"Illustrative budget", serial_limit:"Possible constraint", super_2030:"Forecast"
+    }
+    const status = k => k === "skills" ? (["expert","agent"].every(id=>report[id][0]==="supported") ? "supported" : "unsupported") : report[k][0]
+    const step = k => !!report[k] && report[k].length>2
+    const description = k => k === "skills" ? report.expert[1]+" "+report.agent[1] : report[k][step(k)?3:1]
+    const ctx = document.createElement("canvas").getContext("2d")
+    const NS = "http://www.w3.org/2000/svg"
+    function append(p,tag,attrs={},s) {
+      const n=document.createElementNS(NS,tag)
+      for (const [key,v] of Object.entries(attrs)) n.setAttribute(key,v)
+      if (s !== undefined) n.textContent=s
+      p.append(n)
+      return n
+    }
+    const line = (p,d,col,sw=1.5,dash="none") => append(p,"path",{d,fill:"none",stroke:col,"stroke-width":sw,"stroke-dasharray":dash,"stroke-linejoin":"round","stroke-linecap":"round"})
+    function symbol(p,x,y,kind) {
+      if (kind==="supported") {
+        append(p,"circle",{cx:x,cy:y,r:6,fill:"var(--good)"})
+        line(p,"M"+(x-2.7)+" "+y+"l1.8 2.1 3.8 -4.2","var(--paper)",1.5)
+      } else if (kind==="contradicted") {
+        line(p,"M"+(x-3.7)+" "+(y-3.7)+"l7.4 7.4m0 -7.4l-7.4 7.4","var(--bad)",2)
+      } else {
+        append(p,"circle",{cx:x,cy:y,r:4.9,fill:"var(--paper)",stroke:"var(--edge)","stroke-width":1.45})
+      }
+    }
+    function key(kind,caption) {
+      const text=document.createElement("span")
+      const icon=append(text,"svg",{width:kind==="inactive"||kind==="active"?23:14,height:16,"aria-hidden":true})
+      if(kind==="inactive"||kind==="active") {
+        line(icon,"M1 8H20","var(--bad)",1.5,kind==="inactive"?"4 3":"none")
+        line(icon,"M20 3V13","var(--bad)",1.8)
+      } else symbol(icon,7,8,kind)
+      text.append(caption)
+      legend.append(text)
+    }
+    function wrap(label,w,size,weight=500) {
+      ctx.font=weight+" "+size+"px "+getComputedStyle(root).fontFamily
+      const words=label.split(" ")
+      const best=[{cost:0,lines:[]}]
+      for(let i=1;i<=words.length;i++) {
+        let cost=Infinity
+        for(let j=i-1;j>=0;j--) {
+          const s=words.slice(j,i).join(" ")
+          const space=w-ctx.measureText(s).width
+          if(space<0 && j<i-1) break
+          const score=best[j].cost+space*space+w*w
+          if(score<cost) {
+            cost=score
+            best[i]={cost,lines:[...best[j].lines,s]}
+          }
+        }
+      }
+      return best[words.length].lines
+    }
+    function render() {
+      const view=select.value, main=view==="overview"
+      const grid=main?overview:rows[view], ids=grid.flat()
+      const width=Math.round(graph.getBoundingClientRect().width)
+      if(!width) return
+      const small=width<520, narrow=width<385, size=narrow?12:small?13:14
+      const gap=small?28:38, margin=small?3:10
+      const challenge=new Map(), links=[]
+      if(main) challenge.set("serial_limit","inactive")
+      for(const id of ids.filter(step)) {
+        const [,premises,conclusion,,attacks]=report[id]
+        for(const a of premises) links.push([a,id])
+        links.push([id,conclusion])
+        for(const [source,active] of attacks) {
+          challenge.set(source,active)
+          links.push([source,id,active])
+        }
+      }
+      graph.replaceChildren()
+      legend.replaceChildren()
+      scope.textContent=main?"30 claims · 16 inferences · condensed":(ids.length-ids.filter(step).length)+" claims · "+ids.filter(step).length+(ids.filter(step).length===1?" inference":" inferences")
+      if(ids.some(k=>!step(k)&&status(k)==="supported")) key("supported","Supported")
+      if(ids.some(k=>!step(k)&&status(k)==="unsupported"&&!challenge.has(k))) key("unsupported","Unsupported")
+      if(ids.some(k=>status(k)==="contradicted")) key("contradicted","Contradicted")
+      if([...challenge.values()].includes("active")) key("active","Objection")
+      if([...challenge.values()].includes("inactive")) key("inactive","Hypothetical objection")
+      const wires=append(graph,"g",{"aria-hidden":"true"})
+      const labels=append(graph,"g",{"aria-hidden":"true"})
+      const nodes={}
+      let y=3
+      grid.forEach((group,i)=>{
+        const multi=group.length>1
+        const hgap=group.length===3 ? (view==="proxy"?gap:small?7:18) : gap
+        const span=multi?(width-2*margin-(group.length-1)*hgap)/group.length:Math.min(width-margin*2-12,small?236:355)
+        const base=multi?margin:(width-span)/2
+        for(const [j,k] of group.entries()) {
+          const rule=step(k), st=status(k), isAttack=challenge.has(k)
+          const name=(main && short[k])||names[k]
+          const tag=rule ? (report[k][5]==="rejected"?"Rejected step":{defeated:"Defeated",open:"Open",supported:"Supported",blocked:"Blocked"}[st]+" step") :
+            main && tags[k]?tags[k]:isAttack?(challenge.get(k)==="inactive"?"Hypothesis":"Objection"):null
+          const fs=group.length===3 && width<430?11.5:size
+          const badge=!rule&&!isAttack
+          const topIcon=badge && span<134
+          const allowed=span-(topIcon?12:badge?37:rule?24:14)
+          const words=wrap(name,allowed,fs)
+          const lineHeight=fs+3
+          const tagRows=tag?wrap(tag,span-(rule?18:badge?32:10),11,600):[]
+          const inner=words.length*lineHeight+tagRows.length*14+(topIcon?16:0)
+          const h=Math.max(inner+(main?14:17),rule?48:main?42:47)
+          nodes[k]={k,rule,st,tagRows,badge,topIcon,isAttack,fs,words,lineHeight,inner,w:span,x:base+j*(span+hgap)+span/2,h,i}
+        }
+        const tallest=Math.max(...group.map(k=>nodes[k].h))
+        for(const k of group) {
+          const n=nodes[k]
+          n.h=tallest
+          n.top=y; n.y=y+tallest/2; n.bottom=y+tallest
+          n.left=n.x-n.w/2; n.right=n.x+n.w/2
+        }
+        y+=tallest+(main?[51,31,51,51,47,0][i]:i+1<grid.length?(small?36:43):0)
+      })
+      graph.setAttribute("viewBox","0 0 "+width+" "+(y+4))
+      graph.setAttribute("height",y+4)
+      graph.setAttribute("aria-label",select.selectedOptions[0].textContent+". "+scope.textContent)
+      const ink="var(--edge)", blue="var(--good)", red="var(--bad)"
+      const put=(p,x,y,s,font,col,weight=500) => append(p,"text",{x,y,"font-size":font,"font-weight":weight,style:"fill:"+col},s)
+      function arrow(x,y,dir,color,bar=false) {
+        const head=bar?"M-5 0H5":"M-4.3 -5.5L0 0 4.3 -5.5"
+        line(wires,head,color,bar?2.2:1.6).setAttribute("transform","translate("+x+" "+y+") rotate("+dir+")")
+      }
+      function across(a,b,attack) {
+        const dir=b.x>a.x?1:-1, x1=(dir===1?a.right:a.left)+dir*5, x2=(dir===1?b.left:b.right)-dir*6
+        const col=attack?red:status(a.k)==="supported"?blue:ink
+        line(wires,"M"+x1+" "+a.y+"H"+x2,col,1.5,attack==="inactive"?"4 4":"none")
+        arrow(x2,b.y,-dir*90,col,!!attack)
+      }
+      function down(x1,y1,x2,y2,color) {
+        const q=(y2-y1-7)*0.62
+        line(wires,"M"+x1+" "+y1+"C"+x1+" "+(y1+q)+" "+x2+" "+(y2-q-7)+" "+x2+" "+(y2-7)+"V"+y2,color)
+        arrow(x2,y2,0,color)
+      }
+      function join(first,second,to,word,offset=0) {
+        const a=nodes[first], b=nodes[second], c=nodes[to]
+        const x=c.x, mid=a.bottom+22, d=b.x>x?1:-1
+        line(wires,"M"+x+" "+(a.bottom+4)+"V"+(mid-10),ink)
+        const bX=b.x+offset*b.w
+        const col=status(second)==="supported"?blue:ink
+        line(wires,"M"+bX+" "+(b.bottom+4)+"V"+(mid-7)+"Q"+bX+" "+mid+" "+(bX-d*7)+" "+mid+"H"+(x+d*19),col)
+        put(labels,x,mid+4,word,11,"var(--ink)",600)
+        down(x,mid+9,x,c.top-5,ink)
+      }
+      if(main) {
+        const n=nodes
+        for(const [a,b] of [["growth","skills"],["skills","agi_2027"],["near","three"]]) {
+          down(n[a].x,n[a].bottom+4,n[b].x,n[b].top-5,ink)
+        }
+        join("early","growth","near","AND",.29)
+        join("agi_2027","three","ready","OR")
+        join("ready","slots","fleet","AND")
+        down(n.fleet.x,n.fleet.bottom+4,n.fast.x,n.fast.top-5,ink)
+        const yy=n.fleet.bottom+21, xx=n.fleet.x+6
+        line(wires,"M"+n.serial_limit.x+" "+(n.serial_limit.bottom+4)+"V"+(yy-7)+"Q"+n.serial_limit.x+" "+yy+" "+(n.serial_limit.x-7)+" "+yy+"H"+xx,red,1.6,"5 4")
+        arrow(xx,yy,90,red,true)
+        across(n.fast,n.super_2030)
+        details.textContent="The direct route combines expert judgment and sustained autonomy. The staged route combines scaling, early acceleration, over 90 percent automation and a tripling of progress. Either could support full automation in time. Deployment also needs the token budget. A fixed sequential share above ten percent would challenge the speedup needed for the 2030 forecast. The reviewed forecast is unsupported."
+      } else {
+        for(const [from,to,attack] of links) {
+          const a=nodes[from],b=nodes[to], col=a.st==="supported"?blue:ink
+          if(a.i===b.i) {across(a,b,attack);continue}
+          if(b.i-a.i>1) {
+            const x=width-margin-6, end=b.right+7
+            line(wires,"M"+(a.right+6)+" "+a.y+"H"+(x-8)+"Q"+x+" "+a.y+" "+x+" "+(a.y+8)+"V"+(b.y-8)+"Q"+x+" "+b.y+" "+(x-8)+" "+b.y+"H"+end,col)
+            arrow(end,b.y,90,col)
+            continue
+          }
+          const port=(item,other,incoming)=>{
+            const peers=links.filter(([u,v])=>(incoming?v:u)===item.k && nodes[incoming?u:v].i===other.i).map(([u,v])=>nodes[incoming?u:v]).sort((a,b)=>a.x-b.x)
+            return item.x+(peers.indexOf(other)-(peers.length-1)/2)*Math.min(item.w*.26,64)
+          }
+          const ax=port(a,b,false), bx=port(b,a,true)
+          down(ax,a.bottom+5,bx,b.top-6,col)
+        }
+        details.textContent=ids.filter(step).map(k=>{
+          const [verdict,inputs,conclusion,,attacks]=report[k]
+          return inputs.map(id=>names[id]+" ("+status(id)+")").join(" and ")+" lead through "+names[k]+" ("+verdict+") to "+names[conclusion]+" ("+status(conclusion)+"). "+attacks.map(([a,s])=>names[a]+" is an "+s+" objection.").join(" ")
+        }).join(" ")
+      }
+      for(const n of Object.values(nodes)) {
+        const {k,st,rule,isAttack}=n
+        const target=k==="super_2030"||k==="project_2028"
+        const accepted=st==="supported"
+        const negative=st==="contradicted"||st==="defeated"||(rule&&report[k][5]==="rejected")
+        const tone=isAttack||negative?red:accepted?blue:target?"var(--notice)":ink
+        const fill=isAttack||negative?"var(--objection)":accepted?"var(--evidence)":target?"var(--forecast)":rule?"var(--step)":"var(--paper)"
+        const group=append(graph,"g",{"data-node":k,"data-tooltip":description(k)+" ("+st+")"})
+        append(group,"rect",{x:n.left,y:n.top,width:n.w,height:n.h,rx:rule?Math.min(n.h/2,29):8,fill,stroke:accepted||isAttack||negative||target?tone:"var(--faint)","stroke-width":target?1.7:1.1,"stroke-dasharray":isAttack&&challenge.get(k)==="inactive"?"5 4":"none"})
+        let baseline=n.y-n.inner/2
+        if(n.topIcon) {
+          symbol(group,n.x,baseline+6,st)
+          baseline+=16
+        } else if(n.badge) symbol(group,n.left+13,n.y,st)
+        const center=n.x+(n.badge&&!n.topIcon?7:0)
+        for(const t of n.tagRows) {
+          put(group,center,baseline+10.5,t,11,tone,600)
+          baseline+=14
+        }
+        for(const t of n.words) {
+          put(group,center,baseline+n.fs,t,n.fs,"var(--ink)",500)
+          baseline+=n.lineHeight
+        }
+      }
+    }
+    function restore(state) {
+      const requested=state?.modelContent?.view
+      select.value=Object.hasOwn(rows,requested)?requested:"overview"
+      render()
+    }
+    select.addEventListener("change",()=>{
+      render()
+      window.openai?.setWidgetState?.({modelContent:{view:select.value,argument:select.selectedOptions[0].textContent},privateContent:null})?.catch(()=>{})
+    })
+    window.addEventListener("openai:set_globals",e=>{
+      const g=e.detail?.globals
+      if(g && Object.hasOwn(g,"widgetState")) restore(g.widgetState)
+    })
+    restore(window.openai?.widgetState)
+    let lastWidth=0
+    new ResizeObserver(entries=>{
+      const w=Math.round(entries[0].contentRect.width)
+      if(w!==lastWidth){lastWidth=w;render()}
+    }).observe(root)
+    document.fonts?.ready.then(render)
+  })()
+  </script>
+</div>

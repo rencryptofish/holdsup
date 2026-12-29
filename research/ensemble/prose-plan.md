@@ -1,0 +1,9 @@
+# Follow-up on arguments supplied as prose
+
+We have already seen the results on the public raw suites. This is a separate development exercise. Leave the v1 scorer, earlier trials and relation decision fixed. Ask fresh readers to map shuffled passages without IDs or expected outcomes. Use the six bundled development examples in every condition. Do not pass the evaluator, assessment objects, topic labels or case IDs to the readers.
+
+1. **Routes**. Add a checklist for how the argument would respond to losing a reason. Compare this full graph with the earlier whole-passage reader using the same six worked examples.
+2. **Reconcile**. Use the same checklist and two existing readings of the same passage, the whole-passage reader with examples and the detailed sentence outline. Ask for a complete graph, allowing the reader to correct both. Include the cost of the two drafts. Compare against each input and the checklist alone.
+3. **More examples**. Use the checklist and add the 30 authored examples to the development pool. Evaluate only on the 18 separate passages. The authored set supplies training data here.
+
+Use all 18 public test texts and also run the first two arms on the 30 authored texts. Allow mechanical copying of quotations and rendering of the reader's chosen structure. Check structural syntax only before sealing. Score failures as missing. Report every arm, including failures. Never select the best graph by inspecting a case score. A useful lead would raise macro fidelity on the 18 by five points while preserving decisive recall and negative coverage, with no additional false acceptances or increase in unassessed interventions. Compare to the six-example whole-passage control. The checklist is the main comparison. Estimates describe these texts and include variation between assisted readings. They do not establish human accuracy or generalization.

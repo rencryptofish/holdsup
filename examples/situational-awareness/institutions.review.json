@@ -1,0 +1,91 @@
+{
+  "evidence": [
+    {
+      "claim": "genesis",
+      "stance": "supports",
+      "source": "https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/",
+      "date": "2025-11-24",
+      "note": "Sections 1–2 establish a mission for scientific discovery. This is subsequent evidence for engagement.",
+      "layer": "external"
+    },
+    {
+      "claim": "partnership",
+      "stance": "supports",
+      "source": "https://www.whitehouse.gov/presidential-actions/2026/06/national-security-presidential-memorandum-nspm-11/",
+      "date": "2026-06-05",
+      "note": "Section 2 directs national security partnerships with industry and access to advanced frontier models.",
+      "layer": "external"
+    },
+    {
+      "claim": "theft",
+      "stance": "supports",
+      "source": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+      "date": "2024-05-30",
+      "note": "RAND evaluates threats to model weights including highly resourced state actors. No successful theft is inferred."
+    },
+    {
+      "claim": "oversight",
+      "stance": "supports",
+      "source": "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
+      "date": "2026-02",
+      "note": "The report describes limitations of evaluations, reliability and safeguards. I count this as support for the narrower claim that reliable control is still an open problem.",
+      "layer": "external"
+    },
+    {
+      "claim": "strategic",
+      "stance": "insufficient",
+      "source": "https://situational-awareness.ai/the-free-world-must-prevail/#military-advantage",
+      "date": "2024-06",
+      "note": "The author offers a scenario. Its decisive magnitude and timescale have no direct test here."
+    },
+    {
+      "claim": "project_2028",
+      "stance": "insufficient",
+      "source": "https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/",
+      "date": "2025-11-24",
+      "note": "An AI-for-science platform alone does not establish the more specific development mandate. The target date is still ahead.",
+      "layer": "external"
+    }
+  ],
+  "assessments": {
+    "science": {
+      "relevance": "pass",
+      "sufficiency": "pass",
+      "warrant": "pass",
+      "reason": "The executive order satisfies the narrower engagement criterion.",
+      "layer": "external"
+    },
+    "defense": {
+      "relevance": "pass",
+      "sufficiency": "pass",
+      "warrant": "pass",
+      "reason": "The formal national security directive independently satisfies the engagement criterion.",
+      "layer": "external"
+    },
+    "exclusive": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "A serious risk alone does not compare all institutional alternatives."
+    },
+    "security_trigger": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "A perceived need and an actual program on a deadline are distinct. The timing mechanism is uncertain."
+    },
+    "recognition": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "The likelihood of rapid agreement on timing and consequences is open."
+    },
+    "mobilize": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "Past government mobilizations show capacity. They leave the choice of institution and date open."
+    }
+  },
+  "checks": {}
+}

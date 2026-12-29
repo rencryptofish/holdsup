@@ -1,0 +1,115 @@
+<div id="sa-reasoning-2027">
+  <style>
+    #sa-reasoning-2027 { --held: var(--viz-series-1); --challenge: var(--viz-series-2); }
+    #sa-reasoning-2027 .sa-head { margin: 0 5.75rem 1rem 0; }
+    #sa-reasoning-2027 .sa-stage { position: relative; margin-left: .42rem; padding: 0 0 1.16rem 1.25rem; }
+    #sa-reasoning-2027 .sa-stage:not(:last-child)::before { content: ""; position: absolute; top: .65rem; bottom: -.65rem; left: -1px; width: 2px; background: var(--border); }
+    #sa-reasoning-2027 .sa-stage[data-held="true"]:not(:last-child)::before { background: color-mix(in srgb, var(--held) 60%, var(--border)); }
+    #sa-reasoning-2027 .sa-point { position: absolute; left: -.42rem; top: .28rem; width: .84rem; height: .84rem; border-radius: 50%; background: var(--background); border: 2px solid var(--muted-foreground); box-sizing: border-box; }
+    #sa-reasoning-2027 [data-held="true"] .sa-point { border-color: var(--held); background: var(--held); }
+    #sa-reasoning-2027 .sa-line { display: flex; flex-wrap: wrap; align-items: center; gap: .28rem .8rem; justify-content: space-between; margin-bottom: .52rem; }
+    #sa-reasoning-2027 .sa-name { font-weight: 500; }
+    #sa-reasoning-2027 .sa-state { display: inline-block; font-size: .88em; padding: .14rem .55rem; background: var(--muted); border-radius: 1rem; color: var(--foreground); }
+    #sa-reasoning-2027 [data-held="true"] .sa-state { background: color-mix(in srgb, var(--held) 17%, var(--background)); }
+    #sa-reasoning-2027 .sa-foot { display: grid; gap: .55rem; padding-top: .8rem; border-top: 1px solid var(--border); }
+    #sa-reasoning-2027 .sa-flag { font-size: .9em; color: color-mix(in srgb, var(--challenge) 55%, var(--foreground)); }
+    #sa-reasoning-2027 .sa-flag:not([hidden]) { margin-top: .45rem; }
+  </style>
+  <div class="sa-head">
+    <h3>Which forecasts gain support?</h3>
+    <div class="text-small text-muted tabular-nums" id="sa-count">3 of 6 assumptions granted</div>
+  </div>
+  <div>
+    <section class="sa-stage" data-held="true" aria-labelledby="sa-title-role">
+      <span class="sa-point" aria-hidden="true"></span>
+      <div class="sa-line">
+        <span class="sa-name" id="sa-title-role">Full AI research role plausible by 2027</span>
+        <span class="sa-state">Conditional</span>
+      </div>
+      <div class="viz-grid">
+        <label class="form-check"><input type="checkbox" class="form-check-input" value="sustain" checked><span class="form-check-label">Scaling trends continue</span></label>
+        <label class="form-check"><input type="checkbox" class="form-check-input" value="transfer" checked><span class="form-check-label">Gains transfer to expert judgment</span></label>
+        <label class="form-check"><input type="checkbox" class="form-check-input" value="autonomy" checked><span class="form-check-label">Agents work alone for weeks</span></label>
+      </div>
+      <div class="sa-flag" id="sa-data-flag" hidden>Scaling challenged by a data shortage</div>
+    </section>
+    <section class="sa-stage" data-held="false" aria-labelledby="sa-title-fast">
+      <span class="sa-point" aria-hidden="true"></span>
+      <div class="sa-line">
+        <span class="sa-name" id="sa-title-fast">A decade of research progress in one year</span>
+        <span class="sa-state">Unsupported</span>
+      </div>
+      <div class="viz-grid">
+        <label class="form-check"><input type="checkbox" class="form-check-input" value="deploy"><span class="form-check-label">Millions of productive copies arrive in time</span></label>
+        <label class="form-check"><input type="checkbox" class="form-check-input" value="compress"><span class="form-check-label">Experiments and validation speed up enough</span></label>
+      </div>
+      <div class="sa-flag" id="sa-serial-flag" hidden>One-year timeline blocked by sequential work</div>
+    </section>
+    <section class="sa-stage" data-held="false" aria-labelledby="sa-title-super">
+      <span class="sa-point" aria-hidden="true"></span>
+      <div class="sa-line">
+        <span class="sa-name" id="sa-title-super">Superintelligence by decade’s end</span>
+        <span class="sa-state">Unsupported</span>
+      </div>
+      <label class="form-check"><input type="checkbox" class="form-check-input" value="leap"><span class="form-check-label">Further gains yield broadly superhuman ability in time</span></label>
+    </section>
+  </div>
+  <div class="sa-foot">
+    <div class="sa-name">Hypothetical objections</div>
+    <div class="viz-grid">
+      <label class="form-check"><input type="checkbox" class="form-check-input" value="data_wall"><span class="form-check-label">Limited training data stall scaling</span></label>
+      <label class="form-check"><input type="checkbox" class="form-check-input" value="serial_limit"><span class="form-check-label">Over 10% of research time stays sequential at the old speed</span></label>
+    </div>
+  </div>
+  <div class="sr-only" aria-live="polite" id="sa-summary"></div>
+  <script>
+    (() => {
+      const root = document.getElementById('sa-reasoning-2027');
+      const inputs = [...root.querySelectorAll('input')];
+      const stages = [...root.querySelectorAll('.sa-stage')];
+      const bits = [8, 32, 64];
+      const zeros = Array(64).fill(0);
+      const results = [
+        0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,63,
+        0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,127,
+        ...zeros,
+        0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,
+        0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,0,1,0,3,0,5,0,15,0,1,0,3,0,5,0,31,
+        ...zeros
+      ];
+      function show(mask) {
+        inputs.forEach((input, i) => { input.checked = Boolean(mask & (1 << i)); });
+        const selected = inputs.slice(0,6).filter(input => input.checked).length;
+        root.querySelector('#sa-count').textContent = selected + ' of 6 assumptions granted';
+        const summary = stages.map((stage, i) => {
+          const held = Boolean(results[mask] & bits[i]);
+          const label = held ? 'Conditional' : 'Unsupported';
+          stage.dataset.held = String(held);
+          stage.querySelector('.sa-state').textContent = label;
+          return stage.querySelector('.sa-name').textContent + ' — ' + label;
+        });
+        root.querySelector('#sa-data-flag').hidden = !(mask & 64);
+        root.querySelector('#sa-serial-flag').hidden = !(mask & 128);
+        root.querySelector('#sa-summary').textContent = summary.join('. ');
+      }
+      function restore(saved) {
+        const mask = saved?.privateContent?.sa2027;
+        show(Number.isInteger(mask) && mask >= 0 && mask < 256 ? mask : 7);
+      }
+      inputs.forEach(input => input.addEventListener('change', () => {
+        const mask = inputs.reduce((n, item, i) => n | (item.checked ? 1 << i : 0), 0);
+        show(mask);
+        const active = items => items.filter(item => item.checked).map(item => item.value);
+        window.openai?.setWidgetState?.({
+          modelContent: {assumptions: active(inputs.slice(0,6)), objections: active(inputs.slice(6))},
+          privateContent: {sa2027:mask}
+        }).catch(() => {});
+      }));
+      restore(window.openai?.widgetState);
+      window.addEventListener('openai:set_globals', event => {
+        const globals = event.detail?.globals;
+        if (globals && 'widgetState' in globals) restore(globals.widgetState);
+      });
+    })();
+  </script>
+</div>

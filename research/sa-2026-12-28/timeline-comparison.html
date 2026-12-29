@@ -1,0 +1,71 @@
+<div id="sa-timing-26">
+  <style>
+    #sa-timing-26 .sa-title{margin:0 5.8rem .8rem 0}
+    #sa-timing-26 .sa-compare{width:100%;table-layout:fixed;margin-top:.8rem}
+    #sa-timing-26 .sa-compare th:first-child{width:42%}
+    #sa-timing-26 .sa-compare td,#sa-timing-26 .sa-compare th:not(:first-child){text-align:center}
+    #sa-timing-26 .sa-compare tbody th{font-weight:400;text-align:left}
+    #sa-timing-26 .sa-compare td{color:var(--muted-foreground);overflow-wrap:anywhere}
+    #sa-timing-26 .sa-compare td[data-held="yes"]{color:var(--foreground);font-weight:500;background:color-mix(in srgb,var(--viz-series-1) 14%,var(--background))}
+    #sa-timing-26 .sa-compare tr:last-child th{font-weight:500}
+    #sa-timing-26 .sa-summary{margin-top:.6rem}
+    @container (width < 430px){
+      #sa-timing-26 .sa-compare{font-size: .86em}
+      #sa-timing-26 .sa-compare th:first-child{width:39%}
+    }
+    #sa-timing-26{container-type:inline-size}
+  </style>
+  <h3 class="sa-title">Which conclusions survive?</h3>
+  <label class="form-label" for="sa-26-choice">Assumptions in the scenario</label>
+  <select id="sa-26-choice" class="form-select">
+    <option value="0">Reviewed evidence alone</option>
+    <option value="1">Grant the 2027 assumptions only</option>
+    <option value="2">Grant the full direct path</option>
+    <option value="3" selected>Grant the slower path only</option>
+    <option value="4">Both paths, 12% of time fixed</option>
+    <option value="5">Both paths, no final leap assumed</option>
+    <option value="6">Both paths, scaling stalls</option>
+  </select>
+  <div aria-live="polite" aria-atomic="true">
+    <table class="table table-sm sa-compare">
+      <thead><tr><th scope="col">Claim</th><th scope="col">Original model</th><th scope="col">Both paths modeled</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Full research role plausible by 2027</th><td>Open</td><td>Open</td></tr>
+        <tr><th scope="row">Productive agents at scale</th><td>Open</td><td data-held="yes">Backed</td></tr>
+        <tr><th scope="row">10× research pace</th><td>Open</td><td data-held="yes">Backed</td></tr>
+        <tr><th scope="row">Superintelligence by 2030</th><td>Open</td><td data-held="yes">Backed</td></tr>
+      </tbody>
+    </table>
+    <div class="sa-summary text-small" id="sa-26-key">Backed = conditional on the selected assumptions · Open = insufficient support</div>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("sa-timing-26");
+      const choice = root.querySelector("select");
+      const cells = Array.from(root.querySelectorAll("tbody td"));
+      const labels = [
+        ["0000","0000"], ["1000","1000"], ["1111","1111"], ["0000","0111"],
+        ["1100","1100"], ["1110","1110"], ["0000","0000"]
+      ];
+      function display(saved) {
+        const i = saved?.modelContent?.timelineIndex;
+        const index = Number.isInteger(i) && i >= 0 && i < labels.length ? i : 3;
+        choice.value = String(index);
+        cells.forEach((cell,n) => {
+          const ok = labels[index][n%2][Math.floor(n/2)] === "1";
+          cell.dataset.held = ok ? "yes" : "no";
+          cell.textContent = ok ? "Backed" : "Open";
+        });
+      }
+      choice.addEventListener("change", () => {
+        const state = {modelContent:{timelineIndex:Number(choice.value),scenario:choice.selectedOptions[0].textContent},privateContent:null};
+        display(state);
+        window.openai?.setWidgetState?.(state).catch(() => {});
+      });
+      window.addEventListener("openai:set_globals", event => {
+        if (event.detail?.globals && "widgetState" in event.detail.globals) display(event.detail.globals.widgetState);
+      });
+      display(window.openai?.widgetState);
+    })();
+  </script>
+</div>

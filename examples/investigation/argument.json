@@ -1,0 +1,31 @@
+{
+  "thesis": "standing_demand",
+  "claims": {
+    "full": {"proposition": "All seats at the library were occupied at noon on Sunday."},
+    "queue": {"proposition": "People waited outside the library at noon on Sunday."},
+    "repeats": {"proposition": "All seats are occupied at noon on both of the next two Sundays without festivals."},
+    "passes": {"proposition": "Most visitors that Sunday carried festival passes."},
+    "standing_demand": {"proposition": "Recurring demand explains the Sunday crowd.", "kind": "hypothesis"},
+    "festival": {"proposition": "A one-off festival explains the Sunday crowd.", "kind": "hypothesis"}
+  },
+  "steps": {
+    "infer_demand": {
+      "premises": ["full", "queue", "repeats"],
+      "conclusion": "standing_demand",
+      "warrant": "Repeated crowding on ordinary weekends suggests sustained demand."
+    },
+    "infer_festival": {
+      "premises": ["full", "queue", "passes"],
+      "conclusion": "festival",
+      "warrant": "An unusually large crowd of festival attendees suggests a temporary effect."
+    }
+  },
+  "objections": {
+    "atypical": {
+      "kind": "undercut",
+      "by": "festival",
+      "target": "infer_demand",
+      "reason": "Visitors attending the festival may not reflect routine use of the library."
+    }
+  }
+}

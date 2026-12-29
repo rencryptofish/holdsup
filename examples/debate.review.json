@@ -1,0 +1,42 @@
+{
+  "evidence": [
+    {
+      "claim": "testimony",
+      "stance": "supports",
+      "source": "Fictional principal's statement, meeting minutes, item 2",
+      "note": "Confirms what the principal said."
+    },
+    {
+      "claim": "pilot",
+      "stance": "supports",
+      "source": "Fictional school pilot, matched class logs, weeks 1-4",
+      "note": "Teachers used the same interruption checklist throughout the pilot."
+    },
+    {
+      "claim": "sample",
+      "stance": "supports",
+      "source": "Fictional adult education study, participant table"
+    }
+  ],
+  "assessments": {
+    "expert": {
+      "relevance": "pass",
+      "warrant": "pass",
+      "sufficiency": "pass",
+      "reason": "Accept the principal's educational advice provisionally, subject to objections about its scope."
+    },
+    "local": {
+      "relevance": "pass",
+      "warrant": "pass",
+      "sufficiency": "pass",
+      "reason": "The matched classes and consistent logs support a tentative prediction for one more term."
+    },
+    "transfer": {
+      "relevance": "pass",
+      "warrant": "pass",
+      "sufficiency": "pass",
+      "reason": "The original study gives no basis for transferring the adult result to these children."
+    }
+  },
+  "assumptions": ["decision"]
+}

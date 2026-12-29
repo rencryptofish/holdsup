@@ -1,0 +1,80 @@
+{
+  "source": {
+    "speaker": "Hypothetical columnist",
+    "context": "Illustration using Toronto Public Library's Sunday expansion and mid-October through December 2025 versus the same period in 2024. The argument is invented.",
+    "text": "The library expanded Sunday hours. Sunday visits rose by 50%. That proves total visits rose. The longer hours caused the increase. We should keep Sunday hours. Some residents can only visit on Sundays. That alone is reason enough."
+  },
+  "thesis": "keep",
+  "claims": {
+    "expanded": {
+      "kind": "observation",
+      "quote": "The library expanded Sunday hours.",
+      "proposition": "Toronto Public Library expanded Sunday opening in October 2025."
+    },
+    "sundays": {
+      "kind": "observation",
+      "quote": "Sunday visits rose by 50%.",
+      "proposition": "Toronto Public Library recorded 50% more Sunday visits in mid-October through December 2025 than in the same period in 2024."
+    },
+    "total": {
+      "kind": "observation",
+      "quote": "total visits rose.",
+      "proposition": "Across all days, visits to Toronto Public Library increased over the same comparison period."
+    },
+    "caused": {
+      "kind": "causal",
+      "quote": "The longer hours caused the increase.",
+      "proposition": "Expanded Sunday hours caused the increase in total visits."
+    },
+    "keep": {
+      "kind": "recommendation",
+      "quote": "We should keep Sunday hours.",
+      "proposition": "Toronto Public Library should keep opening on Sundays."
+    },
+    "access": {
+      "kind": "observation",
+      "quote": "Some residents can only visit on Sundays.",
+      "question": "Which residents would lose their only feasible visiting day?",
+      "proposition": "Some residents have no feasible day to visit except Sunday."
+    }
+  },
+  "steps": {
+    "scope": {
+      "premises": ["sundays"],
+      "conclusion": "total",
+      "scheme": "COMPOSITION",
+      "force": "necessary",
+      "warrant": "The combined visit count for the other six days held steady.",
+      "warrant_origin": "reconstructed",
+      "question": "How did visits on the other six days change over the same period?"
+    },
+    "attribution": {
+      "premises": ["expanded", "total"],
+      "conclusion": "caused",
+      "scheme": "CORRELATION_TO_CAUSE",
+      "force": "defeasible",
+      "warrant": "Underlying demand was stable and no concurrent change plausibly explains the increase.",
+      "warrant_origin": "reconstructed",
+      "question": "What happened at otherwise similar libraries whose opening hours stayed the same?"
+    },
+    "usage": {
+      "premises": ["caused"],
+      "conclusion": "keep",
+      "scheme": "POSITIVE_CONSEQUENCES",
+      "force": "defeasible",
+      "warrant": "The extra visits justify the cost of keeping Sunday hours.",
+      "warrant_origin": "reconstructed",
+      "question": "Would spending the same budget another way serve more readers?"
+    },
+    "inclusion": {
+      "premises": ["access"],
+      "conclusion": "keep",
+      "scheme": "POSITIVE_VALUES",
+      "force": "defeasible",
+      "warrant": "Preserving access for Sunday-only readers is sufficient reason to keep the hours.",
+      "warrant_origin": "stated",
+      "warrant_quote": "That alone is reason enough.",
+      "question": "Would a different schedule give those residents the same access?"
+    }
+  }
+}

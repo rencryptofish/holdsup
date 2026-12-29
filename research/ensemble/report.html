@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HoldsUp · How the readers changed argument fidelity</title>
+<style>
+:root {
+  color-scheme:light; --paper:#fcfcfb; --ink:#0b0b0b; --sub:#52514e; --accent:#2a78d6;
+  --rule:#d8d8d3; --grid:#e9e9e5; --shade:#f0f0ec; --zero:#85857e;
+}
+@media(prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark; --paper:#1a1a19; --ink:#fff; --sub:#c3c2b7; --accent:#3987e5;
+    --rule:#42423e; --grid:#30302e; --shade:#2b2b29; --zero:#94948e;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:35px 44px}
+header,.options,.head,.plotrow,.tickline{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:14px}
+header small{font-size:12px;font-weight:600;color:var(--sub);letter-spacing:.09em;text-transform:uppercase}
+.brand{font-weight:700;letter-spacing:-.04em;font-size:21px}
+h1{text-wrap:balance;max-width:940px;font:normal clamp(33px,4.5vw,54px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:28px 0 14px}
+p{margin:0;color:var(--sub);max-width:810px}
+.lede{font-size:17px}
+.options{flex-wrap:wrap;gap:10px 20px;justify-content:space-between;margin:26px 0 17px}
+.switch{display:flex;border:1px solid var(--rule);padding:3px;border-radius:7px;gap:2px}
+button,summary{color:var(--ink);cursor:pointer;font:inherit}
+button{font-size:14px;font-weight:550;background:transparent;border:0;padding:7px 12px;border-radius:4px}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+button:focus-visible,.mark:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.unit{font-size:13px;color:var(--sub)}
+.unit strong{color:var(--ink);display:block}
+.chart{border-top:1px solid var(--rule);padding-bottom:5px}
+.head{justify-content:space-between;margin-top:13px;gap:15px;font-size:14px}
+.head strong{font-size:16px}
+.head span{color:var(--sub);font-size:13px}
+.head:after{content:"";border-top:1px solid var(--rule);flex:1}
+.plotrow,.tickline{display:grid;grid-template-columns:190px minmax(0,1fr) 165px;gap:28px}
+.plotrow{height:38px}
+.name{font-size:15px}
+.score{text-align:right;font-size:15px;font-weight:600;white-space:nowrap}
+.score span{color:var(--sub);font-weight:400}
+.plot{position:relative;height:100%}
+.grid{position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:var(--grid)}
+.grid.zero{background:var(--zero)}
+.band{position:absolute;left:var(--start);top:calc(50% - 1px);width:var(--width);background:var(--accent);height:2px}
+.mark{position:absolute;left:var(--center);top:50%;width:32px;height:32px;padding:0;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;z-index:1}
+.mark:before{content:"";width:11px;height:11px;background:var(--accent);border:2px solid var(--paper);border-radius:50%}
+.mark:hover:before,.mark:focus-visible:before,.mark[aria-expanded="true"]:before{box-shadow:0 0 0 1px var(--ink)}
+.tickline{margin-top:0;padding-top:16px;font-size:12px;color:var(--sub)}
+.ticks{height:20px;position:relative}
+.tick{position:absolute;left:var(--x);transform:translateX(-50%);white-space:nowrap}
+.tickline>:last-child{text-align:right}
+#tip{position:fixed;max-width:min(305px,calc(100vw - 20px));padding:11px 14px;box-shadow:0 3px 14px #0002;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--sub);font-size:14px;pointer-events:none;z-index:3}
+#tip strong{display:block;color:var(--ink);font-size:16px;margin-bottom:3px}
+details{border-block:1px solid var(--rule);margin:18px 0;padding:12px 0;font-size:14px}
+summary{font-weight:600}
+.table-scroll{overflow:auto;padding-top:10px}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:13px;white-space:nowrap}
+th,td{border-bottom:1px solid var(--grid);padding:9px 8px}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;color:var(--sub)}
+tbody th{font-weight:400}
+footer p{font-size:13px;margin-top:7px;max-width:100%}
+footer b{color:var(--ink)}
+.raw{border-top:1px solid var(--rule);margin-top:26px;padding:20px 0 8px}
+.raw h2{font:normal clamp(25px,3vw,33px)/1.14 Georgia,serif;letter-spacing:-.025em;margin:0 0 10px}
+.raw p{font-size:15px;max-width:890px}
+.raw .caption{font-size:13px;margin-top:10px}
+#passages td:nth-child(4){font-weight:700}
+@media(max-width:720px){
+ main{padding:20px}
+ header small{font-size:10px;letter-spacing:.04em}
+ .brand{font-size:18px}
+ h1{margin-top:22px}
+ .lede{font-size:15px}
+ .options{margin:18px 0 14px}
+ .switch{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .switch button{flex:1}
+ .unit strong{display:inline}
+ .unit strong:after{content:" · "}
+ .plotrow,.tickline{grid-template-columns:1fr auto;gap:0 8px}
+ .plotrow{height:65px}
+ .name,.score{font-size:14px}
+ .plot,.ticks{grid-row:2;grid-column:1/-1;margin:0 13px;height:32px}
+ .tickline{padding-top:10px}
+ .tickline>:first-child,.tickline>:last-child{display:none}
+ .head{margin:9px 0 5px}
+ .head:after{display:none}
+ .head strong{font-size:15px}
+ .tick{font-size:11px}
+ .raw table{white-space:normal;font-size:12px}
+ .raw th,.raw td{padding:9px 4px}
+ .raw table tr{display:grid;grid-template-columns:repeat(5,1fr);align-items:stretch}
+ .raw table tr>:first-child{grid-column:1/-1;font-weight:600;border:none;padding-bottom:2px}
+ .raw table thead tr>:first-child{display:none}
+ .raw table td:first-of-type,.raw table thead th:nth-child(2){text-align:left}
+ .raw table td{font-size:clamp(10px,2.9vw,12px)}
+}
+@media(forced-colors:active){
+ .mark:before,.band,.grid.zero{background:CanvasText;forced-color-adjust:none}
+}
+@media print{
+ :root{--ink:black;--sub:#444;--paper:white;--accent:#111;--grid:#eee;--zero:#555}
+ main{padding:0}#tip,.switch{display:none}*{print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">HoldsUp</div><small>Counterfactual fidelity · v1</small></header>
+<h1>Review gains varied with the readers</h1>
+<p class="lede" id="summary" aria-live="polite"></p>
+<div class="options">
+  <div class="unit"><strong>Change in fidelity, percentage points</strong>Dots show the average change. Lines show 95% intervals.</div>
+  <div class="switch" role="group" aria-label="Review method and experiment">
+    <button id="one" aria-pressed="false">First pass only</button>
+    <button id="two" aria-pressed="true">Both passes</button>
+    <button id="search" aria-pressed="false">Paired search</button>
+    <button id="repeat" aria-pressed="false">Paired repeat</button>
+  </div>
+</div>
+<div id="chart" class="chart" role="group" aria-label="Fidelity changes by collection and starting draft"></div>
+<div id="tip" role="tooltip" hidden></div>
+<details><summary>See intervals, false acceptances and decisive changes</summary>
+<div class="table-scroll" tabindex="0">
+<table aria-label="Full benchmark results"><thead><tr>
+<th>Collection and draft</th><th>Fidelity</th><th>Gain</th><th>95% interval</th><th>False accepts</th><th>Decisive probes passed</th><th>Win / tie / loss</th>
+</tr></thead><tbody id="values"></tbody></table>
+</div></details>
+<footer>
+<p><b>How to read this.</b> Each row compares a draft with its reviewed graph. Each argument counts equally. Fidelity requires both the right verdicts and the right reasoning before and after a change in evidence.</p>
+<p id="method"></p>
+<p><b>What was held back.</b> We tuned on the original and transfer collections. The reserved passages were scored after the first search and excluded from later trials. New readers saw the same public texts in fresh contexts.</p>
+<p><b>Uncertainty.</b> The intervals resample whole topics 10,000 times. Each of 23 original texts without a topic is treated separately. Intervals describe these samples and omit uncertainty from tuning, shared examples and model variation.</p>
+</footer>
+<section class="raw">
+<h2>Getting the verdict right can hide a wrong explanation</h2>
+<p>These separate tests start with full passages. The first three scores compare a plain reading, six worked examples and an additional check for expressed certainty. The final columns show how the last reading fared when we looked at the verdicts and the reasoning separately.</p>
+<div class="table-scroll" tabindex="0">
+<table aria-label="Raw passage results">
+<thead><tr><th>Passages and draft</th><th>Plain</th><th>With examples</th><th>With check</th><th>Verdicts only</th><th>Right verdicts, wrong path</th></tr></thead>
+<tbody id="passages">
+<tr><th scope="row">Original 18 · archived</th><td>50.03%</td><td>56.48%</td><td>62.04%</td><td>81.22%</td><td>22 / 111</td></tr>
+<tr><th scope="row">Original 18 · fresh</th><td>31.88%</td><td>54.10%</td><td>57.80%</td><td>81.22%</td><td>27 / 111</td></tr>
+<tr><th scope="row">New 24 · fresh</th><td>20.63%</td><td>26.29%</td><td>29.96%</td><td>91.07%</td><td>96 / 163</td></tr>
+<tr><th scope="row">Earlier 30 · archived</th><td>63.33%</td><td>63.33%</td><td>63.33%</td><td>96.67%</td><td>6 / 90</td></tr>
+</tbody>
+</table>
+</div>
+<p class="caption">Scores give each argument equal weight. The last column counts interventions. The 24 new texts were written in separate assistant sessions with no access to the earlier cases. All four rows use fictional English passages with a single reference reading and no independent human adjudication.</p>
+</section>
+<noscript>Enable JavaScript to explore the local results, or read the tables in the accompanying report.</noscript>
+</main>
+<script type="application/json" id="measurements">[{"collection":"Original","n":94,"reader":"Archived draft","stage":1,"low":4.760754802056821,"high":13.052207839850286,"gain":8.93993431384778,"start":56.988608726852284,"end":65.92854304070008,"wins":13,"losses":2,"ties":79,"negatives":2644,"false0":215,"false1":146,"decisive":950,"correct0":523,"correct1":608},{"collection":"Original","n":94,"reader":"Archived draft","stage":2,"low":4.822109756591098,"high":16.079776446829232,"gain":10.325868119994354,"start":56.988608726852284,"end":67.31447684684665,"wins":16,"losses":4,"ties":74,"negatives":2644,"false0":215,"false1":149,"decisive":950,"correct0":523,"correct1":634},{"collection":"Original","n":94,"reader":"Fresh draft","stage":1,"low":1.070137313856065,"high":14.449390720225619,"gain":7.9370666285558436,"start":54.73117583801387,"end":62.668242466569716,"wins":12,"losses":3,"ties":79,"negatives":2644,"false0":242,"false1":145,"decisive":950,"correct0":504,"correct1":594},{"collection":"Original","n":94,"reader":"Fresh draft","stage":2,"low":1.7661406483246356,"high":17.99035321564194,"gain":9.851115936222174,"start":54.73117583801387,"end":64.58229177423604,"wins":15,"losses":4,"ties":75,"negatives":2644,"false0":242,"false1":145,"decisive":950,"correct0":504,"correct1":614},{"collection":"Original","n":94,"reader":"Post-selection draft","stage":1,"low":1.3868127070295357,"high":10.11161492453949,"gain":6.154772236356196,"start":53.597588967597964,"end":59.75236120395415,"wins":8,"losses":4,"ties":82,"negatives":2644,"false0":337,"false1":293,"decisive":950,"correct0":479,"correct1":553},{"collection":"Original","n":94,"reader":"Post-selection draft","stage":2,"low":1.6176506748192216,"high":12.986594861694702,"gain":7.681705704779026,"start":53.597588967597964,"end":61.279294672376984,"wins":11,"losses":6,"ties":77,"negatives":2644,"false0":337,"false1":293,"decisive":950,"correct0":479,"correct1":567},{"collection":"Original","n":94,"reader":"Archived, new checks","stage":1,"low":-3.4416260822510814,"high":5.167233560090702,"gain":0.7573454913880446,"start":56.988608726852284,"end":57.745954218240335,"wins":4,"losses":3,"ties":87,"negatives":2644,"false0":215,"false1":174,"decisive":950,"correct0":523,"correct1":539},{"collection":"Original","n":94,"reader":"Archived, new checks","stage":2,"low":-6.6545831943664,"high":3.5008897313614122,"gain":-1.7821191620093473,"start":56.988608726852284,"end":55.20648956484294,"wins":4,"losses":7,"ties":83,"negatives":2644,"false0":215,"false1":177,"decisive":950,"correct0":523,"correct1":527},{"collection":"Original","n":94,"reader":"All new readings","stage":1,"low":-1.8673284776082937,"high":9.270772352836595,"gain":3.8059233847286906,"start":53.47654081753726,"end":57.282464202265956,"wins":10,"losses":3,"ties":81,"negatives":2644,"false0":225,"false1":191,"decisive":950,"correct0":459,"correct1":549},{"collection":"Original","n":94,"reader":"All new readings","stage":2,"low":-1.1870236739253772,"high":9.270694572460854,"gain":4.2863354076939055,"start":53.47654081753726,"end":57.762876225231174,"wins":14,"losses":6,"ties":74,"negatives":2644,"false0":225,"false1":188,"decisive":950,"correct0":459,"correct1":559},{"collection":"Original","n":94,"reader":"Archived draft","stage":3,"low":-1.8053113532757483,"high":12.161837711534476,"gain":5.102933080256708,"start":56.988608726852284,"end":62.091541807108996,"wins":11,"losses":5,"ties":78,"negatives":2644,"false0":215,"false1":164,"decisive":950,"correct0":523,"correct1":575},{"collection":"Original","n":94,"reader":"Archived draft","stage":4,"low":-1.3056791044151892,"high":12.27191014659623,"gain":5.462619170896814,"start":56.988608726852284,"end":62.451227897749106,"wins":11,"losses":4,"ties":79,"negatives":2644,"false0":215,"false1":166,"decisive":950,"correct0":523,"correct1":567},{"collection":"Original","n":94,"reader":"Fresh draft","stage":3,"low":-3.3980597491034077,"high":14.398102952478045,"gain":5.74329566808523,"start":54.73117583801387,"end":60.47447150609909,"wins":13,"losses":5,"ties":76,"negatives":2644,"false0":242,"false1":177,"decisive":950,"correct0":504,"correct1":575},{"collection":"Original","n":94,"reader":"Fresh draft","stage":4,"low":0.380385670615934,"high":16.338545137178393,"gain":8.586929575548924,"start":54.73117583801387,"end":63.31810541356278,"wins":15,"losses":6,"ties":73,"negatives":2644,"false0":242,"false1":171,"decisive":950,"correct0":504,"correct1":587},{"collection":"Original","n":94,"reader":"Post-selection draft","stage":3,"low":-0.25217772401160565,"high":11.807431505221846,"gain":5.890408083007829,"start":53.597588967597964,"end":59.48799705060579,"wins":10,"losses":4,"ties":80,"negatives":2644,"false0":337,"false1":289,"decisive":950,"correct0":479,"correct1":550},{"collection":"Original","n":94,"reader":"Post-selection draft","stage":4,"low":-1.4555276907625723,"high":11.641840349438557,"gain":5.185311133916371,"start":53.597588967597964,"end":58.782900101514336,"wins":10,"losses":6,"ties":78,"negatives":2644,"false0":337,"false1":291,"decisive":950,"correct0":479,"correct1":530},{"collection":"Original","n":94,"reader":"Replication draft","stage":3,"low":1.8271923349812493,"high":14.63635758830171,"gain":8.555779623946632,"start":53.47654081753726,"end":62.032320441483904,"wins":17,"losses":6,"ties":71,"negatives":2644,"false0":225,"false1":163,"decisive":950,"correct0":459,"correct1":585},{"collection":"Original","n":94,"reader":"Replication draft","stage":4,"low":0.6829882581718568,"high":15.304202108801928,"gain":8.64402483465597,"start":53.47654081753726,"end":62.120565652193235,"wins":17,"losses":7,"ties":70,"negatives":2644,"false0":225,"false1":210,"decisive":950,"correct0":459,"correct1":562},{"collection":"Original","n":94,"reader":"All new readings","stage":4,"low":-1.6555168163405827,"high":14.598977353552849,"gain":6.53541413047637,"start":52.46646911555302,"end":59.00188324602939,"wins":16,"losses":9,"ties":69,"negatives":2644,"false0":303,"false1":296,"decisive":950,"correct0":453,"correct1":523},{"collection":"Transfer","n":114,"reader":"Fresh draft","stage":1,"low":-3.0398544646366963,"high":2.427560232064967,"gain":-0.20004879581263785,"start":39.30577216976675,"end":39.10572337395411,"wins":4,"losses":3,"ties":107,"negatives":5006,"false0":927,"false1":917,"decisive":1850,"correct0":594,"correct1":592},{"collection":"Transfer","n":114,"reader":"Fresh draft","stage":2,"low":-3.602389934647453,"high":3.4715057056239944,"gain":-0.05671292805335199,"start":39.30577216976675,"end":39.24905924171339,"wins":6,"losses":5,"ties":103,"negatives":5006,"false0":927,"false1":934,"decisive":1850,"correct0":594,"correct1":565},{"collection":"Transfer","n":114,"reader":"Post-selection draft","stage":1,"low":-3.60311021404941,"high":1.9888501557260372,"gain":-0.6625652214778118,"start":38.534096630630536,"end":37.87153140915272,"wins":6,"losses":5,"ties":103,"negatives":5006,"false0":1055,"false1":975,"decisive":1850,"correct0":594,"correct1":580},{"collection":"Transfer","n":114,"reader":"Post-selection draft","stage":2,"low":-3.2410660647453353,"high":3.176325331550664,"gain":-0.019976815731511388,"start":38.534096630630536,"end":38.514119814899026,"wins":8,"losses":6,"ties":100,"negatives":5006,"false0":1055,"false1":981,"decisive":1850,"correct0":594,"correct1":592},{"collection":"Transfer","n":114,"reader":"All new readings","stage":1,"low":1.0104641788137858,"high":7.968819112572054,"gain":4.317029968048988,"start":35.163956507451715,"end":39.48098647550071,"wins":11,"losses":3,"ties":100,"negatives":5006,"false0":1151,"false1":1054,"decisive":1850,"correct0":503,"correct1":661},{"collection":"Transfer","n":114,"reader":"All new readings","stage":2,"low":0.5416918230709415,"high":8.94987146057906,"gain":4.643137634876877,"start":35.163956507451715,"end":39.807094142328594,"wins":14,"losses":4,"ties":96,"negatives":5006,"false0":1151,"false1":1043,"decisive":1850,"correct0":503,"correct1":652},{"collection":"Transfer","n":114,"reader":"Fresh draft","stage":3,"low":-4.679797485298544,"high":6.619867785648585,"gain":1.0617076280331659,"start":39.30577216976675,"end":40.36747979779991,"wins":9,"losses":7,"ties":98,"negatives":5006,"false0":927,"false1":824,"decisive":1850,"correct0":594,"correct1":655},{"collection":"Transfer","n":114,"reader":"Fresh draft","stage":4,"low":-5.003121537560639,"high":4.58868045322207,"gain":0.011348170184080639,"start":39.30577216976675,"end":39.317120339950826,"wins":9,"losses":8,"ties":97,"negatives":5006,"false0":927,"false1":829,"decisive":1850,"correct0":594,"correct1":624},{"collection":"Transfer","n":114,"reader":"Post-selection draft","stage":3,"low":-5.056683351788748,"high":6.685639207753782,"gain":0.8124830913500163,"start":38.534096630630536,"end":39.346579721980554,"wins":15,"losses":9,"ties":90,"negatives":5006,"false0":1055,"false1":909,"decisive":1850,"correct0":594,"correct1":653},{"collection":"Transfer","n":114,"reader":"Post-selection draft","stage":4,"low":-7.4068549064479114,"high":4.56710534950484,"gain":-1.2185499716852983,"start":38.534096630630536,"end":37.31554665894524,"wins":10,"losses":8,"ties":96,"negatives":5006,"false0":1055,"false1":935,"decisive":1850,"correct0":594,"correct1":639},{"collection":"Transfer","n":114,"reader":"Replication draft","stage":3,"low":-3.11641639552792,"high":8.360913875636571,"gain":2.3791963782072623,"start":35.163956507451715,"end":37.543152885658984,"wins":14,"losses":11,"ties":89,"negatives":5006,"false0":1151,"false1":1001,"decisive":1850,"correct0":503,"correct1":640},{"collection":"Transfer","n":114,"reader":"Replication draft","stage":4,"low":-1.6640901141399016,"high":9.436412750509582,"gain":3.551563229098177,"start":35.163956507451715,"end":38.71551973654989,"wins":13,"losses":6,"ties":95,"negatives":5006,"false0":1151,"false1":1004,"decisive":1850,"correct0":503,"correct1":665},{"collection":"Transfer","n":114,"reader":"All new readings","stage":4,"low":-3.1819146073483515,"high":8.037218195729707,"gain":2.3766378665963153,"start":34.867832954082935,"end":37.24447082067925,"wins":11,"losses":5,"ties":98,"negatives":5006,"false0":1073,"false1":976,"decisive":1850,"correct0":528,"correct1":636},{"collection":"Reserved","n":23,"reader":"Fresh draft","stage":1,"low":0.0,"high":0.0,"gain":0.0,"start":49.860646599777034,"end":49.860646599777034,"wins":0,"losses":0,"ties":23,"negatives":558,"false0":112,"false1":102,"decisive":168,"correct0":117,"correct1":117},{"collection":"Reserved","n":23,"reader":"Fresh draft","stage":2,"low":-8.6677367576244,"high":0.0,"gain":-2.638006839276991,"start":49.860646599777034,"end":47.222639760500044,"wins":0,"losses":1,"ties":22,"negatives":558,"false0":112,"false1":102,"decisive":168,"correct0":117,"correct1":98},{"collection":"Reserved","n":23,"reader":"Post-selection draft","stage":1,"low":0.0,"high":17.121992857765004,"gain":7.562664970101832,"start":46.64580771663173,"end":54.20847268673356,"wins":3,"losses":0,"ties":20,"negatives":558,"false0":212,"false1":102,"decisive":168,"correct0":84,"correct1":119},{"collection":"Reserved","n":23,"reader":"Post-selection draft","stage":2,"low":0.0,"high":17.121992857765004,"gain":7.562664970101832,"start":46.64580771663173,"end":54.20847268673356,"wins":3,"losses":0,"ties":20,"negatives":558,"false0":212,"false1":102,"decisive":168,"correct0":84,"correct1":119}]</script>
+<script>
+const data=JSON.parse(document.querySelector('#measurements').textContent);
+const chart=document.querySelector('#chart'),tip=document.querySelector('#tip');
+const table=document.querySelector('#values');
+let current=null;
+const $=id=>document.getElementById(id);
+const num=n=>n.toFixed(2).replace('-','−');
+const pp=n=>(n>0?'+':'')+num(n);
+const px=n=>((n+10)*100/30)+'%';
+function add(parent,tag,cls,str){
+ const node=document.createElement(tag);
+ if(cls)node.className=cls;
+ if(str!==undefined)node.textContent=str;
+ parent.append(node);
+ return node;
+}
+function hide(){
+ if(current)current.setAttribute('aria-expanded','false');
+ current=null; tip.hidden=true;
+}
+function reveal(button,row){
+ hide(); current=button; button.setAttribute('aria-expanded','true');
+ tip.replaceChildren();
+ add(tip,'strong','',pp(row.gain)+' percentage points');
+ add(tip,'div','',row.collection+' · '+row.reader);
+ add(tip,'div','', '95% interval '+pp(row.low)+' to '+pp(row.high));
+ add(tip,'div','',row.wins+' wins, '+row.ties+' ties, '+row.losses+' losses');
+ tip.hidden=false;
+ const target=button.getBoundingClientRect();
+ const box=tip.getBoundingClientRect();
+ tip.style.left=Math.max(9,Math.min(window.innerWidth-box.width-9,target.left+16-box.width/2))+'px';
+ tip.style.top=(target.top>box.height+12?target.top-box.height-6:target.bottom+6)+'px';
+}
+function render(stage){
+ hide(); chart.replaceChildren();table.replaceChildren();
+ ['one','two','search','repeat'].forEach((key,i)=>$(key).setAttribute('aria-pressed',stage===i+1));
+ const rows=data.filter(v=>v.stage===stage);
+ const start=rows[0];
+ const original=rows.filter(d=>d.collection==='Original');
+ const transfer=rows.filter(d=>d.collection==='Transfer');
+ const fresh=group=>pp(group.find(d=>d.reader==='All new readings').gain);
+ const range=group=>pp(Math.min(...group.map(d=>d.gain)))+' to '+pp(Math.max(...group.map(d=>d.gain)));
+ if(stage<=2){
+  $('summary').textContent='Review raised the archived score from '+num(start.start)+'% to '+num(start.end)+'%. With fresh readers in every role, the change was '+fresh(original)+' points on the original texts and '+fresh(transfer)+' on transfer.';
+  $('method').textContent='The first pass combines a draft with an example-guided reading and a revision. A second pass can revisit unchanged drafts. The first three original rows share reviewers. The last two use a new group of reviewers.';
+ }else if(stage===3){
+  $('summary').textContent='Pairing one revision from each earlier study gave gains of '+range(original)+' points on the original texts and '+range(transfer)+' on transfer. These texts helped select the rule.';
+  $('method').textContent='In the paired search, the draft and two revisions vote once each. We tried 249 settings in two orders. This view shows the selected procedure with the original reviewer first.';
+ }else{
+  $('summary').textContent='We froze the paired rule and asked two new groups for revisions. With a new starting draft as well, the change was '+fresh(original)+' points on the original texts and '+fresh(transfer)+' on transfer.';
+  $('method').textContent='The repeat uses the same new pair of revisions across the starting drafts. Each revision draws on corrected examples from other topic groups. Only the final row in each collection uses fresh readings in every role.';
+ }
+ const axis=add(chart,'div','tickline');
+ add(axis,'span','','Starting point'); const labels=add(axis,'div','ticks');
+ add(axis,'span','','Before → after');
+ const ticks=[-10,-5,0,5,10,15,20];
+ for(const t of ticks)add(labels,'span','tick',(t>0?'+':'')+String(t).replace('-','−')).style.setProperty('--x',px(t));
+ let name='';
+ for(const d of rows){
+  if(d.collection!==name){
+    name=d.collection;
+    const head=add(chart,'div','head');add(head,'strong','',name);add(head,'span','',d.n+' arguments');
+  }
+  const row=add(chart,'div','plotrow');add(row,'div','name',d.reader);
+  const plot=add(row,'div','plot');
+  for(const t of ticks)add(plot,'span',t===0?'grid zero':'grid').style.setProperty('--x',px(t));
+  const band=add(plot,'span','band');
+  band.style.setProperty('--start',px(d.low));band.style.setProperty('--width',((d.high-d.low)*100/30)+'%');
+  const mark=add(plot,'button','mark');mark.style.setProperty('--center',px(d.gain));
+  mark.setAttribute('aria-label',name+', '+d.reader+', '+pp(d.gain)+' points, interval '+pp(d.low)+' to '+pp(d.high));
+  mark.setAttribute('aria-expanded','false');
+  mark.onpointerenter=mark.onfocus=mark.onclick=()=>reveal(mark,d);
+  mark.onpointerleave=mark.onblur=()=>{if(current===mark)hide()};
+  const score=add(row,'div','score');add(score,'span','',num(d.start)+'% → ');score.append(num(d.end)+'%');
+  const tr=add(table,'tr');
+  add(tr,'th','',name+' · '+d.reader).scope='row';
+  for(const value of [score.textContent,pp(d.gain),pp(d.low)+' to '+pp(d.high),
+    d.false0+' → '+d.false1+' / '+d.negatives,d.correct0+' → '+d.correct1+' / '+d.decisive,
+    d.wins+' / '+d.ties+' / '+d.losses])add(tr,'td','',value);
+ }
+}
+$('one').onclick=()=>render(1);$('two').onclick=()=>render(2);
+$('search').onclick=()=>render(3);$('repeat').onclick=()=>render(4);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+window.addEventListener('scroll',hide,{passive:true});
+window.addEventListener('resize',hide);
+render(2);
+</script>
+</body>
+</html>

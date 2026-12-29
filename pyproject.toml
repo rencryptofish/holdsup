@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "holdsup"
+version = "0.6.0"
+description = "Check evidence, inferences and objections in structured natural-language arguments."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.10,<3",
+    "z3-solver>=4.13,<6",
+]
+
+[project.scripts]
+holdsup = "holdsup.cli:main"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.120",
+    "jsonschema>=4.23",
+    "mypy>=1.14",
+    "pytest>=8.3",
+    "pytest-cov>=6",
+    "python-argumentation==2.0.2",
+    "ruff>=0.11",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/holdsup"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src", "/tests", "/docs", "/examples", "/benchmarks",
+    "/README.md", "/pyproject.toml", "/uv.lock",
+    "/research/audit_02.py", "/research/holdsup-02-audit.md",
+    "/research/holdsup-03.md",
+    "/research/fidelity-next/*.py", "/research/fidelity-next/*.md", "/research/fidelity-next/*.json",
+    "/research/ensemble/*.py", "/research/ensemble/*.md", "/research/ensemble/*.json",
+    "/research/ensemble/report.html",
+    "/research/sa-2026-12-28/*.py", "/research/sa-2026-12-28/*.json",
+    "/research/sa-2026-12-28/README.md",
+    "/research/sa-2026-12-28/graphs/README.md", "/research/sa-2026-12-28/graphs/build.py",
+    "/research/sa-2026-12-28/graphs/*.dot", "/research/sa-2026-12-28/graphs/*.svg",
+    "/research/sa-2026-12-28/graphs/timeline.png",
+    "/output/pdf/situational-awareness-argument-maps.pdf",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "research/fidelity-next", "research/ensemble"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+strict = true
+files = ["src/holdsup", "tests/test_typed_api.py"]
+
+[[tool.mypy.overrides]]
+module = "z3.*"
+ignore_missing_imports = true

@@ -1,0 +1,18 @@
+{
+  "check": {
+    "symbols": {
+      "hardware": "real",
+      "efficiency": "real"
+    },
+    "premises": {
+      "hardware_band": "hardware >= 2 and hardware <= 3",
+      "algorithm_band": "efficiency >= 1 and efficiency <= 3"
+    },
+    "conclusion": "hardware + efficiency >= 5"
+  },
+  "expression": "efficiency",
+  "given": [
+    "hardware == 3"
+  ],
+  "require_conclusion": true
+}

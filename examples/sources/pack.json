@@ -1,0 +1,43 @@
+{
+  "documents": {
+    "minutes": {
+      "title": "Trial meeting",
+      "text": "Meeting notes\nAda: The hall filled twice."
+    },
+    "policy": {
+      "text": "If the hall reaches capacity twice, renew the trial.\nRenew the trial."
+    },
+    "ledger": {
+      "role": "evidence",
+      "text": "The hall reached capacity on two evenings.",
+      "snapshot": "trial-1",
+      "published_on": "2026-09-04"
+    }
+  },
+  "claims": {
+    "full": {"document": "minutes"},
+    "renew": {"document": "policy"}
+  },
+  "warrants": {
+    "rule": {"document": "policy"}
+  },
+  "findings": {
+    "count": {
+      "document": "ledger",
+      "attestation": {
+        "decision": "accepted",
+        "evaluator": "Sam",
+        "reviewed_on": "2026-09-05",
+        "reason": "The ledger covers the same trial. Each evening counted once when the hall reached capacity."
+      }
+    }
+  },
+  "passages": [
+    {
+      "document": "minutes",
+      "quote": "Meeting notes",
+      "disposition": "omitted",
+      "reason": "This is the heading of the minutes."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "explanations": {
+    "regulars": {
+      "description": "Persistent demand alone accounts for the crowd.",
+      "claim": "standing_demand",
+      "predictions": {"full": "present", "queue": "present", "repeats": "present", "passes": "absent"}
+    },
+    "event": {
+      "description": "Festival overflow alone accounts for the crowd.",
+      "claim": "festival",
+      "predictions": {"full": "present", "queue": "present", "repeats": "absent", "passes": "present"}
+    }
+  },
+  "tests": {
+    "repeats": {"question": "Are all seats occupied at noon on each of the next two non-festival Sundays?", "cost": 2, "feasible": true},
+    "passes": {"question": "Can reconciled attendance records establish whether most visitors had passes?", "cost": 7, "feasible": true}
+  },
+  "budget": 5
+}

@@ -1,0 +1,583 @@
+{
+  "both_routes": {
+    "agi_2027": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "autonomy",
+            "sustain",
+            "transfer"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall"
+        ],
+        "on": [
+          "autonomy",
+          "sustain",
+          "transfer"
+        ]
+      }
+    },
+    "early": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [],
+          "on": [
+            "start"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [],
+        "on": [
+          "start"
+        ]
+      }
+    },
+    "fast": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall",
+            "serial_limit"
+          ],
+          "on": [
+            "autonomy",
+            "compress",
+            "deploy",
+            "sustain",
+            "transfer"
+          ]
+        },
+        {
+          "off": [
+            "data_wall",
+            "serial_limit"
+          ],
+          "on": [
+            "compress",
+            "deploy",
+            "expand",
+            "finish",
+            "start",
+            "sustain",
+            "triple"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "compress",
+          "deploy",
+          "sustain"
+        ]
+      }
+    },
+    "fleet": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "autonomy",
+            "deploy",
+            "sustain",
+            "transfer"
+          ]
+        },
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "deploy",
+            "expand",
+            "finish",
+            "start",
+            "sustain",
+            "triple"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall"
+        ],
+        "on": [
+          "deploy",
+          "sustain"
+        ]
+      }
+    },
+    "near": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "expand",
+            "start",
+            "sustain"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall"
+        ],
+        "on": [
+          "expand",
+          "start",
+          "sustain"
+        ]
+      }
+    },
+    "ready": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "autonomy",
+            "sustain",
+            "transfer"
+          ]
+        },
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "expand",
+            "finish",
+            "start",
+            "sustain",
+            "triple"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall"
+        ],
+        "on": [
+          "sustain"
+        ]
+      }
+    },
+    "super_2030": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall",
+            "serial_limit"
+          ],
+          "on": [
+            "autonomy",
+            "compress",
+            "deploy",
+            "leap",
+            "sustain",
+            "transfer"
+          ]
+        },
+        {
+          "off": [
+            "data_wall",
+            "serial_limit"
+          ],
+          "on": [
+            "compress",
+            "deploy",
+            "expand",
+            "finish",
+            "leap",
+            "start",
+            "sustain",
+            "triple"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "compress",
+          "deploy",
+          "leap",
+          "sustain"
+        ]
+      }
+    },
+    "three": {
+      "baseline": "unsupported",
+      "conditions": [
+        {
+          "off": [
+            "data_wall"
+          ],
+          "on": [
+            "expand",
+            "start",
+            "sustain",
+            "triple"
+          ]
+        }
+      ],
+      "coverage": "some",
+      "mandatory": {
+        "off": [
+          "data_wall"
+        ],
+        "on": [
+          "expand",
+          "start",
+          "sustain",
+          "triple"
+        ]
+      }
+    }
+  },
+  "direct_only": {
+    "baseline": "unsupported",
+    "conditions": [
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "autonomy",
+          "compress",
+          "deploy",
+          "leap",
+          "sustain",
+          "transfer"
+        ]
+      }
+    ],
+    "coverage": "some",
+    "mandatory": {
+      "off": [
+        "data_wall",
+        "serial_limit"
+      ],
+      "on": [
+        "autonomy",
+        "compress",
+        "deploy",
+        "leap",
+        "sustain",
+        "transfer"
+      ]
+    }
+  },
+  "evidence_cutoff": "2026-12-28",
+  "evidence_sensitivity": {
+    "agi_2027": [
+      "unsupported",
+      "unsupported"
+    ],
+    "early": [
+      "unsupported",
+      "supported"
+    ],
+    "fast": [
+      "unsupported",
+      "unsupported"
+    ],
+    "fleet": [
+      "unsupported",
+      "unsupported"
+    ],
+    "near": [
+      "unsupported",
+      "unsupported"
+    ],
+    "ready": [
+      "unsupported",
+      "unsupported"
+    ],
+    "super_2030": [
+      "unsupported",
+      "unsupported"
+    ],
+    "three": [
+      "unsupported",
+      "unsupported"
+    ]
+  },
+  "fixed_schedule": {
+    "10": {
+      "maximum_unimproved_fraction": "0",
+      "years_at_10_percent_unimproved": "19/10"
+    },
+    "100": {
+      "maximum_unimproved_fraction": "1/11",
+      "years_at_10_percent_unimproved": "109/100"
+    },
+    "20": {
+      "maximum_unimproved_fraction": "1/19",
+      "years_at_10_percent_unimproved": "29/20"
+    }
+  },
+  "historical_as_argued": {
+    "baseline": "unsupported",
+    "conditions": [
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "autonomy",
+          "compress",
+          "deploy",
+          "leap",
+          "sustain",
+          "transfer"
+        ]
+      },
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "compress",
+          "deploy",
+          "expand",
+          "finish",
+          "leap",
+          "start",
+          "sustain",
+          "triple"
+        ]
+      }
+    ],
+    "coverage": "some",
+    "mandatory": {
+      "off": [
+        "data_wall",
+        "serial_limit"
+      ],
+      "on": [
+        "compress",
+        "deploy",
+        "leap",
+        "sustain"
+      ]
+    }
+  },
+  "input_revision": "014c901ee72a90b30639b4cb772df4e85c661fe95f962368f479792d6eb40d12",
+  "later_observations": {
+    "experiments": "supported",
+    "oversight_gap": "supported",
+    "pace": "supported",
+    "supervised": "supported"
+  },
+  "review": "current",
+  "scenario_check": {
+    "accepted": {
+      "agi_2027": 256,
+      "early": 2048,
+      "fast": 38,
+      "fleet": 152,
+      "near": 256,
+      "ready": 304,
+      "super_2030": 19,
+      "three": 128
+    },
+    "completions": 4096
+  },
+  "size": {
+    "claims": 30,
+    "objections": 4,
+    "steps": 16
+  },
+  "staged_example": {
+    "assume": [
+      "compress",
+      "deploy",
+      "expand",
+      "finish",
+      "leap",
+      "start",
+      "sustain",
+      "triple"
+    ],
+    "verdict": {
+      "agi_2027": "unsupported",
+      "early": "conditional",
+      "fast": "conditional",
+      "fleet": "conditional",
+      "near": "conditional",
+      "ready": "conditional",
+      "super_2030": "conditional",
+      "three": "conditional"
+    },
+    "withdraw": [
+      "substitution"
+    ]
+  },
+  "with_2027_inference_withdrawn": {
+    "baseline": "unsupported",
+    "conditions": [
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "compress",
+          "deploy",
+          "expand",
+          "finish",
+          "leap",
+          "start",
+          "sustain",
+          "triple"
+        ]
+      }
+    ],
+    "coverage": "some",
+    "mandatory": {
+      "off": [
+        "data_wall",
+        "serial_limit"
+      ],
+      "on": [
+        "compress",
+        "deploy",
+        "expand",
+        "finish",
+        "leap",
+        "start",
+        "sustain",
+        "triple"
+      ]
+    }
+  },
+  "with_early_progress_credited": {
+    "baseline": "unsupported",
+    "conditions": [
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "autonomy",
+          "compress",
+          "deploy",
+          "leap",
+          "sustain",
+          "transfer"
+        ]
+      },
+      {
+        "off": [
+          "data_wall",
+          "serial_limit"
+        ],
+        "on": [
+          "compress",
+          "deploy",
+          "expand",
+          "finish",
+          "leap",
+          "sustain",
+          "triple"
+        ]
+      }
+    ],
+    "coverage": "some",
+    "mandatory": {
+      "off": [
+        "data_wall",
+        "serial_limit"
+      ],
+      "on": [
+        "compress",
+        "deploy",
+        "leap",
+        "sustain"
+      ]
+    }
+  },
+  "withdrawals_when_both_routes_granted": [
+    [
+      "compress"
+    ],
+    [
+      "deploy"
+    ],
+    [
+      "leap"
+    ],
+    [
+      "sustain"
+    ],
+    [
+      "autonomy",
+      "expand"
+    ],
+    [
+      "autonomy",
+      "finish"
+    ],
+    [
+      "autonomy",
+      "start"
+    ],
+    [
+      "autonomy",
+      "triple"
+    ],
+    [
+      "expand",
+      "transfer"
+    ],
+    [
+      "finish",
+      "transfer"
+    ],
+    [
+      "start",
+      "transfer"
+    ],
+    [
+      "transfer",
+      "triple"
+    ]
+  ]
+}

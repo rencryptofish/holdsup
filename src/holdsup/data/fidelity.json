@@ -1,0 +1,3419 @@
+{
+  "name": "everyday_v1",
+  "provenance": "Original fictional articles, essays and debates written for HoldsUp. Reference graphs and endpoint verdicts were specified by the author of the cases. They have no independent human review.",
+  "cases": {
+    "dev01": {
+      "split": "development",
+      "genre": "article",
+      "topic": "pool",
+      "rationale": "The booking and lifeguard are jointly required. The café operates separately.",
+      "reference": {
+        "source": {
+          "text": "The pool has a booking for Saturday.\nA lifeguard has signed up for the shift.\nTogether these arrangements allow the swim to go ahead.\nThe café will open at noon."
+        },
+        "thesis": "claim",
+        "claims": {
+          "booking": {
+            "proposition": "The pool has a booking for Saturday.",
+            "quote": "The pool has a booking for Saturday."
+          },
+          "guard": {
+            "proposition": "A lifeguard has signed up for the shift.",
+            "quote": "A lifeguard has signed up for the shift."
+          },
+          "claim": {
+            "proposition": "Together these arrangements allow the swim to go ahead.",
+            "quote": "Together these arrangements allow the swim to go ahead."
+          },
+          "cafe": {
+            "proposition": "The café will open at noon.",
+            "quote": "The café will open at noon."
+          }
+        },
+        "steps": {
+          "arrange": {
+            "premises": [
+              "booking",
+              "guard"
+            ],
+            "conclusion": "claim"
+          }
+        }
+      },
+      "states": {
+        "ready": {
+          "grants": [
+            "booking",
+            "guard"
+          ],
+          "expected": "conditional"
+        },
+        "short": {
+          "grants": [
+            "booking"
+          ],
+          "expected": "unsupported"
+        },
+        "wrong": {
+          "grants": [
+            "booking"
+          ],
+          "contradicts": [
+            "guard"
+          ],
+          "expected": "unsupported"
+        },
+        "lunch": {
+          "grants": [
+            "booking",
+            "guard",
+            "cafe"
+          ],
+          "expected": "conditional"
+        },
+        "alone": {
+          "grants": [
+            "guard"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "lose_guard": {
+          "kind": "indispensable",
+          "before": "ready",
+          "after": "short"
+        },
+        "lose_booking": {
+          "kind": "indispensable",
+          "before": "ready",
+          "after": "alone"
+        },
+        "reverse_guard": {
+          "kind": "reversal",
+          "before": "ready",
+          "after": "wrong"
+        },
+        "cafe": {
+          "kind": "control",
+          "before": "ready",
+          "after": "lunch"
+        }
+      }
+    },
+    "dev02": {
+      "split": "development",
+      "genre": "essay",
+      "topic": "radio",
+      "rationale": "Either benefit alone is enough, so only a joint loss removes the case.",
+      "reference": {
+        "source": {
+          "text": "We should keep the local radio station.\nThe station records local musicians.\nIt also broadcasts storm alerts."
+        },
+        "thesis": "claim",
+        "claims": {
+          "claim": {
+            "proposition": "We should keep the local radio station.",
+            "quote": "We should keep the local radio station."
+          },
+          "music": {
+            "proposition": "The station records local musicians.",
+            "quote": "The station records local musicians."
+          },
+          "alerts": {
+            "proposition": "It also broadcasts storm alerts.",
+            "quote": "It also broadcasts storm alerts."
+          }
+        },
+        "steps": {
+          "culture": {
+            "premises": [
+              "music"
+            ],
+            "conclusion": "claim"
+          },
+          "safety": {
+            "premises": [
+              "alerts"
+            ],
+            "conclusion": "claim"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "music",
+            "alerts"
+          ],
+          "expected": "conditional"
+        },
+        "art": {
+          "grants": [
+            "music"
+          ],
+          "expected": "conditional"
+        },
+        "safety": {
+          "grants": [
+            "alerts"
+          ],
+          "expected": "conditional"
+        },
+        "neither": {
+          "grants": [],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "lose_music": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "safety"
+        },
+        "lose_alerts": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "art"
+        },
+        "lose_both": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "neither"
+        },
+        "restore": {
+          "kind": "gain",
+          "before": "neither",
+          "after": "art"
+        }
+      }
+    },
+    "dev03": {
+      "split": "development",
+      "genre": "debate",
+      "topic": "sensors",
+      "rationale": "The calibration objection blocks the evidential link. The certificate answers that objection.",
+      "reference": {
+        "source": {
+          "text": "Ro: The scan shows a leak.\nRo: We should shut the valve.\nJo: The scanner was out of calibration.\nRo: A certificate confirms that the scanner was in calibration."
+        },
+        "thesis": "claim",
+        "claims": {
+          "scan": {
+            "proposition": "The scan shows a leak.",
+            "quote": "The scan shows a leak.",
+            "speaker": "Ro"
+          },
+          "claim": {
+            "proposition": "We should shut the valve.",
+            "quote": "We should shut the valve.",
+            "speaker": "Ro"
+          },
+          "fault": {
+            "proposition": "The scanner was out of calibration.",
+            "quote": "The scanner was out of calibration.",
+            "speaker": "Jo"
+          },
+          "certificate": {
+            "proposition": "A certificate confirms that the scanner was in calibration.",
+            "quote": "A certificate confirms that the scanner was in calibration.",
+            "speaker": "Ro"
+          }
+        },
+        "steps": {
+          "detect": {
+            "premises": [
+              "scan"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "error": {
+            "by": "fault",
+            "kind": "undercut",
+            "target": "detect"
+          },
+          "answer": {
+            "by": "certificate",
+            "kind": "rebut",
+            "target": "fault"
+          }
+        }
+      },
+      "states": {
+        "normal": {
+          "grants": [
+            "scan"
+          ],
+          "expected": "conditional"
+        },
+        "disputed": {
+          "grants": [
+            "scan",
+            "fault"
+          ],
+          "expected": "unsupported"
+        },
+        "answered": {
+          "grants": [
+            "scan",
+            "fault",
+            "certificate"
+          ],
+          "expected": "conditional"
+        },
+        "empty": {
+          "grants": [],
+          "expected": "unsupported"
+        },
+        "answer_alone": {
+          "grants": [
+            "certificate"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "doubt": {
+          "kind": "undercut",
+          "before": "normal",
+          "after": "disputed"
+        },
+        "respond": {
+          "kind": "defense",
+          "before": "disputed",
+          "after": "answered"
+        },
+        "restore": {
+          "kind": "gain",
+          "before": "empty",
+          "after": "normal"
+        },
+        "answer_only": {
+          "kind": "control",
+          "before": "empty",
+          "after": "answer_alone"
+        }
+      }
+    },
+    "dev04": {
+      "split": "development",
+      "genre": "article",
+      "topic": "print_run",
+      "rationale": "A sale estimate requires a bridge between online reservations and completed sales.",
+      "reference": {
+        "source": {
+          "text": "Nearly every copy of the first issue has been reserved online.\nThe publisher expects to sell nearly every copy."
+        },
+        "thesis": "claim",
+        "claims": {
+          "reserved": {
+            "proposition": "Nearly every copy of the first issue has been reserved online.",
+            "quote": "Nearly every copy of the first issue has been reserved online."
+          },
+          "claim": {
+            "proposition": "The publisher expects to sell nearly every copy.",
+            "quote": "The publisher expects to sell nearly every copy."
+          },
+          "follow": {
+            "origin": "reconstructed",
+            "proposition": "People who reserve copies usually complete their purchases."
+          }
+        },
+        "steps": {
+          "forecast": {
+            "premises": [
+              "reserved"
+            ],
+            "conclusion": "claim",
+            "backing": [
+              "follow"
+            ],
+            "warrant": "A reservation predicts a sale when customers follow through."
+          }
+        }
+      },
+      "states": {
+        "ready": {
+          "grants": [
+            "reserved",
+            "follow"
+          ],
+          "expected": "conditional"
+        },
+        "gap": {
+          "grants": [
+            "reserved"
+          ],
+          "expected": "unsupported"
+        },
+        "wrong": {
+          "grants": [
+            "reserved"
+          ],
+          "contradicts": [
+            "follow"
+          ],
+          "expected": "unsupported"
+        },
+        "alone": {
+          "grants": [
+            "follow"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "withhold": {
+          "kind": "assumption",
+          "before": "ready",
+          "after": "gap"
+        },
+        "disconfirm": {
+          "kind": "reversal",
+          "before": "ready",
+          "after": "wrong"
+        },
+        "reservations": {
+          "kind": "indispensable",
+          "before": "ready",
+          "after": "alone"
+        }
+      }
+    },
+    "dev05": {
+      "split": "development",
+      "genre": "essay",
+      "topic": "school_calendars",
+      "rationale": "The bus offer supports the proposed date. A clash rules it out, regardless of transport.",
+      "reference": {
+        "source": {
+          "text": "A free bus is available next Tuesday.\nI would schedule the field trip for next Tuesday.\nThe district has scheduled compulsory exams for that day.\nThe library will be closed on Friday."
+        },
+        "thesis": "claim",
+        "claims": {
+          "bus": {
+            "proposition": "A free bus is available next Tuesday.",
+            "quote": "A free bus is available next Tuesday."
+          },
+          "claim": {
+            "proposition": "I would schedule the field trip for next Tuesday.",
+            "quote": "I would schedule the field trip for next Tuesday."
+          },
+          "exam": {
+            "proposition": "The district has scheduled compulsory exams for that day.",
+            "quote": "The district has scheduled compulsory exams for that day."
+          },
+          "library": {
+            "proposition": "The library will be closed on Friday.",
+            "quote": "The library will be closed on Friday."
+          }
+        },
+        "steps": {
+          "travel": {
+            "premises": [
+              "bus"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "conflict": {
+            "by": "exam",
+            "kind": "rebut",
+            "target": "claim"
+          }
+        }
+      },
+      "states": {
+        "trip": {
+          "grants": [
+            "bus"
+          ],
+          "expected": "conditional"
+        },
+        "clash": {
+          "grants": [
+            "bus",
+            "exam"
+          ],
+          "expected": "defeated"
+        },
+        "idle": {
+          "grants": [
+            "bus",
+            "library"
+          ],
+          "expected": "conditional"
+        },
+        "empty": {
+          "grants": [],
+          "expected": "unsupported"
+        },
+        "exams": {
+          "grants": [
+            "exam"
+          ],
+          "expected": "defeated"
+        }
+      },
+      "probes": {
+        "offer": {
+          "kind": "gain",
+          "before": "empty",
+          "after": "trip"
+        },
+        "veto": {
+          "kind": "rebuttal",
+          "before": "trip",
+          "after": "clash"
+        },
+        "unrelated": {
+          "kind": "control",
+          "before": "trip",
+          "after": "idle"
+        },
+        "no_bus": {
+          "kind": "blocked",
+          "before": "clash",
+          "after": "exams"
+        }
+      }
+    },
+    "dev06": {
+      "split": "development",
+      "genre": "debate",
+      "topic": "bakery",
+      "rationale": "A backup receipt can establish payment even when the ledger entry is unreliable.",
+      "reference": {
+        "source": {
+          "text": "Ada: The bakery paid its stall fee.\nAda: The bakery qualifies for a stall.\nCam: The ledger entry is a duplicate.\nAda: I have the signed receipt for the fee."
+        },
+        "thesis": "claim",
+        "claims": {
+          "paid": {
+            "proposition": "The bakery paid its stall fee.",
+            "quote": "The bakery paid its stall fee.",
+            "speaker": "Ada"
+          },
+          "claim": {
+            "proposition": "The bakery qualifies for a stall.",
+            "quote": "The bakery qualifies for a stall.",
+            "speaker": "Ada"
+          },
+          "duplicate": {
+            "proposition": "The ledger entry is a duplicate.",
+            "quote": "The ledger entry is a duplicate.",
+            "speaker": "Cam"
+          },
+          "receipt": {
+            "proposition": "I have the signed receipt for the fee.",
+            "quote": "I have the signed receipt for the fee.",
+            "speaker": "Ada"
+          }
+        },
+        "steps": {
+          "qualify": {
+            "premises": [
+              "paid"
+            ],
+            "conclusion": "claim"
+          },
+          "verify": {
+            "premises": [
+              "receipt"
+            ],
+            "conclusion": "paid"
+          }
+        },
+        "objections": {
+          "discount": {
+            "by": "duplicate",
+            "kind": "undermine",
+            "target": "paid"
+          }
+        }
+      },
+      "states": {
+        "ledger": {
+          "grants": [
+            "paid"
+          ],
+          "expected": "conditional"
+        },
+        "doubt": {
+          "grants": [
+            "paid",
+            "duplicate"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "paid",
+            "duplicate",
+            "receipt"
+          ],
+          "expected": "conditional"
+        },
+        "only": {
+          "grants": [
+            "receipt"
+          ],
+          "expected": "conditional"
+        },
+        "contrary": {
+          "grants": [
+            "receipt"
+          ],
+          "contradicts": [
+            "paid"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "entry": {
+          "kind": "undermine",
+          "before": "ledger",
+          "after": "doubt"
+        },
+        "restore": {
+          "kind": "defense",
+          "before": "doubt",
+          "after": "both"
+        },
+        "backup": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "only"
+        },
+        "denied": {
+          "kind": "reversal",
+          "before": "only",
+          "after": "contrary"
+        }
+      }
+    },
+    "a01": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "mobile_library",
+      "rationale": "Both permits are required for the van. The leased room supplies the same intermediate service independently. Both ways need staff.",
+      "reference": {
+        "source": {
+          "text": "The city approved a parking bay for the library van.\nThe housing association approved entry to the courtyard.\nThe council has also leased a reading room nearby.\nThe mobile library has somewhere to run the session.\nA librarian is available on Thursday evening.\nThursday evening's library session can go ahead."
+        },
+        "thesis": "claim",
+        "claims": {
+          "parking": {
+            "proposition": "The city approved a parking bay for the library van.",
+            "quote": "The city approved a parking bay for the library van."
+          },
+          "access": {
+            "proposition": "The housing association approved entry to the courtyard.",
+            "quote": "The housing association approved entry to the courtyard."
+          },
+          "room": {
+            "proposition": "The council has also leased a reading room nearby.",
+            "quote": "The council has also leased a reading room nearby."
+          },
+          "site": {
+            "proposition": "The mobile library has somewhere to run the session.",
+            "quote": "The mobile library has somewhere to run the session."
+          },
+          "librarian": {
+            "proposition": "A librarian is available on Thursday evening.",
+            "quote": "A librarian is available on Thursday evening."
+          },
+          "claim": {
+            "proposition": "Thursday evening's library session can go ahead.",
+            "quote": "Thursday evening's library session can go ahead."
+          }
+        },
+        "steps": {
+          "van": {
+            "premises": [
+              "parking",
+              "access"
+            ],
+            "conclusion": "site"
+          },
+          "indoor": {
+            "premises": [
+              "room"
+            ],
+            "conclusion": "site"
+          },
+          "session": {
+            "premises": [
+              "site",
+              "librarian"
+            ],
+            "conclusion": "claim"
+          }
+        }
+      },
+      "states": {
+        "all": {
+          "grants": [
+            "parking",
+            "access",
+            "room",
+            "librarian"
+          ],
+          "expected": "conditional"
+        },
+        "room_only": {
+          "grants": [
+            "access",
+            "room",
+            "librarian"
+          ],
+          "expected": "conditional"
+        },
+        "van_only": {
+          "grants": [
+            "parking",
+            "access",
+            "librarian"
+          ],
+          "expected": "conditional"
+        },
+        "none": {
+          "grants": [
+            "access",
+            "librarian"
+          ],
+          "expected": "unsupported"
+        },
+        "no_staff": {
+          "grants": [
+            "parking",
+            "access",
+            "room"
+          ],
+          "expected": "unsupported"
+        },
+        "barred": {
+          "grants": [
+            "parking",
+            "access",
+            "room",
+            "librarian"
+          ],
+          "contradicts": [
+            "site"
+          ],
+          "expected": "unsupported"
+        },
+        "alone": {
+          "grants": [
+            "parking",
+            "librarian"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "drop_van": {
+          "kind": "alternative",
+          "before": "all",
+          "after": "room_only"
+        },
+        "lose_room": {
+          "kind": "alternative",
+          "before": "all",
+          "after": "van_only"
+        },
+        "lose_both": {
+          "kind": "joint_loss",
+          "before": "all",
+          "after": "none"
+        },
+        "missing_staff": {
+          "kind": "indispensable",
+          "before": "all",
+          "after": "no_staff"
+        },
+        "venue_reversal": {
+          "kind": "reversal",
+          "before": "all",
+          "after": "barred"
+        },
+        "entry": {
+          "kind": "indispensable",
+          "before": "van_only",
+          "after": "alone"
+        }
+      }
+    },
+    "a02": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "harbor",
+      "rationale": "A sensor alarm warrants a warning unless it came from a test. A live log rebuts the test explanation. A new paint color cannot corroborate an alarm.",
+      "reference": {
+        "source": {
+          "text": "A buoy near the harbor has triggered its alarm.\nThe harbor office expects a warning to be issued.\nThe alarm came from the scheduled equipment test.\nThe maintenance log places the test on a different day.\nThe crew repainted the buoy last month."
+        },
+        "thesis": "claim",
+        "claims": {
+          "alarm": {
+            "proposition": "A buoy near the harbor has triggered its alarm.",
+            "quote": "A buoy near the harbor has triggered its alarm."
+          },
+          "claim": {
+            "proposition": "The harbor office expects a warning to be issued.",
+            "quote": "The harbor office expects a warning to be issued."
+          },
+          "test": {
+            "proposition": "The alarm came from the scheduled equipment test.",
+            "quote": "The alarm came from the scheduled equipment test."
+          },
+          "log": {
+            "proposition": "The maintenance log places the test on a different day.",
+            "quote": "The maintenance log places the test on a different day."
+          },
+          "paint": {
+            "proposition": "The crew repainted the buoy last month.",
+            "quote": "The crew repainted the buoy last month."
+          }
+        },
+        "steps": {
+          "notify": {
+            "premises": [
+              "alarm"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "test_signal": {
+            "by": "test",
+            "kind": "undercut",
+            "target": "notify"
+          },
+          "correct": {
+            "by": "log",
+            "kind": "rebut",
+            "target": "test"
+          }
+        }
+      },
+      "states": {
+        "alarm": {
+          "grants": [
+            "alarm"
+          ],
+          "expected": "conditional"
+        },
+        "exercise": {
+          "grants": [
+            "alarm",
+            "test"
+          ],
+          "expected": "unsupported"
+        },
+        "corrected": {
+          "grants": [
+            "alarm",
+            "test",
+            "log"
+          ],
+          "expected": "conditional"
+        },
+        "idle": {
+          "grants": [
+            "alarm",
+            "paint"
+          ],
+          "expected": "conditional"
+        },
+        "wrong": {
+          "grants": [],
+          "contradicts": [
+            "alarm"
+          ],
+          "expected": "unsupported"
+        },
+        "color": {
+          "grants": [
+            "alarm",
+            "test",
+            "paint"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "lose_sensor": {
+          "kind": "reversal",
+          "before": "alarm",
+          "after": "wrong"
+        },
+        "exception": {
+          "kind": "undercut",
+          "before": "alarm",
+          "after": "exercise"
+        },
+        "log": {
+          "kind": "defense",
+          "before": "exercise",
+          "after": "corrected"
+        },
+        "repaint": {
+          "kind": "control",
+          "before": "alarm",
+          "after": "idle"
+        },
+        "false_rescue": {
+          "kind": "irrelevant",
+          "before": "exercise",
+          "after": "color"
+        }
+      }
+    },
+    "a03": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "plaza",
+      "rationale": "A traffic count justifies closing the plaza only if the count represents a normal weekend. An unusual event attacks the inference. An independent pedestrian petition bypasses it.",
+      "reference": {
+        "source": {
+          "text": "The counter logged 800 pedestrians last Saturday.\nLast Saturday was the annual street festival.\nResidents have separately petitioned to close the plaza to cars.\nThe committee recommends a weekend closure."
+        },
+        "thesis": "claim",
+        "claims": {
+          "traffic": {
+            "proposition": "The counter logged 800 pedestrians last Saturday.",
+            "quote": "The counter logged 800 pedestrians last Saturday.",
+            "meaning": {
+              "value": "800",
+              "unit": "pedestrians",
+              "period": "last Saturday"
+            }
+          },
+          "festival": {
+            "proposition": "Last Saturday was the annual street festival.",
+            "quote": "Last Saturday was the annual street festival."
+          },
+          "petition": {
+            "proposition": "Residents have separately petitioned to close the plaza to cars.",
+            "quote": "Residents have separately petitioned to close the plaza to cars."
+          },
+          "claim": {
+            "proposition": "The committee recommends a weekend closure.",
+            "quote": "The committee recommends a weekend closure."
+          },
+          "typical": {
+            "origin": "reconstructed",
+            "proposition": "Last Saturday was representative of ordinary weekends."
+          }
+        },
+        "steps": {
+          "count": {
+            "premises": [
+              "traffic"
+            ],
+            "conclusion": "claim",
+            "backing": [
+              "typical"
+            ]
+          },
+          "petition_route": {
+            "premises": [
+              "petition"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "one_off": {
+            "by": "festival",
+            "kind": "undercut",
+            "target": "count"
+          }
+        }
+      },
+      "states": {
+        "count": {
+          "grants": [
+            "traffic",
+            "typical"
+          ],
+          "expected": "conditional"
+        },
+        "gap": {
+          "grants": [
+            "traffic"
+          ],
+          "expected": "unsupported"
+        },
+        "party": {
+          "grants": [
+            "traffic",
+            "typical",
+            "festival"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "traffic",
+            "typical",
+            "petition"
+          ],
+          "expected": "conditional"
+        },
+        "rescued": {
+          "grants": [
+            "traffic",
+            "typical",
+            "festival",
+            "petition"
+          ],
+          "expected": "conditional"
+        },
+        "vote": {
+          "grants": [
+            "traffic",
+            "petition"
+          ],
+          "expected": "conditional"
+        },
+        "withdrawn": {
+          "grants": [
+            "traffic"
+          ],
+          "contradicts": [
+            "typical"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "typical": {
+          "kind": "assumption",
+          "before": "count",
+          "after": "gap"
+        },
+        "contrary": {
+          "kind": "reversal",
+          "before": "count",
+          "after": "withdrawn"
+        },
+        "exceptional": {
+          "kind": "undercut",
+          "before": "count",
+          "after": "party"
+        },
+        "restore": {
+          "kind": "gain",
+          "before": "party",
+          "after": "rescued"
+        },
+        "left_open": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "rescued"
+        },
+        "linked_loss": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "gap"
+        },
+        "bypass": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "vote"
+        }
+      }
+    },
+    "a04": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "grocery",
+      "rationale": "The delivery document is a direct basis for arrival. A bad signature discredits only that basis, while the scan independently establishes arrival. An explicit contradiction overrides both.",
+      "reference": {
+        "source": {
+          "text": "The shipment reached the shop.\nThe receiving dock scanned the shipment.\nThe shop had enough stock for every order.\nThe shop can fill all the orders today.\nThe delivery docket bears a forged signature.\nStock on hand and completed delivery make same-day fulfillment feasible."
+        },
+        "thesis": "claim",
+        "claims": {
+          "delivered": {
+            "proposition": "The shipment reached the shop.",
+            "quote": "The shipment reached the shop."
+          },
+          "scan": {
+            "proposition": "The receiving dock scanned the shipment.",
+            "quote": "The receiving dock scanned the shipment."
+          },
+          "stock": {
+            "proposition": "The shop had enough stock for every order.",
+            "quote": "The shop had enough stock for every order."
+          },
+          "claim": {
+            "proposition": "The shop can fill all the orders today.",
+            "quote": "The shop can fill all the orders today."
+          },
+          "signature": {
+            "proposition": "The delivery docket bears a forged signature.",
+            "quote": "The delivery docket bears a forged signature."
+          }
+        },
+        "steps": {
+          "dock": {
+            "premises": [
+              "scan"
+            ],
+            "conclusion": "delivered"
+          },
+          "fill": {
+            "premises": [
+              "delivered",
+              "stock"
+            ],
+            "conclusion": "claim",
+            "warrant": "Stock on hand and completed delivery make same-day fulfillment feasible.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Stock on hand and completed delivery make same-day fulfillment feasible."
+          }
+        },
+        "objections": {
+          "forgery": {
+            "by": "signature",
+            "kind": "undermine",
+            "target": "delivered"
+          }
+        }
+      },
+      "states": {
+        "paper": {
+          "grants": [
+            "delivered",
+            "stock"
+          ],
+          "expected": "conditional"
+        },
+        "challenged": {
+          "grants": [
+            "delivered",
+            "stock",
+            "signature"
+          ],
+          "expected": "unsupported"
+        },
+        "dock": {
+          "grants": [
+            "delivered",
+            "stock",
+            "signature",
+            "scan"
+          ],
+          "expected": "conditional"
+        },
+        "alternative": {
+          "grants": [
+            "delivered",
+            "stock",
+            "scan"
+          ],
+          "expected": "conditional"
+        },
+        "contrary": {
+          "grants": [
+            "delivered",
+            "stock",
+            "signature"
+          ],
+          "contradicts": [
+            "scan"
+          ],
+          "expected": "unsupported"
+        },
+        "denial": {
+          "grants": [
+            "scan",
+            "stock"
+          ],
+          "contradicts": [
+            "delivered"
+          ],
+          "expected": "unsupported"
+        },
+        "trace": {
+          "grants": [
+            "scan",
+            "stock"
+          ],
+          "expected": "conditional"
+        },
+        "shortage": {
+          "grants": [
+            "delivered",
+            "scan"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "forged": {
+          "kind": "undermine",
+          "before": "paper",
+          "after": "challenged"
+        },
+        "scan": {
+          "kind": "defense",
+          "before": "challenged",
+          "after": "dock"
+        },
+        "challenge_saved": {
+          "kind": "alternative",
+          "before": "alternative",
+          "after": "dock"
+        },
+        "absent_scan": {
+          "kind": "reversal",
+          "before": "dock",
+          "after": "contrary"
+        },
+        "deny_arrival": {
+          "kind": "reversal",
+          "before": "trace",
+          "after": "denial"
+        },
+        "stock": {
+          "kind": "indispensable",
+          "before": "alternative",
+          "after": "shortage"
+        }
+      }
+    },
+    "a05": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "choir",
+      "rationale": "An outright venue cancellation defeats both possible dates. A correction defeats the cancellation story, leaving either date available.",
+      "reference": {
+        "source": {
+          "text": "The choir can rehearse on Monday.\nThe choir can rehearse on Tuesday.\nThe choir should accept the invitation to perform.\nThe host canceled the performance.\nThe host confirmed that a different performance was canceled."
+        },
+        "thesis": "claim",
+        "claims": {
+          "first": {
+            "proposition": "The choir can rehearse on Monday.",
+            "quote": "The choir can rehearse on Monday."
+          },
+          "second": {
+            "proposition": "The choir can rehearse on Tuesday.",
+            "quote": "The choir can rehearse on Tuesday."
+          },
+          "claim": {
+            "proposition": "The choir should accept the invitation to perform.",
+            "quote": "The choir should accept the invitation to perform."
+          },
+          "cancel": {
+            "proposition": "The host canceled the performance.",
+            "quote": "The host canceled the performance."
+          },
+          "correct": {
+            "proposition": "The host confirmed that a different performance was canceled.",
+            "quote": "The host confirmed that a different performance was canceled."
+          }
+        },
+        "steps": {
+          "early": {
+            "premises": [
+              "first"
+            ],
+            "conclusion": "claim"
+          },
+          "late": {
+            "premises": [
+              "second"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "cancelled": {
+            "by": "cancel",
+            "kind": "rebut",
+            "target": "claim"
+          },
+          "clarification": {
+            "by": "correct",
+            "kind": "rebut",
+            "target": "cancel"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "first",
+            "second"
+          ],
+          "expected": "conditional"
+        },
+        "early": {
+          "grants": [
+            "first"
+          ],
+          "expected": "conditional"
+        },
+        "late": {
+          "grants": [
+            "second"
+          ],
+          "expected": "conditional"
+        },
+        "none": {
+          "grants": [],
+          "expected": "unsupported"
+        },
+        "canceled": {
+          "grants": [
+            "first",
+            "second",
+            "cancel"
+          ],
+          "expected": "defeated"
+        },
+        "restored": {
+          "grants": [
+            "first",
+            "second",
+            "cancel",
+            "correct"
+          ],
+          "expected": "conditional"
+        },
+        "later": {
+          "grants": [
+            "second",
+            "cancel"
+          ],
+          "expected": "defeated"
+        }
+      },
+      "probes": {
+        "lose_first": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "late"
+        },
+        "lose_second": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "early"
+        },
+        "lose_both": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "none"
+        },
+        "veto": {
+          "kind": "rebuttal",
+          "before": "both",
+          "after": "canceled"
+        },
+        "correction": {
+          "kind": "defense",
+          "before": "canceled",
+          "after": "restored"
+        },
+        "still_blocked": {
+          "kind": "blocked",
+          "before": "canceled",
+          "after": "later"
+        }
+      }
+    },
+    "a06": {
+      "split": "held_out",
+      "genre": "article",
+      "topic": "ferry",
+      "rationale": "The crew and wharf make the route operational. A high tide objection attacks access to the wharf. A funding vote is required even if the route is operational.",
+      "reference": {
+        "source": {
+          "text": "A crew is available for the new ferry.\nThe wharf is ready.\nThe ferry route is operational.\nThe council approved the operating budget.\nThe new ferry may start in June.\nThe wharf is submerged at boarding time.\nA local tour operator has ordered new brochures."
+        },
+        "thesis": "claim",
+        "claims": {
+          "crew": {
+            "proposition": "A crew is available for the new ferry.",
+            "quote": "A crew is available for the new ferry."
+          },
+          "dock": {
+            "proposition": "The wharf is ready.",
+            "quote": "The wharf is ready."
+          },
+          "route": {
+            "proposition": "The ferry route is operational.",
+            "quote": "The ferry route is operational."
+          },
+          "funds": {
+            "proposition": "The council approved the operating budget.",
+            "quote": "The council approved the operating budget."
+          },
+          "claim": {
+            "proposition": "The new ferry may start in June.",
+            "quote": "The new ferry may start in June.",
+            "meaning": {
+              "modality": "possible"
+            }
+          },
+          "tide": {
+            "proposition": "The wharf is submerged at boarding time.",
+            "quote": "The wharf is submerged at boarding time."
+          },
+          "tour": {
+            "proposition": "A local tour operator has ordered new brochures.",
+            "quote": "A local tour operator has ordered new brochures."
+          }
+        },
+        "steps": {
+          "operate": {
+            "premises": [
+              "crew",
+              "dock"
+            ],
+            "conclusion": "route"
+          },
+          "launch": {
+            "premises": [
+              "route",
+              "funds"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "access": {
+            "by": "tide",
+            "kind": "rebut",
+            "target": "dock"
+          }
+        }
+      },
+      "states": {
+        "all": {
+          "grants": [
+            "crew",
+            "dock",
+            "funds"
+          ],
+          "expected": "conditional"
+        },
+        "crewless": {
+          "grants": [
+            "dock",
+            "funds"
+          ],
+          "expected": "unsupported"
+        },
+        "flooded": {
+          "grants": [
+            "crew",
+            "dock",
+            "funds",
+            "tide"
+          ],
+          "expected": "unsupported"
+        },
+        "no_cash": {
+          "grants": [
+            "crew",
+            "dock"
+          ],
+          "expected": "unsupported"
+        },
+        "still": {
+          "grants": [
+            "crew",
+            "dock",
+            "tide"
+          ],
+          "expected": "unsupported"
+        },
+        "no_dock": {
+          "grants": [
+            "crew",
+            "funds"
+          ],
+          "contradicts": [
+            "dock"
+          ],
+          "expected": "unsupported"
+        },
+        "advert": {
+          "grants": [
+            "crew",
+            "dock",
+            "funds",
+            "tour"
+          ],
+          "expected": "conditional"
+        }
+      },
+      "probes": {
+        "crew": {
+          "kind": "indispensable",
+          "before": "all",
+          "after": "crewless"
+        },
+        "submerged": {
+          "kind": "rebuttal",
+          "before": "all",
+          "after": "flooded"
+        },
+        "vote": {
+          "kind": "indispensable",
+          "before": "all",
+          "after": "no_cash"
+        },
+        "no_rescue": {
+          "kind": "blocked",
+          "before": "still",
+          "after": "flooded"
+        },
+        "reversal": {
+          "kind": "reversal",
+          "before": "all",
+          "after": "no_dock"
+        },
+        "brochure": {
+          "kind": "control",
+          "before": "all",
+          "after": "advert"
+        }
+      }
+    },
+    "e01": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "theater",
+      "rationale": "The review generalizes from a festival audience to the season. The missing population bridge and the independent commitment from subscribers play different roles.",
+      "reference": {
+        "source": {
+          "text": "Every seat was filled on opening night.\nI expect strong attendance throughout the season.\nSubscribers have pledged enough to cover a second show.\nWe should schedule a second performance.\nAdmission was free on opening night."
+        },
+        "thesis": "claim",
+        "claims": {
+          "crowd": {
+            "proposition": "Every seat was filled on opening night.",
+            "quote": "Every seat was filled on opening night."
+          },
+          "forecast": {
+            "proposition": "I expect strong attendance throughout the season.",
+            "quote": "I expect strong attendance throughout the season."
+          },
+          "pledge": {
+            "proposition": "Subscribers have pledged enough to cover a second show.",
+            "quote": "Subscribers have pledged enough to cover a second show."
+          },
+          "claim": {
+            "proposition": "We should schedule a second performance.",
+            "quote": "We should schedule a second performance."
+          },
+          "free": {
+            "proposition": "Admission was free on opening night.",
+            "quote": "Admission was free on opening night."
+          },
+          "sample": {
+            "origin": "reconstructed",
+            "proposition": "Opening night attendance is representative of the rest of the season."
+          }
+        },
+        "steps": {
+          "predict": {
+            "premises": [
+              "crowd"
+            ],
+            "conclusion": "forecast",
+            "backing": [
+              "sample"
+            ]
+          },
+          "demand": {
+            "premises": [
+              "forecast"
+            ],
+            "conclusion": "claim"
+          },
+          "guarantee": {
+            "premises": [
+              "pledge"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "promotion": {
+            "by": "free",
+            "kind": "undercut",
+            "target": "predict"
+          }
+        }
+      },
+      "states": {
+        "forecast": {
+          "grants": [
+            "crowd",
+            "sample"
+          ],
+          "expected": "conditional"
+        },
+        "unsupported": {
+          "grants": [
+            "crowd"
+          ],
+          "expected": "unsupported"
+        },
+        "bias": {
+          "grants": [
+            "crowd",
+            "sample",
+            "free"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "crowd",
+            "sample",
+            "pledge"
+          ],
+          "expected": "conditional"
+        },
+        "biased": {
+          "grants": [
+            "crowd",
+            "sample",
+            "pledge",
+            "free"
+          ],
+          "expected": "conditional"
+        },
+        "subscribers": {
+          "grants": [
+            "crowd",
+            "pledge"
+          ],
+          "expected": "conditional"
+        },
+        "opposed": {
+          "grants": [
+            "crowd"
+          ],
+          "contradicts": [
+            "sample"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "representative": {
+          "kind": "assumption",
+          "before": "forecast",
+          "after": "unsupported"
+        },
+        "falsify": {
+          "kind": "reversal",
+          "before": "forecast",
+          "after": "opposed"
+        },
+        "discount": {
+          "kind": "undercut",
+          "before": "forecast",
+          "after": "bias"
+        },
+        "funded": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "biased"
+        },
+        "one_remains": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "subscribers"
+        },
+        "both_gone": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "unsupported"
+        }
+      }
+    },
+    "e02": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "repair_cafe",
+      "rationale": "The workshop has two ways to cover the cost. The insurance requirement applies to both. A concern about the poster targets a separate publicity proposal.",
+      "reference": {
+        "source": {
+          "text": "A donor will underwrite our first repair café.\nThe projected entry fees would also pay the full cost.\nWe can cover the cost.\nThe venue has liability insurance.\nI propose that we hold the repair café.\nI also want to reuse last year's poster.\nThe poster lists the wrong month.\nCovering costs and liability is enough to justify holding this event."
+        },
+        "thesis": "claim",
+        "claims": {
+          "donor": {
+            "proposition": "A donor will underwrite our first repair café.",
+            "quote": "A donor will underwrite our first repair café."
+          },
+          "fee": {
+            "proposition": "The projected entry fees would also pay the full cost.",
+            "quote": "The projected entry fees would also pay the full cost."
+          },
+          "covered": {
+            "proposition": "We can cover the cost.",
+            "quote": "We can cover the cost."
+          },
+          "insurance": {
+            "proposition": "The venue has liability insurance.",
+            "quote": "The venue has liability insurance."
+          },
+          "claim": {
+            "proposition": "I propose that we hold the repair café.",
+            "quote": "I propose that we hold the repair café."
+          },
+          "poster": {
+            "proposition": "I also want to reuse last year's poster.",
+            "quote": "I also want to reuse last year's poster."
+          },
+          "typo": {
+            "proposition": "The poster lists the wrong month.",
+            "quote": "The poster lists the wrong month."
+          }
+        },
+        "steps": {
+          "funding": {
+            "premises": [
+              "donor"
+            ],
+            "conclusion": "covered"
+          },
+          "tickets": {
+            "premises": [
+              "fee"
+            ],
+            "conclusion": "covered"
+          },
+          "host": {
+            "premises": [
+              "covered",
+              "insurance"
+            ],
+            "conclusion": "claim",
+            "warrant": "Covering costs and liability is enough to justify holding this event.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Covering costs and liability is enough to justify holding this event."
+          }
+        },
+        "objections": {
+          "dates": {
+            "by": "typo",
+            "kind": "rebut",
+            "target": "poster"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "donor",
+            "fee",
+            "insurance"
+          ],
+          "expected": "conditional"
+        },
+        "donor": {
+          "grants": [
+            "donor",
+            "insurance"
+          ],
+          "expected": "conditional"
+        },
+        "fees": {
+          "grants": [
+            "fee",
+            "insurance"
+          ],
+          "expected": "conditional"
+        },
+        "no_funds": {
+          "grants": [
+            "insurance"
+          ],
+          "expected": "unsupported"
+        },
+        "no_cover": {
+          "grants": [
+            "donor",
+            "fee"
+          ],
+          "expected": "unsupported"
+        },
+        "side": {
+          "grants": [
+            "donor",
+            "fee",
+            "insurance",
+            "poster"
+          ],
+          "expected": "conditional"
+        },
+        "objection": {
+          "grants": [
+            "donor",
+            "fee",
+            "insurance",
+            "poster",
+            "typo"
+          ],
+          "expected": "conditional"
+        }
+      },
+      "probes": {
+        "one_sponsor": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "donor"
+        },
+        "one_income": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "fees"
+        },
+        "no_income": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "no_funds"
+        },
+        "no_policy": {
+          "kind": "indispensable",
+          "before": "both",
+          "after": "no_cover"
+        },
+        "typo": {
+          "kind": "irrelevant",
+          "before": "side",
+          "after": "objection"
+        }
+      }
+    },
+    "e03": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "orchard",
+      "rationale": "The writer relies on a hidden comparison between seasons. A later harvest challenges that comparison itself. A correction answers the challenge without supplying the missing baseline.",
+      "reference": {
+        "source": {
+          "text": "The orchard produced twice as much fruit this year.\nThe new pruning method probably improved the yield.\nThe team weighed the fruit much later this year.\nThe dated slips show identical harvest dates in both years.\nNext year's pruning calendar has already been printed."
+        },
+        "thesis": "claim",
+        "claims": {
+          "yield": {
+            "proposition": "The orchard produced twice as much fruit this year.",
+            "quote": "The orchard produced twice as much fruit this year."
+          },
+          "claim": {
+            "proposition": "The new pruning method probably improved the yield.",
+            "quote": "The new pruning method probably improved the yield.",
+            "meaning": {
+              "modality": "likely"
+            }
+          },
+          "late": {
+            "proposition": "The team weighed the fruit much later this year.",
+            "quote": "The team weighed the fruit much later this year."
+          },
+          "records": {
+            "proposition": "The dated slips show identical harvest dates in both years.",
+            "quote": "The dated slips show identical harvest dates in both years."
+          },
+          "calendar": {
+            "proposition": "Next year's pruning calendar has already been printed.",
+            "quote": "Next year's pruning calendar has already been printed."
+          },
+          "comparable": {
+            "origin": "reconstructed",
+            "proposition": "The two harvests were weighed at comparable times."
+          }
+        },
+        "steps": {
+          "compare": {
+            "premises": [
+              "yield"
+            ],
+            "conclusion": "claim",
+            "backing": [
+              "comparable"
+            ]
+          }
+        },
+        "objections": {
+          "timing": {
+            "by": "late",
+            "kind": "rebut",
+            "target": "comparable"
+          },
+          "dates": {
+            "by": "records",
+            "kind": "rebut",
+            "target": "late"
+          }
+        }
+      },
+      "states": {
+        "infer": {
+          "grants": [
+            "yield",
+            "comparable"
+          ],
+          "expected": "conditional"
+        },
+        "no_bridge": {
+          "grants": [
+            "yield"
+          ],
+          "expected": "unsupported"
+        },
+        "doubt": {
+          "grants": [
+            "yield",
+            "comparable",
+            "late"
+          ],
+          "expected": "unsupported"
+        },
+        "answer": {
+          "grants": [
+            "yield",
+            "comparable",
+            "late",
+            "records"
+          ],
+          "expected": "conditional"
+        },
+        "gap": {
+          "grants": [
+            "yield",
+            "late",
+            "records"
+          ],
+          "expected": "unsupported"
+        },
+        "opposite": {
+          "grants": [
+            "yield"
+          ],
+          "contradicts": [
+            "comparable"
+          ],
+          "expected": "unsupported"
+        },
+        "printed": {
+          "grants": [
+            "yield",
+            "comparable",
+            "calendar"
+          ],
+          "expected": "conditional"
+        }
+      },
+      "probes": {
+        "timing": {
+          "kind": "rebuttal",
+          "before": "infer",
+          "after": "doubt"
+        },
+        "answer": {
+          "kind": "defense",
+          "before": "doubt",
+          "after": "answer"
+        },
+        "bridge": {
+          "kind": "assumption",
+          "before": "infer",
+          "after": "no_bridge"
+        },
+        "defense_insufficient": {
+          "kind": "assumption",
+          "before": "answer",
+          "after": "gap"
+        },
+        "denial": {
+          "kind": "reversal",
+          "before": "infer",
+          "after": "opposite"
+        },
+        "print": {
+          "kind": "control",
+          "before": "infer",
+          "after": "printed"
+        }
+      }
+    },
+    "e04": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "rooftop",
+      "rationale": "The two arguments share a structural load condition. Obstructed sunlight challenges the garden inference alone. A meeting place remains a separate reason.",
+      "reference": {
+        "source": {
+          "text": "The surveyor says the roof can carry the extra weight.\nResidents want a rooftop garden.\nResidents also need somewhere quiet to sit outdoors.\nWe should open the rooftop to residents.\nThe new tower blocks direct sunlight for most of the day."
+        },
+        "thesis": "claim",
+        "claims": {
+          "roof": {
+            "proposition": "The surveyor says the roof can carry the extra weight.",
+            "quote": "The surveyor says the roof can carry the extra weight."
+          },
+          "garden": {
+            "proposition": "Residents want a rooftop garden.",
+            "quote": "Residents want a rooftop garden."
+          },
+          "seats": {
+            "proposition": "Residents also need somewhere quiet to sit outdoors.",
+            "quote": "Residents also need somewhere quiet to sit outdoors."
+          },
+          "claim": {
+            "proposition": "We should open the rooftop to residents.",
+            "quote": "We should open the rooftop to residents."
+          },
+          "shade": {
+            "proposition": "The new tower blocks direct sunlight for most of the day.",
+            "quote": "The new tower blocks direct sunlight for most of the day."
+          }
+        },
+        "steps": {
+          "plant": {
+            "premises": [
+              "roof",
+              "garden"
+            ],
+            "conclusion": "claim"
+          },
+          "gather": {
+            "premises": [
+              "roof",
+              "seats"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "sunlight": {
+            "by": "shade",
+            "kind": "undercut",
+            "target": "plant"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "roof",
+            "garden",
+            "seats"
+          ],
+          "expected": "conditional"
+        },
+        "garden": {
+          "grants": [
+            "roof",
+            "garden"
+          ],
+          "expected": "conditional"
+        },
+        "chairs": {
+          "grants": [
+            "roof",
+            "seats"
+          ],
+          "expected": "conditional"
+        },
+        "dark": {
+          "grants": [
+            "roof",
+            "garden",
+            "seats",
+            "shade"
+          ],
+          "expected": "conditional"
+        },
+        "alone": {
+          "grants": [
+            "roof",
+            "garden",
+            "shade"
+          ],
+          "expected": "unsupported"
+        },
+        "shared": {
+          "grants": [
+            "garden",
+            "seats"
+          ],
+          "expected": "unsupported"
+        },
+        "no_reason": {
+          "grants": [
+            "roof"
+          ],
+          "expected": "unsupported"
+        },
+        "rejected": {
+          "grants": [
+            "garden",
+            "seats"
+          ],
+          "contradicts": [
+            "roof"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "shared": {
+          "kind": "indispensable",
+          "before": "both",
+          "after": "shared"
+        },
+        "structural": {
+          "kind": "reversal",
+          "before": "both",
+          "after": "rejected"
+        },
+        "own_garden": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "garden"
+        },
+        "seating": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "chairs"
+        },
+        "lose_reasons": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "no_reason"
+        },
+        "shade": {
+          "kind": "undercut",
+          "before": "garden",
+          "after": "alone"
+        },
+        "backup": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "dark"
+        }
+      }
+    },
+    "e05": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "magazine",
+      "rationale": "A witness establishes only the estimate. A conflict of interest challenges that inference. A second count independently establishes the same intermediate proposition.",
+      "reference": {
+        "source": {
+          "text": "My source puts local circulation above 500 copies.\nThe distributor counted 540 signed receipts.\nThe magazine reaches more than 500 local readers.\nI would keep the magazine on the neighborhood advertising list.\nMy source owns shares in the magazine."
+        },
+        "thesis": "claim",
+        "claims": {
+          "witness": {
+            "proposition": "My source puts local circulation above 500 copies.",
+            "quote": "My source puts local circulation above 500 copies."
+          },
+          "receipts": {
+            "proposition": "The distributor counted 540 signed receipts.",
+            "quote": "The distributor counted 540 signed receipts."
+          },
+          "reach": {
+            "proposition": "The magazine reaches more than 500 local readers.",
+            "quote": "The magazine reaches more than 500 local readers."
+          },
+          "claim": {
+            "proposition": "I would keep the magazine on the neighborhood advertising list.",
+            "quote": "I would keep the magazine on the neighborhood advertising list."
+          },
+          "stake": {
+            "proposition": "My source owns shares in the magazine.",
+            "quote": "My source owns shares in the magazine."
+          },
+          "distinct": {
+            "origin": "reconstructed",
+            "proposition": "The receipts represent distinct local readers."
+          }
+        },
+        "steps": {
+          "trust": {
+            "premises": [
+              "witness"
+            ],
+            "conclusion": "reach"
+          },
+          "count": {
+            "premises": [
+              "receipts"
+            ],
+            "conclusion": "reach",
+            "backing": [
+              "distinct"
+            ]
+          },
+          "qualify": {
+            "premises": [
+              "reach"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "interest": {
+            "by": "stake",
+            "kind": "undercut",
+            "target": "trust"
+          }
+        }
+      },
+      "states": {
+        "trust": {
+          "grants": [
+            "witness"
+          ],
+          "expected": "conditional"
+        },
+        "doubt": {
+          "grants": [
+            "witness",
+            "stake"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "witness",
+            "receipts",
+            "distinct"
+          ],
+          "expected": "conditional"
+        },
+        "corrected": {
+          "grants": [
+            "witness",
+            "receipts",
+            "distinct",
+            "stake"
+          ],
+          "expected": "conditional"
+        },
+        "invalid": {
+          "grants": [
+            "witness",
+            "receipts",
+            "stake"
+          ],
+          "expected": "unsupported"
+        },
+        "only": {
+          "grants": [
+            "receipts",
+            "distinct"
+          ],
+          "expected": "conditional"
+        },
+        "wrong": {
+          "grants": [
+            "receipts"
+          ],
+          "contradicts": [
+            "distinct"
+          ],
+          "expected": "unsupported"
+        },
+        "rejected": {
+          "grants": [
+            "witness",
+            "receipts",
+            "distinct"
+          ],
+          "contradicts": [
+            "reach"
+          ],
+          "expected": "unsupported"
+        },
+        "neither": {
+          "grants": [
+            "receipts"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "conflict": {
+          "kind": "undercut",
+          "before": "trust",
+          "after": "doubt"
+        },
+        "rely_on_count": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "corrected"
+        },
+        "duplicates": {
+          "kind": "assumption",
+          "before": "corrected",
+          "after": "invalid"
+        },
+        "contrary": {
+          "kind": "reversal",
+          "before": "only",
+          "after": "wrong"
+        },
+        "deny_result": {
+          "kind": "reversal",
+          "before": "both",
+          "after": "rejected"
+        },
+        "lose_both": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "neither"
+        }
+      }
+    },
+    "e06": {
+      "split": "held_out",
+      "genre": "essay",
+      "topic": "footbridge",
+      "rationale": "Two routes to the bridge proposal do not by themselves settle a direct objection about an inaccessible design. Only a specific inspection establishes that objection here.",
+      "reference": {
+        "source": {
+          "text": "The proposed footbridge would shorten the walk to school.\nIt would also shorten the walk to the railway station.\nI favor building the footbridge.\nA reviewer measured the gradient on the plans.\nThe approach is too steep for a public crossing.\nThe reviewer used a superseded drawing."
+        },
+        "thesis": "claim",
+        "claims": {
+          "commute": {
+            "proposition": "The proposed footbridge would shorten the walk to school.",
+            "quote": "The proposed footbridge would shorten the walk to school."
+          },
+          "station": {
+            "proposition": "It would also shorten the walk to the railway station.",
+            "quote": "It would also shorten the walk to the railway station."
+          },
+          "claim": {
+            "proposition": "I favor building the footbridge.",
+            "quote": "I favor building the footbridge."
+          },
+          "drawing": {
+            "proposition": "A reviewer measured the gradient on the plans.",
+            "quote": "A reviewer measured the gradient on the plans."
+          },
+          "steep": {
+            "proposition": "The approach is too steep for a public crossing.",
+            "quote": "The approach is too steep for a public crossing."
+          },
+          "old": {
+            "proposition": "The reviewer used a superseded drawing.",
+            "quote": "The reviewer used a superseded drawing."
+          }
+        },
+        "steps": {
+          "school": {
+            "premises": [
+              "commute"
+            ],
+            "conclusion": "claim"
+          },
+          "train": {
+            "premises": [
+              "station"
+            ],
+            "conclusion": "claim"
+          },
+          "survey": {
+            "premises": [
+              "drawing"
+            ],
+            "conclusion": "steep"
+          }
+        },
+        "objections": {
+          "inaccessible": {
+            "by": "steep",
+            "kind": "rebut",
+            "target": "claim",
+            "via": "survey"
+          },
+          "obsolete": {
+            "by": "old",
+            "kind": "undercut",
+            "target": "survey"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "commute",
+            "station"
+          ],
+          "expected": "conditional"
+        },
+        "school": {
+          "grants": [
+            "commute"
+          ],
+          "expected": "conditional"
+        },
+        "rail": {
+          "grants": [
+            "station"
+          ],
+          "expected": "conditional"
+        },
+        "none": {
+          "grants": [],
+          "expected": "unsupported"
+        },
+        "challenged": {
+          "grants": [
+            "commute",
+            "station",
+            "drawing"
+          ],
+          "expected": "defeated"
+        },
+        "updated": {
+          "grants": [
+            "commute",
+            "station",
+            "drawing",
+            "old"
+          ],
+          "expected": "conditional"
+        },
+        "assertion": {
+          "grants": [
+            "commute",
+            "station",
+            "steep"
+          ],
+          "expected": "conditional"
+        },
+        "second": {
+          "grants": [
+            "commute",
+            "drawing"
+          ],
+          "expected": "defeated"
+        }
+      },
+      "probes": {
+        "access": {
+          "kind": "rebuttal",
+          "before": "both",
+          "after": "challenged"
+        },
+        "corrected": {
+          "kind": "defense",
+          "before": "challenged",
+          "after": "updated"
+        },
+        "ungrounded": {
+          "kind": "irrelevant",
+          "before": "both",
+          "after": "assertion"
+        },
+        "dual": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "none"
+        },
+        "school": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "school"
+        },
+        "rail": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "rail"
+        },
+        "still_vetoed": {
+          "kind": "blocked",
+          "before": "challenged",
+          "after": "second"
+        }
+      }
+    },
+    "b01": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "school_band",
+      "rationale": "The drum kit and rehearsal room are jointly needed. A rehearsal ban challenges the availability of the room. A written exemption answers that objection.",
+      "reference": {
+        "source": {
+          "text": "Noor: We have a drum kit.\nNoor: We have a room for rehearsals.\nNoor: With both in place we can restart the school band.\nBea: The school has banned evening rehearsals.\nNoor: The band has a written exemption from the ban.\nBea: The winter concert has been postponed."
+        },
+        "thesis": "claim",
+        "claims": {
+          "kit": {
+            "proposition": "We have a drum kit.",
+            "quote": "We have a drum kit.",
+            "speaker": "Noor"
+          },
+          "room": {
+            "proposition": "We have a room for rehearsals.",
+            "quote": "We have a room for rehearsals.",
+            "speaker": "Noor"
+          },
+          "claim": {
+            "proposition": "With both in place we can restart the school band.",
+            "quote": "With both in place we can restart the school band.",
+            "speaker": "Noor"
+          },
+          "ban": {
+            "proposition": "The school has banned evening rehearsals.",
+            "quote": "The school has banned evening rehearsals.",
+            "speaker": "Bea"
+          },
+          "permit": {
+            "proposition": "The band has a written exemption from the ban.",
+            "quote": "The band has a written exemption from the ban.",
+            "speaker": "Noor"
+          },
+          "concert": {
+            "proposition": "The winter concert has been postponed.",
+            "quote": "The winter concert has been postponed.",
+            "speaker": "Bea"
+          }
+        },
+        "steps": {
+          "restart": {
+            "premises": [
+              "kit",
+              "room"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "closed": {
+            "by": "ban",
+            "kind": "rebut",
+            "target": "room"
+          },
+          "exception": {
+            "by": "permit",
+            "kind": "rebut",
+            "target": "ban"
+          }
+        }
+      },
+      "states": {
+        "yes": {
+          "grants": [
+            "kit",
+            "room"
+          ],
+          "expected": "conditional"
+        },
+        "kit": {
+          "grants": [
+            "kit"
+          ],
+          "expected": "unsupported"
+        },
+        "restricted": {
+          "grants": [
+            "kit",
+            "room",
+            "ban"
+          ],
+          "expected": "unsupported"
+        },
+        "exempt": {
+          "grants": [
+            "kit",
+            "room",
+            "ban",
+            "permit"
+          ],
+          "expected": "conditional"
+        },
+        "no_instrument": {
+          "grants": [
+            "room",
+            "ban",
+            "permit"
+          ],
+          "expected": "unsupported"
+        },
+        "delay": {
+          "grants": [
+            "kit",
+            "room",
+            "concert"
+          ],
+          "expected": "conditional"
+        },
+        "contrary": {
+          "grants": [
+            "kit"
+          ],
+          "contradicts": [
+            "room"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "room": {
+          "kind": "indispensable",
+          "before": "yes",
+          "after": "kit"
+        },
+        "rule": {
+          "kind": "rebuttal",
+          "before": "yes",
+          "after": "restricted"
+        },
+        "exempt": {
+          "kind": "defense",
+          "before": "restricted",
+          "after": "exempt"
+        },
+        "kit": {
+          "kind": "indispensable",
+          "before": "exempt",
+          "after": "no_instrument"
+        },
+        "show": {
+          "kind": "control",
+          "before": "yes",
+          "after": "delay"
+        },
+        "room_denied": {
+          "kind": "reversal",
+          "before": "yes",
+          "after": "contrary"
+        }
+      }
+    },
+    "b02": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "campus_cafe",
+      "rationale": "A single crowd is evidence of ordinary demand only if the observed day is typical. A festival matters to that route. Prepaid orders stand on their own.",
+      "reference": {
+        "source": {
+          "text": "Sol: The line outside the café stretched around the corner on Friday.\nSol: There is enough regular demand for an early shift.\nSol: I want the café to open an hour earlier.\nMay: Friday was the only day of the film festival.\nSol: Prepaid breakfast orders would cover the entire early shift anyway.\nMay: The café should change its background music."
+        },
+        "thesis": "claim",
+        "claims": {
+          "line": {
+            "proposition": "The line outside the café stretched around the corner on Friday.",
+            "quote": "The line outside the café stretched around the corner on Friday.",
+            "speaker": "Sol"
+          },
+          "normal": {
+            "proposition": "There is enough regular demand for an early shift.",
+            "quote": "There is enough regular demand for an early shift.",
+            "speaker": "Sol"
+          },
+          "claim": {
+            "proposition": "I want the café to open an hour earlier.",
+            "quote": "I want the café to open an hour earlier.",
+            "speaker": "Sol"
+          },
+          "festival": {
+            "proposition": "Friday was the only day of the film festival.",
+            "quote": "Friday was the only day of the film festival.",
+            "speaker": "May"
+          },
+          "orders": {
+            "proposition": "Prepaid breakfast orders would cover the entire early shift anyway.",
+            "quote": "Prepaid breakfast orders would cover the entire early shift anyway.",
+            "speaker": "Sol"
+          },
+          "music": {
+            "proposition": "The café should change its background music.",
+            "quote": "The café should change its background music.",
+            "speaker": "May"
+          },
+          "typical": {
+            "origin": "reconstructed",
+            "proposition": "Friday represents ordinary demand for breakfast."
+          }
+        },
+        "steps": {
+          "extrapolate": {
+            "premises": [
+              "line"
+            ],
+            "conclusion": "normal",
+            "backing": [
+              "typical"
+            ]
+          },
+          "staff": {
+            "premises": [
+              "normal"
+            ],
+            "conclusion": "claim"
+          },
+          "prepaid": {
+            "premises": [
+              "orders"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "unusual": {
+            "by": "festival",
+            "kind": "undercut",
+            "target": "extrapolate"
+          }
+        }
+      },
+      "states": {
+        "line": {
+          "grants": [
+            "line",
+            "typical"
+          ],
+          "expected": "conditional"
+        },
+        "thin": {
+          "grants": [
+            "line"
+          ],
+          "expected": "unsupported"
+        },
+        "event": {
+          "grants": [
+            "line",
+            "typical",
+            "festival"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "line",
+            "typical",
+            "orders"
+          ],
+          "expected": "conditional"
+        },
+        "paid": {
+          "grants": [
+            "line",
+            "typical",
+            "festival",
+            "orders"
+          ],
+          "expected": "conditional"
+        },
+        "orders": {
+          "grants": [
+            "line",
+            "orders"
+          ],
+          "expected": "conditional"
+        },
+        "playlist": {
+          "grants": [
+            "line",
+            "typical",
+            "music"
+          ],
+          "expected": "conditional"
+        }
+      },
+      "probes": {
+        "routine": {
+          "kind": "assumption",
+          "before": "line",
+          "after": "thin"
+        },
+        "festival": {
+          "kind": "undercut",
+          "before": "line",
+          "after": "event"
+        },
+        "prepaid": {
+          "kind": "gain",
+          "before": "event",
+          "after": "paid"
+        },
+        "fallback": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "paid"
+        },
+        "remove_bridge": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "orders"
+        },
+        "combined": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "thin"
+        },
+        "background": {
+          "kind": "irrelevant",
+          "before": "line",
+          "after": "playlist"
+        }
+      }
+    },
+    "b03": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "minutes",
+      "rationale": "Two incompatible accounts of the vote rebut each other. Without an independent record both remain undecided. The official recording settles this interaction.",
+      "reference": {
+        "source": {
+          "text": "Kai: The committee approved the grant.\nKai: We can release the grant money.\nLuz: The committee rejected the grant.\nKai: The official recording rules out a rejection.\nLuz: The meeting room is empty now."
+        },
+        "thesis": "claim",
+        "claims": {
+          "yes": {
+            "proposition": "The committee approved the grant.",
+            "quote": "The committee approved the grant.",
+            "speaker": "Kai"
+          },
+          "claim": {
+            "proposition": "We can release the grant money.",
+            "quote": "We can release the grant money.",
+            "speaker": "Kai"
+          },
+          "no": {
+            "proposition": "The committee rejected the grant.",
+            "quote": "The committee rejected the grant.",
+            "speaker": "Luz"
+          },
+          "audio": {
+            "proposition": "The official recording rules out a rejection.",
+            "quote": "The official recording rules out a rejection.",
+            "speaker": "Kai"
+          },
+          "empty": {
+            "proposition": "The meeting room is empty now.",
+            "quote": "The meeting room is empty now.",
+            "speaker": "Luz"
+          }
+        },
+        "steps": {
+          "release": {
+            "premises": [
+              "yes"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "positive": {
+            "by": "yes",
+            "kind": "rebut",
+            "target": "no"
+          },
+          "negative": {
+            "by": "no",
+            "kind": "rebut",
+            "target": "yes"
+          },
+          "record": {
+            "by": "audio",
+            "kind": "rebut",
+            "target": "no"
+          }
+        }
+      },
+      "states": {
+        "passed": {
+          "grants": [
+            "yes"
+          ],
+          "expected": "conditional"
+        },
+        "failed": {
+          "grants": [
+            "no"
+          ],
+          "expected": "unsupported"
+        },
+        "dispute": {
+          "grants": [
+            "yes",
+            "no"
+          ],
+          "expected": "undecided"
+        },
+        "resolved": {
+          "grants": [
+            "yes",
+            "no",
+            "audio"
+          ],
+          "expected": "conditional"
+        },
+        "alone": {
+          "grants": [],
+          "expected": "unsupported"
+        },
+        "unused": {
+          "grants": [
+            "yes",
+            "no",
+            "empty"
+          ],
+          "expected": "undecided"
+        },
+        "contrary": {
+          "grants": [
+            "no"
+          ],
+          "contradicts": [
+            "yes"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "tie": {
+          "kind": "cycle",
+          "before": "passed",
+          "after": "dispute"
+        },
+        "contest": {
+          "kind": "cycle",
+          "before": "failed",
+          "after": "dispute"
+        },
+        "recording": {
+          "kind": "defense",
+          "before": "dispute",
+          "after": "resolved"
+        },
+        "absence": {
+          "kind": "indispensable",
+          "before": "passed",
+          "after": "alone"
+        },
+        "dispute_holds": {
+          "kind": "control",
+          "before": "dispute",
+          "after": "unused"
+        },
+        "settle_against": {
+          "kind": "reversal",
+          "before": "dispute",
+          "after": "contrary"
+        }
+      }
+    },
+    "b04": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "parcel",
+      "rationale": "The app screenshot directly supports delivery and the signature independently supports it. A forged screenshot affects only that direct basis. A wrong address challenges the delivery claim regardless of route.",
+      "reference": {
+        "source": {
+          "text": "Mia: The parcel was delivered.\nMia: We should close the delivery ticket.\nChen: The app screenshot is a forgery.\nMia: We also have a signed delivery slip.\nChen: The package went to a different address."
+        },
+        "thesis": "claim",
+        "claims": {
+          "delivered": {
+            "proposition": "The parcel was delivered.",
+            "quote": "The parcel was delivered.",
+            "speaker": "Mia"
+          },
+          "claim": {
+            "proposition": "We should close the delivery ticket.",
+            "quote": "We should close the delivery ticket.",
+            "speaker": "Mia"
+          },
+          "fake": {
+            "proposition": "The app screenshot is a forgery.",
+            "quote": "The app screenshot is a forgery.",
+            "speaker": "Chen"
+          },
+          "signed": {
+            "proposition": "We also have a signed delivery slip.",
+            "quote": "We also have a signed delivery slip.",
+            "speaker": "Mia"
+          },
+          "address": {
+            "proposition": "The package went to a different address.",
+            "quote": "The package went to a different address.",
+            "speaker": "Chen"
+          }
+        },
+        "steps": {
+          "close": {
+            "premises": [
+              "delivered"
+            ],
+            "conclusion": "claim"
+          },
+          "slip": {
+            "premises": [
+              "signed"
+            ],
+            "conclusion": "delivered"
+          }
+        },
+        "objections": {
+          "image": {
+            "by": "fake",
+            "kind": "undermine",
+            "target": "delivered"
+          },
+          "other": {
+            "by": "address",
+            "kind": "rebut",
+            "target": "delivered"
+          }
+        }
+      },
+      "states": {
+        "app": {
+          "grants": [
+            "delivered"
+          ],
+          "expected": "conditional"
+        },
+        "doubt": {
+          "grants": [
+            "delivered",
+            "fake"
+          ],
+          "expected": "unsupported"
+        },
+        "both": {
+          "grants": [
+            "delivered",
+            "signed"
+          ],
+          "expected": "conditional"
+        },
+        "recovered": {
+          "grants": [
+            "delivered",
+            "signed",
+            "fake"
+          ],
+          "expected": "conditional"
+        },
+        "lost": {
+          "grants": [
+            "delivered",
+            "signed",
+            "address"
+          ],
+          "expected": "unsupported"
+        },
+        "proof": {
+          "grants": [
+            "signed"
+          ],
+          "expected": "conditional"
+        },
+        "denial": {
+          "grants": [
+            "signed"
+          ],
+          "contradicts": [
+            "delivered"
+          ],
+          "expected": "unsupported"
+        },
+        "none": {
+          "grants": [],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "question": {
+          "kind": "undermine",
+          "before": "app",
+          "after": "doubt"
+        },
+        "alternate": {
+          "kind": "defense",
+          "before": "doubt",
+          "after": "recovered"
+        },
+        "keep_slip": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "recovered"
+        },
+        "address": {
+          "kind": "rebuttal",
+          "before": "both",
+          "after": "lost"
+        },
+        "no_delivery": {
+          "kind": "reversal",
+          "before": "proof",
+          "after": "denial"
+        },
+        "neither": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "none"
+        }
+      }
+    },
+    "b05": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "photo_archive",
+      "rationale": "Residents' consent and the photographer's permission are separate requirements for publication. A challenge to a different photograph does not bear on the selected image. Withdrawal of consent blocks the joint inference.",
+      "reference": {
+        "source": {
+          "text": "Jo: The photographer gave us permission to publish the parade photograph.\nJo: The residents pictured in it signed consent forms.\nJo: We can put the parade photograph in the archive.\nTao: A resident withdrew consent yesterday.\nJo: That withdrawal concerned the team photograph.\nTao: The team photograph has the wrong caption.\nJo: Publication requires permission from both the photographer and the residents shown."
+        },
+        "thesis": "claim",
+        "claims": {
+          "rights": {
+            "proposition": "The photographer gave us permission to publish the parade photograph.",
+            "quote": "The photographer gave us permission to publish the parade photograph.",
+            "speaker": "Jo"
+          },
+          "residents": {
+            "proposition": "The residents pictured in it signed consent forms.",
+            "quote": "The residents pictured in it signed consent forms.",
+            "speaker": "Jo"
+          },
+          "claim": {
+            "proposition": "We can put the parade photograph in the archive.",
+            "quote": "We can put the parade photograph in the archive.",
+            "speaker": "Jo"
+          },
+          "withdrawn": {
+            "proposition": "A resident withdrew consent yesterday.",
+            "quote": "A resident withdrew consent yesterday.",
+            "speaker": "Tao"
+          },
+          "form": {
+            "proposition": "That withdrawal concerned the team photograph.",
+            "quote": "That withdrawal concerned the team photograph.",
+            "speaker": "Jo"
+          },
+          "captions": {
+            "proposition": "The team photograph has the wrong caption.",
+            "quote": "The team photograph has the wrong caption.",
+            "speaker": "Tao"
+          }
+        },
+        "steps": {
+          "publish": {
+            "premises": [
+              "rights",
+              "residents"
+            ],
+            "conclusion": "claim",
+            "warrant": "Publication requires permission from both the photographer and the residents shown.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Publication requires permission from both the photographer and the residents shown."
+          }
+        },
+        "objections": {
+          "revoke": {
+            "by": "withdrawn",
+            "kind": "rebut",
+            "target": "residents"
+          },
+          "refute": {
+            "by": "form",
+            "kind": "rebut",
+            "target": "withdrawn"
+          }
+        }
+      },
+      "states": {
+        "ready": {
+          "grants": [
+            "rights",
+            "residents"
+          ],
+          "expected": "conditional"
+        },
+        "alone": {
+          "grants": [
+            "rights"
+          ],
+          "expected": "unsupported"
+        },
+        "missing": {
+          "grants": [
+            "residents"
+          ],
+          "expected": "unsupported"
+        },
+        "objection": {
+          "grants": [
+            "rights",
+            "residents",
+            "withdrawn"
+          ],
+          "expected": "unsupported"
+        },
+        "answered": {
+          "grants": [
+            "rights",
+            "residents",
+            "withdrawn",
+            "form"
+          ],
+          "expected": "conditional"
+        },
+        "other": {
+          "grants": [
+            "rights",
+            "residents",
+            "captions"
+          ],
+          "expected": "conditional"
+        },
+        "reversed": {
+          "grants": [
+            "residents"
+          ],
+          "contradicts": [
+            "rights"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "permission": {
+          "kind": "indispensable",
+          "before": "ready",
+          "after": "missing"
+        },
+        "consent": {
+          "kind": "indispensable",
+          "before": "ready",
+          "after": "alone"
+        },
+        "withdrawal": {
+          "kind": "rebuttal",
+          "before": "ready",
+          "after": "objection"
+        },
+        "identity": {
+          "kind": "defense",
+          "before": "objection",
+          "after": "answered"
+        },
+        "caption": {
+          "kind": "irrelevant",
+          "before": "ready",
+          "after": "other"
+        },
+        "rights": {
+          "kind": "reversal",
+          "before": "ready",
+          "after": "reversed"
+        }
+      }
+    },
+    "b06": {
+      "split": "held_out",
+      "genre": "debate",
+      "topic": "gallery",
+      "rationale": "A sponsor and ticket income are independent sources of funding. Funding and a curator are necessary for the exhibition. The volunteer offer defeats the particular curator objection, without supplying a funding route.",
+      "reference": {
+        "source": {
+          "text": "Ali: A local business has offered to sponsor the exhibition.\nAli: Advance tickets alone would pay the bill.\nAli: The exhibition can be funded.\nAli: We have a curator for the exhibition.\nAli: We should book the gallery.\nKim: The curator has to work elsewhere that week.\nAli: A volunteer will cover the curator's other job."
+        },
+        "thesis": "claim",
+        "claims": {
+          "sponsor": {
+            "proposition": "A local business has offered to sponsor the exhibition.",
+            "quote": "A local business has offered to sponsor the exhibition.",
+            "speaker": "Ali"
+          },
+          "tickets": {
+            "proposition": "Advance tickets alone would pay the bill.",
+            "quote": "Advance tickets alone would pay the bill.",
+            "speaker": "Ali"
+          },
+          "paid": {
+            "proposition": "The exhibition can be funded.",
+            "quote": "The exhibition can be funded.",
+            "speaker": "Ali"
+          },
+          "staff": {
+            "proposition": "We have a curator for the exhibition.",
+            "quote": "We have a curator for the exhibition.",
+            "speaker": "Ali"
+          },
+          "claim": {
+            "proposition": "We should book the gallery.",
+            "quote": "We should book the gallery.",
+            "speaker": "Ali"
+          },
+          "conflict": {
+            "proposition": "The curator has to work elsewhere that week.",
+            "quote": "The curator has to work elsewhere that week.",
+            "speaker": "Kim"
+          },
+          "cover": {
+            "proposition": "A volunteer will cover the curator's other job.",
+            "quote": "A volunteer will cover the curator's other job.",
+            "speaker": "Ali"
+          }
+        },
+        "steps": {
+          "donation": {
+            "premises": [
+              "sponsor"
+            ],
+            "conclusion": "paid"
+          },
+          "sales": {
+            "premises": [
+              "tickets"
+            ],
+            "conclusion": "paid"
+          },
+          "schedule": {
+            "premises": [
+              "paid",
+              "staff"
+            ],
+            "conclusion": "claim"
+          }
+        },
+        "objections": {
+          "shift": {
+            "by": "conflict",
+            "kind": "rebut",
+            "target": "staff"
+          },
+          "replacement": {
+            "by": "cover",
+            "kind": "rebut",
+            "target": "conflict"
+          }
+        }
+      },
+      "states": {
+        "both": {
+          "grants": [
+            "sponsor",
+            "tickets",
+            "staff"
+          ],
+          "expected": "conditional"
+        },
+        "company": {
+          "grants": [
+            "sponsor",
+            "staff"
+          ],
+          "expected": "conditional"
+        },
+        "box": {
+          "grants": [
+            "tickets",
+            "staff"
+          ],
+          "expected": "conditional"
+        },
+        "broke": {
+          "grants": [
+            "staff"
+          ],
+          "expected": "unsupported"
+        },
+        "unavailable": {
+          "grants": [
+            "sponsor",
+            "tickets",
+            "staff",
+            "conflict"
+          ],
+          "expected": "unsupported"
+        },
+        "rescued": {
+          "grants": [
+            "sponsor",
+            "tickets",
+            "staff",
+            "conflict",
+            "cover"
+          ],
+          "expected": "conditional"
+        },
+        "no_money": {
+          "grants": [
+            "staff",
+            "conflict",
+            "cover"
+          ],
+          "expected": "unsupported"
+        },
+        "absent": {
+          "grants": [
+            "sponsor",
+            "tickets"
+          ],
+          "expected": "unsupported"
+        }
+      },
+      "probes": {
+        "sponsor": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "company"
+        },
+        "ticket": {
+          "kind": "alternative",
+          "before": "both",
+          "after": "box"
+        },
+        "combined": {
+          "kind": "joint_loss",
+          "before": "both",
+          "after": "broke"
+        },
+        "curator": {
+          "kind": "indispensable",
+          "before": "both",
+          "after": "absent"
+        },
+        "conflict": {
+          "kind": "rebuttal",
+          "before": "both",
+          "after": "unavailable"
+        },
+        "cover": {
+          "kind": "defense",
+          "before": "unavailable",
+          "after": "rescued"
+        },
+        "inadequate": {
+          "kind": "blocked",
+          "before": "broke",
+          "after": "no_money"
+        }
+      }
+    }
+  }
+}

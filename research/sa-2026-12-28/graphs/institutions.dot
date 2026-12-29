@@ -1,0 +1,34 @@
+digraph argument {
+  rankdir=LR;
+  label="Review unbound";
+  "genesis" [shape=box, penwidth=1, label="genesis [supported]\nThe US established a national effort\nusing AI for scientific research, with\npublic and private partners."];
+  "partnership" [shape=box, penwidth=1, label="partnership [supported]\nUS policy calls for national security\nagencies to work closely with frontier\nAI providers."];
+  "engagement" [shape=box, penwidth=1, label="engagement [supported]\nThe federal government has formally\ntaken an active role in advanced AI\ncoordination."];
+  "theft" [shape=box, penwidth=1, label="theft [supported]\nState-backed theft of frontier model\nweights warrants serious attention."];
+  "oversight" [shape=box, penwidth=1, label="oversight [supported]\nReliably controlling far more capable AI\nremains an open challenge."];
+  "strategic" [shape=box, penwidth=1, label="strategic [unsupported]\nLeading in superintelligence would\nconfer a decisive advantage in military\nand economic competition."];
+  "security_need" [shape=box, penwidth=1, label="security_need [unsupported]\nThe security problem alone makes a\ngovernment AGI project necessary."];
+  "alarm" [shape=box, penwidth=1, label="alarm [unsupported]\nUS decision makers will converge soon\nenough on the urgency of imminent AGI\nand its strategic consequences."];
+  "project_2028" [shape=box, penwidth=3, label="project_2028 [unsupported]\nBy 2027–28 the US government will\norchestrate a dedicated national effort\nto develop AGI."];
+  "science" [shape=ellipse, label="science [supported]\nGENERAL"];
+  "genesis" -> "science";
+  "science" -> "engagement" [style=solid];
+  "defense" [shape=ellipse, label="defense [supported]\nGENERAL"];
+  "partnership" -> "defense";
+  "defense" -> "engagement" [style=solid];
+  "exclusive" [shape=ellipse, label="exclusive [open]\nPRACTICAL_REASONING"];
+  "theft" -> "exclusive";
+  "exclusive" -> "security_need" [style=dashed];
+  "security_trigger" [shape=ellipse, label="security_trigger [blocked]\nCAUSE_TO_EFFECT"];
+  "engagement" -> "security_trigger";
+  "security_need" -> "security_trigger";
+  "security_trigger" -> "project_2028" [style=dashed];
+  "recognition" [shape=ellipse, label="recognition [blocked]\nCAUSE_TO_EFFECT"];
+  "oversight" -> "recognition";
+  "strategic" -> "recognition";
+  "recognition" -> "alarm" [style=dashed];
+  "mobilize" [shape=ellipse, label="mobilize [blocked]\nANALOGY"];
+  "engagement" -> "mobilize";
+  "alarm" -> "mobilize";
+  "mobilize" -> "project_2028" [style=dashed];
+}

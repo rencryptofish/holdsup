@@ -1,0 +1,130 @@
+<div id="sunday-reasons">
+  <style>
+    #sunday-reasons { --ink:var(--foreground,CanvasText); --paper:var(--background,Canvas); color:var(--ink); container-type:inline-size }
+    #sunday-reasons .intro { margin:0 78px 14px 0 }
+    #sunday-reasons .branches { display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:stretch }
+    #sunday-reasons .attendance { --series:var(--viz-series-1,LinkText) }
+    #sunday-reasons .access { --series:var(--viz-series-2,LinkText) }
+    #sunday-reasons .branch { display:flex; flex-direction:column; gap:10px; min-width:0 }
+    #sunday-reasons .name { display:flex; align-items:center; gap:7px; font-weight:500 }
+    #sunday-reasons .name::before { content:""; background:var(--series); width:9px; height:9px; border-radius:50% }
+    #sunday-reasons .assumptions { display:grid; gap:7px; align-content:start; flex:1 }
+    #sunday-reasons .reason { padding:9px 6px; text-align:center; border:1px solid color-mix(in srgb,var(--series) 65%,var(--paper)); border-radius:10px; background:color-mix(in srgb,var(--series) 9%,var(--paper)); display:grid; align-content:center; gap:2px; min-height:62px }
+    #sunday-reasons .reason strong { font-weight:500 }
+    #sunday-reasons [data-open] .reason { border-style:dashed; border-color:color-mix(in srgb,var(--ink) 42%,var(--paper)); background:var(--paper) }
+    #sunday-reasons .joins { display:block; width:100%; height:50px; fill:none; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round }
+    #sunday-reasons .joins g { stroke:color-mix(in srgb,var(--series) 85%,var(--ink)) }
+    #sunday-reasons .joins [data-open] { stroke:color-mix(in srgb,var(--ink) 42%,var(--paper)); stroke-dasharray:3 5 }
+    #sunday-reasons .joins [data-open] .tip { stroke-dasharray:none }
+    #sunday-reasons .outcome { width:fit-content; max-width:100%; margin:auto; text-align:center; padding:10px 22px; border-radius:12px; background:color-mix(in srgb,var(--ink) 6%,var(--paper)); box-sizing:border-box }
+    #sunday-reasons .outcome div { margin-top:2px }
+    @container (max-width:475px) {
+      #sunday-reasons .branches { gap:12px }
+      #sunday-reasons .intro { margin-right:50px }
+      #sunday-reasons .reason { min-height:86px }
+    }
+  </style>
+  <div class="intro">
+    <h3>Which reasons survive?</h3>
+    <div class="text-small text-muted">Hypothetical case · Either benefit would justify the cost</div>
+  </div>
+  <div class="branches">
+    <div class="branch attendance" data-branch="visits" data-open>
+      <div class="name">Attendance</div>
+      <div class="assumptions">
+        <div>Sunday visits rose 50%.</div>
+        <label class="form-check">
+          <input class="form-check-input" type="checkbox" data-setting="steady">
+          <span class="form-check-label">Assume other days held steady</span>
+        </label>
+        <label class="form-check">
+          <input class="form-check-input" type="checkbox" data-setting="cause">
+          <span class="form-check-label">Credit any net gain to longer hours</span>
+        </label>
+      </div>
+      <div class="reason">
+        <strong id="sunday-total">Total growth unknown</strong>
+        <div class="text-small" id="sunday-cause">Other days could offset the gain</div>
+      </div>
+    </div>
+    <div class="branch access" data-branch="access">
+      <div class="name">Access</div>
+      <div class="assumptions">
+        <div>Who would lose access?</div>
+        <label class="form-check">
+          <input class="form-check-input" type="checkbox" data-setting="access" checked>
+          <span class="form-check-label">Assume some readers can only visit on Sundays</span>
+        </label>
+      </div>
+      <div class="reason">
+        <strong id="sunday-inclusion">Access protected</strong>
+        <div class="text-small" id="sunday-users">Independent of visit totals</div>
+      </div>
+    </div>
+  </div>
+  <svg class="joins" aria-hidden="true">
+    <g class="attendance" data-branch="visits" data-open><path/><path class="tip"/></g>
+    <g class="access" data-branch="access"><path/><path class="tip"/></g>
+  </svg>
+  <div class="outcome" aria-live="polite" aria-atomic="true">
+    <h3>Keep Sunday hours</h3>
+    <div id="sunday-result">Supported by access alone</div>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("sunday-reasons");
+      const get = q => root.querySelector(q);
+      const write = (id, text) => { get("#sunday-" + id).textContent = text; };
+      const boxes = Array.from(root.querySelectorAll("[data-setting]"));
+      const defaults = {steady:false, cause:false, access:true};
+      function drawLinks() {
+        const svg = get(".joins");
+        const w = svg.clientWidth;
+        if (!w) return;
+        svg.setAttribute("viewBox", "0 0 " + w + " 50");
+        for (const g of svg.querySelectorAll("g")) {
+          const col = get(".branch." + (g.classList.contains("attendance") ? "attendance" : "access"));
+          const x = col.getBoundingClientRect().left + col.offsetWidth / 2 - svg.getBoundingClientRect().left;
+          const end = w / 2 + (x < w / 2 ? -1 : 1) * Math.min(w * 0.12, 56);
+          g.firstElementChild.setAttribute("d","M" + x + " 6 C" + x + " 28 " + end + " 20 " + end + " 43");
+          g.lastElementChild.setAttribute("d","M" + (end-4) + " 39 l4 5 4 -5");
+        }
+      }
+      function update() {
+        const state = Object.fromEntries(boxes.map(b => [b.dataset.setting, b.checked]));
+        const {steady, cause, access} = state;
+        const visits = steady && cause;
+        for (const node of root.querySelectorAll("[data-branch]")) {
+          node.toggleAttribute("data-open", !(node.dataset.branch === "access" ? access : visits));
+        }
+        write("total", steady ? "Total visits rose" : "Total growth unknown");
+        write("cause", !steady ? (cause ? "No net gain established to explain" : "Other days could offset the gain") :
+          cause ? "Cause granted for this scenario" : "Cause still unknown");
+        write("inclusion", access ? "Access protected" : "Access benefit unknown");
+        write("users", access ? "Independent of visit totals" : "Sunday-only readers unconfirmed");
+        write("result", visits && access ? "Both reasons support the proposal" :
+          visits ? "Supported by attendance alone" : access ? "Supported by access alone" : "Neither reason established");
+        return state;
+      }
+      function restore(saved) {
+        const data = saved?.modelContent;
+        for (const b of boxes) {
+          const k = b.dataset.setting;
+          b.checked = typeof data?.[k] === "boolean" ? data[k] : defaults[k];
+        }
+        update();
+      }
+      for (const box of boxes) box.addEventListener("change", () => {
+        const state = update();
+        window.openai?.setWidgetState?.({modelContent:state, privateContent:null})?.catch(() => {});
+      });
+      window.addEventListener("openai:set_globals", e => {
+        const g = e.detail?.globals;
+        if (g && Object.hasOwn(g,"widgetState")) restore(g.widgetState);
+      });
+      restore(window.openai?.widgetState);
+      new ResizeObserver(drawLinks).observe(root);
+      drawLinks();
+    })();
+  </script>
+</div>

@@ -1,0 +1,167 @@
+{
+  "evidence": [
+    {
+      "claim": "hardware_band",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/wp-content/uploads/2024/06/overview_ooms_2023to2027.png",
+      "date": "2024-06",
+      "note": "The chart fixes the interval in the scenario. This verifies the input specification only."
+    },
+    {
+      "claim": "algorithm_band",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/from-gpt-4-to-agi/#algorithmic",
+      "date": "2024-06",
+      "note": "The range is specified in the essay. Its central estimate is about two orders of magnitude."
+    },
+    {
+      "claim": "compute_record",
+      "stance": "supports",
+      "source": "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year",
+      "date": "2024-05-28",
+      "note": "Epoch's May 2024 analysis recommends about 4–5× per year for recent notable and frontier models. Different time windows give different rates."
+    },
+    {
+      "claim": "efficiency_record",
+      "stance": "supports",
+      "source": "https://arxiv.org/abs/2403.05812",
+      "date": "2024-03-09",
+      "note": "Ho et al. estimate a halving every eight months with a 5–14 month confidence interval. The targets are Wikitext and Penn Treebank."
+    },
+    {
+      "claim": "exam_record",
+      "stance": "supports",
+      "source": "https://arxiv.org/abs/2303.08774",
+      "date": "2023-03-15",
+      "note": "GPT-4 Technical Report, abstract. The authors distinguish test performance from broader abilities."
+    },
+    {
+      "claim": "tool_record",
+      "stance": "supports",
+      "source": "https://arxiv.org/abs/2210.03629",
+      "date": "2022-10-06",
+      "note": "ReAct reports improved success rates in ALFWorld and WebShop."
+    },
+    {
+      "claim": "tasks",
+      "stance": "supports",
+      "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "date": "2026-11-20",
+      "note": "METR, findings 3.A.1–2. This is later evidence, separate from the original argument.",
+      "id": "metr_tasks",
+      "family": "metr_2026",
+      "layer": "external",
+      "available_on": "2026-11-20"
+    },
+    {
+      "claim": "gap",
+      "stance": "supports",
+      "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "date": "2026-11-20",
+      "note": "METR, section 3.B.2. A limitation of the same evaluation that produced the positive results.",
+      "id": "metr_gap",
+      "family": "metr_2026",
+      "layer": "external",
+      "available_on": "2026-11-20"
+    },
+    {
+      "claim": "tokens",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/from-agi-to-superintelligence/#footnote-5-71",
+      "date": "2024-06",
+      "note": "Essay II, footnote 5. Rounded illustrative throughput based on pricing. Supports the scenario input only."
+    },
+    {
+      "claim": "reserve",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/from-agi-to-superintelligence/#footnote-5-71",
+      "date": "2024-06",
+      "note": "Essay II, footnote 5. A hypothetical allocation to experiments. Supports the scenario input only."
+    },
+    {
+      "claim": "price",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/from-agi-to-superintelligence/#footnote-5-71",
+      "date": "2024-06",
+      "note": "Essay II, footnote 5. A stipulated exchange rate between text and thought. Supports the scenario input only."
+    }
+  ],
+  "assessments": {
+    "sustain": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "The historical rates are relevant. Projecting them onto the same workload through 2027 and multiplying their effects requires a judgment."
+    },
+    "transfer": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "Exam gains leave the relationship between effective compute and original research underdetermined."
+    },
+    "autonomy": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "Short tool-using tasks give some evidence for the mechanism. Reliability over weeks and changing requirements is unresolved."
+    },
+    "proxy": {
+      "relevance": "pass",
+      "sufficiency": "pass",
+      "warrant": "pass",
+      "reason": "This intentionally generous proxy is the reviewer's alternative. Test it under the explicit objection about feedback and judgment.",
+      "layer": "external",
+      "available_on": "2026-11-20"
+    },
+    "substitution": {
+      "relevance": "pass",
+      "sufficiency": "pass",
+      "warrant": "pass",
+      "reason": "For a claim of plausibility, grant the combination if both demanding capabilities hold in the same system by 2027. Realized deployment is a further step."
+    },
+    "deploy": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "The conversion counts streams. Timely availability, quality per stream, coordination and independence remain open."
+    },
+    "compress": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "Essay II recognizes experimental bottlenecks and offers mechanisms to reduce them. The net speedup remains a hypothesis."
+    },
+    "leap": {
+      "relevance": "pass",
+      "sufficiency": "open",
+      "warrant": "open",
+      "reason": "An acceleration in research could have major effects. Its timing, breadth and eventual ceiling are separate uncertainties."
+    }
+  },
+  "checks": {
+    "add_bands": {
+      "symbols": {
+        "hardware": "real",
+        "efficiency": "real"
+      },
+      "premises": {
+        "hardware_band": "hardware >= 2 and hardware <= 3",
+        "algorithm_band": "efficiency >= 1 and efficiency <= 3"
+      },
+      "conclusion": "hardware + efficiency >= 3 and hardware + efficiency <= 6"
+    },
+    "count_slots": {
+      "symbols": {
+        "rate": "real",
+        "labor": "real",
+        "per_worker": "real"
+      },
+      "premises": {
+        "tokens": "rate == 1000000000000",
+        "reserve": "2 * labor == rate",
+        "price": "per_worker == 6000"
+      },
+      "conclusion": "80000000 * per_worker <= labor and labor <= 90000000 * per_worker"
+    }
+  }
+}

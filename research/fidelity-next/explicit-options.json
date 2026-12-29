@@ -1,0 +1,9 @@
+{
+  "response_format": "explicit",
+  "arms": ["B", "F", "T", "G", "J", "S"],
+  "questions": ["combined", "disagreement", "impact", "random"],
+  "selector": "first",
+  "seed": 1789,
+  "fourth_control": true,
+  "keep_candidates": true
+}

@@ -1,0 +1,85 @@
+{
+  "thesis": "state_scale",
+  "claims": {
+    "load": {
+      "kind": "scenario input",
+      "proposition": "Consider a cluster drawing 10 GW continuously.",
+      "quote": "A 10GW cluster",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "hours": {
+      "kind": "definition",
+      "proposition": "A 365-day year has 8,760 hours.",
+      "origin": "reconstructed",
+      "speaker": "Case reviewer"
+    },
+    "energy": {
+      "kind": "conditional calculation",
+      "proposition": "A constant 10 GW load would consume 87.6 TWh in a 365-day year.",
+      "quote": "87.6 TWh",
+      "speaker": "Leopold Aschenbrenner",
+      "meaning": {
+        "subject": "cluster electricity use",
+        "relation": "equals",
+        "value": "87.6",
+        "unit": "TWh",
+        "period": "365-day year",
+        "scenario": "continuous_10gw"
+      }
+    },
+    "oregon": {
+      "kind": "citation claim",
+      "proposition": "The Oregon profile linked by the author gives annual electricity use of about 27 TWh.",
+      "quote": "consumes about 27 TWh",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "washington": {
+      "kind": "citation claim",
+      "proposition": "The Washington profile linked by the author gives annual electricity use of about 92 TWh.",
+      "quote": "about 92 TWh",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "state_scale": {
+      "kind": "comparison",
+      "proposition": "Continuous operation would consume electricity on the scale of a US state.",
+      "quote": "small/medium US state",
+      "speaker": "Leopold Aschenbrenner",
+      "qualifier": "Reviewer threshold for a lower bound on scale. Annual load reaches at least 90% of the annual consumption of one of the two states cited."
+    }
+  },
+  "steps": {
+    "convert": {
+      "premises": [
+        "load",
+        "hours"
+      ],
+      "conclusion": "energy",
+      "scheme": "DEDUCTION",
+      "warrant": "GW times hours divided by 1,000 gives TWh. Substitute the fixed 10 GW load to keep this check linear.",
+      "question": "What is the implied consumption if the cluster runs continuously for a non-leap year?",
+      "force": "necessary"
+    },
+    "compare_oregon": {
+      "premises": [
+        "energy",
+        "oregon"
+      ],
+      "conclusion": "state_scale",
+      "scheme": "DEDUCTION",
+      "warrant": "For this test the cluster must consume at least 90% of the comparison state's annual electricity. Use the essay's rounded value.",
+      "question": "Does the author's state figure agree with the source and does the threshold still hold after correction?",
+      "force": "necessary"
+    },
+    "compare_washington": {
+      "premises": [
+        "energy",
+        "washington"
+      ],
+      "conclusion": "state_scale",
+      "scheme": "DEDUCTION",
+      "warrant": "For this test the cluster must consume at least 90% of the comparison state's annual electricity. Use the essay's rounded value.",
+      "question": "Does the author's state figure agree with the source and does the threshold still hold after correction?",
+      "force": "necessary"
+    }
+  }
+}

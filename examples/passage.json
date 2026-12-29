@@ -1,0 +1,60 @@
+{
+  "source": {
+    "text": "Tess: The drama club has more members this year.\nTess: We sold twice as many tickets.\nIra: Our audience can grow without anyone joining the club."
+  },
+  "reviews": [
+    "T"
+  ],
+  "responses": {
+    "D": {
+      "thesis": "more",
+      "claims": {
+        "more": {
+          "quote": "The drama club has more members this year.",
+          "speaker": "Tess"
+        },
+        "tickets": {
+          "quote": "We sold twice as many tickets.",
+          "speaker": "Tess"
+        },
+        "audience": {
+          "quote": "Our audience can grow without anyone joining the club.",
+          "speaker": "Ira"
+        }
+      },
+      "steps": {
+        "count": {
+          "premises": [
+            "tickets"
+          ],
+          "conclusion": "more"
+        }
+      },
+      "objections": {
+        "difference": {
+          "by": "audience",
+          "kind": "rebut",
+          "target": "tickets"
+        }
+      }
+    },
+    "T": {
+      "steps": {
+        "count": {
+          "premises": [
+            "tickets"
+          ],
+          "conclusion": "more"
+        }
+      },
+      "objections": {
+        "difference": {
+          "by": "audience",
+          "kind": "undercut",
+          "target": "count"
+        }
+      },
+      "cue": "without anyone joining the club"
+    }
+  }
+}

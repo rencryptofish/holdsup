@@ -1,0 +1,23 @@
+{
+  "thesis": "renew",
+  "claims": {
+    "full": {
+      "proposition": "The hall filled twice.",
+      "quote": "The hall filled twice.",
+      "speaker": "Ada"
+    },
+    "renew": {
+      "proposition": "Renew the trial.",
+      "quote": "Renew the trial."
+    }
+  },
+  "steps": {
+    "rule": {
+      "premises": ["full"],
+      "conclusion": "renew",
+      "warrant_origin": "stated",
+      "warrant": "If the hall reaches capacity twice, renew the trial.",
+      "warrant_quote": "If the hall reaches capacity twice, renew the trial."
+    }
+  }
+}

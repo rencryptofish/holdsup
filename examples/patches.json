@@ -1,0 +1,29 @@
+{
+  "source": {
+    "text": "Devi: Lunch orders will probably double.\nDevi: Our new poll received twice as many yes votes.\nSol: We promoted the poll only to current customers."
+  },
+  "reviews": ["M", "O", "A"],
+  "responses": {
+    "D": {
+      "thesis": "orders",
+      "claims": {
+        "orders": {"quote": "Lunch orders will probably double.", "speaker": "Devi"},
+        "votes": {"quote": "Our new poll received twice as many yes votes.", "speaker": "Devi"},
+        "selection": {"quote": "We promoted the poll only to current customers.", "speaker": "Sol"}
+      },
+      "steps": {"predict": {"premises": ["votes"], "conclusion": "orders"}},
+      "objections": {"bias": {"by": "selection", "kind": "rebut", "target": "votes"}}
+    },
+    "M": {"modalities": {"orders": {"cue": "probably", "modality": "likely"}}},
+    "O": {"objections": {
+      "bias": {"by": "selection", "kind": "undercut", "target": "predict", "cue": "only to current customers"}
+    }},
+    "A": {"assumptions": {
+      "conversion": {
+        "proposition": "The share of affirmative respondents who place orders will stay the same.",
+        "steps": ["predict"],
+        "cue": "twice as many yes votes"
+      }
+    }}
+  }
+}

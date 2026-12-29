@@ -1,0 +1,99 @@
+{
+  "source": "https://situational-awareness.ai/from-agi-to-superintelligence/",
+  "claims": {
+    "early": {
+      "proposition": "A first generation of engineering agents could accelerate work by roughly 1.5 to 2 times in 2026 or 2027.",
+      "kind": "illustrative scenario",
+      "quote": "Speeds up work by 1.5x-2x already",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "near": {
+      "proposition": "In 2027 or 2028 a research agent could automate more than 90% of the work.",
+      "kind": "illustrative scenario",
+      "quote": "can automate >90%",
+      "speaker": "Leopold Aschenbrenner",
+      "qualifier": "The denominator is unclear. A share of tasks is different from a share of elapsed time."
+    },
+    "three": {
+      "proposition": "The rate of progress could at least triple in 2027 or 2028.",
+      "kind": "illustrative scenario",
+      "quote": "speeds up progress by 3x+",
+      "speaker": "Leopold Aschenbrenner"
+    },
+    "ready": {
+      "proposition": "Complete research automation is a serious possibility in time to attempt the 2028 or 2029 acceleration.",
+      "kind": "forecast",
+      "origin": "reconstructed",
+      "speaker": "Case reviewer",
+      "qualifier": "This intermediate claim is weaker on timing than completion by the end of 2027. The deploy step still requires actual and timely delivery."
+    }
+  },
+  "steps": {
+    "ahead": {
+      "premises": ["agi_2027"],
+      "conclusion": "ready",
+      "warrant": "Meeting the earlier date for the same research role would also meet the later one."
+    },
+    "start": {
+      "premises": ["tool_record"],
+      "conclusion": "early",
+      "warrant": "Early gains from tools could translate into a substantial increase in useful output despite continuing human supervision.",
+      "question": "How much faster is comparable useful work with human oversight and compute held fixed?"
+    },
+    "expand": {
+      "premises": ["early", "growth"],
+      "conclusion": "near",
+      "warrant": "Incremental improvements and continued scaling could extend automation into the hardest remaining tasks.",
+      "question": "What is being counted in the proposed 90% automation target?"
+    },
+    "triple": {
+      "premises": ["near"],
+      "conclusion": "three",
+      "warrant": "The automated tasks remove enough delay from actual research to triple the pace of progress.",
+      "question": "Does the rate of independently validated advances rise threefold under comparable budgets?"
+    },
+    "finish": {
+      "premises": ["near", "three"],
+      "conclusion": "ready",
+      "warrant": "The faster research process could solve the residual problems of autonomy and coordination in time for the next stage.",
+      "question": "Which bottlenecks remain after automating the easiest work, and how long will those take to solve?"
+    },
+    "read_across": {
+      "premises": ["supervised", "experiments", "pace"],
+      "conclusion": "early",
+      "warrant": "Reviewer sensitivity test. Treat supervision, experiment counts and capability trends as enough to accept the early productivity milestone.",
+      "layer": "external",
+      "available_on": "2026-12-23"
+    }
+  },
+  "observations": {
+    "supervised": {
+      "proposition": "By late November 2026, about half of Anthropic's measured AI research work was led by agents under human supervision.",
+      "source": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "family": "anthropic_automation",
+      "available_on": "2026-12-21",
+      "scope": "Anthropic's R&D Automation Index, late November. AL4 permits human course correction and approval."
+    },
+    "oversight_gap": {
+      "proposition": "In that index none of the 542 research workflows met the full autonomy category, although individual tasks sometimes did.",
+      "source": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "family": "anthropic_automation",
+      "available_on": "2026-12-21",
+      "scope": "AL5 as a recurring workflow. Access and approval restrictions also reflect choices by the lab."
+    },
+    "experiments": {
+      "proposition": "In late November 2026 OpenAI logged 2.83 times its 2025 baseline number of experiments per active experimenter.",
+      "source": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "family": "openai_activity",
+      "available_on": "2026-12-23",
+      "scope": "December update. Logged experiment volume measures activity. It does not count validated discoveries."
+    },
+    "pace": {
+      "proposition": "METR estimated a 1.9-fold change in the rate of growth of Anthropic's capabilities index after October 2025.",
+      "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "family": "metr_anthropic_index",
+      "available_on": "2026-11-05",
+      "scope": "Benchmark trend in one lab. Reported 95% interval 1.5 to 2.8. The cause, distribution shift and relevance to less specified tasks are uncertain."
+    }
+  }
+}

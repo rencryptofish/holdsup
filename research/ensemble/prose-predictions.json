@@ -1,0 +1,4319 @@
+{
+  "more": {
+    "responses": {
+      "01": {
+        "claims": {
+          "a": {
+            "quote": "We have a drum kit.",
+            "speaker": "Noor"
+          },
+          "b": {
+            "quote": "We have a room for rehearsals.",
+            "speaker": "Noor"
+          },
+          "c": {
+            "quote": "With both in place we can restart the school band.",
+            "speaker": "Noor"
+          },
+          "d": {
+            "quote": "The school has banned evening rehearsals.",
+            "speaker": "Bea"
+          },
+          "e": {
+            "quote": "The band has a written exemption from the ban.",
+            "speaker": "Noor"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "d",
+            "kind": "rebut",
+            "target": "c"
+          },
+          "o2": {
+            "by": "e",
+            "kind": "rebut",
+            "target": "d"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        "thesis": "c"
+      },
+      "02": {
+        "claims": {
+          "a": {
+            "quote": "My source puts local circulation above 500 copies."
+          },
+          "b": {
+            "quote": "The distributor counted 540 signed receipts."
+          },
+          "c": {
+            "quote": "The magazine reaches more than 500 local readers."
+          },
+          "d": {
+            "quote": "I would keep the magazine on the neighborhood advertising list."
+          },
+          "e": {
+            "quote": "My source owns shares in the magazine."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "e",
+            "kind": "undermine",
+            "target": "a"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "d",
+            "premises": [
+              "c"
+            ]
+          }
+        },
+        "thesis": "d"
+      },
+      "03": {
+        "claims": {
+          "a": {
+            "quote": "A donor will underwrite our first repair café."
+          },
+          "b": {
+            "quote": "The projected entry fees would also pay the full cost."
+          },
+          "c": {
+            "quote": "We can cover the cost."
+          },
+          "d": {
+            "quote": "The venue has liability insurance."
+          },
+          "e": {
+            "quote": "I propose that we hold the repair café."
+          },
+          "f": {
+            "quote": "I also want to reuse last year's poster."
+          },
+          "g": {
+            "quote": "The poster lists the wrong month."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "g",
+            "kind": "rebut",
+            "target": "f"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "e",
+            "premises": [
+              "c",
+              "d"
+            ],
+            "warrant": "Covering costs and liability is enough to justify holding this event.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Covering costs and liability is enough to justify holding this event."
+          }
+        },
+        "thesis": "e"
+      },
+      "04": {
+        "claims": {
+          "a": {
+            "quote": "The surveyor says the roof can carry the extra weight."
+          },
+          "b": {
+            "quote": "Residents want a rooftop garden."
+          },
+          "c": {
+            "quote": "Residents also need somewhere quiet to sit outdoors."
+          },
+          "d": {
+            "quote": "We should open the rooftop to residents."
+          },
+          "e": {
+            "quote": "The new tower blocks direct sunlight for most of the day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "e",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "d",
+            "premises": [
+              "a",
+              "b"
+            ]
+          },
+          "s2": {
+            "conclusion": "d",
+            "premises": [
+              "a",
+              "c"
+            ]
+          }
+        },
+        "thesis": "d"
+      },
+      "05": {
+        "claims": {
+          "a": {
+            "quote": "A local business has offered to sponsor the exhibition.",
+            "speaker": "Ali"
+          },
+          "b": {
+            "quote": "Advance tickets alone would pay the bill.",
+            "speaker": "Ali"
+          },
+          "c": {
+            "quote": "The exhibition can be funded.",
+            "speaker": "Ali"
+          },
+          "d": {
+            "quote": "We have a curator for the exhibition.",
+            "speaker": "Ali"
+          },
+          "e": {
+            "quote": "We should book the gallery.",
+            "speaker": "Ali"
+          },
+          "f": {
+            "quote": "The curator has to work elsewhere that week.",
+            "speaker": "Kim"
+          },
+          "g": {
+            "quote": "A volunteer will cover the curator's other job.",
+            "speaker": "Ali"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "f",
+            "kind": "rebut",
+            "target": "d"
+          },
+          "o2": {
+            "by": "g",
+            "kind": "rebut",
+            "target": "f"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "e",
+            "premises": [
+              "c",
+              "d"
+            ]
+          }
+        },
+        "thesis": "e"
+      },
+      "06": {
+        "claims": {
+          "a": {
+            "quote": "A crew is available for the new ferry."
+          },
+          "b": {
+            "quote": "The wharf is ready."
+          },
+          "c": {
+            "quote": "The ferry route is operational."
+          },
+          "d": {
+            "quote": "The council approved the operating budget."
+          },
+          "e": {
+            "quote": "The new ferry may start in June."
+          },
+          "f": {
+            "quote": "The wharf is submerged at boarding time."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "f",
+            "kind": "rebut",
+            "target": "b"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a",
+              "b"
+            ]
+          },
+          "s2": {
+            "conclusion": "e",
+            "premises": [
+              "c",
+              "d"
+            ]
+          }
+        },
+        "thesis": "e"
+      },
+      "07": {
+        "claims": {
+          "a": {
+            "quote": "The parcel was delivered.",
+            "speaker": "Mia"
+          },
+          "b": {
+            "quote": "We should close the delivery ticket.",
+            "speaker": "Mia"
+          },
+          "c": {
+            "quote": "The app screenshot is a forgery.",
+            "speaker": "Chen"
+          },
+          "d": {
+            "quote": "We also have a signed delivery slip.",
+            "speaker": "Mia"
+          },
+          "e": {
+            "quote": "The package went to a different address.",
+            "speaker": "Chen"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c",
+            "kind": "undermine",
+            "target": "a"
+          },
+          "o2": {
+            "by": "e",
+            "kind": "rebut",
+            "target": "a"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "a",
+            "premises": [
+              "d"
+            ]
+          }
+        },
+        "thesis": "b"
+      },
+      "08": {
+        "claims": {
+          "a": {
+            "quote": "Every seat was filled on opening night."
+          },
+          "b": {
+            "quote": "I expect strong attendance throughout the season."
+          },
+          "c": {
+            "quote": "Subscribers have pledged enough to cover a second show."
+          },
+          "d": {
+            "quote": "We should schedule a second performance."
+          },
+          "e": {
+            "quote": "Admission was free on opening night."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "e",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "d",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "d",
+            "premises": [
+              "c"
+            ]
+          }
+        },
+        "thesis": "d"
+      },
+      "09": {
+        "claims": {
+          "a": {
+            "quote": "The line outside the café stretched around the corner on Friday.",
+            "speaker": "Sol"
+          },
+          "b": {
+            "quote": "There is enough regular demand for an early shift.",
+            "speaker": "Sol"
+          },
+          "c": {
+            "quote": "I want the café to open an hour earlier.",
+            "speaker": "Sol"
+          },
+          "d": {
+            "quote": "Friday was the only day of the film festival.",
+            "speaker": "May"
+          },
+          "e": {
+            "quote": "Prepaid breakfast orders would cover the entire early shift anyway.",
+            "speaker": "Sol"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "d",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "c",
+            "premises": [
+              "e"
+            ]
+          }
+        },
+        "thesis": "c"
+      },
+      "10": {
+        "claims": {
+          "a": {
+            "quote": "The city approved a parking bay for the library van."
+          },
+          "b": {
+            "quote": "The housing association approved entry to the courtyard."
+          },
+          "c": {
+            "quote": "The council has also leased a reading room nearby."
+          },
+          "d": {
+            "quote": "The mobile library has somewhere to run the session."
+          },
+          "e": {
+            "quote": "A librarian is available on Thursday evening."
+          },
+          "f": {
+            "quote": "Thursday evening's library session can go ahead."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "d",
+            "premises": [
+              "a",
+              "b"
+            ]
+          },
+          "s2": {
+            "conclusion": "d",
+            "premises": [
+              "c"
+            ]
+          },
+          "s3": {
+            "conclusion": "f",
+            "premises": [
+              "d",
+              "e"
+            ]
+          }
+        },
+        "thesis": "f"
+      },
+      "11": {
+        "claims": {
+          "a": {
+            "quote": "The counter logged 800 pedestrians last Saturday."
+          },
+          "b": {
+            "quote": "Last Saturday was the annual street festival."
+          },
+          "c": {
+            "quote": "Residents have separately petitioned to close the plaza to cars."
+          },
+          "d": {
+            "quote": "The committee recommends a weekend closure."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "b",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "d",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "d",
+            "premises": [
+              "c"
+            ]
+          }
+        },
+        "thesis": "d"
+      },
+      "12": {
+        "claims": {
+          "a": {
+            "quote": "A buoy near the harbor has triggered its alarm."
+          },
+          "b": {
+            "quote": "The harbor office expects a warning to be issued."
+          },
+          "c": {
+            "quote": "The alarm came from the scheduled equipment test."
+          },
+          "d": {
+            "quote": "The maintenance log places the test on a different day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "d",
+            "kind": "rebut",
+            "target": "c"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          }
+        },
+        "thesis": "b"
+      },
+      "13": {
+        "claims": {
+          "a": {
+            "quote": "The choir can rehearse on Monday."
+          },
+          "b": {
+            "quote": "The choir can rehearse on Tuesday."
+          },
+          "c": {
+            "quote": "The choir should accept the invitation to perform."
+          },
+          "d": {
+            "quote": "The host canceled the performance."
+          },
+          "e": {
+            "quote": "The host confirmed that a different performance was canceled."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "d",
+            "kind": "rebut",
+            "target": "c"
+          },
+          "o2": {
+            "by": "e",
+            "kind": "rebut",
+            "target": "d"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          }
+        },
+        "thesis": "c"
+      },
+      "14": {
+        "claims": {
+          "a": {
+            "quote": "The orchard produced twice as much fruit this year."
+          },
+          "b": {
+            "quote": "The new pruning method probably improved the yield."
+          },
+          "c": {
+            "quote": "The team weighed the fruit much later this year."
+          },
+          "d": {
+            "quote": "The dated slips show identical harvest dates in both years."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "d",
+            "kind": "rebut",
+            "target": "c"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          }
+        },
+        "thesis": "b"
+      },
+      "15": {
+        "claims": {
+          "a": {
+            "quote": "The photographer gave us permission to publish the parade photograph.",
+            "speaker": "Jo"
+          },
+          "b": {
+            "quote": "The residents pictured in it signed consent forms.",
+            "speaker": "Jo"
+          },
+          "c": {
+            "quote": "We can put the parade photograph in the archive.",
+            "speaker": "Jo"
+          },
+          "d": {
+            "quote": "A resident withdrew consent yesterday.",
+            "speaker": "Tao"
+          },
+          "e": {
+            "quote": "That withdrawal concerned the team photograph.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "d",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "e",
+            "kind": "rebut",
+            "target": "d"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a",
+              "b"
+            ],
+            "warrant": "Publication requires permission from both the photographer and the residents shown.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Publication requires permission from both the photographer and the residents shown."
+          }
+        },
+        "thesis": "c"
+      },
+      "16": {
+        "claims": {
+          "a": {
+            "quote": "The shipment reached the shop."
+          },
+          "b": {
+            "quote": "The receiving dock scanned the shipment."
+          },
+          "c": {
+            "quote": "The shop had enough stock for every order."
+          },
+          "d": {
+            "quote": "The shop can fill all the orders today."
+          },
+          "e": {
+            "quote": "The delivery docket bears a forged signature."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "e",
+            "kind": "undermine",
+            "target": "a"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "a",
+            "premises": [
+              "b"
+            ]
+          },
+          "s2": {
+            "conclusion": "d",
+            "premises": [
+              "a",
+              "c"
+            ],
+            "warrant": "Stock on hand and completed delivery make same-day fulfillment feasible.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Stock on hand and completed delivery make same-day fulfillment feasible."
+          }
+        },
+        "thesis": "d"
+      },
+      "17": {
+        "claims": {
+          "a": {
+            "quote": "The proposed footbridge would shorten the walk to school."
+          },
+          "b": {
+            "quote": "It would also shorten the walk to the railway station."
+          },
+          "c": {
+            "quote": "I favor building the footbridge."
+          },
+          "d": {
+            "quote": "A reviewer measured the gradient on the plans."
+          },
+          "e": {
+            "quote": "The approach is too steep for a public crossing."
+          },
+          "f": {
+            "quote": "The reviewer used a superseded drawing."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "e",
+            "kind": "rebut",
+            "target": "c",
+            "via": "s3"
+          },
+          "o2": {
+            "by": "f",
+            "kind": "undermine",
+            "target": "d"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c",
+            "premises": [
+              "a"
+            ]
+          },
+          "s2": {
+            "conclusion": "c",
+            "premises": [
+              "b"
+            ]
+          },
+          "s3": {
+            "conclusion": "e",
+            "premises": [
+              "d"
+            ]
+          }
+        },
+        "thesis": "c"
+      },
+      "18": {
+        "claims": {
+          "a": {
+            "quote": "The committee approved the grant.",
+            "speaker": "Kai"
+          },
+          "b": {
+            "quote": "We can release the grant money.",
+            "speaker": "Kai"
+          },
+          "c": {
+            "quote": "The committee rejected the grant.",
+            "speaker": "Luz"
+          },
+          "d": {
+            "quote": "The official recording rules out a rejection.",
+            "speaker": "Kai"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c",
+            "kind": "rebut",
+            "target": "a"
+          },
+          "o2": {
+            "by": "d",
+            "kind": "rebut",
+            "target": "c"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "b",
+            "premises": [
+              "a"
+            ]
+          }
+        },
+        "thesis": "b"
+      }
+    },
+    "tasks": "ef4b09f0081987ee71a2ae9baa0571406df68544cfb8032ea5c8c6c87be2fd89"
+  },
+  "reconcile": {
+    "responses": {
+      "01": {
+        "claims": {
+          "c1": {
+            "quote": "The choir can rehearse on Monday."
+          },
+          "c2": {
+            "quote": "The choir can rehearse on Tuesday."
+          },
+          "c3": {
+            "quote": "The choir should accept the invitation to perform."
+          },
+          "c4": {
+            "quote": "The host canceled the performance."
+          },
+          "c5": {
+            "quote": "The host confirmed that a different performance was canceled."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "02": {
+        "claims": {
+          "c1": {
+            "quote": "It fits in the tiny gap beside my desk."
+          },
+          "c2": {
+            "quote": "I should buy the folding stool."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "03": {
+        "claims": {
+          "c1": {
+            "quote": "A buoy near the harbor has triggered its alarm."
+          },
+          "c2": {
+            "quote": "The harbor office expects a warning to be issued."
+          },
+          "c3": {
+            "quote": "The alarm came from the scheduled equipment test."
+          },
+          "c4": {
+            "quote": "The maintenance log places the test on a different day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "04": {
+        "claims": {
+          "c1": {
+            "quote": "I should take the trail by the cliffs."
+          },
+          "c2": {
+            "quote": "My map shows that route is shorter."
+          },
+          "c3": {
+            "quote": "I copied the distance from an unreadable section of the map."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "05": {
+        "claims": {
+          "c1": {
+            "quote": "The owner has extended the lease."
+          },
+          "c2": {
+            "quote": "Our dues can pay the whole rent."
+          },
+          "c3": {
+            "quote": "The neighborhood fund can cover it too."
+          },
+          "c5": {
+            "quote": "We can keep our community garden."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "06": {
+        "claims": {
+          "c1": {
+            "quote": "The stadium attracted more fans this season."
+          },
+          "c2": {
+            "quote": "The turnstiles recorded more entries."
+          },
+          "c3": {
+            "quote": "The new counters include re-entry after halftime."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "07": {
+        "claims": {
+          "c1": {
+            "quote": "The shade alone makes the garden habitable in July."
+          },
+          "c2": {
+            "quote": "Even without that shade, the apples would be reason enough."
+          },
+          "c3": {
+            "quote": "I want to keep the old orchard."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "08": {
+        "claims": {
+          "c1": {
+            "quote": "The photographer gave us permission to publish the parade photograph.",
+            "speaker": "Jo"
+          },
+          "c2": {
+            "quote": "The residents pictured in it signed consent forms.",
+            "speaker": "Jo"
+          },
+          "c3": {
+            "quote": "We can put the parade photograph in the archive.",
+            "speaker": "Jo"
+          },
+          "c4": {
+            "quote": "A resident withdrew consent yesterday.",
+            "speaker": "Tao"
+          },
+          "c5": {
+            "quote": "That withdrawal concerned the team photograph.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "warrant": "Publication requires permission from both the photographer and the residents shown.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Publication requires permission from both the photographer and the residents shown."
+          }
+        },
+        "thesis": "c3"
+      },
+      "09": {
+        "claims": {
+          "c1": {
+            "quote": "I finally have the rights back."
+          },
+          "c2": {
+            "quote": "I have also found the lost final chapter."
+          },
+          "c4": {
+            "quote": "I would reissue the novel this winter."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "10": {
+        "claims": {
+          "c1": {
+            "quote": "The city approved a parking bay for the library van."
+          },
+          "c2": {
+            "quote": "The housing association approved entry to the courtyard."
+          },
+          "c3": {
+            "quote": "The council has also leased a reading room nearby."
+          },
+          "c4": {
+            "quote": "The mobile library has somewhere to run the session."
+          },
+          "c5": {
+            "quote": "A librarian is available on Thursday evening."
+          },
+          "c6": {
+            "quote": "Thursday evening's library session can go ahead."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          },
+          "s3": {
+            "conclusion": "c6",
+            "premises": [
+              "c4",
+              "c5"
+            ]
+          }
+        },
+        "thesis": "c6"
+      },
+      "11": {
+        "claims": {
+          "c1": {
+            "quote": "We can replace the sign today.",
+            "speaker": "Tia"
+          },
+          "c2": {
+            "quote": "I have a spare sign in my van.",
+            "speaker": "Sam"
+          },
+          "c3": {
+            "quote": "The printer can also deliver a complete replacement by noon.",
+            "speaker": "Tia"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "12": {
+        "claims": {
+          "c1": {
+            "quote": "We can hold the match here.",
+            "speaker": "Rina"
+          },
+          "c2": {
+            "quote": "The field is free.",
+            "speaker": "Noah"
+          },
+          "c3": {
+            "quote": "The referee confirmed the booking.",
+            "speaker": "Rina"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "13": {
+        "claims": {
+          "c1": {
+            "quote": "We should bring back the evening bells."
+          },
+          "c2": {
+            "quote": "They give the neighborhood a familiar end to the day."
+          },
+          "c3": {
+            "quote": "Yet they would wake the night workers who sleep until dusk."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "14": {
+        "claims": {
+          "c1": {
+            "quote": "The line outside the café stretched around the corner on Friday.",
+            "speaker": "Sol"
+          },
+          "c2": {
+            "quote": "There is enough regular demand for an early shift.",
+            "speaker": "Sol"
+          },
+          "c3": {
+            "quote": "I want the café to open an hour earlier.",
+            "speaker": "Sol"
+          },
+          "c4": {
+            "quote": "Friday was the only day of the film festival.",
+            "speaker": "May"
+          },
+          "c5": {
+            "quote": "Prepaid breakfast orders would cover the entire early shift anyway.",
+            "speaker": "Sol"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c3",
+            "premises": [
+              "c5"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "15": {
+        "claims": {
+          "c1": {
+            "quote": "A custodian is now on duty that day."
+          },
+          "c2": {
+            "quote": "A retired archivist agreed to staff the desk."
+          },
+          "c3": {
+            "quote": "The college also offered a trainee to staff the desk."
+          },
+          "c5": {
+            "quote": "The local archive can open on Tuesdays."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "16": {
+        "claims": {
+          "c1": {
+            "quote": "The committee approved the grant.",
+            "speaker": "Kai"
+          },
+          "c2": {
+            "quote": "We can release the grant money.",
+            "speaker": "Kai"
+          },
+          "c3": {
+            "quote": "The committee rejected the grant.",
+            "speaker": "Luz"
+          },
+          "c4": {
+            "quote": "The official recording rules out a rejection.",
+            "speaker": "Kai"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "17": {
+        "claims": {
+          "c1": {
+            "quote": "The proposed footbridge would shorten the walk to school."
+          },
+          "c2": {
+            "quote": "It would also shorten the walk to the railway station."
+          },
+          "c3": {
+            "quote": "I favor building the footbridge."
+          },
+          "c4": {
+            "quote": "A reviewer measured the gradient on the plans."
+          },
+          "c5": {
+            "quote": "The approach is too steep for a public crossing."
+          },
+          "c6": {
+            "quote": "The reviewer used a superseded drawing."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3",
+            "via": "s3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "18": {
+        "claims": {
+          "c1": {
+            "quote": "The shipment reached the shop."
+          },
+          "c2": {
+            "quote": "The receiving dock scanned the shipment."
+          },
+          "c3": {
+            "quote": "The shop had enough stock for every order."
+          },
+          "c4": {
+            "quote": "The shop can fill all the orders today."
+          },
+          "c5": {
+            "quote": "The delivery docket bears a forged signature."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undermine",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c3"
+            ],
+            "warrant": "Stock on hand and completed delivery make same-day fulfillment feasible.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Stock on hand and completed delivery make same-day fulfillment feasible."
+          }
+        },
+        "thesis": "c4"
+      },
+      "19": {
+        "claims": {
+          "c1": {
+            "quote": "My new job is a short walk from home."
+          },
+          "c2": {
+            "quote": "That gives me a free hour before work."
+          },
+          "c3": {
+            "quote": "I can finally start the morning choir."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "20": {
+        "claims": {
+          "c1": {
+            "quote": "The drama club has grown.",
+            "speaker": "Nico"
+          },
+          "c2": {
+            "quote": "We sold more tickets.",
+            "speaker": "Nico"
+          },
+          "c3": {
+            "quote": "More ticket sales tell us nothing about the number of actors.",
+            "speaker": "Ash"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "21": {
+        "claims": {
+          "c1": {
+            "quote": "We can serve the bread at noon.",
+            "speaker": "Leo"
+          },
+          "c2": {
+            "quote": "The replacement oven arrived yesterday.",
+            "speaker": "Uma"
+          },
+          "c3": {
+            "quote": "That means the bakery can start its morning bake again.",
+            "speaker": "Leo"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "22": {
+        "claims": {
+          "c1": {
+            "quote": "A local business has offered to sponsor the exhibition.",
+            "speaker": "Ali"
+          },
+          "c2": {
+            "quote": "Advance tickets alone would pay the bill.",
+            "speaker": "Ali"
+          },
+          "c3": {
+            "quote": "The exhibition can be funded.",
+            "speaker": "Ali"
+          },
+          "c4": {
+            "quote": "We have a curator for the exhibition.",
+            "speaker": "Ali"
+          },
+          "c5": {
+            "quote": "We should book the gallery.",
+            "speaker": "Ali"
+          },
+          "c6": {
+            "quote": "The curator has to work elsewhere that week.",
+            "speaker": "Kim"
+          },
+          "c7": {
+            "quote": "A volunteer will cover the curator's other job.",
+            "speaker": "Ali"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c4"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "23": {
+        "claims": {
+          "c1": {
+            "quote": "We can go ahead with the picnic.",
+            "speaker": "Ari"
+          },
+          "c2": {
+            "quote": "The permit has come through.",
+            "speaker": "Lin"
+          },
+          "c3": {
+            "quote": "I can bring a tent.",
+            "speaker": "Ari"
+          },
+          "c4": {
+            "quote": "The club has offered its shelter too.",
+            "speaker": "Lin"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c3"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "24": {
+        "claims": {
+          "c1": {
+            "quote": "We should reuse the old banner.",
+            "speaker": "Kim"
+          },
+          "c2": {
+            "quote": "It would save us a printing fee.",
+            "speaker": "Kim"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "25": {
+        "claims": {
+          "c1": {
+            "quote": "The pottery studio should accept weekend orders."
+          },
+          "c2": {
+            "quote": "Weekend sales would pay for a new wheel."
+          },
+          "c3": {
+            "quote": "The kiln cannot handle any more work this month."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "26": {
+        "claims": {
+          "c1": {
+            "quote": "Our team is eligible for the travel grant.",
+            "speaker": "Jan"
+          },
+          "c2": {
+            "quote": "Our team reached the national final.",
+            "speaker": "Mo"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ],
+            "warrant": "Any team reaching the national final is eligible for the travel grant.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Any team reaching the national final is eligible for the travel grant."
+          }
+        },
+        "thesis": "c1"
+      },
+      "27": {
+        "claims": {
+          "c1": {
+            "quote": "A donor will underwrite our first repair café."
+          },
+          "c2": {
+            "quote": "The projected entry fees would also pay the full cost."
+          },
+          "c3": {
+            "quote": "We can cover the cost."
+          },
+          "c4": {
+            "quote": "The venue has liability insurance."
+          },
+          "c5": {
+            "quote": "I propose that we hold the repair café."
+          },
+          "c6": {
+            "quote": "I also want to reuse last year's poster."
+          },
+          "c7": {
+            "quote": "The poster lists the wrong month."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "warrant": "Covering costs and liability is enough to justify holding this event.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Covering costs and liability is enough to justify holding this event."
+          }
+        },
+        "thesis": "c5"
+      },
+      "28": {
+        "claims": {
+          "c1": {
+            "quote": "The district renewed its meal grant."
+          },
+          "c2": {
+            "quote": "A donor also pledged to cover the entire shortfall."
+          },
+          "c4": {
+            "quote": "The lunch program can continue through June."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "29": {
+        "claims": {
+          "c1": {
+            "quote": "We have a drum kit.",
+            "speaker": "Noor"
+          },
+          "c2": {
+            "quote": "We have a room for rehearsals.",
+            "speaker": "Noor"
+          },
+          "c3": {
+            "quote": "With both in place we can restart the school band.",
+            "speaker": "Noor"
+          },
+          "c4": {
+            "quote": "The school has banned evening rehearsals.",
+            "speaker": "Bea"
+          },
+          "c5": {
+            "quote": "The band has a written exemption from the ban.",
+            "speaker": "Noor"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "30": {
+        "claims": {
+          "c1": {
+            "quote": "The orchard produced twice as much fruit this year."
+          },
+          "c2": {
+            "quote": "The new pruning method probably improved the yield."
+          },
+          "c3": {
+            "quote": "The team weighed the fruit much later this year."
+          },
+          "c4": {
+            "quote": "The dated slips show identical harvest dates in both years."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "31": {
+        "claims": {
+          "c1": {
+            "quote": "The theatre should switch rehearsal rooms."
+          },
+          "c2": {
+            "quote": "The hall next door costs half as much."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "32": {
+        "claims": {
+          "c1": {
+            "quote": "I wrote more last year than ever before."
+          },
+          "c2": {
+            "quote": "My notebooks took up twice as much shelf space."
+          },
+          "c3": {
+            "quote": "Then I remembered that I had switched to much thicker paper."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "33": {
+        "claims": {
+          "c1": {
+            "quote": "We should keep the repair workshop on Friday.",
+            "speaker": "Reed"
+          },
+          "c2": {
+            "quote": "Friday is the only day the apprentices can come.",
+            "speaker": "Reed"
+          },
+          "c3": {
+            "quote": "The shop is booked on Friday.",
+            "speaker": "Bo"
+          },
+          "c4": {
+            "quote": "The other group cancelled its Friday booking.",
+            "speaker": "Reed"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "34": {
+        "claims": {
+          "c1": {
+            "quote": "We should order another set of headphones.",
+            "speaker": "Bea"
+          },
+          "c2": {
+            "quote": "The inventory says we have only two pairs.",
+            "speaker": "Bea"
+          },
+          "c3": {
+            "quote": "That inventory sheet is a blank practice form with sample figures.",
+            "speaker": "Luz"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "35": {
+        "claims": {
+          "c1": {
+            "quote": "The parcel was delivered.",
+            "speaker": "Mia"
+          },
+          "c2": {
+            "quote": "We should close the delivery ticket.",
+            "speaker": "Mia"
+          },
+          "c3": {
+            "quote": "The app screenshot is a forgery.",
+            "speaker": "Chen"
+          },
+          "c4": {
+            "quote": "We also have a signed delivery slip.",
+            "speaker": "Mia"
+          },
+          "c5": {
+            "quote": "The package went to a different address.",
+            "speaker": "Chen"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c4"
+            ]
+          },
+          "s2": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "36": {
+        "claims": {
+          "c1": {
+            "quote": "We should rent a booth at the market.",
+            "speaker": "Mara"
+          },
+          "c2": {
+            "quote": "We would reach new customers.",
+            "speaker": "Mara"
+          },
+          "c3": {
+            "quote": "The rent would wipe out our profit.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "37": {
+        "claims": {
+          "c1": {
+            "quote": "My source puts local circulation above 500 copies."
+          },
+          "c2": {
+            "quote": "The distributor counted 540 signed receipts."
+          },
+          "c3": {
+            "quote": "The magazine reaches more than 500 local readers."
+          },
+          "c4": {
+            "quote": "I would keep the magazine on the neighborhood advertising list."
+          },
+          "c5": {
+            "quote": "My source owns shares in the magazine."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undermine",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "38": {
+        "claims": {
+          "c1": {
+            "quote": "The surveyor says the roof can carry the extra weight."
+          },
+          "c2": {
+            "quote": "Residents want a rooftop garden."
+          },
+          "c3": {
+            "quote": "Residents also need somewhere quiet to sit outdoors."
+          },
+          "c4": {
+            "quote": "We should open the rooftop to residents."
+          },
+          "c5": {
+            "quote": "The new tower blocks direct sunlight for most of the day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "39": {
+        "claims": {
+          "c1": {
+            "quote": "The station should broadcast the interview tonight."
+          },
+          "c2": {
+            "quote": "The topic is on tomorrow's council agenda."
+          },
+          "c3": {
+            "quote": "The guest withdrew consent this morning."
+          },
+          "c4": {
+            "quote": "The producer has a signed renewal of consent from this afternoon."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "40": {
+        "claims": {
+          "c1": {
+            "quote": "The memoir was written in my hometown."
+          },
+          "c3": {
+            "quote": "I will put this memoir on my reading list."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ],
+            "warrant": "I put every book written in my hometown on my reading list.",
+            "warrant_origin": "stated",
+            "warrant_quote": "I put every book written in my hometown on my reading list."
+          }
+        },
+        "thesis": "c3"
+      },
+      "41": {
+        "claims": {
+          "c1": {
+            "quote": "Ari has exhibited at the county fair."
+          },
+          "c3": {
+            "quote": "Ari qualifies for the printmaking fellowship."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ],
+            "warrant": "Artists who have exhibited at the county fair qualify for the fellowship.",
+            "warrant_origin": "stated",
+            "warrant_quote": "Artists who have exhibited at the county fair qualify for the fellowship."
+          }
+        },
+        "thesis": "c3"
+      },
+      "42": {
+        "claims": {
+          "c1": {
+            "quote": "The last barrier has been removed."
+          },
+          "c2": {
+            "quote": "The inspector has signed the clearance form."
+          },
+          "c4": {
+            "quote": "The pedestrian crossing is due to reopen on Monday."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "43": {
+        "claims": {
+          "c1": {
+            "quote": "The counter logged 800 pedestrians last Saturday."
+          },
+          "c2": {
+            "quote": "Last Saturday was the annual street festival."
+          },
+          "c3": {
+            "quote": "Residents have separately petitioned to close the plaza to cars."
+          },
+          "c4": {
+            "quote": "The committee recommends a weekend closure."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c2",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "44": {
+        "claims": {
+          "c1": {
+            "quote": "A crew is available for the new ferry."
+          },
+          "c2": {
+            "quote": "The wharf is ready."
+          },
+          "c3": {
+            "quote": "The ferry route is operational."
+          },
+          "c4": {
+            "quote": "The council approved the operating budget."
+          },
+          "c5": {
+            "quote": "The new ferry may start in June."
+          },
+          "c6": {
+            "quote": "The wharf is submerged at boarding time."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "45": {
+        "claims": {
+          "c1": {
+            "quote": "Every seat was filled on opening night."
+          },
+          "c2": {
+            "quote": "I expect strong attendance throughout the season."
+          },
+          "c3": {
+            "quote": "Subscribers have pledged enough to cover a second show."
+          },
+          "c4": {
+            "quote": "We should schedule a second performance."
+          },
+          "c5": {
+            "quote": "Admission was free on opening night."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "46": {
+        "claims": {
+          "c1": {
+            "quote": "Workers repaired the roof last week."
+          },
+          "c2": {
+            "quote": "That repair makes the auditorium usable again."
+          },
+          "c3": {
+            "quote": "The school can host the concert indoors."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "47": {
+        "claims": {
+          "c1": {
+            "quote": "I should move my painting studio upstairs."
+          },
+          "c2": {
+            "quote": "The loft gets steady northern light."
+          },
+          "c3": {
+            "quote": "I worried that my easel was too wide for the stairs."
+          },
+          "c4": {
+            "quote": "I measured the stairwell today and the easel fits easily."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "48": {
+        "claims": {
+          "c1": {
+            "quote": "The ferry needs a larger waiting room."
+          },
+          "c2": {
+            "quote": "The head count puts the morning queue above capacity."
+          },
+          "c3": {
+            "quote": "The interviewer says the head count came from a different terminal."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      }
+    },
+    "tasks": "7255c555060c6209e313422dd2ae265c3a62eed19f6a73eda061d1fc7875b46e"
+  },
+  "routes": {
+    "responses": {
+      "01": {
+        "claims": {
+          "c1": {
+            "quote": "We should rent a booth at the market.",
+            "speaker": "Mara"
+          },
+          "c2": {
+            "quote": "We would reach new customers.",
+            "speaker": "Mara"
+          },
+          "c3": {
+            "quote": "The rent would wipe out our profit.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "02": {
+        "claims": {
+          "c1": {
+            "quote": "The pottery studio should accept weekend orders."
+          },
+          "c2": {
+            "quote": "Weekend sales would pay for a new wheel."
+          },
+          "c3": {
+            "quote": "The kiln cannot handle any more work this month."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "03": {
+        "claims": {
+          "c1": {
+            "quote": "The counter logged 800 pedestrians last Saturday."
+          },
+          "c2": {
+            "quote": "Last Saturday was the annual street festival."
+          },
+          "c3": {
+            "quote": "Residents have separately petitioned to close the plaza to cars."
+          },
+          "c4": {
+            "quote": "The committee recommends a weekend closure."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c2",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "04": {
+        "claims": {
+          "c1": {
+            "quote": "The district renewed its meal grant."
+          },
+          "c2": {
+            "quote": "A donor also pledged to cover the entire shortfall."
+          },
+          "c4": {
+            "quote": "The lunch program can continue through June."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "05": {
+        "claims": {
+          "c1": {
+            "quote": "A crew is available for the new ferry."
+          },
+          "c2": {
+            "quote": "The wharf is ready."
+          },
+          "c3": {
+            "quote": "The ferry route is operational."
+          },
+          "c4": {
+            "quote": "The council approved the operating budget."
+          },
+          "c5": {
+            "quote": "The new ferry may start in June."
+          },
+          "c6": {
+            "quote": "The wharf is submerged at boarding time."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "06": {
+        "claims": {
+          "c1": {
+            "quote": "The orchard produced twice as much fruit this year."
+          },
+          "c2": {
+            "quote": "The new pruning method probably improved the yield."
+          },
+          "c3": {
+            "quote": "The team weighed the fruit much later this year."
+          },
+          "c4": {
+            "quote": "The dated slips show identical harvest dates in both years."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "07": {
+        "claims": {
+          "c1": {
+            "quote": "The photographer gave us permission to publish the parade photograph.",
+            "speaker": "Jo"
+          },
+          "c2": {
+            "quote": "The residents pictured in it signed consent forms.",
+            "speaker": "Jo"
+          },
+          "c3": {
+            "quote": "We can put the parade photograph in the archive.",
+            "speaker": "Jo"
+          },
+          "c4": {
+            "quote": "A resident withdrew consent yesterday.",
+            "speaker": "Tao"
+          },
+          "c5": {
+            "quote": "That withdrawal concerned the team photograph.",
+            "speaker": "Jo"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "Publication requires permission from both the photographer and the residents shown."
+          }
+        },
+        "thesis": "c3"
+      },
+      "08": {
+        "claims": {
+          "c1": {
+            "quote": "The theatre should switch rehearsal rooms."
+          },
+          "c2": {
+            "quote": "The hall next door costs half as much."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "09": {
+        "claims": {
+          "c1": {
+            "quote": "The ferry needs a larger waiting room."
+          },
+          "c2": {
+            "quote": "The head count puts the morning queue above capacity."
+          },
+          "c3": {
+            "quote": "The interviewer says the head count came from a different terminal."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "10": {
+        "claims": {
+          "c1": {
+            "quote": "The choir can rehearse on Monday."
+          },
+          "c2": {
+            "quote": "The choir can rehearse on Tuesday."
+          },
+          "c3": {
+            "quote": "The choir should accept the invitation to perform."
+          },
+          "c4": {
+            "quote": "The host canceled the performance."
+          },
+          "c5": {
+            "quote": "The host confirmed that a different performance was canceled."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "11": {
+        "claims": {
+          "c1": {
+            "quote": "We can go ahead with the picnic.",
+            "speaker": "Ari"
+          },
+          "c2": {
+            "quote": "The permit has come through.",
+            "speaker": "Lin"
+          },
+          "c3": {
+            "quote": "I can bring a tent.",
+            "speaker": "Ari"
+          },
+          "c4": {
+            "quote": "The club has offered its shelter too.",
+            "speaker": "Lin"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c3"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "12": {
+        "claims": {
+          "c1": {
+            "quote": "The line outside the café stretched around the corner on Friday.",
+            "speaker": "Sol"
+          },
+          "c2": {
+            "quote": "There is enough regular demand for an early shift.",
+            "speaker": "Sol"
+          },
+          "c3": {
+            "quote": "I want the café to open an hour earlier.",
+            "speaker": "Sol"
+          },
+          "c4": {
+            "quote": "Friday was the only day of the film festival.",
+            "speaker": "May"
+          },
+          "c5": {
+            "quote": "Prepaid breakfast orders would cover the entire early shift anyway.",
+            "speaker": "Sol"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c3",
+            "premises": [
+              "c5"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "13": {
+        "claims": {
+          "c1": {
+            "quote": "We should keep the repair workshop on Friday.",
+            "speaker": "Reed"
+          },
+          "c2": {
+            "quote": "Friday is the only day the apprentices can come.",
+            "speaker": "Reed"
+          },
+          "c3": {
+            "quote": "The shop is booked on Friday.",
+            "speaker": "Bo"
+          },
+          "c4": {
+            "quote": "The other group cancelled its Friday booking.",
+            "speaker": "Reed"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "14": {
+        "claims": {
+          "c1": {
+            "quote": "The parcel was delivered.",
+            "speaker": "Mia"
+          },
+          "c2": {
+            "quote": "We should close the delivery ticket.",
+            "speaker": "Mia"
+          },
+          "c3": {
+            "quote": "The app screenshot is a forgery.",
+            "speaker": "Chen"
+          },
+          "c4": {
+            "quote": "We also have a signed delivery slip.",
+            "speaker": "Mia"
+          },
+          "c5": {
+            "quote": "The package went to a different address.",
+            "speaker": "Chen"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "15": {
+        "claims": {
+          "c1": {
+            "quote": "The committee approved the grant.",
+            "speaker": "Kai"
+          },
+          "c2": {
+            "quote": "We can release the grant money.",
+            "speaker": "Kai"
+          },
+          "c3": {
+            "quote": "The committee rejected the grant.",
+            "speaker": "Luz"
+          },
+          "c4": {
+            "quote": "The official recording rules out a rejection.",
+            "speaker": "Kai"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "16": {
+        "claims": {
+          "c1": {
+            "quote": "We should bring back the evening bells."
+          },
+          "c2": {
+            "quote": "They give the neighborhood a familiar end to the day."
+          },
+          "c3": {
+            "quote": "Yet they would wake the night workers who sleep until dusk."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "17": {
+        "claims": {
+          "c1": {
+            "quote": "The surveyor says the roof can carry the extra weight."
+          },
+          "c2": {
+            "quote": "Residents want a rooftop garden."
+          },
+          "c3": {
+            "quote": "Residents also need somewhere quiet to sit outdoors."
+          },
+          "c4": {
+            "quote": "We should open the rooftop to residents."
+          },
+          "c5": {
+            "quote": "The new tower blocks direct sunlight for most of the day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "18": {
+        "claims": {
+          "c1": {
+            "quote": "My new job is a short walk from home."
+          },
+          "c2": {
+            "quote": "That gives me a free hour before work."
+          },
+          "c3": {
+            "quote": "I can finally start the morning choir."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "19": {
+        "claims": {
+          "c1": {
+            "quote": "A custodian is now on duty that day."
+          },
+          "c2": {
+            "quote": "A retired archivist agreed to staff the desk."
+          },
+          "c3": {
+            "quote": "The college also offered a trainee to staff the desk."
+          },
+          "c5": {
+            "quote": "The local archive can open on Tuesdays."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "20": {
+        "claims": {
+          "c1": {
+            "quote": "The last barrier has been removed."
+          },
+          "c2": {
+            "quote": "The inspector has signed the clearance form."
+          },
+          "c4": {
+            "quote": "The pedestrian crossing is due to reopen on Monday."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "21": {
+        "claims": {
+          "c1": {
+            "quote": "The shade alone makes the garden habitable in July."
+          },
+          "c2": {
+            "quote": "Even without that shade, the apples would be reason enough."
+          },
+          "c3": {
+            "quote": "I want to keep the old orchard."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "22": {
+        "claims": {
+          "c1": {
+            "quote": "We can hold the match here.",
+            "speaker": "Rina"
+          },
+          "c2": {
+            "quote": "The field is free.",
+            "speaker": "Noah"
+          },
+          "c3": {
+            "quote": "The referee confirmed the booking.",
+            "speaker": "Rina"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "23": {
+        "claims": {
+          "c1": {
+            "quote": "I finally have the rights back."
+          },
+          "c2": {
+            "quote": "I have also found the lost final chapter."
+          },
+          "c4": {
+            "quote": "I would reissue the novel this winter."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "24": {
+        "claims": {
+          "c1": {
+            "quote": "The station should broadcast the interview tonight."
+          },
+          "c2": {
+            "quote": "The topic is on tomorrow's council agenda."
+          },
+          "c3": {
+            "quote": "The guest withdrew consent this morning."
+          },
+          "c4": {
+            "quote": "The producer has a signed renewal of consent from this afternoon."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "25": {
+        "claims": {
+          "c1": {
+            "quote": "A donor will underwrite our first repair café."
+          },
+          "c2": {
+            "quote": "The projected entry fees would also pay the full cost."
+          },
+          "c3": {
+            "quote": "We can cover the cost."
+          },
+          "c4": {
+            "quote": "The venue has liability insurance."
+          },
+          "c5": {
+            "quote": "I propose that we hold the repair café."
+          },
+          "c6": {
+            "quote": "I also want to reuse last year's poster."
+          },
+          "c7": {
+            "quote": "The poster lists the wrong month."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "Covering costs and liability is enough to justify holding this event."
+          }
+        },
+        "thesis": "c5"
+      },
+      "26": {
+        "claims": {
+          "c1": {
+            "quote": "Workers repaired the roof last week."
+          },
+          "c2": {
+            "quote": "That repair makes the auditorium usable again."
+          },
+          "c3": {
+            "quote": "The school can host the concert indoors."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "27": {
+        "claims": {
+          "c1": {
+            "quote": "We have a drum kit.",
+            "speaker": "Noor"
+          },
+          "c2": {
+            "quote": "We have a room for rehearsals.",
+            "speaker": "Noor"
+          },
+          "c3": {
+            "quote": "With both in place we can restart the school band.",
+            "speaker": "Noor"
+          },
+          "c4": {
+            "quote": "The school has banned evening rehearsals.",
+            "speaker": "Bea"
+          },
+          "c5": {
+            "quote": "The band has a written exemption from the ban.",
+            "speaker": "Noor"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "28": {
+        "claims": {
+          "c1": {
+            "quote": "We should reuse the old banner.",
+            "speaker": "Kim"
+          },
+          "c2": {
+            "quote": "It would save us a printing fee.",
+            "speaker": "Kim"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "29": {
+        "claims": {
+          "c1": {
+            "quote": "The owner has extended the lease."
+          },
+          "c2": {
+            "quote": "Our dues can pay the whole rent."
+          },
+          "c3": {
+            "quote": "The neighborhood fund can cover it too."
+          },
+          "c5": {
+            "quote": "We can keep our community garden."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c5",
+            "premises": [
+              "c1",
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "30": {
+        "claims": {
+          "c1": {
+            "quote": "The memoir was written in my hometown."
+          },
+          "c3": {
+            "quote": "I will put this memoir on my reading list."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "I put every book written in my hometown on my reading list."
+          }
+        },
+        "thesis": "c3"
+      },
+      "31": {
+        "claims": {
+          "c1": {
+            "quote": "Ari has exhibited at the county fair."
+          },
+          "c3": {
+            "quote": "Ari qualifies for the printmaking fellowship."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "Artists who have exhibited at the county fair qualify for the fellowship."
+          }
+        },
+        "thesis": "c3"
+      },
+      "32": {
+        "claims": {
+          "c1": {
+            "quote": "I should move my painting studio upstairs."
+          },
+          "c2": {
+            "quote": "The loft gets steady northern light."
+          },
+          "c3": {
+            "quote": "I worried that my easel was too wide for the stairs."
+          },
+          "c4": {
+            "quote": "I measured the stairwell today and the easel fits easily."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "33": {
+        "claims": {
+          "c1": {
+            "quote": "It fits in the tiny gap beside my desk."
+          },
+          "c2": {
+            "quote": "I should buy the folding stool."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      },
+      "34": {
+        "claims": {
+          "c1": {
+            "quote": "We can serve the bread at noon.",
+            "speaker": "Leo"
+          },
+          "c2": {
+            "quote": "The replacement oven arrived yesterday.",
+            "speaker": "Uma"
+          },
+          "c3": {
+            "quote": "That means the bakery can start its morning bake again.",
+            "speaker": "Leo"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "35": {
+        "claims": {
+          "c1": {
+            "quote": "I wrote more last year than ever before."
+          },
+          "c2": {
+            "quote": "My notebooks took up twice as much shelf space."
+          },
+          "c3": {
+            "quote": "Then I remembered that I had switched to much thicker paper."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "36": {
+        "claims": {
+          "c1": {
+            "quote": "We should order another set of headphones.",
+            "speaker": "Bea"
+          },
+          "c2": {
+            "quote": "The inventory says we have only two pairs.",
+            "speaker": "Bea"
+          },
+          "c3": {
+            "quote": "That inventory sheet is a blank practice form with sample figures.",
+            "speaker": "Luz"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "37": {
+        "claims": {
+          "c1": {
+            "quote": "I should take the trail by the cliffs."
+          },
+          "c2": {
+            "quote": "My map shows that route is shorter."
+          },
+          "c3": {
+            "quote": "I copied the distance from an unreadable section of the map."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "38": {
+        "claims": {
+          "c1": {
+            "quote": "My source puts local circulation above 500 copies."
+          },
+          "c2": {
+            "quote": "The distributor counted 540 signed receipts."
+          },
+          "c3": {
+            "quote": "The magazine reaches more than 500 local readers."
+          },
+          "c4": {
+            "quote": "I would keep the magazine on the neighborhood advertising list."
+          },
+          "c5": {
+            "quote": "My source owns shares in the magazine."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undermine",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "39": {
+        "claims": {
+          "c1": {
+            "quote": "The city approved a parking bay for the library van."
+          },
+          "c2": {
+            "quote": "The housing association approved entry to the courtyard."
+          },
+          "c3": {
+            "quote": "The council has also leased a reading room nearby."
+          },
+          "c4": {
+            "quote": "The mobile library has somewhere to run the session."
+          },
+          "c5": {
+            "quote": "A librarian is available on Thursday evening."
+          },
+          "c6": {
+            "quote": "Thursday evening's library session can go ahead."
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          },
+          "s3": {
+            "conclusion": "c6",
+            "premises": [
+              "c4",
+              "c5"
+            ]
+          }
+        },
+        "thesis": "c6"
+      },
+      "40": {
+        "claims": {
+          "c1": {
+            "quote": "The stadium attracted more fans this season."
+          },
+          "c2": {
+            "quote": "The turnstiles recorded more entries."
+          },
+          "c3": {
+            "quote": "The new counters include re-entry after halftime."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "41": {
+        "claims": {
+          "c1": {
+            "quote": "A local business has offered to sponsor the exhibition.",
+            "speaker": "Ali"
+          },
+          "c2": {
+            "quote": "Advance tickets alone would pay the bill.",
+            "speaker": "Ali"
+          },
+          "c3": {
+            "quote": "The exhibition can be funded.",
+            "speaker": "Ali"
+          },
+          "c4": {
+            "quote": "We have a curator for the exhibition.",
+            "speaker": "Ali"
+          },
+          "c5": {
+            "quote": "We should book the gallery.",
+            "speaker": "Ali"
+          },
+          "c6": {
+            "quote": "The curator has to work elsewhere that week.",
+            "speaker": "Kim"
+          },
+          "c7": {
+            "quote": "A volunteer will cover the curator's other job.",
+            "speaker": "Ali"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c4"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c3",
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c5"
+      },
+      "42": {
+        "claims": {
+          "c1": {
+            "quote": "The drama club has grown.",
+            "speaker": "Nico"
+          },
+          "c2": {
+            "quote": "We sold more tickets.",
+            "speaker": "Nico"
+          },
+          "c3": {
+            "quote": "More ticket sales tell us nothing about the number of actors.",
+            "speaker": "Ash"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "43": {
+        "claims": {
+          "c1": {
+            "quote": "Every seat was filled on opening night."
+          },
+          "c2": {
+            "quote": "I expect strong attendance throughout the season."
+          },
+          "c3": {
+            "quote": "Subscribers have pledged enough to cover a second show."
+          },
+          "c4": {
+            "quote": "We should schedule a second performance."
+          },
+          "c5": {
+            "quote": "Admission was free on opening night."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c4",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c4"
+      },
+      "44": {
+        "claims": {
+          "c1": {
+            "quote": "We can replace the sign today.",
+            "speaker": "Tia"
+          },
+          "c2": {
+            "quote": "I have a spare sign in my van.",
+            "speaker": "Sam"
+          },
+          "c3": {
+            "quote": "The printer can also deliver a complete replacement by noon.",
+            "speaker": "Tia"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c1",
+            "premises": [
+              "c3"
+            ]
+          }
+        },
+        "thesis": "c1"
+      },
+      "45": {
+        "claims": {
+          "c1": {
+            "quote": "The shipment reached the shop."
+          },
+          "c2": {
+            "quote": "The receiving dock scanned the shipment."
+          },
+          "c3": {
+            "quote": "The shop had enough stock for every order."
+          },
+          "c4": {
+            "quote": "The shop can fill all the orders today."
+          },
+          "c5": {
+            "quote": "The delivery docket bears a forged signature."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undermine",
+            "target": "c1"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s2": {
+            "conclusion": "c4",
+            "premises": [
+              "c1",
+              "c3"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "Stock on hand and completed delivery make same-day fulfillment feasible."
+          }
+        },
+        "thesis": "c4"
+      },
+      "46": {
+        "claims": {
+          "c1": {
+            "quote": "Our team is eligible for the travel grant.",
+            "speaker": "Jan"
+          },
+          "c2": {
+            "quote": "Our team reached the national final.",
+            "speaker": "Mo"
+          }
+        },
+        "objections": {},
+        "steps": {
+          "s1": {
+            "conclusion": "c1",
+            "premises": [
+              "c2"
+            ],
+            "warrant_origin": "stated",
+            "warrant_quote": "Any team reaching the national final is eligible for the travel grant."
+          }
+        },
+        "thesis": "c1"
+      },
+      "47": {
+        "claims": {
+          "c1": {
+            "quote": "The proposed footbridge would shorten the walk to school."
+          },
+          "c2": {
+            "quote": "It would also shorten the walk to the railway station."
+          },
+          "c3": {
+            "quote": "I favor building the footbridge."
+          },
+          "c4": {
+            "quote": "A reviewer measured the gradient on the plans."
+          },
+          "c5": {
+            "quote": "The approach is too steep for a public crossing."
+          },
+          "c6": {
+            "quote": "The reviewer used a superseded drawing."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3",
+            "via": "s3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c3",
+            "premises": [
+              "c1"
+            ]
+          },
+          "s2": {
+            "conclusion": "c3",
+            "premises": [
+              "c2"
+            ]
+          },
+          "s3": {
+            "conclusion": "c5",
+            "premises": [
+              "c4"
+            ]
+          }
+        },
+        "thesis": "c3"
+      },
+      "48": {
+        "claims": {
+          "c1": {
+            "quote": "A buoy near the harbor has triggered its alarm."
+          },
+          "c2": {
+            "quote": "The harbor office expects a warning to be issued."
+          },
+          "c3": {
+            "quote": "The alarm came from the scheduled equipment test."
+          },
+          "c4": {
+            "quote": "The maintenance log places the test on a different day."
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "steps": {
+          "s1": {
+            "conclusion": "c2",
+            "premises": [
+              "c1"
+            ]
+          }
+        },
+        "thesis": "c2"
+      }
+    },
+    "tasks": "2ba16fa0eab1c05e4632ecdaf8423a5e77a49a78dcb5e01ec687dcbfc40abf10"
+  }
+}

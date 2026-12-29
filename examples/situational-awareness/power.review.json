@@ -1,0 +1,92 @@
+{
+  "evidence": [
+    {
+      "claim": "load",
+      "stance": "supports",
+      "source": "https://situational-awareness.ai/racing-to-the-trillion-dollar-cluster/#training",
+      "date": "2024-06",
+      "note": "Power reference classes. This is a stipulated load, independent of any construction forecast."
+    },
+    {
+      "claim": "hours",
+      "stance": "supports",
+      "source": "Calendar identity for the chosen year",
+      "note": "365 days times 24 hours per day."
+    },
+    {
+      "claim": "oregon",
+      "stance": "contradicts",
+      "source": "https://www.energy.gov/sites/prod/files/2016/09/f33/OR_Energy%20Sector%20Risk%20Profile.pdf",
+      "note": "Page 1, annual energy consumption, electric power. The linked DOE profile lists 46.7 TWh. Its separate generation row is 60.9 TWh."
+    },
+    {
+      "claim": "washington",
+      "stance": "supports",
+      "source": "https://www.energy.gov/sites/prod/files/2016/09/f33/WA_Energy%20Sector%20Risk%20Profile.pdf",
+      "note": "Page 1, annual energy consumption, electric power. 92.3 TWh rounds to 92 TWh."
+    }
+  ],
+  "assessments": {},
+  "checks": {
+    "convert": {
+      "symbols": {
+        "consumption": "real",
+        "hours": "int"
+      },
+      "premises": {
+        "load": "consumption == 10 * hours / 1000",
+        "hours": "hours == 8760"
+      },
+      "conclusion": "consumption == 87.6",
+      "bindings": {
+        "consumption": {
+          "claim": "energy",
+          "quantity": "annual_consumption",
+          "unit": "TWh",
+          "period": "365-day year",
+          "scenario": "continuous_10gw"
+        }
+      }
+    },
+    "compare_oregon": {
+      "symbols": {
+        "cluster": "real",
+        "state": "real"
+      },
+      "premises": {
+        "energy": "cluster == 87.6",
+        "oregon": "state == 27"
+      },
+      "conclusion": "10 * cluster >= 9 * state",
+      "bindings": {
+        "cluster": {
+          "claim": "energy",
+          "quantity": "annual_consumption",
+          "unit": "TWh",
+          "period": "365-day year",
+          "scenario": "continuous_10gw"
+        }
+      }
+    },
+    "compare_washington": {
+      "symbols": {
+        "cluster": "real",
+        "state": "real"
+      },
+      "premises": {
+        "energy": "cluster == 87.6",
+        "washington": "state == 92"
+      },
+      "conclusion": "10 * cluster >= 9 * state",
+      "bindings": {
+        "cluster": {
+          "claim": "energy",
+          "quantity": "annual_consumption",
+          "unit": "TWh",
+          "period": "365-day year",
+          "scenario": "continuous_10gw"
+        }
+      }
+    }
+  }
+}

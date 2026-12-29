@@ -1,0 +1,27 @@
+{
+  "evidence": [
+    {
+      "claim": "expanded",
+      "stance": "supports",
+      "source": "https://blogs.tpl.ca/news-releases/2025/10/all-100-toronto-public-library-branches-now-open-sundays/",
+      "date": "2025-10-17",
+      "note": "The library announced the Sunday expansion."
+    },
+    {
+      "claim": "sundays",
+      "stance": "supports",
+      "source": "https://tpl.ca/news/city-council-approves-2026-budget-to-expand-library-hours-and-services/",
+      "date": "2026-02-11",
+      "note": "The library reported a 50% year-over-year increase on Sundays for mid-October through December. The exercise treats 50% as exact."
+    }
+  ],
+  "assumptions": ["usage", "inclusion"],
+  "checks": {
+    "scope": {
+      "symbols": {"sundays_before": "int", "sundays_after": "int", "other_before": "int", "other_after": "int"},
+      "domain": ["sundays_before > 0", "sundays_after >= 0", "other_before >= 0", "other_after >= 0"],
+      "premises": {"sundays": "2 * sundays_after == 3 * sundays_before"},
+      "conclusion": "sundays_after + other_after > sundays_before + other_before"
+    }
+  }
+}
