@@ -137,6 +137,35 @@ def test_grounding_reports_named_speaker_separately_from_attribution():
     assert g.issues[0].field == "attribution" and not g.blocked
 
 
+@pytest.mark.parametrize(
+    ("prefix", "expected"),
+    [
+        ("The gates open at 6:45. ", None),
+        ("At 5:00 the ratio was 4:3. ", None),
+        ("Rin: A delay. The race starts at 8:00. ", "Rin"),
+        ("Panelist 2: ", "Panelist 2"),
+        ("Sam:", "Sam"),
+    ],
+)
+def test_times_and_ratios_do_not_name_a_speaker(prefix, expected):
+    quote = "It might rain."
+    graph = {
+        "source": {"text": prefix + quote},
+        "thesis": "t",
+        "claims": {"t": {"quote": quote, "proposition": quote}},
+    }
+    assert check_grounding(graph)["t"].source_speaker == expected
+
+
+def test_quote_can_start_in_the_middle_of_a_time():
+    graph = {
+        "source": {"text": "The gates open at 6:45."},
+        "thesis": "t",
+        "claims": {"t": {"quote": "45.", "proposition": "45."}},
+    }
+    assert check_grounding(graph)["t"].source_speaker is None
+
+
 def test_structured_ranges_and_deadlines():
     claim = {
         "proposition": "Expected load is 2 to 3 GW by 2027-06-30.",

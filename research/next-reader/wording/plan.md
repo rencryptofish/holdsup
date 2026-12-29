@@ -1,0 +1,7 @@
+# Are unresolved paraphrases interchangeable?
+
+After inspecting the automated results on validation, take every one of the 21 eligible unresolved comparisons returned by `wording_questions` on the three checked-reader runs. This includes comparisons outside successful traces. Include every source, with neither answer labeled as correct and with no verdicts, probes, reference IDs, scores or annotation history. Add four controls. Vary the order of pairs and of the claims within each pair for three fresh GPT-6.3 Astra medium contexts. Ask whether the statements are interchangeable in this argument in both directions. Require a reason and allow abstention.
+
+Keep the original v1 score fixed. Report how many answers agree, and a separate model-reviewed diagnostic accepting only unanimous equivalent or unanimous different decisions from reviewers who get all four controls right. If any reviewer fails the controls report no revised estimate. Keep all other pairs unresolved. The reviewers and extractors are instances of the same model. This sensitivity check measures how much current wording decisions matter and does not supply human judgments.
+
+All changes are made via the existing version-bound independent decision interface. Verify exact path and verdict scores are unchanged. All dates refer to this experiment. Retain raw judgments and control outcomes. The separate diagnostic cannot affect the choice of a prompt.

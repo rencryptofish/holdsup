@@ -1,0 +1,788 @@
+[
+  {
+    "topic": "rugby_bus",
+    "genre": "article",
+    "rationale": "The survey projects demand, which must clear a stated threshold. The selection complaint attacks generalization even if the count is accurate, and the ticket draw answers that complaint.",
+    "lines": {
+      "count": "Of a hundred season ticket holders polled last week, 78 said they would buy a seat on a bus to the county rugby final.",
+      "estimate": "Across the club’s entire season list of a thousand, we can probably count on some 780 takers.",
+      "bias": "One reader objects that the club polled the queue at the bus depot, giving regular bus users far too much say in that estimate.",
+      "draw": "In fact the club drew the hundred names at random from the full season list and reached every one by phone.",
+      "rule": "The coach company promises a special service for any club expecting at least six hundred paying passengers.",
+      "result": "That puts our club in line for a special service."
+    },
+    "thesis": "result",
+    "steps": {
+      "project": {
+        "conclusion": "estimate",
+        "premises": [
+          "count"
+        ]
+      },
+      "qualify": {
+        "conclusion": "result",
+        "premises": [
+          "estimate",
+          "rule"
+        ]
+      }
+    },
+    "objections": {
+      "selection": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "project"
+      },
+      "answer": {
+        "by": "draw",
+        "kind": "rebut",
+        "target": "bias"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "count",
+          "rule"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "count",
+          "rule",
+          "bias"
+        ],
+        "expected": "unsupported"
+      },
+      "c": {
+        "grants": [
+          "count",
+          "rule",
+          "bias",
+          "draw"
+        ],
+        "expected": "conditional"
+      },
+      "d": {
+        "grants": [
+          "count",
+          "bias",
+          "draw"
+        ],
+        "expected": "unsupported"
+      },
+      "e": {
+        "grants": [
+          "estimate",
+          "rule",
+          "bias"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "b",
+        "e"
+      ]
+    ],
+    "modality": {
+      "estimate": "likely"
+    }
+  },
+  {
+    "topic": "pier_gate",
+    "genre": "article",
+    "rationale": "The date error discredits the photograph as direct evidence of a locked gate. The independent inspection can still establish the lock, which rules out access only in conjunction with the fencing.",
+    "lines": {
+      "result": "Anglers had no way onto the south pier at dawn on Sunday.",
+      "fence": "Since the harbour board fenced off the rocks, the turnstile has been the only way in.",
+      "lock": "According to a photo on the tackle shop’s noticeboard, the turnstile was chained shut at dawn that day.",
+      "date": "The photographer has since found the original on her camera and says she took it on Saturday.",
+      "visit": "But the Sunday duty officer tried the turnstile himself at sunrise and recorded the number on the padlock securing the chain.",
+      "aside": "He was down there to read the tide gauge."
+    },
+    "thesis": "result",
+    "steps": {
+      "verify": {
+        "conclusion": "lock",
+        "premises": [
+          "visit"
+        ]
+      },
+      "access": {
+        "conclusion": "result",
+        "premises": [
+          "fence",
+          "lock"
+        ]
+      }
+    },
+    "objections": {
+      "mistake": {
+        "by": "date",
+        "kind": "undermine",
+        "target": "lock"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "lock",
+          "fence"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "lock",
+          "fence",
+          "date"
+        ],
+        "expected": "unsupported"
+      },
+      "c": {
+        "grants": [
+          "lock",
+          "fence",
+          "date",
+          "visit"
+        ],
+        "expected": "conditional"
+      },
+      "d": {
+        "grants": [
+          "fence",
+          "visit"
+        ],
+        "expected": "conditional"
+      },
+      "e": {
+        "grants": [
+          "visit",
+          "date",
+          "lock"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "c",
+        "e"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "pottery_refunds",
+    "genre": "article",
+    "rationale": "A timing rule and the change of schedule establish that the studio broke a booking promise. The refund principle licenses the final recommendation, and a proposed credit-only remedy opposes that recommendation directly.",
+    "lines": {
+      "credit": "The arts centre’s director says Saturday’s pottery students should get studio credit only, with no cash refunds.",
+      "time": "Their booking slips guarantee a full two hours at the wheel.",
+      "cut": "To fit in a birthday party the centre sent the whole class home after just fifty minutes.",
+      "breach": "So the centre failed to deliver the wheel time it promised.",
+      "policy": "When a studio breaks a promise about time on equipment, customers ought to have the option of getting their money back.",
+      "refund": "Saturday’s potters should have that option."
+    },
+    "thesis": "refund",
+    "steps": {
+      "compare": {
+        "conclusion": "breach",
+        "premises": [
+          "time",
+          "cut"
+        ]
+      },
+      "apply": {
+        "conclusion": "refund",
+        "premises": [
+          "breach"
+        ],
+        "warrant": "policy"
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "credit",
+        "kind": "rebut",
+        "target": "refund"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "time",
+          "cut"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "time"
+        ],
+        "expected": "unsupported"
+      },
+      "c": {
+        "grants": [
+          "time",
+          "cut",
+          "credit"
+        ],
+        "expected": "defeated"
+      },
+      "d": {
+        "grants": [
+          "time",
+          "credit"
+        ],
+        "expected": "defeated"
+      },
+      "e": {
+        "grants": [
+          "breach"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "b",
+        "d"
+      ],
+      [
+        "a",
+        "e"
+      ]
+    ]
+  },
+  {
+    "topic": "scorebook",
+    "genre": "essay",
+    "rationale": "The promise and the specific absence together give me a duty to score, which guides my choice. Enjoyment is a separate reason, so release from duty need not change my decision.",
+    "lines": {
+      "aside": "I still draw a little star beside a catch that makes me spill my tea.",
+      "joy": "Keeping the book is the one part of cricket I enjoy enough to get up at six for.",
+      "choice": "I’ll take the scorer’s chair this Friday, if only for the pleasure of it.",
+      "promise": "Besides, I gave June my word I’d score every home game she missed this summer.",
+      "game": "Friday’s our last home game of the summer and June will be in Leeds for her graduation.",
+      "duty": "I owe her that morning in the chair.",
+      "release": "My husband reckons I’m free of the obligation because June formally released me from the promise last week.",
+      "denial": "June told me yesterday she’d done no such thing."
+    },
+    "thesis": "choice",
+    "steps": {
+      "pleasure": {
+        "conclusion": "choice",
+        "premises": [
+          "joy"
+        ]
+      },
+      "bind": {
+        "conclusion": "duty",
+        "premises": [
+          "promise",
+          "game"
+        ]
+      },
+      "honour": {
+        "conclusion": "choice",
+        "premises": [
+          "duty"
+        ]
+      }
+    },
+    "objections": {
+      "cancel": {
+        "by": "release",
+        "kind": "rebut",
+        "target": "duty"
+      },
+      "respond": {
+        "by": "denial",
+        "kind": "rebut",
+        "target": "release"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "joy"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "promise",
+          "game"
+        ],
+        "expected": "conditional"
+      },
+      "c": {
+        "grants": [
+          "promise",
+          "game",
+          "release"
+        ],
+        "expected": "unsupported"
+      },
+      "d": {
+        "grants": [
+          "promise",
+          "game",
+          "release",
+          "denial"
+        ],
+        "expected": "conditional"
+      },
+      "e": {
+        "grants": [
+          "promise",
+          "game",
+          "release",
+          "joy"
+        ],
+        "expected": "conditional"
+      },
+      "f": {
+        "grants": [
+          "promise"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "b",
+        "f"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "sleeper_train",
+    "genre": "essay",
+    "rationale": "The distinctive sequence of sounds suggests a stop in the home station. Knowing where the train goes next is also needed to locate the missed stop, and the matching routine at another station weakens only the identification.",
+    "lines": {
+      "sound": "I’d slept solidly since boarding at the southern terminus when three flute notes and the clatter of a bucket rolling down steps woke me.",
+      "habit": "That’s the little performance the busker at Fairwater gives every night train.",
+      "station": "We were probably standing in Fairwater when I first woke up.",
+      "route": "On the way north our train calls at Fairwater immediately after my stop, Mill End.",
+      "miss": "I’d probably slept right through Mill End.",
+      "twist": "Then I remembered the busker’s twin does exactly the same turn at Ash, two stops short of Mill End.",
+      "aside": "I lay there for a bit with one sock on."
+    },
+    "thesis": "miss",
+    "steps": {
+      "identify": {
+        "conclusion": "station",
+        "premises": [
+          "sound",
+          "habit"
+        ]
+      },
+      "sequence": {
+        "conclusion": "miss",
+        "premises": [
+          "station",
+          "route"
+        ]
+      }
+    },
+    "objections": {
+      "ambiguity": {
+        "by": "twist",
+        "kind": "undercut",
+        "target": "identify"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "sound",
+          "habit",
+          "route"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "sound",
+          "habit",
+          "route",
+          "twist"
+        ],
+        "expected": "unsupported"
+      },
+      "c": {
+        "grants": [
+          "station",
+          "route",
+          "twist"
+        ],
+        "expected": "conditional"
+      },
+      "d": {
+        "grants": [
+          "sound",
+          "route"
+        ],
+        "expected": "unsupported"
+      },
+      "e": {
+        "grants": [
+          "sound",
+          "habit"
+        ],
+        "expected": "unsupported"
+      },
+      "f": {
+        "grants": [
+          "station",
+          "route"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "a",
+        "e"
+      ],
+      [
+        "c",
+        "f"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "modality": {
+      "station": "likely",
+      "miss": "likely"
+    }
+  },
+  {
+    "topic": "badminton_hall",
+    "genre": "debate",
+    "rationale": "The cheaper hire and the loss of free parking combine to establish the net saving. The competing recommendation directly opposes moving, and a revised map answers the alleged loss of accessible entry on which that recommendation rests.",
+    "lines": {
+      "fee": "Anya: Moving our badminton night to the drill hall would save the club £40 a week in rent.",
+      "parking": "Pete: Allow £15 a week for the minibus, though, as we’d lose our free parking space.",
+      "net": "Anya: That still leaves us £25 a week better off overall.",
+      "move": "Anya: For that sort of saving I vote we move.",
+      "stairs": "Pete: The only entrance to the drill hall is up a flight of stairs.",
+      "stay": "Pete: For the sake of the players who use wheelchairs I vote we stay put.",
+      "ramp": "Anya: Take a look at the new floor plan and you’ll see a second entrance with a ramp straight onto the courts."
+    },
+    "thesis": "move",
+    "steps": {
+      "balance": {
+        "conclusion": "net",
+        "premises": [
+          "fee",
+          "parking"
+        ]
+      },
+      "economy": {
+        "conclusion": "move",
+        "premises": [
+          "net"
+        ]
+      },
+      "access": {
+        "conclusion": "stay",
+        "premises": [
+          "stairs"
+        ]
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "stay",
+        "kind": "rebut",
+        "target": "move"
+      },
+      "correct": {
+        "by": "ramp",
+        "kind": "rebut",
+        "target": "stairs"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "fee",
+          "parking"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "fee",
+          "parking",
+          "stairs"
+        ],
+        "expected": "defeated"
+      },
+      "c": {
+        "grants": [
+          "fee",
+          "parking",
+          "stairs",
+          "ramp"
+        ],
+        "expected": "conditional"
+      },
+      "d": {
+        "grants": [
+          "net",
+          "stay",
+          "ramp"
+        ],
+        "expected": "defeated"
+      },
+      "e": {
+        "grants": [
+          "fee",
+          "stairs",
+          "ramp"
+        ],
+        "expected": "unsupported"
+      },
+      "f": {
+        "grants": [
+          "net",
+          "ramp"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "d",
+        "f"
+      ]
+    ]
+  },
+  {
+    "topic": "island_luggage",
+    "genre": "debate",
+    "rationale": "The small boat’s limit predicts a bag left behind only if that boat is assigned. The freight arrangement attacks the jump from leaving a bag off the passenger boat to needing an overnight stay, while the festival supplies an independent reason to stay.",
+    "lines": {
+      "plan": "Owen: Let’s spend Thursday night on the island.",
+      "fun": "Owen: I’d stay just for the lantern parade along the sea wall after the last ferry.",
+      "limit": "Nell: The little ferry takes only one bag apiece and we’ve got three between us.",
+      "assign": "Owen: It’s the little one on the Thursday evening run.",
+      "bag": "Owen: So we’d have to leave one bag off the boat, another reason to stay over and take the big ferry in the morning.",
+      "freight": "Nell: We could send the extra bag ahead on the free freight launch and collect it on the mainland when we land."
+    },
+    "thesis": "plan",
+    "steps": {
+      "load": {
+        "conclusion": "bag",
+        "premises": [
+          "limit",
+          "assign"
+        ]
+      },
+      "inconvenience": {
+        "conclusion": "plan",
+        "premises": [
+          "bag"
+        ]
+      },
+      "pleasure": {
+        "conclusion": "plan",
+        "premises": [
+          "fun"
+        ]
+      }
+    },
+    "objections": {
+      "alternative": {
+        "by": "freight",
+        "kind": "undercut",
+        "target": "inconvenience"
+      }
+    },
+    "states": {
+      "a": {
+        "grants": [
+          "fun"
+        ],
+        "expected": "conditional"
+      },
+      "b": {
+        "grants": [
+          "limit",
+          "assign"
+        ],
+        "expected": "conditional"
+      },
+      "c": {
+        "grants": [
+          "limit",
+          "assign",
+          "freight"
+        ],
+        "expected": "unsupported"
+      },
+      "d": {
+        "grants": [
+          "limit",
+          "assign",
+          "freight",
+          "fun"
+        ],
+        "expected": "conditional"
+      },
+      "e": {
+        "grants": [
+          "limit"
+        ],
+        "expected": "unsupported"
+      },
+      "f": {
+        "grants": [
+          "limit",
+          "assign",
+          "fun"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "d",
+        "f"
+      ],
+      [
+        "e",
+        "f"
+      ],
+      [
+        "b",
+        "e"
+      ]
+    ]
+  }
+]

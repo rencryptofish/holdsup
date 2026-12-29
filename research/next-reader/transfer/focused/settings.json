@@ -1,0 +1,15 @@
+{
+  "batch_message": "Work only in {directory}. Read instructions.txt, passages.jsonl and suffix.txt there. Each JSONL line is [ticket, input]. Apply the instructions and suffix independently to each input. Write answers.json there as one JSON object mapping each two-digit ticket to its requested JSON object. Make every interpretive decision yourself from the provided texts. You may use local code for mechanical copying of quotations and format checks. Do not inspect other files, directories, the repository, other agents' work or outside sources. Do not delegate. Check all 21 tickets are present. Reply with completion status only.",
+  "collection": "transfer",
+  "examples": 6,
+  "fork_turns": "none",
+  "model_override": "gpt-6.3-astra",
+  "profile": "focused",
+  "reasoning_effort": "medium",
+  "runner": "Codex subagents",
+  "seeds": [
+    16591,
+    33145,
+    8629
+  ]
+}

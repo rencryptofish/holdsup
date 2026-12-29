@@ -39,6 +39,7 @@ include = [
     "/research/fidelity-next/*.py", "/research/fidelity-next/*.md", "/research/fidelity-next/*.json",
     "/research/ensemble/*.py", "/research/ensemble/*.md", "/research/ensemble/*.json",
     "/research/ensemble/report.html",
+    "/research/path-audit", "/research/next-reader",
     "/research/sa-2026-12-28/*.py", "/research/sa-2026-12-28/*.json",
     "/research/sa-2026-12-28/README.md",
     "/research/sa-2026-12-28/graphs/README.md", "/research/sa-2026-12-28/graphs/build.py",
@@ -48,7 +49,10 @@ include = [
 ]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "research/fidelity-next", "research/ensemble"]
+testpaths = [
+    "tests", "research/fidelity-next", "research/ensemble",
+    "research/path-audit", "research/next-reader",
+]
 addopts = "-ra"
 
 [tool.ruff]

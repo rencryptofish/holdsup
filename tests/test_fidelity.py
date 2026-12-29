@@ -11,10 +11,12 @@ from jsonschema import Draft202012Validator
 from holdsup import (
     Analyzer,
     Argument,
+    FidelityBreakdown,
     FidelityResult,
     FidelityState,
     FidelitySubmission,
     FidelitySuite,
+    fidelity_breakdown,
     load_fidelity_suite,
     score_fidelity,
 )
@@ -400,3 +402,51 @@ def test_cli_explains_the_exact_failure_and_names_the_challenged_claim(capfd):
     assert "Contradicted  yes" in capfd.readouterr().out
     assert main(["fidelity", "--explain", "dev01/lose_guard"]) == 2
     assert "unknown intervention" in capfd.readouterr().err
+
+
+def test_breakdown_first_miss_groups_are_disjoint_and_complete(suite):
+    data = {"predictions": {"dev01": suite.cases["dev01"].reference, "dev02": {}}}
+    report = score_fidelity(suite, data, split="development")
+    original = report.model_dump_json()
+    table = fidelity_breakdown(report)
+    assert report.model_dump_json() == original
+    assert table.run == "submission" and table.split == "development"
+    assert sum(e.share for e in table.outcomes.values()) == pytest.approx(1)
+    assert sum(e.count for e in table.outcomes.values()) == 23
+    assert table.outcomes["passed"].share == report.summary.score == table.path_score == 1 / 6
+    assert set(table.outcomes["invalid"].probes) == {"dev02"}
+    assert table.outcomes["missing"].share == 4 / 6
+    assert all(table.outcomes[k].count == 0 for k in ("meaning", "path", "verdict"))
+    empty = report.model_copy(update={"cases": {}})
+    with pytest.raises(ValueError, match="trials"):
+        fidelity_breakdown(empty)
+
+
+def test_breakdown_cli_exact_weighting(capfd):
+    suite_path = ROOT / "research/ensemble/natural.json"
+    pred = ROOT / "benchmarks/fidelity.natural.json"
+    assert main(["fidelity", str(pred), "--suite", str(suite_path), "--breakdown"]) == 0
+    table = FidelityBreakdown.from_json(capfd.readouterr().out)
+    assert main(["schema", "fidelity-breakdown"]) == 0
+    Draft202012Validator(json.loads(capfd.readouterr().out)).validate(table.model_dump())
+    report = score_fidelity(
+        FidelitySuite.from_json(suite_path.read_bytes()),
+        FidelitySubmission.from_json(pred.read_bytes()),
+    )
+    assert fidelity_breakdown(report) == table
+    assert table.outcomes["passed"].share == report.summary.score
+    assert table.outcomes["path"].count == report.summary.correct_verdict_wrong_path == 96
+    assert table.outcomes["meaning"].count == 4
+    assert table.outcomes["verdict"].count == 15
+    assert table.path_score == pytest.approx(0.32341269841269843)
+    ordered = [
+        (k, v)
+        for item in table.outcomes.values()
+        for k, items in item.probes.items()
+        for v in items
+    ]
+    assert sorted(ordered) == sorted((k, v) for k, c in report.cases.items() for v in c.trials)
+    with pytest.raises(SystemExit) as fail:
+        main(["fidelity", "--breakdown", "--json"])
+    assert fail.value.code == 2
+    assert "not allowed" in capfd.readouterr().err

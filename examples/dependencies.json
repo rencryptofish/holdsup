@@ -1,0 +1,25 @@
+{
+  "source": {
+    "text": "Mara: We will probably get a refund.\nMara: The theater promised refunds if it moved the concert indoors.\nMara: The email says the concert has moved indoors.\nTai: That email is about last year's show."
+  },
+  "strategy": "dependencies",
+  "reviews": ["M"],
+  "responses": {
+    "D": {
+      "thesis": "refund",
+      "claims": {
+        "refund": {"quote": "We will probably get a refund.", "speaker": "Mara"},
+        "promise": {"quote": "The theater promised refunds if it moved the concert indoors.", "speaker": "Mara"},
+        "move": {"quote": "The email says the concert has moved indoors.", "speaker": "Mara"},
+        "old": {"quote": "That email is about last year's show.", "speaker": "Tai"}
+      },
+      "steps": {
+        "qualify": {"premises": ["promise", "move"], "conclusion": "refund"}
+      },
+      "objections": {
+        "wrong_year": {"by": "old", "kind": "undermine", "target": "move"}
+      }
+    },
+    "M": {"modalities": {"refund": {"cue": "probably", "modality": "likely"}}}
+  }
+}

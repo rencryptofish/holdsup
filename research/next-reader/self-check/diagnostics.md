@@ -1,0 +1,5 @@
+# Diagnostic coverage
+
+Before the first checked-reading results, fix the scope of lower-stakes comparisons. Use the same frozen method on the original 24, earlier 18, first transfer 42 and second validation 42. Record every reading, including all failures. These four collections have informed development. Every comparison here is retrospective. Only the new prospective 42 are still unseen by the experiment designer. Break out the validation split by authorship for consistency with previous work. Do not tune the reader based on these results.
+
+Run all three original passage orders per collection. Use the same [packet instructions](prospective/settings.json) and a maximum of one correction on failed internal checks. The only inputs to the first prompt are the reader instructions and complete source. The correction sees only the same source and its draft with consistency diagnostics. Each batch is a fresh context. The solver checks internal answers against the proposed graph and grants only. No benchmark states, verdicts or annotations are given to readers.

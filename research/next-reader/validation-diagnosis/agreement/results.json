@@ -1,0 +1,674 @@
+{
+  "existing": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.6759259259259259,
+      "distinct_graph_counts": {
+        "1": 6,
+        "2": 7,
+        "3": 3,
+        "4": 2,
+        "5": 0,
+        "6": 0
+      },
+      "passages": 18,
+      "passages_no_pass": 5,
+      "passages_with_shared_graph": 13
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.6759259259259259,
+      "graph": {
+        "all_distinct": 2,
+        "equal_pairs": 34,
+        "passages_any_match": 14,
+        "passages_unanimous_match": 8,
+        "runs_matching_reference": 32,
+        "two_to_one": 7,
+        "unanimous": 9
+      },
+      "macro": 0.644620811287478,
+      "majority_filter": {
+        "macro": 0.7127976190476191,
+        "passages_kept": 16,
+        "perfect": 9,
+        "structure_matches": 10,
+        "zero_passes": 3
+      },
+      "no_run_passes_any_probe": 5,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 0,
+        "2": 3,
+        "3": 2
+      },
+      "pairs": 54,
+      "passages": 18,
+      "passed_probes_never_matched": 37,
+      "paths_probes_never_matched": 10,
+      "probes_per_run": 111,
+      "runs": 54,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 48,
+        "passages_any_match": 18,
+        "passages_unanimous_match": 15,
+        "runs_matching_reference": 50,
+        "two_to_one": 3,
+        "unanimous": 15
+      },
+      "unanimous_filter": {
+        "macro": 0.9629629629629629,
+        "passages_kept": 9,
+        "perfect": 8,
+        "structure_matches": 8,
+        "zero_passes": 0
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.5886243386243386,
+      "graph": {
+        "all_distinct": 1,
+        "equal_pairs": 45,
+        "passages_any_match": 9,
+        "passages_unanimous_match": 8,
+        "runs_matching_reference": 25,
+        "two_to_one": 3,
+        "unanimous": 14
+      },
+      "macro": 0.560405643738977,
+      "majority_filter": {
+        "macro": 0.5588235294117647,
+        "passages_kept": 17,
+        "perfect": 8,
+        "structure_matches": 8,
+        "zero_passes": 6
+      },
+      "no_run_passes_any_probe": 6,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 5,
+        "2": 1,
+        "3": 0
+      },
+      "pairs": 54,
+      "passages": 18,
+      "passed_probes_never_matched": 47,
+      "paths_probes_never_matched": 47,
+      "probes_per_run": 111,
+      "runs": 54,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 52,
+        "passages_any_match": 13,
+        "passages_unanimous_match": 12,
+        "runs_matching_reference": 38,
+        "two_to_one": 1,
+        "unanimous": 17
+      },
+      "unanimous_filter": {
+        "macro": 0.6020408163265306,
+        "passages_kept": 14,
+        "perfect": 8,
+        "structure_matches": 8,
+        "zero_passes": 5
+      }
+    }
+  },
+  "joint": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.8095238095238095,
+      "distinct_graph_counts": {
+        "1": 9,
+        "2": 7,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 0
+      },
+      "passages": 21,
+      "passages_no_pass": 3,
+      "passages_with_shared_graph": 17
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.7222222222222222,
+      "graph": {
+        "all_distinct": 3,
+        "equal_pairs": 44,
+        "passages_any_match": 8,
+        "passages_unanimous_match": 4,
+        "runs_matching_reference": 17,
+        "two_to_one": 5,
+        "unanimous": 13
+      },
+      "macro": 0.5915343915343916,
+      "majority_filter": {
+        "macro": 0.5925925925925926,
+        "passages_kept": 18,
+        "perfect": 10,
+        "structure_matches": 5,
+        "zero_passes": 5
+      },
+      "no_run_passes_any_probe": 4,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 2,
+        "2": 1,
+        "3": 1
+      },
+      "pairs": 63,
+      "passages": 21,
+      "passed_probes_never_matched": 32,
+      "paths_probes_never_matched": 11,
+      "probes_per_run": 118,
+      "runs": 63,
+      "support": {
+        "all_distinct": 2,
+        "equal_pairs": 49,
+        "passages_any_match": 18,
+        "passages_unanimous_match": 13,
+        "runs_matching_reference": 46,
+        "two_to_one": 4,
+        "unanimous": 15
+      },
+      "unanimous_filter": {
+        "macro": 0.717948717948718,
+        "passages_kept": 13,
+        "perfect": 9,
+        "structure_matches": 4,
+        "zero_passes": 2
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.7619047619047619,
+      "graph": {
+        "all_distinct": 2,
+        "equal_pairs": 47,
+        "passages_any_match": 8,
+        "passages_unanimous_match": 6,
+        "runs_matching_reference": 21,
+        "two_to_one": 5,
+        "unanimous": 14
+      },
+      "macro": 0.6164021164021164,
+      "majority_filter": {
+        "macro": 0.6771929824561403,
+        "passages_kept": 19,
+        "perfect": 10,
+        "structure_matches": 7,
+        "zero_passes": 4
+      },
+      "no_run_passes_any_probe": 4,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 2,
+        "2": 2,
+        "3": 0
+      },
+      "pairs": 63,
+      "passages": 21,
+      "passed_probes_never_matched": 28,
+      "paths_probes_never_matched": 12,
+      "probes_per_run": 118,
+      "runs": 63,
+      "support": {
+        "all_distinct": 1,
+        "equal_pairs": 54,
+        "passages_any_match": 19,
+        "passages_unanimous_match": 15,
+        "runs_matching_reference": 50,
+        "two_to_one": 3,
+        "unanimous": 17
+      },
+      "unanimous_filter": {
+        "macro": 0.7261904761904762,
+        "passages_kept": 14,
+        "perfect": 8,
+        "structure_matches": 6,
+        "zero_passes": 2
+      }
+    }
+  },
+  "natural": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.8204365079365079,
+      "distinct_graph_counts": {
+        "1": 8,
+        "2": 7,
+        "3": 6,
+        "4": 3,
+        "5": 0,
+        "6": 0
+      },
+      "passages": 24,
+      "passages_no_pass": 1,
+      "passages_with_shared_graph": 18
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.8204365079365079,
+      "graph": {
+        "all_distinct": 1,
+        "equal_pairs": 57,
+        "passages_any_match": 14,
+        "passages_unanimous_match": 9,
+        "runs_matching_reference": 33,
+        "two_to_one": 6,
+        "unanimous": 17
+      },
+      "macro": 0.7569444444444444,
+      "majority_filter": {
+        "macro": 0.8002070393374742,
+        "passages_kept": 23,
+        "perfect": 15,
+        "structure_matches": 10,
+        "zero_passes": 1
+      },
+      "no_run_passes_any_probe": 1,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "pairs": 72,
+      "passages": 24,
+      "passed_probes_never_matched": 29,
+      "paths_probes_never_matched": 17,
+      "probes_per_run": 163,
+      "runs": 72,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 64,
+        "passages_any_match": 24,
+        "passages_unanimous_match": 20,
+        "runs_matching_reference": 66,
+        "two_to_one": 4,
+        "unanimous": 20
+      },
+      "unanimous_filter": {
+        "macro": 0.8795518207282913,
+        "passages_kept": 17,
+        "perfect": 13,
+        "structure_matches": 9,
+        "zero_passes": 0
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.6101190476190476,
+      "graph": {
+        "all_distinct": 2,
+        "equal_pairs": 42,
+        "passages_any_match": 9,
+        "passages_unanimous_match": 6,
+        "runs_matching_reference": 23,
+        "two_to_one": 12,
+        "unanimous": 10
+      },
+      "macro": 0.48908730158730157,
+      "majority_filter": {
+        "macro": 0.49747474747474746,
+        "passages_kept": 22,
+        "perfect": 6,
+        "structure_matches": 8,
+        "zero_passes": 6
+      },
+      "no_run_passes_any_probe": 5,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 0,
+        "2": 5,
+        "3": 0
+      },
+      "pairs": 72,
+      "passages": 24,
+      "passed_probes_never_matched": 64,
+      "paths_probes_never_matched": 49,
+      "probes_per_run": 163,
+      "runs": 72,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 56,
+        "passages_any_match": 21,
+        "passages_unanimous_match": 15,
+        "runs_matching_reference": 54,
+        "two_to_one": 8,
+        "unanimous": 16
+      },
+      "unanimous_filter": {
+        "macro": 0.7682539682539683,
+        "passages_kept": 10,
+        "perfect": 5,
+        "structure_matches": 6,
+        "zero_passes": 0
+      }
+    }
+  },
+  "separate": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.16099773242630386,
+      "distinct_graph_counts": {
+        "1": 1,
+        "2": 4,
+        "3": 3,
+        "4": 6,
+        "5": 4,
+        "6": 3
+      },
+      "passages": 21,
+      "passages_no_pass": 16,
+      "passages_with_shared_graph": 13
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.11904761904761904,
+      "graph": {
+        "all_distinct": 8,
+        "equal_pairs": 23,
+        "passages_any_match": 0,
+        "passages_unanimous_match": 0,
+        "runs_matching_reference": 0,
+        "two_to_one": 8,
+        "unanimous": 5
+      },
+      "macro": 0.05026455026455026,
+      "majority_filter": {
+        "macro": 0.03846153846153846,
+        "passages_kept": 13,
+        "perfect": 0,
+        "structure_matches": 0,
+        "zero_passes": 11
+      },
+      "no_run_passes_any_probe": 17,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 5,
+        "2": 5,
+        "3": 7
+      },
+      "pairs": 63,
+      "passages": 21,
+      "passed_probes_never_matched": 119,
+      "paths_probes_never_matched": 119,
+      "probes_per_run": 133,
+      "runs": 63,
+      "support": {
+        "all_distinct": 6,
+        "equal_pairs": 25,
+        "passages_any_match": 1,
+        "passages_unanimous_match": 0,
+        "runs_matching_reference": 1,
+        "two_to_one": 10,
+        "unanimous": 5
+      },
+      "unanimous_filter": {
+        "macro": 0.0,
+        "passages_kept": 5,
+        "perfect": 0,
+        "structure_matches": 0,
+        "zero_passes": 5
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.16099773242630386,
+      "graph": {
+        "all_distinct": 11,
+        "equal_pairs": 12,
+        "passages_any_match": 0,
+        "passages_unanimous_match": 0,
+        "runs_matching_reference": 0,
+        "two_to_one": 9,
+        "unanimous": 1
+      },
+      "macro": 0.1073318216175359,
+      "majority_filter": {
+        "macro": 0.20476190476190476,
+        "passages_kept": 10,
+        "perfect": 1,
+        "structure_matches": 0,
+        "zero_passes": 7
+      },
+      "no_run_passes_any_probe": 16,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 1,
+        "2": 5,
+        "3": 10
+      },
+      "pairs": 63,
+      "passages": 21,
+      "passed_probes_never_matched": 113,
+      "paths_probes_never_matched": 108,
+      "probes_per_run": 133,
+      "runs": 63,
+      "support": {
+        "all_distinct": 10,
+        "equal_pairs": 13,
+        "passages_any_match": 2,
+        "passages_unanimous_match": 0,
+        "runs_matching_reference": 4,
+        "two_to_one": 10,
+        "unanimous": 1
+      },
+      "unanimous_filter": {
+        "macro": 0.0,
+        "passages_kept": 1,
+        "perfect": 0,
+        "structure_matches": 0,
+        "zero_passes": 1
+      }
+    }
+  },
+  "transfer": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.8904761904761904,
+      "distinct_graph_counts": {
+        "1": 28,
+        "2": 9,
+        "3": 2,
+        "4": 3,
+        "5": 0,
+        "6": 0
+      },
+      "passages": 42,
+      "passages_no_pass": 4,
+      "passages_with_shared_graph": 37
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.8285714285714286,
+      "graph": {
+        "all_distinct": 1,
+        "equal_pairs": 111,
+        "passages_any_match": 20,
+        "passages_unanimous_match": 16,
+        "runs_matching_reference": 53,
+        "two_to_one": 6,
+        "unanimous": 35
+      },
+      "macro": 0.7626984126984127,
+      "majority_filter": {
+        "macro": 0.7577235772357723,
+        "passages_kept": 41,
+        "perfect": 29,
+        "structure_matches": 17,
+        "zero_passes": 8
+      },
+      "no_run_passes_any_probe": 6,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 5,
+        "2": 1,
+        "3": 0
+      },
+      "pairs": 126,
+      "passages": 42,
+      "passed_probes_never_matched": 40,
+      "paths_probes_never_matched": 40,
+      "probes_per_run": 234,
+      "runs": 126,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 116,
+        "passages_any_match": 36,
+        "passages_unanimous_match": 32,
+        "runs_matching_reference": 102,
+        "two_to_one": 5,
+        "unanimous": 37
+      },
+      "unanimous_filter": {
+        "macro": 0.8304761904761905,
+        "passages_kept": 35,
+        "perfect": 28,
+        "structure_matches": 16,
+        "zero_passes": 5
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.8269841269841269,
+      "graph": {
+        "all_distinct": 1,
+        "equal_pairs": 105,
+        "passages_any_match": 18,
+        "passages_unanimous_match": 14,
+        "runs_matching_reference": 49,
+        "two_to_one": 9,
+        "unanimous": 32
+      },
+      "macro": 0.6708994708994709,
+      "majority_filter": {
+        "macro": 0.6926829268292682,
+        "passages_kept": 41,
+        "perfect": 22,
+        "structure_matches": 17,
+        "zero_passes": 7
+      },
+      "no_run_passes_any_probe": 6,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 4,
+        "2": 2,
+        "3": 0
+      },
+      "pairs": 126,
+      "passages": 42,
+      "passed_probes_never_matched": 41,
+      "paths_probes_never_matched": 23,
+      "probes_per_run": 234,
+      "runs": 126,
+      "support": {
+        "all_distinct": 0,
+        "equal_pairs": 116,
+        "passages_any_match": 39,
+        "passages_unanimous_match": 34,
+        "runs_matching_reference": 110,
+        "two_to_one": 5,
+        "unanimous": 37
+      },
+      "unanimous_filter": {
+        "macro": 0.7458333333333333,
+        "passages_kept": 32,
+        "perfect": 19,
+        "structure_matches": 14,
+        "zero_passes": 4
+      }
+    }
+  },
+  "validation": {
+    "both_arms": {
+      "best_complete_reading_macro": 0.4852607709750567,
+      "distinct_graph_counts": {
+        "1": 10,
+        "2": 11,
+        "3": 5,
+        "4": 8,
+        "5": 5,
+        "6": 3
+      },
+      "passages": 42,
+      "passages_no_pass": 19,
+      "passages_with_shared_graph": 30
+    },
+    "grounded": {
+      "best_complete_reading_macro": 0.42063492063492064,
+      "graph": {
+        "all_distinct": 11,
+        "equal_pairs": 67,
+        "passages_any_match": 8,
+        "passages_unanimous_match": 4,
+        "runs_matching_reference": 17,
+        "two_to_one": 13,
+        "unanimous": 18
+      },
+      "macro": 0.3208994708994709,
+      "majority_filter": {
+        "macro": 0.3602150537634409,
+        "passages_kept": 31,
+        "perfect": 10,
+        "structure_matches": 5,
+        "zero_passes": 16
+      },
+      "no_run_passes_any_probe": 21,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 7,
+        "2": 6,
+        "3": 8
+      },
+      "pairs": 126,
+      "passages": 42,
+      "passed_probes_never_matched": 151,
+      "paths_probes_never_matched": 130,
+      "probes_per_run": 251,
+      "runs": 126,
+      "support": {
+        "all_distinct": 8,
+        "equal_pairs": 74,
+        "passages_any_match": 19,
+        "passages_unanimous_match": 13,
+        "runs_matching_reference": 47,
+        "two_to_one": 14,
+        "unanimous": 20
+      },
+      "unanimous_filter": {
+        "macro": 0.5185185185185185,
+        "passages_kept": 18,
+        "perfect": 9,
+        "structure_matches": 4,
+        "zero_passes": 7
+      }
+    },
+    "roles": {
+      "best_complete_reading_macro": 0.4614512471655329,
+      "graph": {
+        "all_distinct": 13,
+        "equal_pairs": 59,
+        "passages_any_match": 8,
+        "passages_unanimous_match": 6,
+        "runs_matching_reference": 21,
+        "two_to_one": 14,
+        "unanimous": 15
+      },
+      "macro": 0.3618669690098262,
+      "majority_filter": {
+        "macro": 0.5142857142857142,
+        "passages_kept": 29,
+        "perfect": 11,
+        "structure_matches": 7,
+        "zero_passes": 11
+      },
+      "no_run_passes_any_probe": 20,
+      "no_run_passes_any_probe_by_distinct_graphs": {
+        "1": 3,
+        "2": 7,
+        "3": 10
+      },
+      "pairs": 126,
+      "passages": 42,
+      "passed_probes_never_matched": 141,
+      "paths_probes_never_matched": 120,
+      "probes_per_run": 251,
+      "runs": 126,
+      "support": {
+        "all_distinct": 11,
+        "equal_pairs": 67,
+        "passages_any_match": 21,
+        "passages_unanimous_match": 15,
+        "runs_matching_reference": 54,
+        "two_to_one": 13,
+        "unanimous": 18
+      },
+      "unanimous_filter": {
+        "macro": 0.6777777777777778,
+        "passages_kept": 15,
+        "perfect": 8,
+        "structure_matches": 6,
+        "zero_passes": 3
+      }
+    }
+  }
+}

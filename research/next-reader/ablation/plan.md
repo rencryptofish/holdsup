@@ -1,0 +1,7 @@
+# Does writing evidence tests explain the improvement?
+
+The checked reader's 126 submissions on the new 42 passed their internal checks without a repair. Its full score was 86.66% compared with 56.84% for the previous roles strategy. This comparison changed the graph instructions, the request for a short interpretation, the examples, the review and the requirement to supply evidence states. It cannot isolate the contribution of the tests.
+
+Run one paired ablation. Keep precisely the same checked instructions through the graph section, omitting the tests field and the two paragraphs about tests. Keep "interpretation" and "graph". Use the exact same model, medium effort, batch orders, source inputs, JSON schema for these two fields and new isolated contexts. No repair and no additional review. Compare these answers to the **first draft** of the checked reader, then report the incremental change from any repairs separately. Do not add empty tests to alter a graph. Count missing or malformed readings as zero. Report every answer.
+
+Primary ablation outcome is the difference in full v1 fidelity on the 42 prospective texts, with a paired interval resampling passages. Secondary diagnostics repeat the contrast on the 42 validation texts with explicit and free prose broken out. Include paths, verdicts and false acceptances plus answer length. The ablation is retrospective. It neither replaces the earlier comparison nor establishes a human accuracy estimate.

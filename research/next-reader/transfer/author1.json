@@ -1,0 +1,164 @@
+[
+{
+"topic":"late_loaves","genre":"article",
+"rationale":"The observed sellouts and requests jointly suggest recurring unmet demand, which justifies a small trial. The festival objection disputes extrapolation from those dates, and the correction contradicts its account of the dates.",
+"lines":{
+"bell":"The bell above the co-op door got quite a workout last month.",
+"empty":"On seven of the eight evenings our reporter spent at the shop, the bread rack was bare by six.",
+"asked":"On each of those seven nights at least four customers came in after six asking for a loaf.",
+"pattern":"The shop is likely losing bread sales to early sellouts on a typical evening.",
+"festival":"The baker cautions against generalizing from our visits on the grounds that they all fell during the waterfront festival.",
+"dates":"In fact, the dates in our notebook run from the third to the twelfth, a week before the first tent went up.",
+"trial":"That apparent gap in ordinary evening supply deserves a modest experiment with four loaves held back until six."
+},
+"background":["bell"],"modality":{"pattern":"likely"},"thesis":"trial",
+"steps":{"estimate":{"premises":["empty","asked"],"conclusion":"pattern"},"respond":{"premises":["pattern"],"conclusion":"trial"}},
+"objections":{"bias":{"by":"festival","kind":"undercut","target":"estimate"},"correct":{"by":"dates","kind":"rebut","target":"festival"}},
+"states":{
+"visits":{"grants":["empty","asked"],"expected":"conditional"},
+"rack":{"grants":["empty"],"expected":"unsupported"},
+"requests":{"grants":["asked"],"expected":"unsupported"},
+"holiday":{"grants":["empty","asked","festival"],"expected":"unsupported"},
+"calendar":{"grants":["empty","asked","festival","dates"],"expected":"conditional"},
+"regulars":{"grants":["pattern","festival"],"expected":"conditional"}},
+"probes":[["visits","rack"],["visits","requests"],["visits","holiday"],["holiday","calendar"],["calendar","regulars"],["holiday","regulars"]]
+},
+{
+"topic":"blue_roaster","genre":"essay",
+"rationale":"A particular promise and the occasion that triggers it bind me to deliver the pan. The supposed release directly opposes that duty, and my aunt's clarification denies the release.",
+"lines":{
+"resolve":"I owe my cousin Nell a trip across town with a roasting pan tonight.",
+"history":"It's the blue enamel one with the white freckles, big enough to bathe a terrier in.",
+"pledge":"When Nell let me take it home after Easter, I gave her my word I'd bring it to her flat the night before her first catering job.",
+"date":"Her first paid lunch is tomorrow.",
+"release":"My brother says I'm off the hook because Nell sent word through Aunt Kit that I could keep the pan for good.",
+"call":"I rang Kit on my break and she was emphatic that Nell had given me permanent custody of the lid alone."
+},
+"background":["history"],"thesis":"resolve",
+"steps":{"due":{"premises":["pledge","date"],"conclusion":"resolve"}},
+"objections":{"waiver":{"by":"release","kind":"rebut","target":"resolve"},"scope":{"by":"call","kind":"rebut","target":"release"}},
+"states":{
+"word":{"grants":["pledge"],"expected":"unsupported"},
+"lunch":{"grants":["date"],"expected":"unsupported"},
+"tonight":{"grants":["pledge","date"],"expected":"conditional"},
+"gift":{"grants":["pledge","date","release"],"expected":"defeated"},
+"lid":{"grants":["pledge","date","release","call"],"expected":"conditional"}},
+"probes":[["word","tonight"],["lunch","tonight"],["gift","tonight"],["gift","lid"],["lid","tonight"]]
+},
+{
+"topic":"courtyard_supper","genre":"debate",
+"rationale":"The dated photograph supplies direct evidence of a full table, while the seat count and attendance record establish the same fact separately. The faulty timestamp spoils the photograph alone, so the count can rescue the recommendation.",
+"lines":{
+"full":"Hal: I can tell from this photo stamped Friday at seven that every seat at the courtyard table was taken then.",
+"time":"Wyn: That stamp is worthless for dating a picture since the club camera resets to the same Friday evening every time we change the batteries.",
+"seats":"Hal: Well, there are exactly ten seats at that table.",
+"record":"Hal: At seven on Friday the supper steward entered ten names in the book she keeps of people actually seated at that table.",
+"guest":"Wyn: We're expecting the same crowd at the same hour this Friday, plus the twins.",
+"bench":"Hal: In that case we'd better bring down the little bench for the twins this Friday."
+},
+"thesis":"bench",
+"steps":{"count":{"premises":["seats","record"],"conclusion":"full"},"extra":{"premises":["full","guest"],"conclusion":"bench"}},
+"objections":{"stamp":{"by":"time","kind":"undermine","target":"full"}},
+"states":{
+"photo":{"grants":["full","guest"],"expected":"conditional"},
+"bad":{"grants":["full","guest","time"],"expected":"unsupported"},
+"book":{"grants":["full","guest","time","record"],"expected":"unsupported"},
+"both":{"grants":["full","guest","time","record","seats"],"expected":"conditional"},
+"counted":{"grants":["guest","record","seats"],"expected":"conditional"},
+"smaller":{"grants":["full","time","record","seats"],"expected":"unsupported"}},
+"probes":[["photo","bad"],["bad","both"],["book","both"],["both","smaller"],["photo","counted"],["both","counted"]]
+},
+{
+"topic":"laundry_tokens","genre":"article",
+"rationale":"The order of sale and the conversion date together establish a loss of paid use. The general rule licenses the remedy, while a separate contractual clause independently requires it.",
+"lines":{
+"notice":"A bright orange notice has appeared on the laundry door at Grove Court.",
+"switch":"Both washers will take cards exclusively from Monday morning.",
+"sale":"The office has already sold residents brass tokens valid only for next week's washes in those two machines.",
+"loss":"Those buyers will certainly lose the use of every wash they paid for with that purchase.",
+"rule":"Whenever a landlord's equipment change wipes out prepaid use of a service, the landlord should refund the affected purchase in full.",
+"lease":"Quite apart from the machines, a settlement signed last night over a pricing error obliges the landlord to refund this particular batch of token purchases in full.",
+"refund":"The landlord should give those buyers their money back in full."
+},
+"background":["notice"],"modality":{"loss":"certain"},"thesis":"refund",
+"steps":{"expiry":{"premises":["switch","sale"],"conclusion":"loss"},"fairness":{"premises":["loss"],"warrant":"rule","conclusion":"refund"},"contract":{"premises":["lease"],"conclusion":"refund"}},
+"objections":{},
+"states":{
+"change":{"grants":["switch","sale"],"expected":"conditional"},
+"advance":{"grants":["sale"],"expected":"unsupported"},
+"terms":{"grants":["switch","sale","lease"],"expected":"conditional"},
+"confirmed":{"grants":["lease"],"expected":"conditional"},
+"machines":{"grants":["switch"],"expected":"unsupported"}},
+"probes":[["change","advance"],["terms","advance"],["terms","machines"],["change","terms"],["terms","confirmed"]]
+},
+{
+"topic":"mint_pot","genre":"essay",
+"rationale":"Two traces together point to the cat, but the neighbour's visit offers another way those traces could have appeared. Even if the culprit stays a mystery, the danger to the glass independently warrants moving the pot.",
+"lines":{
+"print":"There was a dainty four-toed print in the spilled earth on my kitchen sill this morning.",
+"fur":"A tuft of ginger fur hung from the broken stem of the mint beside it.",
+"suspect":"I suspect our ginger tom tipped the mint over again.",
+"visitor":"I can't put much weight on those clues, mind you, given that the ginger kitten from downstairs spent an hour playing in the dirt after the spill.",
+"habit":"If our old boy has taken up his pot tipping again, it's time to get the mint off that sill.",
+"glass":"Even a gentle wobble sends the heavy clay rim straight into the thin glass of the sash.",
+"move":"I'm convinced I should move the mint off the sill."
+},
+"thesis":"move","modality":{"suspect":"plausible","move":"certain"},
+"steps":{"trace":{"premises":["print","fur"],"conclusion":"suspect"},"prevent":{"premises":["suspect"],"warrant":"habit","conclusion":"move"},"protect":{"premises":["glass"],"conclusion":"move"}},
+"objections":{"other":{"by":"visitor","kind":"undercut","target":"trace"}},
+"states":{
+"clues":{"grants":["print","fur"],"expected":"conditional"},
+"kitten":{"grants":["print","fur","visitor"],"expected":"unsupported"},
+"window":{"grants":["print","fur","visitor","glass"],"expected":"conditional"},
+"witness":{"grants":["suspect","visitor"],"expected":"conditional"},
+"paw":{"grants":["print"],"expected":"unsupported"},
+"rim":{"grants":["glass"],"expected":"conditional"}},
+"probes":[["clues","kitten"],["clues","paw"],["kitten","window"],["kitten","witness"],["clues","rim"],["window","witness"]]
+},
+{
+"topic":"soup_board","genre":"debate",
+"rationale":"The queue problem supports moving the board. The loss of a clear view is a reason against the move, derived from the position of the flower stand and defeated by evidence of its removal.",
+"lines":{
+"queue":"Jo: Every lunch hour people stop in the narrow doorway to read the soup board and the queue backs up into the street.",
+"plan":"Jo: Let's move the board to the wide stretch of wall beside the till.",
+"stand":"Lee: The flower stand sits right in front of that stretch of wall and comes up to my chin.",
+"blind":"Lee: So anyone approaching in a wheelchair would lose sight of the menu there, which rules that spot out for me.",
+"gone":"Jo: The florist took the stand away for good on Saturday when her concession ended.",
+"flowers":"Lee: I'll miss those enormous yellow dahlias."
+},
+"background":["flowers"],"thesis":"plan",
+"steps":{"flow":{"premises":["queue"],"conclusion":"plan"},"view":{"premises":["stand"],"conclusion":"blind"}},
+"objections":{"access":{"by":"blind","kind":"rebut","target":"plan"},"removed":{"by":"gone","kind":"rebut","target":"stand"}},
+"states":{
+"line":{"grants":["queue"],"expected":"conditional"},
+"blocked":{"grants":["queue","stand"],"expected":"defeated"},
+"clear":{"grants":["queue","stand","gone"],"expected":"conditional"},
+"test":{"grants":["queue","stand","gone","blind"],"expected":"defeated"},
+"quiet":{"grants":["stand","gone"],"expected":"unsupported"}},
+"probes":[["line","blocked"],["blocked","clear"],["clear","test"],["clear","quiet"],["blocked","test"],["line","clear"]]
+},
+{
+"topic":"parcel_nook","genre":"article",
+"rationale":"The size of the recess and the dimensions of the cabinet establish fit. Fit and permission together show the lobby can host the cabinet, and the history of parcel damage supplies a reason to install it.",
+"lines":{
+"wet":"Three deliveries left on the steps of Hill House last week were soaked through before their owners got home.",
+"idea":"Hill House ought to put the tenants' proposed indoor parcel cabinet in the lobby.",
+"size":"At its widest point the cabinet measures 80 centimetres across, with a depth of 35 centimetres and a height of one metre.",
+"space":"The empty recess under the lobby stairs offers a clear rectangular space 90 centimetres wide, 50 deep and 120 high.",
+"fit":"The whole cabinet would fit inside the recess with room to spare.",
+"permit":"The building manager has given written permission for the cabinet there provided it stays entirely within the recess.",
+"ready":"So the tenants have a suitable, approved spot indoors for deliveries."
+},
+"thesis":"idea",
+"steps":{"measure":{"premises":["size","space"],"conclusion":"fit"},"locate":{"premises":["fit","permit"],"conclusion":"ready"},"install":{"premises":["wet","ready"],"conclusion":"idea"}},
+"objections":{},
+"states":{
+"all":{"grants":["wet","size","space","permit"],"expected":"conditional"},
+"unknown":{"grants":["wet","space","permit"],"expected":"unsupported"},
+"without":{"grants":["wet","size","space"],"expected":"unsupported"},
+"dry":{"grants":["size","space","permit"],"expected":"unsupported"},
+"fitted":{"grants":["wet","permit","fit"],"expected":"conditional"},
+"approved":{"grants":["wet","ready"],"expected":"conditional"}},
+"probes":[["all","unknown"],["all","without"],["all","dry"],["unknown","fitted"],["fitted","approved"],["without","approved"]]
+}
+]

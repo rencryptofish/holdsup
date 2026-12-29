@@ -1,0 +1,24 @@
+{
+  "source": {"text": "The usher says rain is forecast. The hall policy requires outdoor events to move inside in rain. We should set up indoors."},
+  "thesis": "indoors",
+  "claims": {
+    "forecast": {
+      "quote": "The usher says rain is forecast.",
+      "proposition": "The usher says rain is forecast.",
+      "speaker": "usher"
+    },
+    "indoors": {
+      "quote": "We should set up indoors.",
+      "proposition": "We should set up indoors."
+    }
+  },
+  "steps": {
+    "plan": {
+      "premises": ["forecast"],
+      "conclusion": "indoors",
+      "warrant": "The hall policy requires outdoor events to move inside in rain.",
+      "warrant_quote": "The hall policy requires outdoor events to move inside in rain.",
+      "warrant_origin": "stated"
+    }
+  }
+}

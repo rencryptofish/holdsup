@@ -79,6 +79,18 @@ The numerical query asks how large the efficiency gain must be for a five-order 
 
 Use [the reader interface](docs/reader.md) to supply a model callable, request prompts or replay saved answers. It keeps the draft and each proposed revision separate. A model cannot grant evidence or approve its own reading through these interfaces. Use [`review-passages`](docs/reader.md#compare-complete-passage-readings) to compare competing graphs under the same withdrawals.
 
+For an article, essay or debate, start with [roles or dependencies](docs/reader.md#trace-the-dependencies-of-a-conclusion). Both ask which conditions are required, which reasons stand on their own and what an objection actually challenges. Roles was stronger on the blind comparison between these two prompts. Dependencies did better on the original 24. You can also [ask the reader for hypothetical tests](docs/reader.md#check-the-graph-against-the-readers-own-examples) of its own graph. Replay the examples offline.
+
+```sh
+uv run --frozen holdsup extract --dependencies examples/dependencies.json --argument M
+uv run --frozen holdsup check-passage examples/checked-passage.json
+uv run --frozen holdsup suggest-passage examples/passage-suggestions.json
+```
+
+In Python, use `extract_passage(text, reader, strategy="roles", reviews=["M"])` or set `strategy="dependencies"`. This sends a draft prompt with six worked examples and then requests a separate check of explicit uncertainty. Omit the reader to inspect the prompt. The standard prompt remains the default.
+
+Use `extract_with_checks(text, reader)` for a graph with its own temporary evidence scenarios. The solver compares the predicted outcomes and can request one repair. Even a consistent reading can disagree with the author. Keep proposed speaker, certainty and policy edits on [separate review copies](docs/reader.md#review-source-cues-on-a-copy).
+
 ```sh
 uv run holdsup extract examples/passage.json --argument T
 uv run holdsup extract examples/sentences.json --sentences --argument D
@@ -154,6 +166,7 @@ Counterfactual fidelity asks whether a reading preserves the author's meaning an
 ```sh
 uv run --frozen holdsup fidelity --baseline unchanged --explain a01/drop_van
 uv run --frozen holdsup fidelity --export > passages.json
+uv run --frozen holdsup fidelity benchmarks/fidelity.natural.json --suite research/ensemble/natural.json --breakdown
 ```
 
 Give each exported passage to your extractor. Save one argument per ID under `predictions` in a JSON file, then run `uv run --frozen holdsup fidelity predictions.json`. Running without predictions checks agreement with the supplied reference graphs. It cannot measure an extractor.
@@ -173,7 +186,13 @@ uv run --frozen holdsup fidelity benchmarks/fidelity.focused.json
 uv run --frozen holdsup fidelity benchmarks/fidelity.natural.json --suite research/ensemble/natural.json
 ```
 
-The [local reader experiments](research/fidelity-next/RESULTS.md) compare actual predictions on separate inputs. The [whole-passage audit](docs/reader.md#check-a-submission) also counts uncovered claims, mismatched objections and unanswered negative cases. It reports these diagnostics alongside the original v1 score.
+In a [GPT-6.3 Astra follow-up](research/next-reader/README.md), the dependencies reader raised full fidelity on those 24 from **48.91% to 75.69%** and exact paths from **58.40% to 79.43%** relative to the revised roles prompt. Those passages had informed development. The same candidate lost 4.10 points on a fresh 42.
+
+Across [all 168 passages](research/next-reader/self-check/README.md), asking for an interpretation and hypothetical tests raised full fidelity from **53.02% to 66.40%** against roles. The first 126 passages had informed development. On the 42 fresh, more explicit passages, the checked reader scored **86.66%** versus **56.84%** for roles. On 21 freely written passages with separately supplied interpretations, it scored just **6.61%**. [Explore the errors by passage](research/next-reader/report.html). All these texts and references were authored by models.
+
+In a [review experiment](research/next-reader/triage/README.md), three checked readings disagreed on 58 of 168 passages. Those passages contained 71% of the failed trials. A recurring error was treating a local policy as an inference rule. Use [`review-passages --rule-roles`](docs/reader.md#compare-a-quoted-rule) to locate this disagreement in two readings.
+
+The [local reader experiments](research/fidelity-next/RESULTS.md) compare actual predictions on separate inputs. The [whole-passage audit](docs/reader.md#check-a-submission) also counts uncovered claims, mismatched objections and unanswered negative cases. It reports these diagnostics alongside the original v1 score. Use [`--breakdown`](docs/fidelity.md#locate-a-failure) to identify each trial's first failure or [`--wording`](docs/reader.md#export-unresolved-wording-for-review) to review unresolved paraphrases separately.
 
 ## Solver design
 

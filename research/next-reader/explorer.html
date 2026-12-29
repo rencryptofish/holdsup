@@ -1,0 +1,1239 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Where the argument changes · HoldsUp</title>
+  <link rel="icon" href="data:," />
+  <style>
+    [hidden] {
+      display: none !important;
+    }
+    :root {
+      color-scheme: light;
+      --bg: #fcfcfb;
+      --ink: #141714;
+      --sub: #52514e;
+      --line: #d8d8d4;
+      --tint: #f0f1ee;
+      --sel: #e7f1ff;
+      --blue: #2a78d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #1a1a19;
+        --ink: #fdfcf9;
+        --sub: #c3c2b7;
+        --line: #41413f;
+        --tint: #252524;
+        --sel: #143153;
+        --blue: #3987e5;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 26px clamp(16px, 4vw, 58px) 44px;
+      background: var(--bg);
+      color: var(--ink);
+      font:
+        15px/1.48 -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+    h1,
+    h2,
+    h3,
+    p {
+      margin: 0;
+    }
+    h1,
+    h2 {
+      font-family: Georgia, serif;
+      font-weight: 400;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+    }
+    h1 {
+      font-size: clamp(32px, 4.4vw, 57px);
+      margin: 12px 0;
+    }
+    h2 {
+      font-size: 29px;
+    }
+    h3 {
+      font-size: 15px;
+    }
+    header,
+    footer {
+      border-top: 2px solid;
+      padding-top: 12px;
+    }
+    header > div,
+    .flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .label,
+    legend,
+    .over {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.115em;
+      font-weight: 660;
+    }
+    header p,
+    .sub,
+    small,
+    footer {
+      color: var(--sub);
+    }
+    header p {
+      max-width: 79ch;
+      font-size: 16px;
+    }
+    .filters {
+      margin: 23px 0 18px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: end;
+    }
+    label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sub);
+      display: block;
+    }
+    select,
+    button,
+    input {
+      font: inherit;
+      font-size: 14px;
+      line-height: 1.3;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 8px;
+      border-radius: 6px;
+      max-width: 100%;
+    }
+    select,
+    input {
+      display: block;
+      margin-top: 4px;
+      min-height: 38px;
+    }
+    select,
+    button,
+    summary {
+      cursor: pointer;
+    }
+    button:hover,
+    select:hover,
+    summary:hover {
+      background: var(--tint);
+    }
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 2px;
+    }
+    #headline {
+      padding: 15px 0 19px;
+      border-block: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    #headline strong {
+      font-size: clamp(25px, 2.7vw, 36px);
+      font-weight: 520;
+      letter-spacing: -0.04em;
+      display: block;
+      line-height: 1.3;
+    }
+    #headline p {
+      font-size: 13px;
+      color: var(--sub);
+    }
+    #headline b {
+      font-size: 13px;
+    }
+    #context {
+      font-size: 13px;
+      margin-top: 10px;
+    }
+    #summary {
+      margin: 15px 0 24px;
+      font-size: 15px;
+      max-width: 100ch;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(410px, 42%) 1fr;
+      gap: clamp(22px, 3vw, 44px);
+      align-items: start;
+    }
+    main > section {
+      min-width: 0;
+      border-top: 2px solid;
+      padding-top: 16px;
+    }
+    #controls {
+      display: flex;
+      gap: 8px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      margin-top: 13px;
+    }
+    #controls > * {
+      flex: 1 1 100px;
+      min-width: 0;
+    }
+    #controls :is(input, select) {
+      width: 100%;
+      font-weight: 400;
+      font-size: 13px;
+    }
+    #legend {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 14px 0 10px;
+      color: var(--sub);
+      font-size: 12px;
+    }
+    #listing {
+      max-height: 680px;
+      overflow: auto;
+      padding: 1px 4px 3px 1px;
+    }
+    .row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: minmax(95px, 1fr) 48px minmax(65px, 0.72fr) 48px;
+      align-items: center;
+      gap: 8px;
+      text-align: right;
+      border-radius: 0;
+      border: 0;
+      border-top: 1px solid var(--line);
+      padding: 10px 7px;
+      font-size: 13px;
+    }
+    .row > span:first-child {
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+    .row small {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 11px;
+    }
+    .row[aria-pressed="true"] {
+      background: var(--sel);
+      box-shadow: inset 3px 0 var(--blue);
+    }
+    .row:focus-visible {
+      outline-offset: -3px;
+    }
+    .track {
+      position: relative;
+      display: block;
+      background: var(--line);
+      height: 1px;
+      margin: 0 8px;
+    }
+    .track:before,
+    .track:after,
+    .origin,
+    .end {
+      content: "";
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      box-shadow: 0 0 0 2px var(--bg);
+    }
+    .origin,
+    .end {
+      margin-right: 5px;
+    }
+    .track:before,
+    .track:after,
+    .track i {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+    .track:before,
+    .origin {
+      box-sizing: border-box;
+      border: 2px solid var(--sub);
+      background: var(--bg);
+      left: var(--a);
+    }
+    .track:after,
+    .end {
+      background: var(--blue);
+      border-radius: 50%;
+      left: var(--b);
+    }
+    .track i {
+      height: 2px;
+      background: var(--blue);
+      z-index: 0;
+      transform: translateY(-50%);
+    }
+    .same .track:before {
+      width: 16px;
+      height: 16px;
+    }
+    .same .track:after {
+      width: 8px;
+      height: 8px;
+      box-shadow: none;
+    }
+    #tip {
+      position: fixed;
+      max-width: 310px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 13px;
+      pointer-events: none;
+      z-index: 4;
+      padding: 9px 13px;
+      border-radius: 7px;
+    }
+    #detail {
+      overflow-wrap: anywhere;
+    }
+    #text {
+      font:
+        17px/1.53 Georgia,
+        serif;
+      white-space: pre-line;
+      margin: 14px 0;
+    }
+    #detail h2 {
+      margin: 6px 0;
+    }
+    #detail .filters {
+      margin: 17px 0 10px;
+    }
+    #detail details {
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+    }
+    summary {
+      font-weight: 580;
+    }
+    details p {
+      margin-top: 9px;
+    }
+    #outcome {
+      padding: 12px 14px;
+      margin: 10px 0 13px;
+      background: var(--tint);
+      border-left: 3px solid var(--blue);
+    }
+    #outcome p {
+      margin-top: 5px;
+      font-size: 14px;
+    }
+    #outcome h3 {
+      font-size: 17px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+    }
+    td,
+    th {
+      border-top: 1px solid var(--line);
+      padding: 8px 6px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th {
+      font-size: 12px;
+      color: var(--sub);
+    }
+    .logs {
+      margin: 10px 0;
+    }
+    .logs h3,
+    .logs p {
+      margin-top: 6px;
+    }
+    .logs ul {
+      padding: 0;
+      margin: 5px 0 7px;
+      list-style: none;
+    }
+    .logs li {
+      padding: 4px 0;
+      font-size: 14px;
+    }
+    code {
+      font-size: 12px;
+      padding: 2px 4px;
+      background: var(--tint);
+      font-family: ui-monospace, monospace;
+      white-space: pre-wrap;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 13px;
+      max-width: 105ch;
+      border-top: 1px solid var(--line);
+    }
+    @media (max-width: 900px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      #listing {
+        max-height: 330px;
+      }
+      #headline {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .filters {
+        gap: 9px;
+      }
+      .filters label {
+        max-width: 100%;
+      }
+      #controls {
+        gap: 6px;
+      }
+    }
+    @media (max-width: 510px) {
+      .row {
+        font-size: 12px;
+        grid-template-columns: minmax(80px, 1fr) 38px minmax(50px, 0.6fr) 38px;
+        gap: 6px;
+      }
+      #controls > * {
+        flex-basis: 130px;
+      }
+      #detail table {
+        font-size: 12px;
+      }
+      body {
+        padding: 15px;
+      }
+      td,
+      th {
+        padding: 7px 3px;
+      }
+      #headline strong {
+        font-size: 29px;
+      }
+    }
+    @media print {
+      #listing {
+        overflow: visible;
+        max-height: none;
+      }
+      main {
+        grid-template-columns: 1fr;
+      }
+      button {
+        break-inside: avoid;
+      }
+      .track:after,
+      .end {
+        border: 2px solid;
+      }
+      .filters {
+        break-inside: avoid;
+      }
+    }
+    @media (forced-colors: active) {
+      .track:after,
+      .end {
+        border: 2px solid;
+      }
+      .row[aria-pressed="true"] {
+        outline: 2px solid;
+      }
+    }
+    #treesDialog {
+      color: var(--ink);
+      background: var(--bg);
+      width: min(1120px, 95vw);
+      max-width: 95vw;
+      max-height: 91vh;
+      border: 1px solid var(--line);
+      padding: clamp(14px, 3.5vw, 38px);
+      border-radius: 12px;
+      overflow-wrap: anywhere;
+    }
+    #treesDialog::backdrop {
+      background: rgba(28, 31, 33, 0.48);
+    }
+    body:has(dialog[open]) {
+      overflow: hidden;
+    }
+    #treesDialog h2 {
+      margin: 4px 0 13px;
+    }
+    #treeSource {
+      font:
+        17px/1.55 Georgia,
+        serif;
+      white-space: pre-line;
+    }
+    #treeCompare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 22px;
+    }
+    #treeCompare h3 {
+      border-top: 2px solid;
+      padding: 10px 0 3px;
+    }
+    #treeCompare > div {
+      min-width: 0;
+    }
+    .branch {
+      padding-left: 14px;
+      border-left: 2px solid var(--blue);
+      margin: 10px 0 10px 6px;
+    }
+    .branch.challenge {
+      border-left: 2px dashed var(--sub);
+    }
+    .branch.aside {
+      border-left: 2px dotted var(--line);
+    }
+    .branch summary {
+      font-size: 13px;
+      padding-block: 2px;
+    }
+    .statement {
+      margin: 8px 0;
+      padding: 10px 13px;
+      background: var(--tint);
+      border-radius: 6px;
+      line-height: 1.37;
+      font-size: 14px;
+    }
+    .mainpoint {
+      background: var(--sel);
+      font-size: 16px;
+    }
+    .statement p {
+      margin-top: 4px;
+    }
+    .statement small {
+      font-size: 11px;
+      font-weight: 630;
+    }
+    #trees {
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 740px) {
+      #treeCompare {
+        grid-template-columns: 1fr;
+      }
+      .branch {
+        padding-left: 8px;
+        margin-left: 2px;
+      }
+      .statement {
+        padding: 9px;
+      }
+      #treesDialog {
+        width: 96vw;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <div class="label">
+        <span>HoldsUp &ensp; / &ensp; Reader evaluation</span><span>GPT-6.3 Astra · 3 runs</span>
+      </div>
+      <h1>Where the argument changes</h1>
+      <p>
+        A reader can reach the right verdict by the wrong route. Compare two extractions against the same
+        reference, then change the evidence and inspect what each reader missed.
+      </p>
+    </header>
+    <div class="filters">
+      <label>Passages<select id="group"></select></label>
+      <label>Compare with roles<select id="candidate"></select></label>
+      <label
+        >Genre<select id="genre">
+          <option value="">All genres</option>
+          <option>Article</option>
+          <option>Essay</option>
+          <option>Debate</option>
+        </select></label
+      >
+      <label
+        >Checked readings<select id="agreement">
+          <option value="">All passages</option>
+          <option value="disagree">Readers disagree</option>
+          <option value="agree">Readers agree</option>
+        </select></label
+      >
+      <label id="method"
+        >Authoring method<select id="auth">
+          <option value="">All methods</option>
+          <option value="separate">Separate annotator</option>
+          <option value="joint">Writer annotated</option>
+        </select></label
+      >
+    </div>
+    <div id="headline" aria-live="polite"></div>
+    <p class="sub" id="context"></p>
+    <p id="summary"></p>
+    <main>
+      <section>
+        <h2>Passage comparison</h2>
+        <div id="controls">
+          <label
+            >Measure<select id="measure">
+              <option value="full">Full fidelity</option>
+              <option value="path">Exact paths</option>
+              <option value="verdict">Verdicts</option>
+            </select></label
+          >
+          <label
+            >Order<select id="sort">
+              <option value="swing">Largest changes</option>
+              <option value="gain">Gains first</option>
+              <option value="loss">Losses first</option>
+              <option value="low">Lowest score</option>
+              <option value="name">Passage ID</option>
+            </select></label
+          >
+          <label>Find in passages<input id="search" placeholder="ID or phrase" type="search" /></label>
+        </div>
+        <div id="legend">
+          <span><i class="origin"></i>Roles</span
+          ><span><i class="end"></i><span id="newlabel"></span></span><span id="listed"></span>
+        </div>
+        <div id="listing" aria-label="Passages"></div>
+      </section>
+      <section id="detail">
+        <div id="casehead" class="flex">
+          <span class="over" id="identity"></span><button id="next" type="button">Next passage ↓</button>
+        </div>
+        <h2 id="topic"></h2>
+        <p id="text"></p>
+        <p class="sub" id="agreementNote"></p>
+        <button type="button" id="trees" aria-haspopup="dialog">Compare reasoning trees ↗</button>
+        <details>
+          <summary>Reference reading and claim IDs</summary>
+          <div id="labels" class="logs"></div>
+        </details>
+        <div class="filters">
+          <label
+            >Run<select id="run">
+              <option value="0">Run 1</option>
+              <option value="1">Run 2</option>
+              <option value="2">Run 3</option>
+            </select></label
+          >
+          <label>Evidence change<select id="probe"></select></label>
+        </div>
+        <div id="outcome" aria-live="polite"></div>
+        <table>
+          <thead>
+            <tr>
+              <th>Reading</th>
+              <th>Before</th>
+              <th>After</th>
+              <th>Full test</th>
+            </tr>
+          </thead>
+          <tbody id="trace"></tbody>
+        </table>
+        <div id="differences"></div>
+        <details>
+          <summary>Full reference traces and assumptions</summary>
+          <div id="reasons" class="logs"></div>
+        </details>
+        <details>
+          <summary>How to read these differences</summary>
+          <p>
+            The scenarios grant direct support to certain claims and can contradict others. “Conditional”
+            means accepted on those grants and the available inferences. “Unsupported” means a sufficient
+            path is missing. “Defeated” records a successful challenge and “undecided” an unresolved
+            conflict.
+          </p>
+          <p>
+            The trace uses the reference names. “In” means accepted, “out” means defeated, and “via”
+            identifies a route. An undermine challenges direct evidence, a rebut opposes a claim however
+            supported, and an undercut challenges a specific inference. A leading question mark can
+            identify an unmatched item. Plus and minus signs show extra or missing trace entries relative
+            to the reference.
+          </p>
+          <p>
+            A full pass requires both verdicts, both exact paths and all required meaning checks. An
+            unresolved wording comparison counts as a failure. A competing interpretation can be
+            reasonable even when it differs from this reference.
+          </p>
+        </details>
+      </section>
+    </main>
+    <dialog id="treesDialog" aria-labelledby="treeTopic">
+      <div class="flex">
+        <span class="over" id="treeIntro"></span><button type="button" id="treeClose">Close ×</button>
+      </div>
+      <h2 id="treeTopic"></h2>
+      <details>
+        <summary>Read the original passage</summary>
+        <p id="treeSource"></p>
+      </details>
+      <div class="filters">
+        <label>Reading<select id="treeChoice"></select></label>
+        <label
+          >Run<select id="treeRun">
+            <option value="0">Run 1</option>
+            <option value="1">Run 2</option>
+            <option value="2">Run 3</option>
+          </select></label
+        >
+      </div>
+      <p class="sub">
+        Read from each conclusion down to its grounds. Separate routes are alternatives. A dashed branch
+        challenges its parent. Expand or collapse a branch to follow a reply. Each graph keeps its own
+        names.
+      </p>
+      <div id="treeCompare">
+        <div>
+          <h3>Reference</h3>
+          <div id="treeRef"></div>
+        </div>
+        <div>
+          <h3 id="treeArm"></h3>
+          <div id="treePrediction"></div>
+        </div>
+      </div>
+    </dialog>
+    <footer>
+      HoldsUp counterfactual fidelity v1 · All texts and references are synthetic. None has independent
+      human adjudication. Each passage carries equal weight. Endpoint counts pool all three runs and may
+      reuse a state across different tests. Roles is the revised baseline. Roles, dependencies and
+      focused use a separate certainty check. The checked reader predicts outcomes for its own
+      hypothetical situations. The shorter comparison removes this request. Neither has access to the
+      reference tests. The agreement filter compares the three checked readings independently of the
+      reference. Both quoted rule comparisons are retrospective. This file works offline.
+    </footer>
+    <div id="tip" hidden></div>
+    <script type="application/json" id="records">
+      __PAYLOAD__
+    </script>
+    <script>
+      "use strict"
+      const $ = (k) => document.getElementById(k)
+      const el = (tag, text, parent, cn) => {
+        const node = document.createElement(tag)
+        if (text !== null) node.textContent = text
+        if (cn) node.className = cn
+        if (parent) parent.append(node)
+        return node
+      }
+      const val = (k) => $(k).value
+      const opts = (id, pairs) => $(id).replaceChildren(...pairs.map(([k, t]) => new Option(t, k)))
+      const title = (t) => t.replace(/[_-]/g, " ").replace(/^./, (x) => x.toUpperCase())
+      const { selected, corpora } = JSON.parse($("records").textContent)
+      const all = {}
+      for (const [group, cases] of Object.entries(corpora)) {
+        for (const [id, row] of Object.entries(cases)) {
+          for (const [mode, flags] of Object.entries(row.routes)) {
+            row.arms[mode] = flags.map((use, n) => row.arms[use ? selected : "checked"][n])
+          }
+          all[(group === "natural" ? "Target · " : group === "existing" ? "Earlier · " : "") + id] = row
+        }
+      }
+      corpora.all = all
+      const names = {
+        all: "All 168 passages",
+        prospective: "Fresh explicit prose · 42",
+        natural: "Target · 24 passages",
+        existing: "Earlier · 18 passages",
+        transfer: "First comparison · 42",
+        validation: "Mixed prose · 42",
+      }
+      const methods = {
+        all: "Retrospective summary. Earlier results informed development.",
+        prospective:
+          "New writing for the checked reader and edit tests. Authors also supplied the graphs.",
+        natural: "Inspected during development.",
+        existing: "Inspected during development.",
+        transfer: "Blind for the focused reader. Later used for development.",
+        validation: "Held out for roles versus dependencies. Later used to diagnose ambiguity.",
+      }
+      const readerNames = {
+        grounded: "Dependencies",
+        checked: "Checked reader",
+        focused: "Focused pilot",
+        blend: "Combined pilot",
+        match: "Matching rule",
+        always: "Any quoted rule",
+        short: "Without tests",
+        metadata: "Roles + metadata",
+        rules: "Roles + all edits",
+      }
+      const pct = (n, d = 2) => (100 * n).toFixed(d) + "%"
+      const signed = (n) =>
+        Math.abs(n) < 0.00005 ? "0.00" : (n > 0 ? "+" : "−") + Math.abs(n * 100).toFixed(2)
+      const sum = (xs) => xs.reduce((s, x) => s + x, 0)
+      const avg = (xs) => sum(xs) / xs.length
+      const pass = (t) => t[0] && t[1] && !t[2].length
+      const verdict = (t) =>
+        !t[0]
+          ? "Verdict differs"
+          : !t[1]
+            ? "Path differs"
+            : t[2].length
+              ? "Meaning check failed"
+              : "Pass"
+      const property = { full: pass, path: (t) => t[1], verdict: (t) => t[0] }
+      const trials = (c, r) => c.arms[r].flatMap((a) => Object.values(a.trials))
+      const score = (c, r, m) => avg(trials(c, r).map((t) => +property[m](t)))
+      const label = () => readerNames[val("candidate")]
+      const arms = () => [
+        ["roles", "Roles"],
+        [val("candidate"), label()],
+      ]
+      let rows = [],
+        shown = [],
+        active
+      opts(
+        "group",
+        ["prospective", "all", "validation", "transfer", "natural", "existing"]
+          .filter((g) => corpora[g])
+          .map((g) => [g, names[g]]),
+      )
+      function setGroup() {
+        const g = val("group"),
+          arms = Object.keys(Object.values(corpora[g])[0].arms)
+        const choices = [
+          "checked",
+          selected,
+          "match",
+          "always",
+          "focused",
+          "blend",
+          "short",
+          "metadata",
+          "rules",
+        ].filter((k) => arms.includes(k) && Object.values(corpora[g]).every((row) => row.arms[k]))
+        const old = val("candidate")
+        opts(
+          "candidate",
+          choices.map((k) => [k, readerNames[k]]),
+        )
+        if (choices.includes(old)) $("candidate").value = old
+        else if (!old && g === "natural") $("candidate").value = selected
+        $("method").hidden = g !== "validation"
+        $("auth").value = ""
+        $("agreement").value = ""
+        update()
+      }
+      function update() {
+        const group = val("group"),
+          genres = val("genre").toLowerCase(),
+          method = val("auth")
+        rows = Object.entries(corpora[group]).filter(
+          ([id, c]) =>
+            (!genres || c.genre === genres) &&
+            (!val("agreement") || (val("agreement") === "agree") === (c.agreement === "agree")) &&
+            (!method || method === (/^v[123]_/.test(id) ? "separate" : "joint")),
+        )
+        $("headline").replaceChildren()
+        if (!rows.length) {
+          $("context").textContent = "No passages match all filters."
+          $("summary").textContent = ""
+          $("newlabel").textContent = label()
+          $("search").value = ""
+          list()
+          return
+        }
+        for (const [m, name] of [
+          ["full", "Full fidelity"],
+          ["path", "Exact paths"],
+          ["verdict", "Verdict agreement"],
+        ]) {
+          const [a, b] = arms().map(([r]) => avg(rows.map(([, c]) => score(c, r, m))))
+          const card = el("div", null, $("headline"))
+          el("b", name, card)
+          el("strong", pct(b), card)
+          el("p", "Roles " + pct(a) + " · " + signed(b - a) + " pts", card)
+        }
+        const [ts, ns] = arms().map(([r]) => rows.flatMap(([, c]) => trials(c, r)))
+        const f = (t) => sum(t.map((x) => x[3])),
+          low = (t) => sum(t.map((x) => x[4]))
+        const fp = el("div", null, $("headline"))
+        el("b", "False accepts", fp)
+        el("strong", f(ns) + " / " + low(ns), fp)
+        el("p", "Roles " + f(ts) + " / " + low(ts) + " · lower is better", fp)
+        $("context").textContent =
+          rows.length +
+          " passages · " +
+          ns.length +
+          " paired interventions across three runs. " +
+          methods[group] +
+          ({
+            match:
+              " This exploratory comparison uses dependencies when the same quoted rule becomes a premise with matching inputs and conclusion.",
+            always:
+              " This exploratory comparison uses dependencies whenever the checked graph contains a quoted warrant.",
+          }[val("candidate")] || "")
+        const lost = ns.filter((t) => !pass(t)).length,
+          wrong = ns.filter((t) => !t[0]).length,
+          path = ns.filter((t) => t[0] && !t[1]).length
+        $("summary").textContent =
+          label() +
+          " missed " +
+          lost +
+          " tests. " +
+          wrong +
+          " had a wrong verdict. Another " +
+          path +
+          " got both verdicts right but missed the reasoning path. In " +
+          (lost - wrong - path) +
+          " more, the verdicts and paths matched but a meaning check failed."
+        $("newlabel").textContent = label()
+        $("search").value = ""
+        list()
+      }
+      function list() {
+        const q = val("search").toLowerCase().trim(),
+          mode = val("measure"),
+          sort = val("sort")
+        shown = rows
+          .filter(([id, c]) => [id, title(c.topic), c.text].join(" ").toLowerCase().includes(q))
+          .map(([id, c]) => {
+            const [a, b] = arms().map(([r]) => score(c, r, mode))
+            return { id, c, a, b, d: b - a }
+          })
+          .sort(
+            (x, y) =>
+              ({
+                gain: y.d - x.d,
+                loss: x.d - y.d,
+                swing: Math.abs(y.d) - Math.abs(x.d),
+                low: x.b - y.b,
+                name: 0,
+              })[sort] || x.id.localeCompare(y.id),
+          )
+        const panel = $("listing")
+        panel.replaceChildren()
+        $("tip").hidden = true
+        $("listed").textContent = shown.length + " shown · 0–100%"
+        for (const [i, row] of shown.entries()) {
+          const { id, c, a, b, d } = row
+          const node = el("button", null, panel, "row" + (a === b ? " same" : ""))
+          const topic = el("span", null, node)
+          el("small", id + " · " + c.genre, topic)
+          topic.append(title(c.topic))
+          el("span", pct(a, 0), node)
+          const line = el("span", null, node, "track")
+          line.style.setProperty("--a", a * 100 + "%")
+          line.style.setProperty("--b", b * 100 + "%")
+          const join = el("i", null, line)
+          join.style.left = Math.min(a, b) * 100 + "%"
+          join.style.width = Math.abs(d) * 100 + "%"
+          el("span", pct(b, 0), node)
+          const text =
+            title(c.topic) +
+            " · " +
+            $("measure").selectedOptions[0].text +
+            " · " +
+            pct(a) +
+            " → " +
+            pct(b) +
+            " (" +
+            signed(d) +
+            " pts)"
+          node.setAttribute("aria-label", text)
+          function tip() {
+            const t = $("tip"),
+              box = node.getBoundingClientRect()
+            t.textContent = text
+            t.hidden = false
+            t.style.left = Math.max(4, Math.min(box.left + 6, innerWidth - t.offsetWidth - 6)) + "px"
+            t.style.top =
+              (box.top > t.offsetHeight + 10 ? box.top - t.offsetHeight - 4 : box.bottom + 4) + "px"
+          }
+          node.onmouseenter = node.onfocus = tip
+          node.onmouseleave = node.onblur = () => {
+            $("tip").hidden = true
+          }
+          node.onclick = () => {
+            show(i)
+            if (innerWidth <= 900) $("detail").scrollIntoView({ block: "start" })
+          }
+        }
+        $("detail").hidden = !shown.length
+        if (shown.length) show(0)
+        else el("p", "No matches. Try a different filter or phrase.", panel)
+        panel.scrollTop = 0
+      }
+      function show(i) {
+        active = i
+        $("tip").hidden = true
+        Array.from($("listing").children).forEach((n, j) => n.setAttribute("aria-pressed", j === i))
+        const { id, c } = shown[i]
+        $("identity").textContent =
+          id +
+          " / " +
+          c.genre +
+          (val("group") === "validation"
+            ? " / " + (/^v[123]_/.test(id) ? "Separate annotator" : "Writer annotated")
+            : "")
+        $("topic").textContent = title(c.topic)
+        $("text").textContent = c.text
+        const l = $("labels")
+        l.replaceChildren()
+        el("p", c.rationale, l)
+        for (const [k, t] of Object.entries(c.claims)) {
+          const p = el("p", null, l)
+          el("code", k === c.thesis ? k + " · thesis" : k, p)
+          p.append(" " + t)
+        }
+        let best = -1,
+          run = 0,
+          key = ""
+        for (const i of [0, 1, 2])
+          for (const k of Object.keys(c.probes)) {
+            const [a, b] = arms().map(([r]) => c.arms[r][i].trials[k])
+            const merit =
+              (pass(a) !== pass(b) ? 10 : 0) +
+              (a[1] !== b[1] ? 4 : 0) +
+              (a[0] !== b[0] ? 3 : 0) +
+              (!pass(b) ? 2 : 0) +
+              (c.probes[k][3] ? 1 : 0)
+            if (merit > best) {
+              best = merit
+              run = i
+              key = k
+            }
+          }
+        $("run").value = run
+        opts(
+          "probe",
+          Object.entries(c.probes).map(([k, [a, b]]) => [k, k + " · " + a + " → " + b]),
+        )
+        $("probe").value = key
+        explain()
+      }
+      function reasons(p, xs) {
+        const ul = el("ul", null, p)
+        for (const s of xs) el("code", s, el("li", null, ul))
+      }
+      function explain() {
+        const { c } = shown[active],
+          i = +val("run"),
+          k = val("probe")
+        const [a, b, changed, flip] = c.probes[k]
+        const note = {
+          agree: "All three checked readings agree on claims and links.",
+          claims: "The three checked readings differ in their claims or attributions.",
+          links: "The three checked readings differ in their support or objections.",
+        }
+        const route = c.routes[val("candidate")]
+        $("agreementNote").textContent =
+          note[c.agreement] +
+          (route ? " This run uses " + (route[i] ? "dependencies." : "the checked reader.") : "")
+        const o = $("outcome"),
+          log = $("differences"),
+          trace = $("trace"),
+          original = $("reasons")
+        for (const n of [o, log, trace, original]) n.replaceChildren()
+        el("h3", flip ? "Reference acceptance changes" : "Reference acceptance is unchanged", o)
+        for (const x of changed) {
+          const support = (s) =>
+            c.states[s][2].includes(x)
+              ? "granted"
+              : c.states[s][3].includes(x)
+                ? "contradicted"
+                : "ungranted"
+          const p = el("p", null, o)
+          el("strong", title(support(a)) + " → " + support(b) + " · ", p)
+          p.append(c.claims[x] || x)
+        }
+        const row = (name, before, after, pass) => {
+          const tr = el("tr", null, trace)
+          for (const v of [name, before, after, pass]) el("td", v, tr)
+        }
+        row("Reference", c.states[a][0], c.states[b][0], "—")
+        for (const [n, title] of [
+          [a, "Before"],
+          [b, "After"],
+        ]) {
+          const [, r, granted, denied] = c.states[n]
+          el("h3", title + " · " + n, original)
+          el("p", "Granted · " + (granted.join(", ") || "None"), original)
+          if (denied.length) el("p", "Contradicted · " + denied.join(", "), original)
+          reasons(original, r)
+        }
+        for (const [r, name] of arms()) {
+          const ans = c.arms[r][i],
+            t = ans.trials[k],
+            v = (n) => (ans.status !== "scored" ? "No graph" : ans.changed[n]?.[0] || c.states[n][0])
+          row(name, v(a), v(b), verdict(t))
+          if (pass(t)) continue
+          const section = el("div", null, log, "logs")
+          el("h3", name + " · " + verdict(t), section)
+          for (const [n, when] of [
+            [a, "Before"],
+            [b, "After"],
+          ]) {
+            if (!ans.changed[n]) continue
+            const [, minus, plus] = ans.changed[n]
+            el("p", when + " the change", section, "sub")
+            reasons(section, [...minus.map((s) => "− " + s), ...plus.map((s) => "+ " + s)])
+          }
+          if (t[2].length) el("p", "Meaning check · " + t[2].join(", "), section)
+          if (t[3]) el("p", "False accepts · " + t[3], section)
+          if (ans.extra && Object.keys(ans.extra).length) {
+            const d = el("details", null, section)
+            el("summary", "Additional or reworded claims in this graph", d)
+            for (const [key, text] of Object.entries(ans.extra)) el("p", key + " · " + text, d)
+          }
+          if (ans.notes?.length && t[2].length) {
+            const d = el("details", null, section)
+            el("summary", "All wording and coverage notes for this reading", d)
+            for (const text of ans.notes) el("p", text, d)
+          }
+        }
+        if (!log.children.length)
+          el(
+            "p",
+            "Both readings match the verdicts, paths and required meaning for this test.",
+            log,
+            "logs",
+          )
+      }
+      $("next").onclick = () => {
+        show((active + 1) % shown.length)
+        const panel = $("listing"),
+          n = panel.children[active]
+        panel.scrollTop += n.getBoundingClientRect().top - panel.getBoundingClientRect().top
+      }
+      $("group").onchange = setGroup
+      for (const k of ["candidate", "genre", "auth", "agreement"]) $(k).onchange = update
+      for (const k of ["sort", "measure"]) $(k).onchange = list
+      $("search").oninput = list
+      $("listing").onscroll = () => {
+        $("tip").hidden = true
+      }
+      $("run").onchange = $("probe").onchange = explain
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") $("tip").hidden = true
+      })
+      // The same claim can supply several routes. Show the first expansion and
+      // refer back to its ID on repeated visits, including cycles of objections.
+      function drawTree(container, graph) {
+        container.replaceChildren()
+        if (!graph) {
+          el("p", "No valid graph was returned.", container)
+          return
+        }
+        const { thesis, claims, steps, attacks } = graph
+        const expanded = new Set()
+        const branch = (parent, kind, heading) => {
+          const node = el("details", null, parent, "branch " + kind)
+          node.open = true
+          el("summary", heading, node)
+          return node
+        }
+        function displayClaim(parent, k, source) {
+          const [text, inferred, who, degree] = claims[k]
+          const box = el("div", null, parent, "statement" + (k === thesis ? " mainpoint" : ""))
+          const caption = [source, k, inferred ? "Inferred" : null, who, degree]
+            .filter(Boolean)
+            .join(" · ")
+          el("small", caption, box)
+          el("p", text, box)
+          return box
+        }
+        function objections(parent, key) {
+          for (const [oid, [by, kind, target, via]] of Object.entries(attacks)) {
+            if (target !== key) continue
+            const role = {
+              rebut: "Rebuts this claim",
+              undercut: "Challenges this inference",
+              undermine: "Disputes the evidence",
+            }[kind]
+            const node = branch(parent, "challenge", role + " · " + oid + " → " + target)
+            if (via) el("p", "Requires step " + via, node, "sub")
+            walk(node, by, "Objection")
+          }
+        }
+        function walk(parent, k, role) {
+          const seen = expanded.has(k)
+          displayClaim(parent, k, seen ? "Repeated claim" : role)
+          if (seen) return
+          expanded.add(k)
+          const routes = Object.entries(steps).filter(([, s]) => s[1] === k)
+          routes.forEach(([sid, [premises, _, backing, warrant]], i) => {
+            const name =
+              (routes.length > 1 ? "Route " + (i + 1) + " of " + routes.length : "Support") + " · " + sid
+            const node = branch(parent, "support", name)
+            if (warrant) {
+              const w = el("div", null, node, "statement")
+              el("small", "Inference rule", w)
+              el("p", warrant, w)
+            }
+            for (const p of premises)
+              walk(node, p, premises.length > 1 ? "Required together" : "Premise")
+            for (const p of backing) walk(node, p, "Required backing")
+            objections(node, sid)
+          })
+          objections(parent, k)
+        }
+        walk(container, thesis, "Main conclusion")
+        const rest = Object.keys(claims).filter((k) => !expanded.has(k))
+        if (rest.length) {
+          const node = branch(container, "aside", "Other claims · " + rest.length)
+          for (const k of rest) if (!expanded.has(k)) walk(node, k, "Outside the main argument")
+        }
+      }
+      function renderTrees() {
+        const { id, c } = shown[active]
+        const rank = +val("treeRun"),
+          selection = val("treeChoice")
+        $("treeTopic").textContent = title(c.topic)
+        $("treeIntro").textContent = id + " · " + c.genre + " · " + (rank + 1) + " of 3"
+        $("treeArm").textContent = $("treeChoice").selectedOptions[0].text
+        $("treeSource").textContent = c.text
+        drawTree($("treeRef"), c.graph)
+        drawTree($("treePrediction"), c.arms[selection][rank].graph)
+      }
+      $("trees").onclick = () => {
+        const menu = arms()
+        opts("treeChoice", menu)
+        $("treeChoice").value = val("candidate")
+        $("treeRun").value = val("run")
+        renderTrees()
+        $("treesDialog").showModal()
+        $("treesDialog").scrollTop = 0
+      }
+      $("treeChoice").onchange = $("treeRun").onchange = renderTrees
+      $("treeClose").onclick = () => $("treesDialog").close()
+      setGroup()
+    </script>
+  </body>
+</html>

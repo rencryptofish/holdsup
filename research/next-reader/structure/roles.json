@@ -1,0 +1,2752 @@
+{
+  "archive.authored": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 0,
+          "passage": "crossing",
+          "path_delta": -3,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "lunch",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -4
+        },
+        {
+          "full_delta": 0,
+          "passage": "archive",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -4
+        },
+        {
+          "full_delta": -1,
+          "passage": "fellowship",
+          "path_delta": -1,
+          "run": 1,
+          "verdict_delta": -1
+        },
+        {
+          "full_delta": 0,
+          "passage": "edition",
+          "path_delta": -3,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "garden",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -4
+        },
+        {
+          "full_delta": -1,
+          "passage": "reading",
+          "path_delta": -1,
+          "run": 1,
+          "verdict_delta": -1
+        },
+        {
+          "full_delta": 0,
+          "passage": "match",
+          "path_delta": -3,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "sign",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -4
+        },
+        {
+          "full_delta": 0,
+          "passage": "picnic",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -4
+        },
+        {
+          "full_delta": -1,
+          "passage": "grant",
+          "path_delta": -1,
+          "run": 1,
+          "verdict_delta": -1
+        }
+      ],
+      "summary": {
+        "answered": 87,
+        "decisive": 51,
+        "decisive_correct": 26,
+        "false_accepts": 3,
+        "macro": 0.5333333333333333,
+        "macro_path": 0.5333333333333333,
+        "macro_verdict": 0.6333333333333333,
+        "meaning": 78,
+        "negatives": 87,
+        "passed": 49,
+        "paths": 49,
+        "probes": 90,
+        "right_verdict_wrong_path": 9,
+        "unassessed": 12,
+        "verdicts": 58
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 87,
+        "decisive": 51,
+        "decisive_correct": 29,
+        "false_accepts": 3,
+        "macro": 0.6333333333333333,
+        "macro_path": 0.9,
+        "macro_verdict": 0.9666666666666667,
+        "meaning": 52,
+        "negatives": 87,
+        "passed": 52,
+        "paths": 81,
+        "probes": 90,
+        "right_verdict_wrong_path": 6,
+        "unassessed": 38,
+        "verdicts": 87
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 87,
+        "decisive": 51,
+        "decisive_correct": 29,
+        "false_accepts": 3,
+        "macro": 0.6333333333333333,
+        "macro_path": 0.9,
+        "macro_verdict": 0.9666666666666667,
+        "meaning": 52,
+        "negatives": 87,
+        "passed": 52,
+        "paths": 81,
+        "probes": 90,
+        "right_verdict_wrong_path": 6,
+        "unassessed": 38,
+        "verdicts": 87
+      }
+    }
+  },
+  "archive.existing": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        }
+      ],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 29,
+        "false_accepts": 14,
+        "macro": 0.4298941798941799,
+        "macro_path": 0.4298941798941799,
+        "macro_verdict": 0.6455026455026455,
+        "meaning": 62,
+        "negatives": 89,
+        "passed": 48,
+        "paths": 48,
+        "probes": 111,
+        "right_verdict_wrong_path": 25,
+        "unassessed": 49,
+        "verdicts": 73
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 39,
+        "false_accepts": 14,
+        "macro": 0.578042328042328,
+        "macro_path": 0.578042328042328,
+        "macro_verdict": 0.8121693121693122,
+        "meaning": 79,
+        "negatives": 89,
+        "passed": 63,
+        "paths": 63,
+        "probes": 111,
+        "right_verdict_wrong_path": 27,
+        "unassessed": 32,
+        "verdicts": 90
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 39,
+        "false_accepts": 14,
+        "macro": 0.578042328042328,
+        "macro_path": 0.578042328042328,
+        "macro_verdict": 0.8121693121693122,
+        "meaning": 79,
+        "negatives": 89,
+        "passed": 63,
+        "paths": 63,
+        "probes": 111,
+        "right_verdict_wrong_path": 27,
+        "unassessed": 32,
+        "verdicts": 90
+      }
+    }
+  },
+  "archive.natural": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 160,
+        "decisive": 106,
+        "decisive_correct": 54,
+        "false_accepts": 0,
+        "macro": 0.5376984126984127,
+        "macro_path": 0.5615079365079365,
+        "macro_verdict": 1.0,
+        "meaning": 138,
+        "negatives": 160,
+        "passed": 88,
+        "paths": 92,
+        "probes": 163,
+        "right_verdict_wrong_path": 71,
+        "unassessed": 14,
+        "verdicts": 163
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 160,
+        "decisive": 106,
+        "decisive_correct": 45,
+        "false_accepts": 4,
+        "macro": 0.45436507936507936,
+        "macro_path": 0.47817460317460314,
+        "macro_verdict": 0.9761904761904762,
+        "meaning": 138,
+        "negatives": 160,
+        "passed": 74,
+        "paths": 78,
+        "probes": 163,
+        "right_verdict_wrong_path": 81,
+        "unassessed": 14,
+        "verdicts": 159
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 160,
+        "decisive": 106,
+        "decisive_correct": 28,
+        "false_accepts": 14,
+        "macro": 0.2996031746031746,
+        "macro_path": 0.32341269841269843,
+        "macro_verdict": 0.9107142857142857,
+        "meaning": 138,
+        "negatives": 160,
+        "passed": 48,
+        "paths": 52,
+        "probes": 163,
+        "right_verdict_wrong_path": 96,
+        "unassessed": 14,
+        "verdicts": 148
+      }
+    }
+  },
+  "archive.previous": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        }
+      ],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 32,
+        "false_accepts": 14,
+        "macro": 0.4722222222222222,
+        "macro_path": 0.4722222222222222,
+        "macro_verdict": 0.6455026455026455,
+        "meaning": 62,
+        "negatives": 89,
+        "passed": 53,
+        "paths": 53,
+        "probes": 111,
+        "right_verdict_wrong_path": 20,
+        "unassessed": 49,
+        "verdicts": 73
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 42,
+        "false_accepts": 14,
+        "macro": 0.6203703703703703,
+        "macro_path": 0.6203703703703703,
+        "macro_verdict": 0.8121693121693122,
+        "meaning": 79,
+        "negatives": 89,
+        "passed": 68,
+        "paths": 68,
+        "probes": 111,
+        "right_verdict_wrong_path": 22,
+        "unassessed": 32,
+        "verdicts": 90
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 89,
+        "decisive": 73,
+        "decisive_correct": 42,
+        "false_accepts": 14,
+        "macro": 0.6203703703703703,
+        "macro_path": 0.6203703703703703,
+        "macro_verdict": 0.8121693121693122,
+        "meaning": 79,
+        "negatives": 89,
+        "passed": 68,
+        "paths": 68,
+        "probes": 111,
+        "right_verdict_wrong_path": 22,
+        "unassessed": 32,
+        "verdicts": 90
+      }
+    }
+  },
+  "controls.roles": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "R14_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "R14_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "R14_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        }
+      ],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 110,
+        "false_accepts": 0,
+        "macro": 0.4635416666666667,
+        "macro_path": 0.875,
+        "macro_verdict": 0.875,
+        "meaning": 169,
+        "negatives": 324,
+        "passed": 169,
+        "paths": 324,
+        "probes": 360,
+        "right_verdict_wrong_path": 0,
+        "unassessed": 48,
+        "verdicts": 324
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 140,
+        "false_accepts": 0,
+        "macro": 0.5677083333333334,
+        "macro_path": 1.0,
+        "macro_verdict": 1.0,
+        "meaning": 199,
+        "negatives": 324,
+        "passed": 199,
+        "paths": 360,
+        "probes": 360,
+        "right_verdict_wrong_path": 0,
+        "unassessed": 12,
+        "verdicts": 360
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 140,
+        "false_accepts": 0,
+        "macro": 0.5677083333333334,
+        "macro_path": 1.0,
+        "macro_verdict": 1.0,
+        "meaning": 199,
+        "negatives": 324,
+        "passed": 199,
+        "paths": 360,
+        "probes": 360,
+        "right_verdict_wrong_path": 0,
+        "unassessed": 12,
+        "verdicts": 360
+      }
+    }
+  },
+  "controls.stock": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R08_input",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R01_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R02_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 2,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R01_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": -2,
+          "passage": "R02_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R07_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R07_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R08_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R08_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": -2,
+          "passage": "R13_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        },
+        {
+          "full_delta": 0,
+          "passage": "R14_warrant",
+          "path_delta": -2,
+          "run": 3,
+          "verdict_delta": -2
+        }
+      ],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 97,
+        "false_accepts": 7,
+        "macro": 0.390625,
+        "macro_path": 0.7204861111111112,
+        "macro_verdict": 0.875,
+        "meaning": 176,
+        "negatives": 324,
+        "passed": 160,
+        "paths": 290,
+        "probes": 360,
+        "right_verdict_wrong_path": 31,
+        "unassessed": 32,
+        "verdicts": 321
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 2,
+          "passage": "R08_input",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R01_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R02_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R07_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R08_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "R13_input",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 127,
+        "false_accepts": 7,
+        "macro": 0.49479166666666663,
+        "macro_path": 0.8315972222222222,
+        "macro_verdict": 0.9861111111111112,
+        "meaning": 206,
+        "negatives": 324,
+        "passed": 190,
+        "paths": 322,
+        "probes": 360,
+        "right_verdict_wrong_path": 31,
+        "unassessed": 0,
+        "verdicts": 353
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 324,
+        "decisive": 252,
+        "decisive_correct": 111,
+        "false_accepts": 15,
+        "macro": 0.4392361111111111,
+        "macro_path": 0.7760416666666666,
+        "macro_verdict": 0.9583333333333334,
+        "meaning": 200,
+        "negatives": 324,
+        "passed": 174,
+        "paths": 306,
+        "probes": 360,
+        "right_verdict_wrong_path": 39,
+        "unassessed": 6,
+        "verdicts": 345
+      }
+    }
+  },
+  "gpt-6.3.existing.roles": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 2,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 3,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 3,
+          "verdict_delta": -5
+        }
+      ],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 86,
+        "false_accepts": 42,
+        "macro": 0.4246031746031746,
+        "macro_path": 0.4246031746031746,
+        "macro_verdict": 0.6499118165784832,
+        "meaning": 186,
+        "negatives": 267,
+        "passed": 141,
+        "paths": 141,
+        "probes": 333,
+        "right_verdict_wrong_path": 79,
+        "unassessed": 147,
+        "verdicts": 220
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 113,
+        "false_accepts": 42,
+        "macro": 0.560405643738977,
+        "macro_path": 0.560405643738977,
+        "macro_verdict": 0.7980599647266314,
+        "meaning": 231,
+        "negatives": 267,
+        "passed": 182,
+        "paths": 182,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 102,
+        "verdicts": 265
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 113,
+        "false_accepts": 42,
+        "macro": 0.560405643738977,
+        "macro_path": 0.560405643738977,
+        "macro_verdict": 0.7980599647266314,
+        "meaning": 231,
+        "negatives": 267,
+        "passed": 182,
+        "paths": 182,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 102,
+        "verdicts": 265
+      }
+    }
+  },
+  "gpt-6.3.existing.stock": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 2,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 3,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 3,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 3,
+          "verdict_delta": -6
+        }
+      ],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 86,
+        "false_accepts": 42,
+        "macro": 0.42680776014109345,
+        "macro_path": 0.42680776014109345,
+        "macro_verdict": 0.6485890652557319,
+        "meaning": 186,
+        "negatives": 267,
+        "passed": 143,
+        "paths": 143,
+        "probes": 333,
+        "right_verdict_wrong_path": 77,
+        "unassessed": 147,
+        "verdicts": 220
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 116,
+        "false_accepts": 42,
+        "macro": 0.5749559082892416,
+        "macro_path": 0.5749559082892416,
+        "macro_verdict": 0.8152557319223986,
+        "meaning": 237,
+        "negatives": 267,
+        "passed": 188,
+        "paths": 188,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 96,
+        "verdicts": 271
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 116,
+        "false_accepts": 42,
+        "macro": 0.5749559082892416,
+        "macro_path": 0.5749559082892416,
+        "macro_verdict": 0.8152557319223986,
+        "meaning": 237,
+        "negatives": 267,
+        "passed": 188,
+        "paths": 188,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 96,
+        "verdicts": 271
+      }
+    }
+  },
+  "gpt-6.3.natural.roles": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 1,
+          "passage": "b11",
+          "path_delta": 1,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 164,
+        "false_accepts": 5,
+        "macro": 0.558531746031746,
+        "macro_path": 0.6534391534391534,
+        "macro_verdict": 0.9801587301587301,
+        "meaning": 380,
+        "negatives": 480,
+        "passed": 273,
+        "paths": 319,
+        "probes": 489,
+        "right_verdict_wrong_path": 160,
+        "unassessed": 53,
+        "verdicts": 479
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 1,
+          "passage": "b11",
+          "path_delta": 1,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 164,
+        "false_accepts": 5,
+        "macro": 0.558531746031746,
+        "macro_path": 0.6534391534391534,
+        "macro_verdict": 0.9801587301587301,
+        "meaning": 380,
+        "negatives": 480,
+        "passed": 273,
+        "paths": 319,
+        "probes": 489,
+        "right_verdict_wrong_path": 160,
+        "unassessed": 53,
+        "verdicts": 479
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 144,
+        "false_accepts": 20,
+        "macro": 0.48908730158730157,
+        "macro_path": 0.583994708994709,
+        "macro_verdict": 0.9464285714285714,
+        "meaning": 340,
+        "negatives": 480,
+        "passed": 238,
+        "paths": 284,
+        "probes": 489,
+        "right_verdict_wrong_path": 178,
+        "unassessed": 93,
+        "verdicts": 462
+      }
+    }
+  },
+  "gpt-6.3.natural.stock": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 5,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a06",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 147,
+        "false_accepts": 2,
+        "macro": 0.48578042328042326,
+        "macro_path": 0.5575396825396826,
+        "macro_verdict": 0.996031746031746,
+        "meaning": 373,
+        "negatives": 480,
+        "passed": 240,
+        "paths": 275,
+        "probes": 489,
+        "right_verdict_wrong_path": 212,
+        "unassessed": 42,
+        "verdicts": 487
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 5,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 118,
+        "false_accepts": 14,
+        "macro": 0.396494708994709,
+        "macro_path": 0.44841269841269843,
+        "macro_verdict": 0.9722222222222222,
+        "meaning": 335,
+        "negatives": 480,
+        "passed": 195,
+        "paths": 220,
+        "probes": 489,
+        "right_verdict_wrong_path": 255,
+        "unassessed": 84,
+        "verdicts": 475
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 68,
+        "false_accepts": 42,
+        "macro": 0.24966931216931218,
+        "macro_path": 0.29133597883597884,
+        "macro_verdict": 0.906084656084656,
+        "meaning": 298,
+        "negatives": 480,
+        "passed": 121,
+        "paths": 141,
+        "probes": 489,
+        "right_verdict_wrong_path": 301,
+        "unassessed": 128,
+        "verdicts": 442
+      }
+    }
+  },
+  "replay.existing.roles": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 2,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 3,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 3,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 3,
+          "verdict_delta": -6
+        }
+      ],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 84,
+        "false_accepts": 42,
+        "macro": 0.414021164021164,
+        "macro_path": 0.43253968253968256,
+        "macro_verdict": 0.6437389770723104,
+        "meaning": 179,
+        "negatives": 267,
+        "passed": 137,
+        "paths": 144,
+        "probes": 333,
+        "right_verdict_wrong_path": 74,
+        "unassessed": 147,
+        "verdicts": 218
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 114,
+        "false_accepts": 42,
+        "macro": 0.5621693121693121,
+        "macro_path": 0.5806878306878307,
+        "macro_verdict": 0.810405643738977,
+        "meaning": 230,
+        "negatives": 267,
+        "passed": 182,
+        "paths": 189,
+        "probes": 333,
+        "right_verdict_wrong_path": 80,
+        "unassessed": 96,
+        "verdicts": 269
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 114,
+        "false_accepts": 42,
+        "macro": 0.5621693121693121,
+        "macro_path": 0.5806878306878307,
+        "macro_verdict": 0.810405643738977,
+        "meaning": 230,
+        "negatives": 267,
+        "passed": 182,
+        "paths": 189,
+        "probes": 333,
+        "right_verdict_wrong_path": 80,
+        "unassessed": 96,
+        "verdicts": 269
+      }
+    }
+  },
+  "replay.existing.stock": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": -2,
+          "passage": "a04",
+          "path_delta": -2,
+          "run": 1,
+          "verdict_delta": -3
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 1,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 1,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 2,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 2,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -6,
+          "passage": "a04",
+          "path_delta": -6,
+          "run": 3,
+          "verdict_delta": -6
+        },
+        {
+          "full_delta": -5,
+          "passage": "e02",
+          "path_delta": -5,
+          "run": 3,
+          "verdict_delta": -5
+        },
+        {
+          "full_delta": -4,
+          "passage": "b05",
+          "path_delta": -4,
+          "run": 3,
+          "verdict_delta": -6
+        }
+      ],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 71,
+        "false_accepts": 41,
+        "macro": 0.3558201058201058,
+        "macro_path": 0.3959435626102293,
+        "macro_verdict": 0.6152557319223986,
+        "meaning": 171,
+        "negatives": 267,
+        "passed": 119,
+        "paths": 134,
+        "probes": 333,
+        "right_verdict_wrong_path": 76,
+        "unassessed": 147,
+        "verdicts": 210
+      }
+    },
+    "gated": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 98,
+        "false_accepts": 44,
+        "macro": 0.4916225749559083,
+        "macro_path": 0.5317460317460317,
+        "macro_verdict": 0.772663139329806,
+        "meaning": 222,
+        "negatives": 267,
+        "passed": 160,
+        "paths": 175,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 96,
+        "verdicts": 258
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 98,
+        "false_accepts": 44,
+        "macro": 0.4916225749559083,
+        "macro_path": 0.5317460317460317,
+        "macro_verdict": 0.772663139329806,
+        "meaning": 222,
+        "negatives": 267,
+        "passed": 160,
+        "paths": 175,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 96,
+        "verdicts": 258
+      }
+    }
+  },
+  "replay.natural.roles": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 1,
+          "run": 3,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 154,
+        "false_accepts": 4,
+        "macro": 0.5208333333333333,
+        "macro_path": 0.6891534391534392,
+        "macro_verdict": 0.9821428571428571,
+        "meaning": 342,
+        "negatives": 480,
+        "passed": 254,
+        "paths": 337,
+        "probes": 489,
+        "right_verdict_wrong_path": 143,
+        "unassessed": 47,
+        "verdicts": 480
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 5,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "a12",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "b03",
+          "path_delta": 5,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 153,
+        "false_accepts": 7,
+        "macro": 0.5148809523809523,
+        "macro_path": 0.6732804232804233,
+        "macro_verdict": 0.9761904761904762,
+        "meaning": 332,
+        "negatives": 480,
+        "passed": 251,
+        "paths": 329,
+        "probes": 489,
+        "right_verdict_wrong_path": 148,
+        "unassessed": 61,
+        "verdicts": 477
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 144,
+        "false_accepts": 15,
+        "macro": 0.4851190476190476,
+        "macro_path": 0.6335978835978836,
+        "macro_verdict": 0.9523809523809523,
+        "meaning": 311,
+        "negatives": 480,
+        "passed": 236,
+        "paths": 309,
+        "probes": 489,
+        "right_verdict_wrong_path": 156,
+        "unassessed": 86,
+        "verdicts": 465
+      }
+    }
+  },
+  "replay.natural.stock": {
+    "all": {
+      "changed": [
+        {
+          "full_delta": 0,
+          "passage": "a03",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 5,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 1,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b12",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a06",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a07",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a11",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 0
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b02",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 5,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 5,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 127,
+        "false_accepts": 3,
+        "macro": 0.42394179894179895,
+        "macro_path": 0.5466269841269841,
+        "macro_verdict": 0.9933862433862434,
+        "meaning": 354,
+        "negatives": 480,
+        "passed": 209,
+        "paths": 270,
+        "probes": 489,
+        "right_verdict_wrong_path": 216,
+        "unassessed": 42,
+        "verdicts": 486
+      }
+    },
+    "gated": {
+      "changed": [
+        {
+          "full_delta": 0,
+          "passage": "a03",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 1,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 5,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "b07",
+          "path_delta": 0,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 1,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 1,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 2,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 3,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 2,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 7,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 7,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 2,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 0,
+          "passage": "a04",
+          "path_delta": 1,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 7,
+          "passage": "a05",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 0,
+          "passage": "a12",
+          "path_delta": 0,
+          "run": 3,
+          "verdict_delta": 2
+        },
+        {
+          "full_delta": 2,
+          "passage": "b03",
+          "path_delta": 3,
+          "run": 3,
+          "verdict_delta": 3
+        },
+        {
+          "full_delta": 5,
+          "passage": "b06",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 5,
+          "passage": "b08",
+          "path_delta": 7,
+          "run": 3,
+          "verdict_delta": 1
+        },
+        {
+          "full_delta": 2,
+          "passage": "b11",
+          "path_delta": 2,
+          "run": 3,
+          "verdict_delta": 1
+        }
+      ],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 111,
+        "false_accepts": 17,
+        "macro": 0.3723544973544974,
+        "macro_path": 0.44742063492063494,
+        "macro_verdict": 0.9656084656084656,
+        "meaning": 319,
+        "negatives": 480,
+        "passed": 183,
+        "paths": 220,
+        "probes": 489,
+        "right_verdict_wrong_path": 252,
+        "unassessed": 91,
+        "verdicts": 472
+      }
+    },
+    "original": {
+      "changed": [],
+      "summary": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 63,
+        "false_accepts": 47,
+        "macro": 0.22916666666666666,
+        "macro_path": 0.2880291005291005,
+        "macro_verdict": 0.8902116402116402,
+        "meaning": 250,
+        "negatives": 480,
+        "passed": 111,
+        "paths": 140,
+        "probes": 489,
+        "right_verdict_wrong_path": 295,
+        "unassessed": 172,
+        "verdicts": 435
+      }
+    }
+  }
+}

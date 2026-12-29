@@ -1,0 +1,3595 @@
+{
+  "checksums": {
+    "drafts.json": "8aaf9d9fb9aae9f4fbaeb381d924a403afa77a5e9dc21aadc043cd16315a68b0",
+    "plan.md": "86c9000058076caaa684834d669e9ef8c6fbd6958102dcc8c2b396c298af0fdf",
+    "reviews.json": "4182b0182a64923112ecda1d6d490659fb3d6c16387266db13a6d2bcd1772c31",
+    "settings.json": "5a7a4fc7a9d9b10d6cdebb772e99adca4f9a6af8a2bf7c37a0e3fb4a6b6ddf37"
+  },
+  "existing": {
+    "aggregate": {
+      "roles": {
+        "D": {
+          "answered": 267,
+          "decisive": 219,
+          "decisive_correct": 101,
+          "false_accepts": 42,
+          "macro": 0.5048500881834216,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "meaning": 213,
+          "negatives": 267,
+          "passed": 164,
+          "paths": 182,
+          "probes": 333,
+          "right_verdict_wrong_path": 83,
+          "unassessed": 102,
+          "verdicts": 265
+        },
+        "M": {
+          "answered": 267,
+          "decisive": 219,
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "meaning": 231,
+          "negatives": 267,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "right_verdict_wrong_path": 83,
+          "unassessed": 102,
+          "verdicts": 265
+        },
+        "relations": {},
+        "residual": {
+          "L": {
+            "added_claims": 0,
+            "lost_pass": 15,
+            "lost_verdict": 0,
+            "new_path_miss": 15,
+            "only_meaning": 0,
+            "passed": 182,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 83,
+            "wrong_verdict": 68
+          },
+          "R": {
+            "added_claims": 0,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 0,
+            "passed": 182,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 83,
+            "wrong_verdict": 68
+          },
+          "RA": {
+            "added_claims": 8,
+            "lost_pass": 41,
+            "lost_verdict": 45,
+            "new_path_miss": 41,
+            "only_meaning": 0,
+            "passed": 182,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 83,
+            "wrong_verdict": 68
+          },
+          "RAL": {
+            "added_claims": 8,
+            "lost_pass": 56,
+            "lost_verdict": 45,
+            "new_path_miss": 56,
+            "only_meaning": 0,
+            "passed": 182,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 83,
+            "wrong_verdict": 68
+          },
+          "RVLB": {
+            "added_claims": 0,
+            "lost_pass": 15,
+            "lost_verdict": 0,
+            "new_path_miss": 15,
+            "only_meaning": 0,
+            "passed": 182,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 83,
+            "wrong_verdict": 68
+          }
+        },
+        "reviews": {
+          "edited": 6,
+          "unchanged": 48
+        }
+      },
+      "stock": {
+        "D": {
+          "answered": 267,
+          "decisive": 219,
+          "decisive_correct": 107,
+          "false_accepts": 42,
+          "macro": 0.5379188712522046,
+          "macro_path": 0.5749559082892416,
+          "macro_verdict": 0.8152557319223986,
+          "meaning": 219,
+          "negatives": 267,
+          "passed": 176,
+          "paths": 188,
+          "probes": 333,
+          "right_verdict_wrong_path": 83,
+          "unassessed": 96,
+          "verdicts": 271
+        },
+        "M": {
+          "answered": 267,
+          "decisive": 219,
+          "decisive_correct": 116,
+          "false_accepts": 42,
+          "macro": 0.5749559082892416,
+          "macro_path": 0.5749559082892416,
+          "macro_verdict": 0.8152557319223986,
+          "meaning": 237,
+          "negatives": 267,
+          "passed": 188,
+          "paths": 188,
+          "probes": 333,
+          "right_verdict_wrong_path": 83,
+          "unassessed": 96,
+          "verdicts": 271
+        },
+        "relations": {},
+        "reviews": {
+          "edited": 6,
+          "unchanged": 48
+        }
+      }
+    },
+    "paired": {
+      "D": {
+        "deltas": {
+          "a01": 0.0,
+          "a02": 0.0,
+          "a03": 0.0,
+          "a04": 0.0,
+          "a05": 0.0,
+          "a06": 0.0,
+          "b01": 0.0,
+          "b02": 0.0,
+          "b03": 0.0,
+          "b04": 0.05555555555555555,
+          "b05": -0.2222222222222222,
+          "b06": 0.14285714285714285,
+          "e01": 0.0,
+          "e02": 0.0,
+          "e03": 0.0,
+          "e04": 0.0,
+          "e05": 0.0,
+          "e06": -0.5714285714285714
+        },
+        "mean": -0.03306878306878307,
+        "passage_resampling": [
+          -0.10758377425044091,
+          0.01895943562610229
+        ],
+        "won_tied_lost": [
+          2,
+          14,
+          2
+        ]
+      },
+      "M": {
+        "deltas": {
+          "a01": 0.0,
+          "a02": 0.0,
+          "a03": 0.0,
+          "a04": 0.0,
+          "a05": 0.0,
+          "a06": 0.3333333333333333,
+          "b01": 0.0,
+          "b02": 0.0,
+          "b03": 0.0,
+          "b04": 0.05555555555555555,
+          "b05": -0.2222222222222222,
+          "b06": 0.14285714285714285,
+          "e01": 0.0,
+          "e02": 0.0,
+          "e03": 0.0,
+          "e04": 0.0,
+          "e05": 0.0,
+          "e06": -0.5714285714285714
+        },
+        "mean": -0.01455026455026455,
+        "passage_resampling": [
+          -0.09656084656084656,
+          0.05599647266313933
+        ],
+        "won_tied_lost": [
+          3,
+          13,
+          2
+        ]
+      }
+    },
+    "per_passage": {
+      "D": [
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 5,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 0,
+            "b06": 7,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 0,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        }
+      ],
+      "M": [
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 4,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 5,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 4,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 7,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 6,
+            "b02": 7,
+            "b03": 6,
+            "b04": 6,
+            "b05": 6,
+            "b06": 7,
+            "e01": 6,
+            "e02": 5,
+            "e03": 6,
+            "e04": 7,
+            "e05": 6,
+            "e06": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 6,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 0,
+            "b06": 7,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 3
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 5,
+            "a03": 0,
+            "a04": 6,
+            "a05": 6,
+            "a06": 4,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 6,
+            "b05": 4,
+            "b06": 4,
+            "e01": 0,
+            "e02": 5,
+            "e03": 0,
+            "e04": 7,
+            "e05": 0,
+            "e06": 7
+          }
+        }
+      ]
+    },
+    "resampling_order": [
+      "a01",
+      "a02",
+      "a03",
+      "a04",
+      "a05",
+      "a06",
+      "e01",
+      "e02",
+      "e03",
+      "e04",
+      "e05",
+      "e06",
+      "b01",
+      "b02",
+      "b03",
+      "b04",
+      "b05",
+      "b06"
+    ],
+    "runs": [
+      {
+        "roles": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 34,
+            "false_accepts": 14,
+            "macro": 0.5092592592592593,
+            "macro_path": 0.5648148148148148,
+            "macro_verdict": 0.8227513227513228,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 55,
+            "paths": 61,
+            "probes": 111,
+            "right_verdict_wrong_path": 30,
+            "unassessed": 32,
+            "verdicts": 91
+          },
+          "D_revision": "460eeb0b236c6326c312fe04f1447f5be7ba61fa43952c9060c0e25187cfb90e",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 38,
+            "false_accepts": 14,
+            "macro": 0.5648148148148148,
+            "macro_path": 0.5648148148148148,
+            "macro_verdict": 0.8227513227513228,
+            "meaning": 79,
+            "negatives": 89,
+            "passed": 61,
+            "paths": 61,
+            "probes": 111,
+            "right_verdict_wrong_path": 30,
+            "unassessed": 32,
+            "verdicts": 91
+          },
+          "M_revision": "234f0cba19a67c8f50099893058648cb8f1421422fea6ab4a4e43a188f3d5086",
+          "relations": {},
+          "remaining": {
+            "a02": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "log:rebut:test:"
+                ],
+                [
+                  "extra_objection",
+                  "log:undermine:test:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "traffic|typical->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "traffic|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:count:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 3
+            },
+            "a04": {
+              "differences": [
+                [
+                  "grouping",
+                  "delivered,stock|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "delivered,extra:added_rule_s2,stock|->claim:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "a05": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "correct:rebut:cancel:"
+                ],
+                [
+                  "extra_objection",
+                  "correct:undermine:cancel:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "tide:rebut:dock:"
+                ],
+                [
+                  "extra_objection",
+                  "tide:undermine:dock:"
+                ]
+              ],
+              "pairs": 2,
+              "wrong_verdict": 0
+            },
+            "b01": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "ban:rebut:room:"
+                ],
+                [
+                  "missed_objection",
+                  "permit:rebut:ban:"
+                ],
+                [
+                  "extra_objection",
+                  "ban:undercut:restart:"
+                ],
+                [
+                  "extra_objection",
+                  "permit:undermine:ban:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "b02": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "line|typical->normal:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "line|->normal:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:extrapolate:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 2
+            },
+            "b03": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "audio:rebut:no:"
+                ],
+                [
+                  "missed_objection",
+                  "no:rebut:yes:"
+                ],
+                [
+                  "missed_objection",
+                  "yes:rebut:no:"
+                ],
+                [
+                  "extra_objection",
+                  "audio:undermine:no:"
+                ],
+                [
+                  "extra_objection",
+                  "no:undermine:yes:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 5
+            },
+            "b05": {
+              "differences": [
+                [
+                  "grouping",
+                  "residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "extra:added_rule_s1,residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "form:rebut:withdrawn:"
+                ],
+                [
+                  "missed_objection",
+                  "withdrawn:rebut:residents:"
+                ],
+                [
+                  "extra_objection",
+                  "form:undermine:withdrawn:"
+                ],
+                [
+                  "extra_objection",
+                  "withdrawn:undermine:residents:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "b06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "conflict:rebut:staff:"
+                ],
+                [
+                  "missed_objection",
+                  "cover:rebut:conflict:"
+                ],
+                [
+                  "extra_objection",
+                  "conflict:undermine:staff:"
+                ],
+                [
+                  "extra_objection",
+                  "cover:undermine:conflict:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "e01": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "sample"
+                ],
+                [
+                  "grouping",
+                  "crowd|sample->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "crowd|->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "free:undercut:predict:"
+                ],
+                [
+                  "extra_objection",
+                  "free:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e02": {
+              "differences": [
+                [
+                  "grouping",
+                  "covered,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "covered,extra:added_rule_s3,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "typo:rebut:poster:"
+                ],
+                [
+                  "extra_objection",
+                  "typo:undermine:poster:"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 5
+            },
+            "e03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "comparable"
+                ],
+                [
+                  "grouping",
+                  "yield|comparable->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "yield|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "late:rebut:comparable:"
+                ],
+                [
+                  "missed_objection",
+                  "records:rebut:late:"
+                ],
+                [
+                  "extra_objection",
+                  "late:undercut:extra:s1:"
+                ],
+                [
+                  "extra_objection",
+                  "records:undermine:late:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e05": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "distinct"
+                ],
+                [
+                  "grouping",
+                  "receipts|distinct->reach:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "receipts|->reach:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "stake:undercut:trust:"
+                ],
+                [
+                  "extra_objection",
+                  "stake:undermine:witness:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "steep:rebut:claim:survey"
+                ],
+                [
+                  "extra_objection",
+                  "steep:rebut:claim:"
+                ]
+              ],
+              "pairs": 4,
+              "wrong_verdict": 1
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 4,
+              "lost_verdict": 0,
+              "new_path_miss": 4,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 30,
+              "wrong_verdict": 20
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 30,
+              "wrong_verdict": 20
+            },
+            "RA": {
+              "added_claims": 3,
+              "lost_pass": 15,
+              "lost_verdict": 17,
+              "new_path_miss": 15,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 30,
+              "wrong_verdict": 20
+            },
+            "RAL": {
+              "added_claims": 3,
+              "lost_pass": 19,
+              "lost_verdict": 17,
+              "new_path_miss": 19,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 30,
+              "wrong_verdict": 20
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 4,
+              "lost_verdict": 0,
+              "new_path_miss": 4,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 30,
+              "wrong_verdict": 20
+            }
+          },
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 35,
+            "false_accepts": 14,
+            "macro": 0.5317460317460317,
+            "macro_path": 0.5687830687830688,
+            "macro_verdict": 0.8029100529100529,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 58,
+            "paths": 62,
+            "probes": 111,
+            "right_verdict_wrong_path": 27,
+            "unassessed": 32,
+            "verdicts": 89
+          },
+          "D_revision": "7198dc4510df2a84da7226dcafe1d9c8b7d7ad8c630ffc540c6cf62935335d1c",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 38,
+            "false_accepts": 14,
+            "macro": 0.5687830687830688,
+            "macro_path": 0.5687830687830688,
+            "macro_verdict": 0.8029100529100529,
+            "meaning": 79,
+            "negatives": 89,
+            "passed": 62,
+            "paths": 62,
+            "probes": 111,
+            "right_verdict_wrong_path": 27,
+            "unassessed": 32,
+            "verdicts": 89
+          },
+          "M_revision": "d4ea439425f38e8a24cbcd2d90d0cd7bc6ce638986626c3ee77d67300605904c",
+          "relations": {},
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        }
+      },
+      {
+        "roles": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 34,
+            "false_accepts": 14,
+            "macro": 0.5092592592592593,
+            "macro_path": 0.5648148148148148,
+            "macro_verdict": 0.8042328042328042,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 55,
+            "paths": 61,
+            "probes": 111,
+            "right_verdict_wrong_path": 28,
+            "unassessed": 32,
+            "verdicts": 89
+          },
+          "D_revision": "bff5485c64a8bf6a8acda7520edafb5b5c6104f33ffffe0e5ac6d12eb222a203",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 38,
+            "false_accepts": 14,
+            "macro": 0.5648148148148148,
+            "macro_path": 0.5648148148148148,
+            "macro_verdict": 0.8042328042328042,
+            "meaning": 79,
+            "negatives": 89,
+            "passed": 61,
+            "paths": 61,
+            "probes": 111,
+            "right_verdict_wrong_path": 28,
+            "unassessed": 32,
+            "verdicts": 89
+          },
+          "M_revision": "bf8d7788ba1387ee8e80498115dcac66dbbc722ee90ee7b1cad020564e4d51aa",
+          "relations": {},
+          "remaining": {
+            "a02": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "log:rebut:test:"
+                ],
+                [
+                  "extra_objection",
+                  "log:undermine:test:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "traffic|typical->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "traffic|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:count:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 3
+            },
+            "a04": {
+              "differences": [
+                [
+                  "grouping",
+                  "delivered,stock|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "delivered,extra:added_rule_s2,stock|->claim:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "a05": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "correct:rebut:cancel:"
+                ],
+                [
+                  "extra_objection",
+                  "correct:undermine:cancel:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "tide:rebut:dock:"
+                ],
+                [
+                  "extra_objection",
+                  "tide:undermine:dock:"
+                ]
+              ],
+              "pairs": 2,
+              "wrong_verdict": 0
+            },
+            "b01": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "ban:rebut:room:"
+                ],
+                [
+                  "missed_objection",
+                  "permit:rebut:ban:"
+                ],
+                [
+                  "extra_objection",
+                  "ban:rebut:claim:"
+                ],
+                [
+                  "extra_objection",
+                  "permit:undermine:ban:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 2
+            },
+            "b02": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "line|typical->normal:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "line|->normal:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:extrapolate:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 2
+            },
+            "b03": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "audio:rebut:no:"
+                ],
+                [
+                  "missed_objection",
+                  "no:rebut:yes:"
+                ],
+                [
+                  "missed_objection",
+                  "yes:rebut:no:"
+                ],
+                [
+                  "extra_objection",
+                  "audio:undermine:no:"
+                ],
+                [
+                  "extra_objection",
+                  "no:undermine:yes:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 5
+            },
+            "b05": {
+              "differences": [
+                [
+                  "grouping",
+                  "residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "extra:added_rule_s1,residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "form:rebut:withdrawn:"
+                ],
+                [
+                  "missed_objection",
+                  "withdrawn:rebut:residents:"
+                ],
+                [
+                  "extra_objection",
+                  "form:undermine:withdrawn:"
+                ],
+                [
+                  "extra_objection",
+                  "withdrawn:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "b06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "conflict:rebut:staff:"
+                ],
+                [
+                  "missed_objection",
+                  "cover:rebut:conflict:"
+                ],
+                [
+                  "extra_objection",
+                  "conflict:undermine:staff:"
+                ],
+                [
+                  "extra_objection",
+                  "cover:undermine:conflict:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "e01": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "sample"
+                ],
+                [
+                  "grouping",
+                  "crowd|sample->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "crowd|->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "free:undercut:predict:"
+                ],
+                [
+                  "extra_objection",
+                  "free:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e02": {
+              "differences": [
+                [
+                  "grouping",
+                  "covered,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "covered,extra:added_rule_s3,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "typo:rebut:poster:"
+                ],
+                [
+                  "extra_objection",
+                  "typo:undermine:poster:"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 5
+            },
+            "e03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "comparable"
+                ],
+                [
+                  "grouping",
+                  "yield|comparable->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "yield|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "late:rebut:comparable:"
+                ],
+                [
+                  "missed_objection",
+                  "records:rebut:late:"
+                ],
+                [
+                  "extra_objection",
+                  "late:undercut:extra:s1:"
+                ],
+                [
+                  "extra_objection",
+                  "records:undermine:late:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e05": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "distinct"
+                ],
+                [
+                  "grouping",
+                  "receipts|distinct->reach:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "receipts|->reach:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "stake:undercut:trust:"
+                ],
+                [
+                  "extra_objection",
+                  "stake:undermine:witness:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "steep:rebut:claim:survey"
+                ],
+                [
+                  "extra_objection",
+                  "steep:rebut:claim:"
+                ]
+              ],
+              "pairs": 4,
+              "wrong_verdict": 1
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 4,
+              "lost_verdict": 0,
+              "new_path_miss": 4,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 28,
+              "wrong_verdict": 22
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 28,
+              "wrong_verdict": 22
+            },
+            "RA": {
+              "added_claims": 3,
+              "lost_pass": 15,
+              "lost_verdict": 17,
+              "new_path_miss": 15,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 28,
+              "wrong_verdict": 22
+            },
+            "RAL": {
+              "added_claims": 3,
+              "lost_pass": 19,
+              "lost_verdict": 17,
+              "new_path_miss": 19,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 28,
+              "wrong_verdict": 22
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 4,
+              "lost_verdict": 0,
+              "new_path_miss": 4,
+              "only_meaning": 0,
+              "passed": 61,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 28,
+              "wrong_verdict": 22
+            }
+          },
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 36,
+            "false_accepts": 14,
+            "macro": 0.541005291005291,
+            "macro_path": 0.578042328042328,
+            "macro_verdict": 0.8121693121693122,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 59,
+            "paths": 63,
+            "probes": 111,
+            "right_verdict_wrong_path": 27,
+            "unassessed": 32,
+            "verdicts": 90
+          },
+          "D_revision": "9b7b51a4be2cf445ca57c1691d7a804db5a3c7a42d792a812e18d2645d69bc56",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 39,
+            "false_accepts": 14,
+            "macro": 0.578042328042328,
+            "macro_path": 0.578042328042328,
+            "macro_verdict": 0.8121693121693122,
+            "meaning": 79,
+            "negatives": 89,
+            "passed": 63,
+            "paths": 63,
+            "probes": 111,
+            "right_verdict_wrong_path": 27,
+            "unassessed": 32,
+            "verdicts": 90
+          },
+          "M_revision": "ef2f8c61f39dee0704d80a4ecdcd40eacc21c95b0b7a37b93b67be793890dcc9",
+          "relations": {},
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        }
+      },
+      {
+        "roles": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 33,
+            "false_accepts": 14,
+            "macro": 0.49603174603174605,
+            "macro_path": 0.5515873015873016,
+            "macro_verdict": 0.7671957671957672,
+            "meaning": 67,
+            "negatives": 89,
+            "passed": 54,
+            "paths": 60,
+            "probes": 111,
+            "right_verdict_wrong_path": 25,
+            "unassessed": 38,
+            "verdicts": 85
+          },
+          "D_revision": "1c78bcad23d0d0a522a999d302333a1aa9fc6ceac81eee010377778ec5fd8f5c",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 37,
+            "false_accepts": 14,
+            "macro": 0.5515873015873016,
+            "macro_path": 0.5515873015873016,
+            "macro_verdict": 0.7671957671957672,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 60,
+            "paths": 60,
+            "probes": 111,
+            "right_verdict_wrong_path": 25,
+            "unassessed": 38,
+            "verdicts": 85
+          },
+          "M_revision": "165deb41e18281c0afe01b746299a14d936aa7a8996f43714a7c7bb33d1929d8",
+          "relations": {},
+          "remaining": {
+            "a02": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "log:rebut:test:"
+                ],
+                [
+                  "extra_objection",
+                  "log:undermine:test:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "traffic|typical->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "traffic|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:count:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 3
+            },
+            "a04": {
+              "differences": [
+                [
+                  "grouping",
+                  "delivered,stock|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "delivered,extra:added_rule_s2,stock|->claim:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "a05": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "correct:rebut:cancel:"
+                ],
+                [
+                  "extra_objection",
+                  "correct:undermine:cancel:"
+                ]
+              ],
+              "pairs": 1,
+              "wrong_verdict": 0
+            },
+            "a06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "tide:rebut:dock:"
+                ],
+                [
+                  "extra_objection",
+                  "tide:undermine:dock:"
+                ]
+              ],
+              "pairs": 2,
+              "wrong_verdict": 0
+            },
+            "b01": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "ban:rebut:room:"
+                ],
+                [
+                  "missed_objection",
+                  "permit:rebut:ban:"
+                ],
+                [
+                  "extra_objection",
+                  "ban:undercut:restart:"
+                ],
+                [
+                  "extra_objection",
+                  "permit:undermine:ban:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "b02": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "typical"
+                ],
+                [
+                  "grouping",
+                  "line|typical->normal:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "line|->normal:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "festival:undercut:extrapolate:"
+                ],
+                [
+                  "extra_objection",
+                  "festival:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 2
+            },
+            "b03": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "audio:rebut:no:"
+                ],
+                [
+                  "missed_objection",
+                  "no:rebut:yes:"
+                ],
+                [
+                  "missed_objection",
+                  "yes:rebut:no:"
+                ],
+                [
+                  "extra_objection",
+                  "audio:undermine:no:"
+                ],
+                [
+                  "extra_objection",
+                  "no:undermine:yes:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 5
+            },
+            "b05": {
+              "differences": [
+                [
+                  "grouping",
+                  "residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "extra:c7,residents,rights|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "form:rebut:withdrawn:"
+                ],
+                [
+                  "missed_objection",
+                  "withdrawn:rebut:residents:"
+                ],
+                [
+                  "extra_objection",
+                  "form:undermine:withdrawn:"
+                ],
+                [
+                  "extra_objection",
+                  "withdrawn:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 6
+            },
+            "b06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "conflict:rebut:staff:"
+                ],
+                [
+                  "missed_objection",
+                  "cover:rebut:conflict:"
+                ],
+                [
+                  "extra_objection",
+                  "conflict:undermine:staff:"
+                ],
+                [
+                  "extra_objection",
+                  "cover:undermine:conflict:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "e01": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "sample"
+                ],
+                [
+                  "grouping",
+                  "crowd|sample->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "crowd|->forecast:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "free:undercut:predict:"
+                ],
+                [
+                  "extra_objection",
+                  "free:undercut:extra:s1:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e02": {
+              "differences": [
+                [
+                  "grouping",
+                  "covered,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "covered,extra:added_rule_s3,insurance|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "typo:rebut:poster:"
+                ],
+                [
+                  "extra_objection",
+                  "typo:undermine:poster:"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 5
+            },
+            "e03": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "comparable"
+                ],
+                [
+                  "grouping",
+                  "yield|comparable->claim:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "yield|->claim:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "late:rebut:comparable:"
+                ],
+                [
+                  "missed_objection",
+                  "records:rebut:late:"
+                ],
+                [
+                  "extra_objection",
+                  "late:undercut:extra:s1:"
+                ],
+                [
+                  "extra_objection",
+                  "records:undermine:late:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e05": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "distinct"
+                ],
+                [
+                  "grouping",
+                  "receipts|distinct->reach:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "receipts|->reach:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 3
+            },
+            "e06": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "steep:rebut:claim:survey"
+                ],
+                [
+                  "extra_objection",
+                  "steep:rebut:claim:"
+                ]
+              ],
+              "pairs": 4,
+              "wrong_verdict": 1
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 7,
+              "lost_verdict": 0,
+              "new_path_miss": 7,
+              "only_meaning": 0,
+              "passed": 60,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 25,
+              "wrong_verdict": 26
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 0,
+              "passed": 60,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 25,
+              "wrong_verdict": 26
+            },
+            "RA": {
+              "added_claims": 2,
+              "lost_pass": 11,
+              "lost_verdict": 11,
+              "new_path_miss": 11,
+              "only_meaning": 0,
+              "passed": 60,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 25,
+              "wrong_verdict": 26
+            },
+            "RAL": {
+              "added_claims": 2,
+              "lost_pass": 18,
+              "lost_verdict": 11,
+              "new_path_miss": 18,
+              "only_meaning": 0,
+              "passed": 60,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 25,
+              "wrong_verdict": 26
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 7,
+              "lost_verdict": 0,
+              "new_path_miss": 7,
+              "only_meaning": 0,
+              "passed": 60,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 25,
+              "wrong_verdict": 26
+            }
+          },
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 36,
+            "false_accepts": 14,
+            "macro": 0.541005291005291,
+            "macro_path": 0.578042328042328,
+            "macro_verdict": 0.8306878306878307,
+            "meaning": 73,
+            "negatives": 89,
+            "passed": 59,
+            "paths": 63,
+            "probes": 111,
+            "right_verdict_wrong_path": 29,
+            "unassessed": 32,
+            "verdicts": 92
+          },
+          "D_revision": "00d077ca43f1635b7edc4fb24351c4cebfc37b8cf085298bb075e29cdc5e9af0",
+          "M": {
+            "answered": 89,
+            "decisive": 73,
+            "decisive_correct": 39,
+            "false_accepts": 14,
+            "macro": 0.578042328042328,
+            "macro_path": 0.578042328042328,
+            "macro_verdict": 0.8306878306878307,
+            "meaning": 79,
+            "negatives": 89,
+            "passed": 63,
+            "paths": 63,
+            "probes": 111,
+            "right_verdict_wrong_path": 29,
+            "unassessed": 32,
+            "verdicts": 92
+          },
+          "M_revision": "112b51c6eff8d1a58c7fded6c4f44f48e9aa3180ac053036bf2668ccc8bdccb5",
+          "relations": {},
+          "reviews": {
+            "edited": 2,
+            "unchanged": 16
+          }
+        }
+      }
+    ]
+  },
+  "natural": {
+    "aggregate": {
+      "roles": {
+        "D": {
+          "answered": 480,
+          "decisive": 318,
+          "decisive_correct": 139,
+          "false_accepts": 20,
+          "macro": 0.4705687830687831,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "meaning": 302,
+          "negatives": 480,
+          "passed": 229,
+          "paths": 284,
+          "probes": 489,
+          "right_verdict_wrong_path": 178,
+          "unassessed": 93,
+          "verdicts": 462
+        },
+        "M": {
+          "answered": 480,
+          "decisive": 318,
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "meaning": 340,
+          "negatives": 480,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "right_verdict_wrong_path": 178,
+          "unassessed": 93,
+          "verdicts": 462
+        },
+        "relations": {
+          "B_input": 5,
+          "B_other": 1,
+          "L_rebut": 48,
+          "L_undermine": 13,
+          "L_unpaired": 5,
+          "R_input": 29,
+          "R_warrant": 10,
+          "V_open": 30
+        },
+        "residual": {
+          "L": {
+            "added_claims": 0,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 46,
+            "passed": 238,
+            "recovered_pass": 55,
+            "recovered_right_verdict_missed_path": 83,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 178,
+            "wrong_verdict": 27
+          },
+          "R": {
+            "added_claims": 0,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 46,
+            "passed": 238,
+            "recovered_pass": 0,
+            "recovered_right_verdict_missed_path": 0,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 178,
+            "wrong_verdict": 27
+          },
+          "RA": {
+            "added_claims": 10,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 46,
+            "passed": 238,
+            "recovered_pass": 35,
+            "recovered_right_verdict_missed_path": 18,
+            "repaired_verdict": 17,
+            "right_verdict_missed_path": 178,
+            "wrong_verdict": 27
+          },
+          "RAL": {
+            "added_claims": 10,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 46,
+            "passed": 238,
+            "recovered_pass": 100,
+            "recovered_right_verdict_missed_path": 111,
+            "repaired_verdict": 17,
+            "right_verdict_missed_path": 178,
+            "wrong_verdict": 27
+          },
+          "RVLB": {
+            "added_claims": 0,
+            "lost_pass": 0,
+            "lost_verdict": 0,
+            "new_path_miss": 0,
+            "only_meaning": 46,
+            "passed": 238,
+            "recovered_pass": 55,
+            "recovered_right_verdict_missed_path": 83,
+            "repaired_verdict": 0,
+            "right_verdict_missed_path": 178,
+            "wrong_verdict": 27
+          }
+        },
+        "reviews": {
+          "edited": 11,
+          "unchanged": 61
+        }
+      },
+      "stock": {
+        "D": {
+          "answered": 480,
+          "decisive": 318,
+          "decisive_correct": 59,
+          "false_accepts": 42,
+          "macro": 0.22321428571428573,
+          "macro_path": 0.29133597883597884,
+          "macro_verdict": 0.906084656084656,
+          "meaning": 260,
+          "negatives": 480,
+          "passed": 108,
+          "paths": 141,
+          "probes": 489,
+          "right_verdict_wrong_path": 301,
+          "unassessed": 128,
+          "verdicts": 442
+        },
+        "M": {
+          "answered": 480,
+          "decisive": 318,
+          "decisive_correct": 68,
+          "false_accepts": 42,
+          "macro": 0.24966931216931218,
+          "macro_path": 0.29133597883597884,
+          "macro_verdict": 0.906084656084656,
+          "meaning": 298,
+          "negatives": 480,
+          "passed": 121,
+          "paths": 141,
+          "probes": 489,
+          "right_verdict_wrong_path": 301,
+          "unassessed": 128,
+          "verdicts": 442
+        },
+        "relations": {
+          "B_input": 4,
+          "B_other": 2,
+          "L_rebut": 26,
+          "L_undermine": 39,
+          "L_unpaired": 1,
+          "R_input": 2,
+          "R_warrant": 37,
+          "V_gated": 30
+        },
+        "reviews": {
+          "edited": 12,
+          "unchanged": 60
+        }
+      }
+    },
+    "paired": {
+      "D": {
+        "deltas": {
+          "a01": 0.0,
+          "a02": -0.05555555555555556,
+          "a03": 0.5,
+          "a04": 0.0,
+          "a05": 0.3333333333333333,
+          "a06": 0.0,
+          "a07": 0.6666666666666666,
+          "a08": 0.7777777777777778,
+          "a09": 0.19047619047619047,
+          "a10": -0.2857142857142857,
+          "a11": 0.0,
+          "a12": 0.2857142857142857,
+          "b01": 0.0,
+          "b02": 1.0,
+          "b03": 0.5238095238095238,
+          "b04": 0.0,
+          "b05": 0.0,
+          "b06": 1.0,
+          "b07": 0.0,
+          "b08": 1.0,
+          "b09": 0.2857142857142857,
+          "b10": -0.2857142857142857,
+          "b11": 0.0,
+          "b12": 0.0
+        },
+        "mean": 0.24735449735449735,
+        "passage_resampling": [
+          0.09556878306878308,
+          0.4054232804232804
+        ],
+        "won_tied_lost": [
+          11,
+          10,
+          3
+        ]
+      },
+      "M": {
+        "deltas": {
+          "a01": 0.0,
+          "a02": -0.05555555555555556,
+          "a03": 0.5,
+          "a04": 0.0,
+          "a05": 0.3333333333333333,
+          "a06": 0.0,
+          "a07": 0.6666666666666666,
+          "a08": 0.7777777777777778,
+          "a09": 0.19047619047619047,
+          "a10": -0.2857142857142857,
+          "a11": 0.0,
+          "a12": 0.2857142857142857,
+          "b01": 0.0,
+          "b02": 1.0,
+          "b03": 0.5238095238095238,
+          "b04": 0.0,
+          "b05": 0.0,
+          "b06": 1.0,
+          "b07": 0.0,
+          "b08": 1.0,
+          "b09": 0.2857142857142857,
+          "b10": -0.2857142857142857,
+          "b11": 0.0,
+          "b12": -0.19047619047619047
+        },
+        "mean": 0.23941798941798942,
+        "passage_resampling": [
+          0.08564814814814815,
+          0.40079365079365076
+        ],
+        "won_tied_lost": [
+          11,
+          9,
+          4
+        ]
+      }
+    },
+    "per_passage": {
+      "D": [
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 2,
+            "a03": 6,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 7,
+            "a08": 6,
+            "a09": 2,
+            "a10": 1,
+            "a11": 0,
+            "a12": 5,
+            "b01": 0,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 0,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 1,
+            "a11": 0,
+            "a12": 3,
+            "b01": 0,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 0
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 2,
+            "a03": 6,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 7,
+            "a08": 6,
+            "a09": 4,
+            "a10": 7,
+            "a11": 0,
+            "a12": 5,
+            "b01": 0,
+            "b02": 7,
+            "b03": 2,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 3,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 7,
+            "a11": 0,
+            "a12": 3,
+            "b01": 0,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 0
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 0,
+            "a04": 0,
+            "a05": 7,
+            "a06": 0,
+            "a07": 0,
+            "a08": 2,
+            "a09": 4,
+            "a10": 1,
+            "a11": 0,
+            "a12": 5,
+            "b01": 0,
+            "b02": 7,
+            "b03": 2,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 4,
+            "a03": 0,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 7,
+            "a11": 0,
+            "a12": 3,
+            "b01": 0,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 0
+          }
+        }
+      ],
+      "M": [
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 2,
+            "a03": 6,
+            "a04": 1,
+            "a05": 0,
+            "a06": 0,
+            "a07": 7,
+            "a08": 6,
+            "a09": 2,
+            "a10": 1,
+            "a11": 0,
+            "a12": 5,
+            "b01": 3,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 0,
+            "a04": 1,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 1,
+            "a11": 0,
+            "a12": 3,
+            "b01": 1,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 2
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 2,
+            "a03": 6,
+            "a04": 1,
+            "a05": 0,
+            "a06": 0,
+            "a07": 7,
+            "a08": 6,
+            "a09": 4,
+            "a10": 7,
+            "a11": 0,
+            "a12": 5,
+            "b01": 3,
+            "b02": 7,
+            "b03": 2,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 3,
+            "a04": 0,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 7,
+            "a11": 0,
+            "a12": 3,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 0
+          }
+        },
+        {
+          "count": {
+            "a01": 6,
+            "a02": 6,
+            "a03": 6,
+            "a04": 6,
+            "a05": 7,
+            "a06": 7,
+            "a07": 7,
+            "a08": 6,
+            "a09": 7,
+            "a10": 7,
+            "a11": 7,
+            "a12": 7,
+            "b01": 7,
+            "b02": 7,
+            "b03": 7,
+            "b04": 7,
+            "b05": 7,
+            "b06": 7,
+            "b07": 7,
+            "b08": 7,
+            "b09": 7,
+            "b10": 7,
+            "b11": 7,
+            "b12": 7
+          },
+          "roles": {
+            "a01": 6,
+            "a02": 1,
+            "a03": 0,
+            "a04": 0,
+            "a05": 7,
+            "a06": 0,
+            "a07": 0,
+            "a08": 2,
+            "a09": 4,
+            "a10": 1,
+            "a11": 0,
+            "a12": 5,
+            "b01": 1,
+            "b02": 7,
+            "b03": 2,
+            "b04": 7,
+            "b05": 1,
+            "b06": 7,
+            "b07": 0,
+            "b08": 7,
+            "b09": 4,
+            "b10": 5,
+            "b11": 0,
+            "b12": 0
+          },
+          "stock": {
+            "a01": 6,
+            "a02": 4,
+            "a03": 0,
+            "a04": 1,
+            "a05": 0,
+            "a06": 0,
+            "a07": 0,
+            "a08": 0,
+            "a09": 2,
+            "a10": 7,
+            "a11": 0,
+            "a12": 3,
+            "b01": 3,
+            "b02": 0,
+            "b03": 0,
+            "b04": 7,
+            "b05": 1,
+            "b06": 0,
+            "b07": 0,
+            "b08": 0,
+            "b09": 2,
+            "b10": 7,
+            "b11": 0,
+            "b12": 2
+          }
+        }
+      ]
+    },
+    "resampling_order": [
+      "a01",
+      "a02",
+      "a03",
+      "a04",
+      "a05",
+      "a06",
+      "a07",
+      "a08",
+      "a09",
+      "a10",
+      "a11",
+      "a12",
+      "b01",
+      "b02",
+      "b03",
+      "b04",
+      "b05",
+      "b06",
+      "b07",
+      "b08",
+      "b09",
+      "b10",
+      "b11",
+      "b12"
+    ],
+    "runs": [
+      {
+        "roles": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 48,
+            "false_accepts": 10,
+            "macro": 0.49603174603174605,
+            "macro_path": 0.5803571428571429,
+            "macro_verdict": 0.9464285714285714,
+            "meaning": 103,
+            "negatives": 160,
+            "passed": 80,
+            "paths": 94,
+            "probes": 163,
+            "right_verdict_wrong_path": 60,
+            "unassessed": 34,
+            "verdicts": 154
+          },
+          "D_revision": "6114554e6bfb7b6cfb84e62c399b5bf8c3318a5915a365822e94dc0febd03169",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 50,
+            "false_accepts": 10,
+            "macro": 0.5208333333333334,
+            "macro_path": 0.5803571428571429,
+            "macro_verdict": 0.9464285714285714,
+            "meaning": 118,
+            "negatives": 160,
+            "passed": 84,
+            "paths": 94,
+            "probes": 163,
+            "right_verdict_wrong_path": 60,
+            "unassessed": 34,
+            "verdicts": 154
+          },
+          "M_revision": "887b1ee30de44990f699e051556d8af6c0a5af7618dae6be2ad1bc60204c5c08",
+          "relations": {
+            "B_input": 2,
+            "L_rebut": 15,
+            "L_undermine": 4,
+            "L_unpaired": 3,
+            "R_input": 10,
+            "R_warrant": 3,
+            "V_open": 10
+          },
+          "remaining": {
+            "a04": {
+              "differences": [
+                [
+                  "grouping",
+                  "pact,press|->rival:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "jump,pact,press|->rival:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 0
+            },
+            "a09": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "bias"
+                ],
+                [
+                  "extra_step",
+                  "extra:c3|->extra:c10:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "ballot:undermine:bias:"
+                ],
+                [
+                  "missed_objection",
+                  "bias:undercut:vote:"
+                ],
+                [
+                  "extra_objection",
+                  "ballot:undermine:extra:c3:"
+                ],
+                [
+                  "extra_objection",
+                  "extra:c10:undercut:vote:"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 2
+            },
+            "a10": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "fake:undermine:letter:"
+                ],
+                [
+                  "extra_objection",
+                  "fake:undercut:testimony:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 0
+            },
+            "b11": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "exception"
+                ],
+                [
+                  "extra_step",
+                  "extra:c10|->extra:c7:defeasible:GENERAL"
+                ],
+                [
+                  "missed_objection",
+                  "exception:undercut:settle:"
+                ],
+                [
+                  "missed_objection",
+                  "list:undermine:exception:"
+                ],
+                [
+                  "extra_objection",
+                  "extra:c7:undercut:settle:"
+                ],
+                [
+                  "extra_objection",
+                  "list:undermine:extra:c10:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 2
+            },
+            "b12": {
+              "differences": [
+                [
+                  "grouping",
+                  "gap,restricted|->shortage:defeasible:GENERAL"
+                ],
+                [
+                  "grouping",
+                  "laptops,pupils|->gap:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "gap|->shortage:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "laptops,pupils,restricted|->gap:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 0
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 10,
+              "passed": 84,
+              "recovered_pass": 20,
+              "recovered_right_verdict_missed_path": 30,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 60,
+              "wrong_verdict": 9
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 10,
+              "passed": 84,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 60,
+              "wrong_verdict": 9
+            },
+            "RA": {
+              "added_claims": 3,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 10,
+              "passed": 84,
+              "recovered_pass": 10,
+              "recovered_right_verdict_missed_path": 5,
+              "repaired_verdict": 5,
+              "right_verdict_missed_path": 60,
+              "wrong_verdict": 9
+            },
+            "RAL": {
+              "added_claims": 3,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 10,
+              "passed": 84,
+              "recovered_pass": 30,
+              "recovered_right_verdict_missed_path": 35,
+              "repaired_verdict": 5,
+              "right_verdict_missed_path": 60,
+              "wrong_verdict": 9
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 10,
+              "passed": 84,
+              "recovered_pass": 20,
+              "recovered_right_verdict_missed_path": 30,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 60,
+              "wrong_verdict": 9
+            }
+          },
+          "reviews": {
+            "edited": 3,
+            "unchanged": 21
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 15,
+            "false_accepts": 13,
+            "macro": 0.18551587301587302,
+            "macro_path": 0.26686507936507936,
+            "macro_verdict": 0.9166666666666666,
+            "meaning": 71,
+            "negatives": 160,
+            "passed": 30,
+            "paths": 43,
+            "probes": 163,
+            "right_verdict_wrong_path": 106,
+            "unassessed": 57,
+            "verdicts": 149
+          },
+          "D_revision": "0f8a92550c95a4e989fad7f1ca2c8c9a4513527cab0c9e48e09fdf394689131d",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 18,
+            "false_accepts": 13,
+            "macro": 0.21031746031746032,
+            "macro_path": 0.26686507936507936,
+            "macro_verdict": 0.9166666666666666,
+            "meaning": 80,
+            "negatives": 160,
+            "passed": 34,
+            "paths": 43,
+            "probes": 163,
+            "right_verdict_wrong_path": 106,
+            "unassessed": 57,
+            "verdicts": 149
+          },
+          "M_revision": "e6ee3d2b086bd97bf189e577039d8a75ec18437d6868ddd32d63002a535c7fab",
+          "relations": {
+            "B_input": 2,
+            "L_rebut": 9,
+            "L_undermine": 12,
+            "L_unpaired": 1,
+            "R_input": 1,
+            "R_warrant": 12,
+            "V_gated": 10
+          },
+          "reviews": {
+            "edited": 4,
+            "unchanged": 20
+          }
+        }
+      },
+      {
+        "roles": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 52,
+            "false_accepts": 6,
+            "macro": 0.5138888888888888,
+            "macro_path": 0.5922619047619048,
+            "macro_verdict": 0.9285714285714286,
+            "meaning": 104,
+            "negatives": 160,
+            "passed": 83,
+            "paths": 96,
+            "probes": 163,
+            "right_verdict_wrong_path": 55,
+            "unassessed": 33,
+            "verdicts": 151
+          },
+          "D_revision": "ec80830a4436afac0d61fbb2fcc30caf2650ec92662b549e76211169f645824a",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 54,
+            "false_accepts": 6,
+            "macro": 0.5386904761904762,
+            "macro_path": 0.5922619047619048,
+            "macro_verdict": 0.9285714285714286,
+            "meaning": 119,
+            "negatives": 160,
+            "passed": 87,
+            "paths": 96,
+            "probes": 163,
+            "right_verdict_wrong_path": 55,
+            "unassessed": 33,
+            "verdicts": 151
+          },
+          "M_revision": "31d5474b3649686ac0fb069b085f9db250b32dc5763dfa56ac836e4c3e34eabd",
+          "relations": {
+            "B_input": 2,
+            "L_rebut": 17,
+            "L_undermine": 5,
+            "R_input": 9,
+            "R_warrant": 4,
+            "V_open": 10
+          },
+          "remaining": {
+            "a04": {
+              "differences": [
+                [
+                  "grouping",
+                  "pact,press|->rival:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "jump,pact,press|->rival:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 5,
+              "wrong_verdict": 0
+            },
+            "a11": {
+              "differences": [
+                [
+                  "grouping",
+                  "sky,snow|->total:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "extra:c1,sky,snow|->total:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 5
+            },
+            "b12": {
+              "differences": [
+                [
+                  "grouping",
+                  "laptops,pupils|->gap:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "laptops,pupils,restricted|->gap:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 0
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 9,
+              "passed": 87,
+              "recovered_pass": 23,
+              "recovered_right_verdict_missed_path": 27,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 55,
+              "wrong_verdict": 12
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 9,
+              "passed": 87,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 55,
+              "wrong_verdict": 12
+            },
+            "RA": {
+              "added_claims": 4,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 9,
+              "passed": 87,
+              "recovered_pass": 16,
+              "recovered_right_verdict_missed_path": 9,
+              "repaired_verdict": 7,
+              "right_verdict_missed_path": 55,
+              "wrong_verdict": 12
+            },
+            "RAL": {
+              "added_claims": 4,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 9,
+              "passed": 87,
+              "recovered_pass": 44,
+              "recovered_right_verdict_missed_path": 41,
+              "repaired_verdict": 7,
+              "right_verdict_missed_path": 55,
+              "wrong_verdict": 12
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 9,
+              "passed": 87,
+              "recovered_pass": 23,
+              "recovered_right_verdict_missed_path": 27,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 55,
+              "wrong_verdict": 12
+            }
+          },
+          "reviews": {
+            "edited": 4,
+            "unchanged": 20
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 22,
+            "false_accepts": 15,
+            "macro": 0.24206349206349206,
+            "macro_path": 0.30456349206349204,
+            "macro_verdict": 0.8908730158730159,
+            "meaning": 80,
+            "negatives": 160,
+            "passed": 39,
+            "paths": 49,
+            "probes": 163,
+            "right_verdict_wrong_path": 96,
+            "unassessed": 43,
+            "verdicts": 145
+          },
+          "D_revision": "dacdecb93bad5e134dbb560c547065e3a7d7f45f6222f2aae9e98e5a53ec8ae1",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 24,
+            "false_accepts": 15,
+            "macro": 0.25992063492063494,
+            "macro_path": 0.30456349206349204,
+            "macro_verdict": 0.8908730158730159,
+            "meaning": 94,
+            "negatives": 160,
+            "passed": 42,
+            "paths": 49,
+            "probes": 163,
+            "right_verdict_wrong_path": 96,
+            "unassessed": 43,
+            "verdicts": 145
+          },
+          "M_revision": "143fec8cc95f040582097d33a28704f03dd7f21cb2816c99e0a771eaf2ce5a32",
+          "relations": {
+            "B_input": 1,
+            "B_other": 1,
+            "L_rebut": 9,
+            "L_undermine": 13,
+            "R_warrant": 13,
+            "V_gated": 10
+          },
+          "reviews": {
+            "edited": 4,
+            "unchanged": 20
+          }
+        }
+      },
+      {
+        "roles": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 39,
+            "false_accepts": 4,
+            "macro": 0.4017857142857143,
+            "macro_path": 0.5793650793650793,
+            "macro_verdict": 0.9642857142857143,
+            "meaning": 95,
+            "negatives": 160,
+            "passed": 66,
+            "paths": 94,
+            "probes": 163,
+            "right_verdict_wrong_path": 63,
+            "unassessed": 26,
+            "verdicts": 157
+          },
+          "D_revision": "b95c3e4c1609cf2750b1f48f6ed07faf0caea3dacb81cae4621ec862b5b1fdae",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 40,
+            "false_accepts": 4,
+            "macro": 0.40773809523809523,
+            "macro_path": 0.5793650793650793,
+            "macro_verdict": 0.9642857142857143,
+            "meaning": 103,
+            "negatives": 160,
+            "passed": 67,
+            "paths": 94,
+            "probes": 163,
+            "right_verdict_wrong_path": 63,
+            "unassessed": 26,
+            "verdicts": 157
+          },
+          "M_revision": "7802ae770c8a685ddff68e7b5dca07006328f2cbdf94c6ab506d392283452e97",
+          "relations": {
+            "B_input": 1,
+            "B_other": 1,
+            "L_rebut": 16,
+            "L_undermine": 4,
+            "L_unpaired": 2,
+            "R_input": 10,
+            "R_warrant": 3,
+            "V_open": 10
+          },
+          "remaining": {
+            "a03": {
+              "differences": [
+                [
+                  "extra_objection",
+                  "extra:c2:undercut:honor:"
+                ],
+                [
+                  "extra_objection",
+                  "promise:undermine:extra:c2:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 0
+            },
+            "a10": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "fake:undermine:letter:"
+                ],
+                [
+                  "extra_objection",
+                  "fake:undercut:testimony:"
+                ]
+              ],
+              "pairs": 6,
+              "wrong_verdict": 0
+            },
+            "b07": {
+              "differences": [
+                [
+                  "missing_claim",
+                  "field"
+                ],
+                [
+                  "grouping",
+                  "field,kit,nell|->leader:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "kit,nell|->leader:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 1
+            },
+            "b09": {
+              "differences": [
+                [
+                  "missed_objection",
+                  "endorsement:undermine:ban:"
+                ],
+                [
+                  "extra_objection",
+                  "endorsement:undercut:coverage:"
+                ]
+              ],
+              "pairs": 3,
+              "wrong_verdict": 0
+            },
+            "b12": {
+              "differences": [
+                [
+                  "grouping",
+                  "gap,restricted|->shortage:defeasible:GENERAL"
+                ],
+                [
+                  "grouping",
+                  "laptops,pupils|->gap:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "gap|->shortage:defeasible:GENERAL"
+                ],
+                [
+                  "extra_step",
+                  "laptops,pupils,restricted|->gap:defeasible:GENERAL"
+                ]
+              ],
+              "pairs": 7,
+              "wrong_verdict": 0
+            }
+          },
+          "residual": {
+            "L": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 27,
+              "passed": 67,
+              "recovered_pass": 12,
+              "recovered_right_verdict_missed_path": 26,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 63,
+              "wrong_verdict": 6
+            },
+            "R": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 27,
+              "passed": 67,
+              "recovered_pass": 0,
+              "recovered_right_verdict_missed_path": 0,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 63,
+              "wrong_verdict": 6
+            },
+            "RA": {
+              "added_claims": 3,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 27,
+              "passed": 67,
+              "recovered_pass": 9,
+              "recovered_right_verdict_missed_path": 4,
+              "repaired_verdict": 5,
+              "right_verdict_missed_path": 63,
+              "wrong_verdict": 6
+            },
+            "RAL": {
+              "added_claims": 3,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 27,
+              "passed": 67,
+              "recovered_pass": 26,
+              "recovered_right_verdict_missed_path": 35,
+              "repaired_verdict": 5,
+              "right_verdict_missed_path": 63,
+              "wrong_verdict": 6
+            },
+            "RVLB": {
+              "added_claims": 0,
+              "lost_pass": 0,
+              "lost_verdict": 0,
+              "new_path_miss": 0,
+              "only_meaning": 27,
+              "passed": 67,
+              "recovered_pass": 12,
+              "recovered_right_verdict_missed_path": 26,
+              "repaired_verdict": 0,
+              "right_verdict_missed_path": 63,
+              "wrong_verdict": 6
+            }
+          },
+          "reviews": {
+            "edited": 4,
+            "unchanged": 20
+          }
+        },
+        "stock": {
+          "D": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 22,
+            "false_accepts": 14,
+            "macro": 0.24206349206349206,
+            "macro_path": 0.30257936507936506,
+            "macro_verdict": 0.9107142857142857,
+            "meaning": 109,
+            "negatives": 160,
+            "passed": 39,
+            "paths": 49,
+            "probes": 163,
+            "right_verdict_wrong_path": 99,
+            "unassessed": 28,
+            "verdicts": 148
+          },
+          "D_revision": "2506c6d3251db06bff96c635a8004d8a3c799ca381e59bc673aff250f5032c74",
+          "M": {
+            "answered": 160,
+            "decisive": 106,
+            "decisive_correct": 26,
+            "false_accepts": 14,
+            "macro": 0.2787698412698413,
+            "macro_path": 0.30257936507936506,
+            "macro_verdict": 0.9107142857142857,
+            "meaning": 124,
+            "negatives": 160,
+            "passed": 45,
+            "paths": 49,
+            "probes": 163,
+            "right_verdict_wrong_path": 99,
+            "unassessed": 28,
+            "verdicts": 148
+          },
+          "M_revision": "b74b80925055d292e617d7c51407db51e8a09da18c12ad4670625160c3f56c63",
+          "relations": {
+            "B_input": 1,
+            "B_other": 1,
+            "L_rebut": 8,
+            "L_undermine": 14,
+            "R_input": 1,
+            "R_warrant": 12,
+            "V_gated": 10
+          },
+          "reviews": {
+            "edited": 4,
+            "unchanged": 20
+          }
+        }
+      }
+    ]
+  }
+}

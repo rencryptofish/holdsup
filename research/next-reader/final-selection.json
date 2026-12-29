@@ -1,0 +1,136 @@
+{
+  "profile": "grounded",
+  "ranks": {
+    "focused": [
+      false,
+      -0.008465608465608399,
+      0.6873960695389266,
+      0.7557067271352986
+    ],
+    "grounded": [
+      true,
+      false,
+      0.7357520786092214,
+      0.7828987150415723
+    ],
+    "scope": [
+      false,
+      -0.012345679012345623,
+      0.7093915343915344,
+      0.7799697656840514
+    ]
+  },
+  "sha256": {
+    "../path-audit/contrasts/roles.txt": "5136e91a1574dad776fbe9e256d40bedb79137a9c4d4976181173e7e93544dca",
+    "../path-audit/gpt-6.3/results.json": "cbe6f65d398a43598921c65d4bd1676e3015dea8dcd1df2c18433aecbb32c89d",
+    "focused/results.json": "5f3f6533232c96c71b52e2d03afc4e8159a240b04e4d5a216533c8b7e7e036aa",
+    "grounded/results.json": "e71f3ff822bb892e1142763282f5969606f2b6f276e1ef052c0a0579e6ccb48b",
+    "prompts/focused.txt": "d5f6f20d341bde1f394fbaff29dd9c1cde28fa64522282dbc691c3072678d44f",
+    "prompts/grounded.txt": "b2c06717155244ddd03936bb9ade963e1f61fa47c35771e43e6247b7eb4ea57a",
+    "prompts/scope.txt": "5dd59b5c92d0dfc9c178f03935a7bbb75262bb3cdffa9d7b309440f659ccdd10",
+    "round2-selection.md": "064486318b17cd0811a784a3c30b305bb9600927dd917b3e106ef42e6e2cec8b",
+    "round2.md": "c457f811065fc092116e00db9140db33d20e8cdeab3c52e7b8f587cb9de01483",
+    "scope/results.json": "902f479ee782b44e96ef5d363a61bdfd20f0f0af5562037151cc36231d9ff937",
+    "selection.json": "c282684f312e1f4de7749e32f7ea3de3daa2036bc802080fa41d4778b54f4a47",
+    "transfer.json": "657289984530c783ae310e40f6ecd67a58716d20c747a23dcb0e103f46af84b4",
+    "transfer/assignment.md": "586658bac17c337040fbfbba40ceb142af80139f9ef471112c8b4ae636cb1e9d",
+    "transfer/focused/results.json": "7f6c7242f89afdeebac016d5393df4b7665dc41e1269e0486ae33670e9db79f7",
+    "transfer/grounded/results.json": "0a085a9919863537f51194c2f517f61beb62091690da8889dbb31b7a3ecd4302",
+    "transfer/roles/results.json": "c44057ae8a1fcdafc3b347714f6073c278a0c750c7371a032a977a0bc02c5d6e",
+    "transfer/scope/results.json": "9b41f8ee79b25abadd243096f517635506d42e846e0c72d323b956acdb5cd5da",
+    "validation.json": "05f1fbec7803327d077f18ed723490e0e5ffcb93fe5be9b78cb68c1192d23420",
+    "validation/annotation.md": "c61b82cc1bd58ca9d8a8040f9bbc1a6ff861aed1a29911ed7cb617b8b532f6ca",
+    "validation/design.md": "28099a2a65cfa23c48b235bcdd5b0c03e4f1ff1c9915b8400b5954003da068ab",
+    "validation/writer.md": "54de458afa87d3968dafdec95ab0ba65625abcb5b712486f2585ed9f59730d7a"
+  },
+  "table": {
+    "focused": {
+      "existing": {
+        "macro": 0.5964726631393298,
+        "macro_path": 0.7701940035273369,
+        "macro_verdict": 0.8774250440917107
+      },
+      "mean": {
+        "macro": 0.6873960695389266,
+        "macro_path": 0.7557067271352986,
+        "macro_verdict": 0.899697656840514
+      },
+      "natural": {
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381
+      },
+      "transfer": {
+        "macro": 0.6624338624338625,
+        "macro_path": 0.7021164021164021,
+        "macro_verdict": 0.8587301587301587
+      }
+    },
+    "grounded": {
+      "existing": {
+        "macro": 0.644620811287478,
+        "macro_path": 0.7962962962962963,
+        "macro_verdict": 0.9470899470899471
+      },
+      "mean": {
+        "macro": 0.7357520786092214,
+        "macro_path": 0.7828987150415723,
+        "macro_verdict": 0.9228647014361302
+      },
+      "natural": {
+        "macro": 0.7569444444444444,
+        "macro_path": 0.7943121693121693,
+        "macro_verdict": 0.9900793650793651
+      },
+      "transfer": {
+        "macro": 0.7626984126984127,
+        "macro_path": 0.7706349206349207,
+        "macro_verdict": 0.8740740740740741
+      }
+    },
+    "roles": {
+      "existing": {
+        "macro": 0.560405643738977,
+        "macro_path": 0.560405643738977,
+        "macro_verdict": 0.7980599647266314
+      },
+      "mean": {
+        "macro": 0.5952758881330309,
+        "macro_path": 0.697260015117158,
+        "macro_verdict": 0.8845427059712774
+      },
+      "natural": {
+        "macro": 0.48908730158730157,
+        "macro_path": 0.583994708994709,
+        "macro_verdict": 0.9464285714285714
+      },
+      "transfer": {
+        "macro": 0.6708994708994709,
+        "macro_path": 0.8206349206349206,
+        "macro_verdict": 0.8862433862433863
+      }
+    },
+    "scope": {
+      "existing": {
+        "macro": 0.5480599647266314,
+        "macro_path": 0.6909171075837742,
+        "macro_verdict": 0.8311287477954145
+      },
+      "mean": {
+        "macro": 0.7093915343915344,
+        "macro_path": 0.7799697656840514,
+        "macro_verdict": 0.9041950113378684
+      },
+      "natural": {
+        "macro": 0.6676587301587301,
+        "macro_path": 0.7936507936507936,
+        "macro_verdict": 1.0
+      },
+      "transfer": {
+        "macro": 0.8023809523809524,
+        "macro_path": 0.8103174603174603,
+        "macro_verdict": 0.8807634164777022
+      }
+    }
+  }
+}

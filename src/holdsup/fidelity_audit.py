@@ -10,10 +10,78 @@ from typing import Any, Literal
 from pydantic import Field
 
 from .extraction import ExtractionDecision, Split, _measure
-from .fidelity import FidelityResult, FidelitySubmission, FidelitySuite, score_fidelity
+from .fidelity import FidelityResult, FidelitySubmission, FidelitySuite, Scope, score_fidelity
 from .models import Argument, Day, Id, Model, Objection, Source, Text
 from .provenance import _digest
 from .schemes import scheme_name
+
+
+class FidelityOutcome(Model):
+    """One disjoint outcome, with pooled counts and equal-weight passage share."""
+
+    count: int
+    share: float
+    probes: dict[str, list[str]]
+
+
+class FidelityBreakdown(Model):
+    """Trace a v1 result back to the tests that passed or failed each requirement."""
+
+    suite_revision: str
+    prediction_revision: str
+    scope: Scope
+    split: Split
+    run: Literal["reference", "unchanged", "submission"]
+    path_score: float
+    outcomes: dict[str, FidelityOutcome]
+
+
+def fidelity_breakdown(result: FidelityResult) -> FidelityBreakdown:
+    """Report the first failed requirement per intervention without rescoring."""
+    names = ("missing", "invalid", "verdict", "path", "meaning", "passed")
+    probes: dict[str, dict[str, list[str]]] = {key: {} for key in names}
+    path_rates: list[Fraction] = []
+    if not result.cases or any(not case.trials for case in result.cases.values()):
+        raise ValueError("expected a complete fidelity result with trials")
+    for key, case in result.cases.items():
+        path_rates.append(
+            Fraction(sum(t.paths for t in case.trials.values()), len(case.trials))
+        )
+        for name, trial in case.trials.items():
+            reason: str
+            if case.status != "scored":
+                reason = case.status
+            elif not trial.verdicts:
+                reason = "verdict"
+            elif not trial.paths:
+                reason = "path"
+            elif not trial.meaning:
+                reason = "meaning"
+            else:
+                reason = "passed"
+            probes[reason].setdefault(key, []).append(name)
+    return FidelityBreakdown(
+        suite_revision=result.suite_revision,
+        prediction_revision=result.prediction_revision,
+        scope=result.scope,
+        split=result.split,
+        run=result.run,
+        path_score=float(mean(path_rates)),
+        outcomes={
+            reason: FidelityOutcome(
+                count=sum(map(len, items.values())),
+                share=float(
+                    sum(
+                        Fraction(len(ids), len(result.cases[key].trials))
+                        for key, ids in items.items()
+                    )
+                    / len(result.cases)
+                ),
+                probes=items,
+            )
+            for reason, items in probes.items()
+        },
+    )
 
 
 class AdditionAssessment(Model):

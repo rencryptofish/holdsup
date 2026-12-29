@@ -1,0 +1,963 @@
+[
+  {
+    "topic": "choir_open_rehearsals",
+    "genre": "article",
+    "lines": {
+      "turnout": "The South Ferry Singers drew forty visitors to their open rehearsal in March.",
+      "exits": "By the time the altos got to sing, eleven visitors had quietly collected their coats.",
+      "chores": "The choir spent its first half hour sorting out rides to the spring concert and taking orders for the new green scarves.",
+      "buses": "Both jobs have to get done, and the five minutes after rehearsal are hopeless for catching anyone who takes the bus.",
+      "break_vote": "Still, on the two nights a year set aside for recruiting, the committee can take its chances with a show of hands at the break.",
+      "chorus": "Give people a good loud chorus to sing while they still have their coats on."
+    },
+    "thesis": "chorus",
+    "rationale": "The early departures during a long stretch of committee business support starting with music. The bus schedule challenges the inference that business can simply wait, while the break vote supplies a workable route to the same recommendation even with that constraint.",
+    "steps": {
+      "delay": {
+        "premises": [
+          "exits",
+          "chores"
+        ],
+        "conclusion": "chorus"
+      },
+      "reschedule": {
+        "premises": [
+          "exits",
+          "chores",
+          "break_vote"
+        ],
+        "conclusion": "chorus"
+      }
+    },
+    "objections": {
+      "constraint": {
+        "by": "buses",
+        "target": "delay",
+        "kind": "undercut"
+      }
+    },
+    "states": {
+      "early": {
+        "grants": [
+          "exits",
+          "chores"
+        ],
+        "expected": "conditional"
+      },
+      "busy": {
+        "grants": [
+          "exits",
+          "chores",
+          "buses"
+        ],
+        "expected": "unsupported"
+      },
+      "solution": {
+        "grants": [
+          "exits",
+          "chores",
+          "buses",
+          "break_vote"
+        ],
+        "expected": "conditional"
+      },
+      "unknown": {
+        "grants": [
+          "exits",
+          "buses",
+          "break_vote"
+        ],
+        "expected": "unsupported"
+      },
+      "no_loss": {
+        "grants": [
+          "chores",
+          "buses",
+          "break_vote"
+        ],
+        "expected": "unsupported"
+      },
+      "flexible": {
+        "grants": [
+          "exits",
+          "chores",
+          "break_vote"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "early",
+        "busy"
+      ],
+      [
+        "busy",
+        "solution"
+      ],
+      [
+        "solution",
+        "unknown"
+      ],
+      [
+        "solution",
+        "no_loss"
+      ],
+      [
+        "busy",
+        "unknown"
+      ],
+      [
+        "early",
+        "flexible"
+      ]
+    ],
+    "background": [
+      "turnout"
+    ]
+  },
+  {
+    "topic": "pottery_shelf_dates",
+    "genre": "article",
+    "lines": {
+      "tape": "A strip of masking tape could save the West Lane pottery studio a fair amount of grief.",
+      "rule": "The studio gives students three weeks to collect finished work, starting on the day a volunteer unloads the kiln.",
+      "private": "Only the volunteer knows when that happened.",
+      "delay": "A bowl can spend a month waiting for a spot in the kiln, so even a student with a perfect record of class dates is left guessing.",
+      "search": "Last Saturday two volunteers spent an hour fishing through the sale bins for a set of blue cups.",
+      "dates": "A date on the front edge of each freshly stocked shelf would give students and volunteers the same clock to go by."
+    },
+    "thesis": "tape",
+    "rationale": "The unloading deadline and a visible date connect the proposed tape to each reason for wanting a common clock. I take the search as a practical illustration of potential savings in its own right, without assuming the cups went astray because someone miscalculated the date.",
+    "steps": {
+      "shared": {
+        "premises": [
+          "rule",
+          "dates",
+          "private"
+        ],
+        "conclusion": "tape"
+      },
+      "uncertainty": {
+        "premises": [
+          "rule",
+          "dates",
+          "delay"
+        ],
+        "conclusion": "tape"
+      },
+      "cost": {
+        "premises": [
+          "rule",
+          "dates",
+          "search"
+        ],
+        "conclusion": "tape"
+      }
+    },
+    "objections": {},
+    "states": {
+      "volunteer": {
+        "grants": [
+          "rule",
+          "private",
+          "dates"
+        ],
+        "expected": "conditional"
+      },
+      "student": {
+        "grants": [
+          "rule",
+          "delay",
+          "dates"
+        ],
+        "expected": "conditional"
+      },
+      "incident": {
+        "grants": [
+          "rule",
+          "search",
+          "dates"
+        ],
+        "expected": "conditional"
+      },
+      "all": {
+        "grants": [
+          "rule",
+          "private",
+          "delay",
+          "search",
+          "dates"
+        ],
+        "expected": "conditional"
+      },
+      "no_fix": {
+        "grants": [
+          "rule",
+          "private",
+          "delay",
+          "search"
+        ],
+        "expected": "unsupported"
+      },
+      "no_deadline": {
+        "grants": [
+          "private",
+          "delay",
+          "search",
+          "dates"
+        ],
+        "expected": "unsupported"
+      },
+      "no_problem": {
+        "grants": [
+          "rule",
+          "dates"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "volunteer",
+        "student"
+      ],
+      [
+        "student",
+        "incident"
+      ],
+      [
+        "all",
+        "no_fix"
+      ],
+      [
+        "all",
+        "no_deadline"
+      ],
+      [
+        "incident",
+        "no_problem"
+      ],
+      [
+        "volunteer",
+        "all"
+      ]
+    ],
+    "modality": {
+      "tape": "possible"
+    }
+  },
+  {
+    "topic": "knitting_by_request",
+    "genre": "essay",
+    "lines": {
+      "hat": "My brother finally wore the hat I made him when he had to crawl under his house to thaw a pipe.",
+      "picture": "I know because he sent a picture of the cobwebs stuck to the wool.",
+      "funny": "Funny picture.",
+      "wool": "Expensive wool.",
+      "belief": "I used to reckon that asking somebody what they wanted for Christmas took half the pleasure out of knitting it.",
+      "request": "This year I asked, and my brother drew me a diagram of a peculiar little sleeve he wanted for his camping stove.",
+      "pleasure": "I got three happy evenings out of figuring out how to leave a hole for the handle.",
+      "weekend": "He takes it out every weekend."
+    },
+    "thesis": "lesson",
+    "rationale": "I read the story as endorsing knitting to order, both for the pleasure of solving the puzzle and for the better use the gift gets compared with the hat. The old worry about losing pleasure weakens the case based on use alone, while the happy evenings directly support the change of mind.",
+    "steps": {
+      "photograph": {
+        "premises": [
+          "picture"
+        ],
+        "conclusion": "hat"
+      },
+      "joy": {
+        "premises": [
+          "request",
+          "pleasure"
+        ],
+        "conclusion": "lesson"
+      },
+      "fit": {
+        "premises": [
+          "request",
+          "weekend"
+        ],
+        "conclusion": "lesson"
+      },
+      "contrast": {
+        "premises": [
+          "request",
+          "hat",
+          "weekend"
+        ],
+        "conclusion": "lesson"
+      }
+    },
+    "objections": {
+      "doubt": {
+        "by": "belief",
+        "target": "fit",
+        "kind": "undercut"
+      },
+      "doubt_again": {
+        "by": "belief",
+        "target": "contrast",
+        "kind": "undercut"
+      }
+    },
+    "states": {
+      "enjoy": {
+        "grants": [
+          "request",
+          "pleasure"
+        ],
+        "expected": "conditional"
+      },
+      "use": {
+        "grants": [
+          "request",
+          "weekend"
+        ],
+        "expected": "conditional"
+      },
+      "prior": {
+        "grants": [
+          "request",
+          "weekend",
+          "belief"
+        ],
+        "expected": "unsupported"
+      },
+      "full": {
+        "grants": [
+          "picture",
+          "belief",
+          "request",
+          "pleasure",
+          "weekend"
+        ],
+        "expected": "conditional"
+      },
+      "context": {
+        "grants": [
+          "pleasure",
+          "weekend"
+        ],
+        "expected": "unsupported"
+      },
+      "before": {
+        "grants": [
+          "picture",
+          "request",
+          "weekend"
+        ],
+        "expected": "conditional"
+      },
+      "unconvinced": {
+        "grants": [
+          "picture",
+          "request",
+          "weekend",
+          "belief"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "enjoy",
+        "context"
+      ],
+      [
+        "use",
+        "prior"
+      ],
+      [
+        "prior",
+        "full"
+      ],
+      [
+        "use",
+        "before"
+      ],
+      [
+        "before",
+        "unconvinced"
+      ],
+      [
+        "full",
+        "enjoy"
+      ]
+    ],
+    "background": [
+      "funny",
+      "wool"
+    ],
+    "implicit": {
+      "lesson": "Asking what someone wants is worthwhile for the narrator as a knitter."
+    }
+  },
+  {
+    "topic": "matinee_curtain_call",
+    "genre": "essay",
+    "lines": {
+      "omit": "I suspect we could lose the second bow at the Saturday matinee.",
+      "aisle": "From my seat at the piano I get a lovely view down the aisle, and twice now I've watched the first few rows empty straight into the path of the dancers coming back through the house.",
+      "boy": "Yesterday a small boy got a face full of tulle.",
+      "entrance": "Our director loves that entrance because the kids in the cheap seats get to see the costumes up close.",
+      "lobby": "Fair enough, but we send the whole company out to the lobby for photographs after every show anyway.",
+      "sooner": "I'd happily play them out there a minute sooner."
+    },
+    "thesis": "omit",
+    "rationale": "The repeated crossings and the encounter with the tulle each give a reason to omit the bow. The costume benefit challenges moving from either observation straight to cancellation, while lobby photographs preserve that benefit and the last line expresses the resulting preference.",
+    "steps": {
+      "risk": {
+        "premises": [
+          "aisle"
+        ],
+        "conclusion": "omit"
+      },
+      "incident": {
+        "premises": [
+          "boy"
+        ],
+        "conclusion": "omit"
+      },
+      "substitute": {
+        "premises": [
+          "aisle",
+          "lobby"
+        ],
+        "conclusion": "omit"
+      },
+      "alternative": {
+        "premises": [
+          "boy",
+          "lobby"
+        ],
+        "conclusion": "omit"
+      }
+    },
+    "objections": {
+      "benefit": {
+        "by": "entrance",
+        "target": "risk",
+        "kind": "undercut"
+      },
+      "tradeoff": {
+        "by": "entrance",
+        "target": "incident",
+        "kind": "undercut"
+      }
+    },
+    "states": {
+      "pattern": {
+        "grants": [
+          "aisle"
+        ],
+        "expected": "conditional"
+      },
+      "example": {
+        "grants": [
+          "boy"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "aisle",
+          "boy"
+        ],
+        "expected": "conditional"
+      },
+      "concern": {
+        "grants": [
+          "aisle",
+          "boy",
+          "entrance"
+        ],
+        "expected": "unsupported"
+      },
+      "answer": {
+        "grants": [
+          "aisle",
+          "boy",
+          "entrance",
+          "lobby"
+        ],
+        "expected": "conditional"
+      },
+      "alone": {
+        "grants": [
+          "lobby",
+          "entrance"
+        ],
+        "expected": "unsupported"
+      },
+      "one": {
+        "grants": [
+          "boy",
+          "lobby",
+          "entrance"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "pattern",
+        "example"
+      ],
+      [
+        "both",
+        "concern"
+      ],
+      [
+        "concern",
+        "answer"
+      ],
+      [
+        "answer",
+        "alone"
+      ],
+      [
+        "answer",
+        "one"
+      ],
+      [
+        "one",
+        "concern"
+      ]
+    ],
+    "background": [
+      "sooner"
+    ],
+    "modality": {
+      "omit": "plausible"
+    }
+  },
+  {
+    "topic": "sketchbook_margins",
+    "genre": "essay",
+    "lines": {
+      "spoon": "In the margin of a drawing of my old kitchen there's a tiny study of a spoon.",
+      "note": "Beside it I've written “blue from the towel!” with the sort of excitement usually reserved for a birth announcement.",
+      "blue": "I can see the blue quite plainly in the big drawing now that I know to look.",
+      "regret": "For years I trimmed my sketches to fit a handsome set of square frames, and I wish I could have those scraps back.",
+      "waves": "I've got six very decent pictures of waves and no earthly idea how I got the look of foam with a ballpoint pen."
+    },
+    "thesis": "regret",
+    "rationale": "The regret concerns what the margins could have taught the artist. I read the annotated observation and the spoon study as a single example of a margin directing attention to the blue, while the lost knowledge of drawing foam illustrates the cost independently.",
+    "steps": {
+      "reminder": {
+        "premises": [
+          "spoon",
+          "note",
+          "blue"
+        ],
+        "conclusion": "regret"
+      },
+      "loss": {
+        "premises": [
+          "waves"
+        ],
+        "conclusion": "regret"
+      }
+    },
+    "objections": {},
+    "states": {
+      "words": {
+        "grants": [
+          "note",
+          "blue"
+        ],
+        "expected": "unsupported"
+      },
+      "visual": {
+        "grants": [
+          "spoon",
+          "blue"
+        ],
+        "expected": "unsupported"
+      },
+      "missing": {
+        "grants": [
+          "waves"
+        ],
+        "expected": "conditional"
+      },
+      "all": {
+        "grants": [
+          "spoon",
+          "note",
+          "blue",
+          "waves"
+        ],
+        "expected": "conditional"
+      },
+      "no_link": {
+        "grants": [
+          "spoon",
+          "note"
+        ],
+        "expected": "unsupported"
+      },
+      "partial": {
+        "grants": [
+          "spoon",
+          "note",
+          "blue"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "partial",
+        "words"
+      ],
+      [
+        "partial",
+        "visual"
+      ],
+      [
+        "all",
+        "partial"
+      ],
+      [
+        "partial",
+        "no_link"
+      ],
+      [
+        "missing",
+        "partial"
+      ],
+      [
+        "missing",
+        "no_link"
+      ]
+    ]
+  },
+  {
+    "topic": "chess_clock_lessons",
+    "genre": "debate",
+    "lines": {
+      "proposal": "Ida: Can we leave the clocks in the cupboard for the first month of junior chess?",
+      "slow": "Leon: Without a clock the older kids spend ten minutes on a move and their partners start building towers out of the captured pieces.",
+      "pieces": "Ida: Yesterday Nell had a queen and two rooks left and she let them all go because she was watching the little red numbers.",
+      "adapt": "Leon: She'll get used to them.",
+      "discouragement": "Ida: She told her dad on the way out that she was too slow for chess.",
+      "question": "Leon: How do we keep the games moving then?",
+      "nudge": "Ida: We can walk around and give the slowpokes a nudge until everybody knows what the pieces do."
+    },
+    "thesis": "proposal",
+    "rationale": "The lost pieces and Nell’s discouragement each favor a delay, and getting used to clocks only weakens the inference from immediate distraction. I read Leon’s pacing question as restating the concern that clocks are needed, which Ida counters with coaching without disputing the slow play.",
+    "steps": {
+      "distraction": {
+        "premises": [
+          "pieces"
+        ],
+        "conclusion": "proposal"
+      },
+      "confidence": {
+        "premises": [
+          "discouragement"
+        ],
+        "conclusion": "proposal"
+      },
+      "tempo": {
+        "premises": [
+          "slow"
+        ],
+        "conclusion": "need"
+      }
+    },
+    "objections": {
+      "practice": {
+        "by": "adapt",
+        "target": "distraction",
+        "kind": "undercut"
+      },
+      "pace": {
+        "by": "need",
+        "target": "proposal",
+        "kind": "rebut"
+      },
+      "coaching": {
+        "by": "nudge",
+        "target": "need",
+        "kind": "rebut"
+      }
+    },
+    "states": {
+      "loss": {
+        "grants": [
+          "pieces"
+        ],
+        "expected": "conditional"
+      },
+      "temporary": {
+        "grants": [
+          "pieces",
+          "adapt"
+        ],
+        "expected": "unsupported"
+      },
+      "confidence_case": {
+        "grants": [
+          "pieces",
+          "adapt",
+          "discouragement"
+        ],
+        "expected": "conditional"
+      },
+      "blocked": {
+        "grants": [
+          "pieces",
+          "adapt",
+          "discouragement",
+          "slow"
+        ],
+        "expected": "defeated"
+      },
+      "reply": {
+        "grants": [
+          "pieces",
+          "adapt",
+          "discouragement",
+          "slow",
+          "nudge"
+        ],
+        "expected": "conditional"
+      },
+      "pace_only": {
+        "grants": [
+          "pieces",
+          "slow"
+        ],
+        "expected": "defeated"
+      },
+      "fix": {
+        "grants": [
+          "pieces",
+          "slow",
+          "nudge"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "loss",
+        "temporary"
+      ],
+      [
+        "temporary",
+        "confidence_case"
+      ],
+      [
+        "confidence_case",
+        "blocked"
+      ],
+      [
+        "blocked",
+        "reply"
+      ],
+      [
+        "pace_only",
+        "fix"
+      ],
+      [
+        "loss",
+        "fix"
+      ],
+      [
+        "reply",
+        "fix"
+      ]
+    ],
+    "background": [
+      "question"
+    ],
+    "implicit": {
+      "need": "Keeping junior games moving requires clocks from the start."
+    }
+  },
+  {
+    "topic": "band_demo_credit",
+    "genre": "debate",
+    "lines": {
+      "credit": "Ravi: I want June's name on the demo when we put it up tonight.",
+      "removed": "Cleo: We took her trumpet track out in April.",
+      "prompt": "Ravi: Sing me the bit you play on the organ after the second verse.",
+      "hers": "Cleo: Oh, that's hers all right.",
+      "calls": "Ben: If we list her with the band she'll be fielding calls about gigs again.",
+      "box": "Ravi: There's a box for writing credits right below the one for performers.",
+      "short": "Cleo: Is eight bars really enough for a writing credit?",
+      "hook": "Ravi: It's the only bit anybody whistles on the way home."
+    },
+    "thesis": "credit",
+    "rationale": "Ravi’s prompt identifies the organ phrase that Cleo attributes to June, so I take her acknowledgment in context as the evidence of authorship. The missing track and booking concern challenge undifferentiated credit, which the writing box addresses, while the eight-bar challenge concerns sufficiency and is answered by how memorable the phrase is.",
+    "steps": {
+      "composition": {
+        "premises": [
+          "hers"
+        ],
+        "conclusion": "credit"
+      },
+      "distinguish": {
+        "premises": [
+          "hers",
+          "box"
+        ],
+        "conclusion": "credit"
+      },
+      "importance": {
+        "premises": [
+          "hers",
+          "hook"
+        ],
+        "conclusion": "credit"
+      },
+      "specific": {
+        "premises": [
+          "hers",
+          "box",
+          "hook"
+        ],
+        "conclusion": "credit"
+      }
+    },
+    "objections": {
+      "performance": {
+        "by": "removed",
+        "target": "composition",
+        "kind": "undercut"
+      },
+      "role": {
+        "by": "calls",
+        "target": "composition",
+        "kind": "undercut"
+      },
+      "length": {
+        "by": "short",
+        "target": "composition",
+        "kind": "undercut"
+      },
+      "no_track": {
+        "by": "removed",
+        "target": "importance",
+        "kind": "undercut"
+      },
+      "booking": {
+        "by": "calls",
+        "target": "importance",
+        "kind": "undercut"
+      },
+      "minimum": {
+        "by": "short",
+        "target": "distinguish",
+        "kind": "undercut"
+      }
+    },
+    "states": {
+      "basic": {
+        "grants": [
+          "hers"
+        ],
+        "expected": "conditional"
+      },
+      "cut": {
+        "grants": [
+          "hers",
+          "removed"
+        ],
+        "expected": "unsupported"
+      },
+      "roles": {
+        "grants": [
+          "hers",
+          "removed",
+          "calls",
+          "box"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "hers",
+          "removed",
+          "calls",
+          "box",
+          "short"
+        ],
+        "expected": "unsupported"
+      },
+      "reply": {
+        "grants": [
+          "hers",
+          "removed",
+          "calls",
+          "box",
+          "short",
+          "hook"
+        ],
+        "expected": "conditional"
+      },
+      "memorable": {
+        "grants": [
+          "hers",
+          "short",
+          "hook"
+        ],
+        "expected": "conditional"
+      },
+      "risk": {
+        "grants": [
+          "hers",
+          "calls"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown": {
+        "grants": [
+          "box",
+          "hook"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "basic",
+        "cut"
+      ],
+      [
+        "cut",
+        "roles"
+      ],
+      [
+        "roles",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "reply"
+      ],
+      [
+        "reply",
+        "memorable"
+      ],
+      [
+        "basic",
+        "risk"
+      ],
+      [
+        "reply",
+        "unknown"
+      ]
+    ],
+    "background": [
+      "prompt"
+    ]
+  }
+]

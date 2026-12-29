@@ -1,0 +1,36 @@
+{
+  "readings": {
+    "principle": {
+      "source": {"text": "The club gives an extra vote to every returning member. Lea renewed. Lea gets an extra vote."},
+      "thesis": "vote",
+      "claims": {
+        "renewal": {"proposition": "Lea renewed.", "quote": "Lea renewed."},
+        "vote": {"proposition": "Lea gets an extra vote.", "quote": "Lea gets an extra vote."}
+      },
+      "steps": {
+        "infer": {
+          "premises": ["renewal"],
+          "conclusion": "vote",
+          "warrant": "The club gives an extra vote to every returning member.",
+          "warrant_quote": "The club gives an extra vote to every returning member.",
+          "warrant_origin": "stated"
+        }
+      }
+    },
+    "policy": {
+      "source": {"text": "The club gives an extra vote to every returning member. Lea renewed. Lea gets an extra vote."},
+      "thesis": "extra",
+      "claims": {
+        "rule": {
+          "proposition": "The club gives an extra vote to every returning member.",
+          "quote": "The club gives an extra vote to every returning member."
+        },
+        "paid": {"proposition": "Lea renewed.", "quote": "Lea renewed."},
+        "extra": {"proposition": "Lea gets an extra vote.", "quote": "Lea gets an extra vote."}
+      },
+      "steps": {
+        "apply": {"premises": ["rule", "paid"], "conclusion": "extra"}
+      }
+    }
+  }
+}

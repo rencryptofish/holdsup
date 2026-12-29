@@ -1,0 +1,161 @@
+[
+{
+"topic":"ferry_portrait","genre":"article",
+"lines":{
+"aside":"There's a boy in a bowler hat at the very edge of the famous photograph of the Hope Street ferry.",
+"date":"The picture was taken in 1912, going by the pencilled date on its mount.",
+"mix":"A conservator's work log records that the mounts for this print and a later view got switched during cleaning, so the inscription is unreliable.",
+"plate":"The number etched into the original glass plate also appears in the photographer's daybook.",
+"entry":"The entry for that number records an exposure on the ferry steps on July 4, 1912.",
+"change":"The iron gates in the picture were replaced with wooden ones in January 1913.",
+"result":"The photograph therefore seems likely to show the last full calendar year of the iron gates."
+},
+"background":["aside"],
+"thesis":"result",
+"steps":{"dating":{"premises":["plate","entry"],"conclusion":"date"},"season":{"premises":["date","change"],"conclusion":"result"}},
+"objections":{"error":{"by":"mix","kind":"undermine","target":"date"}},
+"modality":{"result":"likely"},
+"rationale":"The switch discredits the mount as testimony to the year, leaving the independent plate identification intact. Reading the year as the last full calendar year assumes a summer scene.",
+"states":{
+"label":{"grants":["date","change"],"expected":"conditional"},
+"doubt":{"grants":["date","change","mix"],"expected":"unsupported"},
+"book":{"grants":["date","change","mix","plate","entry"],"expected":"conditional"},
+"orphan":{"grants":["date","change","mix","entry"],"expected":"unsupported"},
+"unknown_change":{"grants":["date"],"expected":"unsupported"}},
+"probes":[["label","doubt"],["doubt","book"],["book","orphan"],["label","book"],["label","unknown_change"]]
+},
+{
+"topic":"lantern_shuttle","genre":"article",
+"lines":{
+"plan":"The festival committee should hire a second bus for the trip back from the lantern walk.",
+"orders":"By noon on Tuesday the ticket office had sold 62 guaranteed places on the nine o'clock return.",
+"seats":"The one bus booked for nine carries just forty passengers, including anyone sitting up front with the driver.",
+"gap":"That leaves 22 ticketholders without a ride at the promised hour.",
+"offer":"Hill Coaches has offered a 24-seat bus at nine for the exact sum left in the transport budget.",
+"backup":"There is also a separate reason to book another vehicle.",
+"terms":"Under the festival's agreement with the park, any event ending after dark must hire at least two buses.",
+"end":"The walk ends a full hour after sunset."
+},
+"thesis":"plan","background":["backup"],
+"steps":{"shortfall":{"premises":["orders","seats"],"conclusion":"gap"},"solution":{"premises":["gap","offer"],"conclusion":"plan"},"contract":{"premises":["terms","end"],"conclusion":"plan"}},
+"rationale":"The affordable offer solves the calculated shortfall, while the park agreement independently requires a second bus at this hour.",
+"objections":{},
+"states":{
+"full":{"grants":["orders","seats","offer","terms","end"],"expected":"conditional"},
+"budget":{"grants":["orders","seats","offer"],"expected":"conditional"},
+"late":{"grants":["terms","end"],"expected":"conditional"},
+"unsolved":{"grants":["orders","seats","terms"],"expected":"unsupported"},
+"missing_count":{"grants":["seats","offer"],"expected":"unsupported"}},
+"probes":[["full","budget"],["budget","late"],["unsolved","full"],["budget","missing_count"],["unsolved","budget"]]
+},
+{
+"topic":"pottery_prize","genre":"essay",
+"lines":{
+"memory":"I still have the lopsided little jug I won at my first clay fair.",
+"memory_two":"My sister uses it for chives.",
+"word":"When I handed out the entry slips in May, I gave the junior potters my word that every piece would go on display.",
+"scope":"The six cracked mugs are junior entries too.",
+"registered":"All six were already on the junior entry list when we fired them.",
+"policy":"If you give children your word about what you'll do with their work, you ought to keep it even when the results embarrass you.",
+"decision":"I owe those six mugs a place on my table on Saturday."
+},
+"thesis":"decision","background":["memory","memory_two"],
+"steps":{"inclusion":{"premises":["registered"],"conclusion":"scope"},"duty":{"premises":["word","scope"],"warrant":"policy","conclusion":"decision"}},
+"objections":{},
+"rationale":"The writer applies a general duty to a personal promise and its scope. The childhood anecdote supplies atmosphere.",
+"states":{
+"promise":{"grants":["word","scope"],"expected":"conditional"},
+"unclear":{"grants":["word"],"expected":"unsupported"},
+"no_word":{"grants":["scope"],"expected":"unsupported"},
+"records":{"grants":["word","registered"],"expected":"conditional"}},
+"probes":[["promise","unclear"],["promise","no_word"],["unclear","no_word"],["records","promise"],["records","unclear"]]
+},
+{
+"topic":"dance_cards","genre":"essay",
+"lines":{
+"task":"I spent my last evening as secretary counting little green cards at the kitchen table.",
+"sample":"Of the thirty dancers I asked, twenty-three checked the box beside an earlier start.",
+"guess":"I'd say most of our regulars probably want the band to strike up at seven instead of eight.",
+"worry":"My husband wondered whether asking people as they arrived had stacked the vote in favour of the early birds.",
+"answer":"But I took every fifth name at the door right through to the final waltz, so latecomers had the same chance of getting a card.",
+"trial":"With a majority behind the change, I'd give seven a try for the next few Saturdays."
+},
+"thesis":"trial","background":["task"],
+"modality":{"guess":"likely"},
+"steps":{"poll":{"premises":["sample"],"conclusion":"guess"},"test":{"premises":["guess"],"conclusion":"trial"}},
+"objections":{"bias":{"by":"worry","kind":"undercut","target":"poll"},"response":{"by":"answer","kind":"rebut","target":"worry"}},
+"rationale":"The husband's selection concern challenges extrapolation from the cards, leaving the count intact. Equal opportunity for late arrivals answers the concern, and independent knowledge of the majority could also justify a trial.",
+"states":{
+"cards":{"grants":["sample"],"expected":"conditional"},
+"skew":{"grants":["sample","worry"],"expected":"unsupported"},
+"method":{"grants":["sample","worry","answer"],"expected":"conditional"},
+"external":{"grants":["sample","worry","guess"],"expected":"conditional"},
+"method_only":{"grants":["worry","answer"],"expected":"unsupported"}},
+"probes":[["cards","skew"],["skew","method"],["method","external"],["skew","external"],["method","method_only"]]
+},
+{
+"topic":"parade_route","genre":"debate",
+"lines":{
+"reason":"Eli: Half the residents at Elm House can see Market Lane from their windows, and several of them haven't been out in years.",
+"route":"Eli: Let's take the Founders' Day parade down Market Lane this time.",
+"veto":"Nora: We have to leave that lane off the route altogether.",
+"rail":"Nora: The railway crew will have the crossing dug up all weekend.",
+"only":"Nora: That's the only way out of the lane for a float.",
+"bridge":"Eli: You're forgetting the new service bridge behind the bakery, which the floats can use to get out to King Street."
+},
+"thesis":"route",
+"steps":{"access":{"premises":["reason"],"conclusion":"route"},"block":{"premises":["rail","only"],"conclusion":"veto"}},
+"objections":{"refusal":{"by":"veto","kind":"rebut","target":"route"},"exit":{"by":"bridge","kind":"rebut","target":"only"}},
+"rationale":"Nora rejects the route outright on two linked grounds. Eli contradicts only the claim about the sole exit, so an independently established exclusion would still prevail.",
+"states":{
+"home":{"grants":["reason"],"expected":"conditional"},
+"closed":{"grants":["reason","rail","only"],"expected":"defeated"},
+"detour":{"grants":["reason","rail","only","bridge"],"expected":"conditional"},
+"ban":{"grants":["reason","rail","only","bridge","veto"],"expected":"defeated"},
+"no_case":{"grants":["rail","only","bridge"],"expected":"unsupported"}},
+"probes":[["home","closed"],["closed","detour"],["ban","detour"],["closed","ban"],["no_case","detour"]]
+},
+{
+"topic":"oral_history","genre":"debate",
+"lines":{
+"wish":"Mara: I think Mrs Vale wanted her account of the mill strike kept private.",
+"seal":"Mara: She sealed the transcript in an envelope and wrote 'family' across the flap.",
+"custom":"Jo: That was just how the project sorted copies for relatives, whatever the speakers wanted done with the originals.",
+"letter":"Mara: Well, in her last letter to the archivist she asked that nobody outside the family ever hear the recording.",
+"request":"Mara: Out of respect for her wishes we should drop her voice from the anniversary broadcast."
+},
+"thesis":"request",
+"steps":{"sign":{"premises":["seal"],"conclusion":"wish"},"instruction":{"premises":["letter"],"conclusion":"wish"},"respect":{"premises":["wish"],"conclusion":"request"}},
+"objections":{"routine":{"by":"custom","kind":"undercut","target":"sign"}},
+"rationale":"The sorting practice strips the envelope of its significance without disputing the inscription. The letter independently establishes the wish at issue.",
+"states":{
+"envelope":{"grants":["seal"],"expected":"conditional"},
+"routine_use":{"grants":["seal","custom"],"expected":"unsupported"},
+"both":{"grants":["seal","custom","letter"],"expected":"conditional"},
+"correspondence":{"grants":["letter"],"expected":"conditional"},
+"two":{"grants":["seal","letter"],"expected":"conditional"}},
+"probes":[["envelope","routine_use"],["both","routine_use"],["two","both"],["two","correspondence"],["envelope","correspondence"]]
+},
+{
+"topic":"theatre_curtain","genre":"debate",
+"lines":{
+"bid":"Ruth: The guild can afford to restore the painted curtain this spring.",
+"quote":"Ruth: I've got a firm quote for nine hundred pounds, right down to the last brass ring.",
+"gift":"Ruth: Yesterday we received a thousand pounds specifically for the restoration.",
+"debt":"Dan: But the guild owes the electrician twelve hundred pounds by Friday.",
+"priority":"Dan: That bill will swallow up the gift before you can spend a penny on the curtain.",
+"limit":"Ruth: The donor expressly forbids us to spend any of that money on ordinary bills."
+},
+"thesis":"bid",
+"steps":{"funds":{"premises":["quote","gift"],"conclusion":"bid"},"diversion":{"premises":["debt"],"conclusion":"priority"}},
+"objections":{"unavailable":{"by":"priority","kind":"undercut","target":"funds"},"restriction":{"by":"limit","kind":"undercut","target":"diversion"}},
+"rationale":"Dan disputes the availability of this gift for the quoted work, without ruling out affordability from other funds. The restriction challenges his inference from an unpaid bill to diversion without excluding independent proof that diversion will occur.",
+"states":{
+"money":{"grants":["quote","gift"],"expected":"conditional"},
+"owed":{"grants":["quote","gift","debt"],"expected":"unsupported"},
+"protected":{"grants":["quote","gift","debt","limit"],"expected":"conditional"},
+"spent":{"grants":["quote","gift","debt","limit","priority"],"expected":"unsupported"},
+"uncosted":{"grants":["gift","debt","limit"],"expected":"unsupported"}},
+"probes":[["money","owed"],["owed","protected"],["protected","spent"],["spent","owed"],["money","protected"],["protected","uncosted"]]
+}
+]

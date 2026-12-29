@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Mapping
+from importlib.resources import files
 from typing import Any, Literal
 
 from pydantic import Field, model_validator
@@ -59,6 +60,7 @@ one split or merge of steps with the same conclusion, retaining all warrant deta
 and backing. Never alter a step involved in an objection."""
 
 PassageArm = Literal["B", "T", "G", "O", "A", "M"]
+PassageStrategy = Literal["standard", "roles", "dependencies"]
 _PATCHES = {
     "M": (_MODALITY, {"modalities"}),
     "O": (_OBJECTIONS, {"objections", "remove"}),
@@ -66,10 +68,29 @@ _PATCHES = {
 }
 
 
+def _worked_examples(passage: Source) -> list[Argument]:
+    path = files("holdsup").joinpath("data", "reader_examples.json")
+    current = passage.text.casefold().split()
+    return [
+        Argument.model_validate(item)
+        for item in json.loads(path.read_bytes())
+        if item["source"]["text"].casefold().split() != current
+    ]
+
+
+def _input_examples(data: dict[str, Any]) -> list[Argument]:
+    # Materialize defaults on the request so a JSON round trip preserves the
+    # difference between an omitted field and an explicit empty list.
+    if data.get("strategy") in ("roles", "dependencies") and "source" in data:
+        return _worked_examples(data["source"])
+    return []
+
+
 class PassageInput(Model):
     source: Source
+    strategy: PassageStrategy = "standard"
     reviews: list[PassageArm] = Field(default_factory=list)
-    examples: list[Argument] = Field(default_factory=list)
+    examples: list[Argument] = Field(default_factory=_input_examples)
     responses: dict[str, Any] = Field(default_factory=dict)
 
 
@@ -223,11 +244,16 @@ def extract_passage(
     source: Source | str,
     reader: Reader | None = None,
     *,
+    strategy: PassageStrategy = "standard",
     reviews: list[PassageArm] | None = None,
     examples: list[Argument] | None = None,
     responses: dict[str, Any] | None = None,
 ) -> PassageResult:
-    """Extract an unrestricted graph and optionally rerun independent reviews."""
+    """Draft an argument and optionally request independent reviews.
+
+    The roles and dependencies strategies include six worked examples by default. Supply
+    your own examples to replace them or an empty list to omit them.
+    """
     passage = Source(text=source) if isinstance(source, str) else Source.model_validate(source)
     arms: list[PassageArm] = reviews if reviews is not None else []
     if len(set(arms)) != len(arms) or not set(arms) <= {"B", "G", "T", *_PATCHES}:
@@ -235,7 +261,15 @@ def extract_passage(
     result = PassageResult(readings=dict.fromkeys(["D", *arms]))
     run = _Run(reader, responses or {}, result.calls, result.pending)
     payload = {"source": passage.model_dump(exclude_none=True)}
-    instructions = _INSTRUCTIONS
+    if strategy not in ("standard", "roles", "dependencies"):
+        raise ValueError("unknown passage strategy")
+    base = _INSTRUCTIONS
+    if strategy != "standard":
+        path = files("holdsup").joinpath("data", f"{strategy}.txt")
+        base = path.read_text(encoding="utf-8").strip()
+        if examples is None:
+            examples = _worked_examples(passage)
+    instructions = base
     if examples:
         demonstrations = []
         for raw in examples:
@@ -295,7 +329,7 @@ def extract_passage(
                 if arm == "B"
                 else _REVIEW + "\n" + (_TARGET if arm == "T" else _GROUP)
             )
-            prompt = _INSTRUCTIONS + "\n\n" + context + "\n\n" + task
+            prompt = base + "\n\n" + context + "\n\n" + task
             if arm in _PATCHES:
                 prompt = _PATCHES[arm][0] + "\n\n" + context
             chosen = run.ask(arm, prompt, parse)

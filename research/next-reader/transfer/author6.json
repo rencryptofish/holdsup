@@ -1,0 +1,135 @@
+[
+{
+"topic":"orchard_watch",
+"genre":"article",
+"rationale":"The sample supports a forecast that combines with a staffing limit to justify the move. The festival makes the sample unrepresentative without disputing the count, and the dates answer that objection.",
+"lines":{
+"count":"On five of the six Saturdays we checked, more than half the visitors to the community orchard arrived before ten.",
+"forecast":"Early arrivals will likely make up the majority again this Saturday.",
+"doubt":"One reader objects that we did our counting during the breakfast festival, making the figures a poor guide to an ordinary Saturday.",
+"dates":"But the dates on all six tally sheets fall well outside festival season.",
+"limit":"The tree guild can spare a guide for just one shift, either eight to ten or ten to noon.",
+"move":"To catch the most visitors, the guild should put its guide on the early shift this Saturday."
+},
+"modality":{"forecast":"likely"},
+"thesis":"move",
+"steps":{"project":{"premises":["count"],"conclusion":"forecast"},"schedule":{"premises":["forecast","limit"],"conclusion":"move"}},
+"objections":{"bias":{"by":"doubt","kind":"undercut","target":"project"},"calendar":{"by":"dates","kind":"rebut","target":"doubt"}},
+"states":{"base":{"grants":["count","limit"],"expected":"conditional"},"festival":{"grants":["count","limit","doubt"],"expected":"unsupported"},"checked":{"grants":["count","limit","doubt","dates"],"expected":"conditional"},"other_forecast":{"grants":["forecast","limit","doubt"],"expected":"conditional"},"unlimited":{"grants":["count","doubt","dates"],"expected":"unsupported"}},
+"probes":[["base","festival"],["festival","checked"],["checked","other_forecast"],["checked","unlimited"],["festival","other_forecast"]]
+},
+{
+"topic":"water_for_dogs",
+"genre":"article",
+"rationale":"The groundskeeper challenges the inference from the chalk mark to an outage. The two tests establish the same fact independently, while the missing bowls alone also justify carrying a dish.",
+"lines":{
+"advice":"Anyone taking a dog to the west run today should bring a dish of water.",
+"empty":"For one thing, the park crew has taken every communal bowl away for cleaning.",
+"sign":"There's also a blue chalk cross on the gate, the crew's usual signal that the dog tap is dry.",
+"report":"That tap is out of service.",
+"old":"A groundskeeper says the chalk mark is a leftover from last winter and has no standing as a service notice.",
+"testing":"Still, both levers gave us nothing but a hiss when we tried them this morning.",
+"valve":"We also checked that the supply valve was wide open."
+},
+"thesis":"advice",
+"steps":{"notice":{"premises":["sign"],"conclusion":"report"},"test":{"premises":["testing","valve"],"conclusion":"report"},"water":{"premises":["report"],"conclusion":"advice"},"dish":{"premises":["empty"],"conclusion":"advice"}},
+"objections":{"stale":{"by":"old","kind":"undercut","target":"notice"}},
+"states":{"marked":{"grants":["sign"],"expected":"conditional"},"winter":{"grants":["sign","old"],"expected":"unsupported"},"hiss":{"grants":["sign","old","testing"],"expected":"unsupported"},"tested":{"grants":["sign","old","testing","valve"],"expected":"conditional"},"bowls":{"grants":["sign","old","empty"],"expected":"conditional"},"both":{"grants":["sign","old","testing","valve","empty"],"expected":"conditional"}},
+"probes":[["marked","winter"],["winter","hiss"],["hiss","tested"],["winter","bowls"],["tested","both"],["both","bowls"]]
+},
+{
+"topic":"my_half_of_the_hedge",
+"genre":"essay",
+"rationale":"The promise and the observed nest together bind the writer to a particular decision. The equipment problem supplies a separate practical reason for the same decision.",
+"lines":{
+"sunday":"My brother likes to get the whole hedge squared off between Sunday lunch and the football.",
+"promise":"When we took over the allotment I gave him my word that I'd leave my half untouched for the day if I found an occupied nest in it.",
+"glimpse":"This morning I saw three little yellow mouths open in a cup of grass halfway along my stretch.",
+"nest":"There's certainly an occupied nest on my side.",
+"decision":"So I'm leaving my half of the hedge alone today.",
+"tool":"Besides, the handle just came off my only pair of shears."
+},
+"background":["sunday"],
+"modality":{"nest":"certain"},
+"thesis":"decision",
+"steps":{"identify":{"premises":["glimpse"],"conclusion":"nest"},"keep":{"premises":["promise","nest"],"conclusion":"decision"},"equipment":{"premises":["tool"],"conclusion":"decision"}},
+"objections":{},
+"states":{"birds":{"grants":["promise","glimpse"],"expected":"conditional"},"silent":{"grants":["promise"],"expected":"unsupported"},"free":{"grants":["glimpse"],"expected":"unsupported"},"broken":{"grants":["glimpse","tool"],"expected":"conditional"},"both":{"grants":["promise","glimpse","tool"],"expected":"conditional"}},
+"probes":[["birds","silent"],["birds","free"],["free","broken"],["broken","both"],["both","birds"]]
+},
+{
+"topic":"reed_bed_dedication",
+"genre":"essay",
+"rationale":"A general rule licenses the decision once the documents establish that the dedication would omit a founder. The writer's initial belief disputes the founding role itself and the signed agreement answers it.",
+"lines":{
+"rule":"A public dedication that leaves a founder out of the story ought to wait.",
+"scene":"I learned that much in the five minutes I spent with a screwdriver in my hand down at the reed beds.",
+"plaque":"Our new plaque credits Ed alone with starting the project.",
+"belief":"I'd always understood that Ada came along well after the beds were established.",
+"paper":"Then Ed showed me the original agreement naming Ada and himself as the two people who would start the beds together.",
+"founder":"Ada was a founder too.",
+"omission":"We'd be dedicating the beds without acknowledging one of the founders.",
+"wait":"I think we ought to postpone the dedication."
+},
+"background":["scene"],
+"thesis":"wait",
+"steps":{"document":{"premises":["paper"],"conclusion":"founder"},"compare":{"premises":["plaque","founder"],"conclusion":"omission"},"apply":{"premises":["omission"],"warrant":"rule","conclusion":"wait"}},
+"objections":{"late":{"by":"belief","kind":"rebut","target":"founder"},"record":{"by":"paper","kind":"rebut","target":"belief"}},
+"states":{"initial":{"grants":["plaque","founder"],"expected":"conditional"},"disputed":{"grants":["plaque","founder","belief"],"expected":"unsupported"},"signed":{"grants":["plaque","belief","paper"],"expected":"conditional"},"unknown_text":{"grants":["belief","paper"],"expected":"unsupported"},"another_founder":{"grants":["belief","plaque","omission"],"expected":"conditional"}},
+"probes":[["initial","disputed"],["disputed","signed"],["signed","unknown_text"],["signed","another_founder"],["disputed","another_founder"]]
+},
+{
+"topic":"otter_log",
+"genre":"debate",
+"rationale":"The smudge calls the eyewitness identification into question, leaving the camera route available. Both the location and the image are needed to put an otter in this particular reach.",
+"lines":{
+"sight":"Nell: Through the hide scope I spotted an otter above the mill last night.",
+"list":"Nell: We should add otter to this week's list for the upper river.",
+"smudge":"Gus: I'd strike that sighting from the record because the eyepiece had a brown smear right across the middle.",
+"image":"Nell: Well, the night camera got a beautifully clear picture of an otter at eleven.",
+"where":"Nell: And the installation log puts that camera a quarter mile upstream of the mill.",
+"proof":"Nell: That puts an otter up there last night even if you throw my sighting out."
+},
+"thesis":"list",
+"steps":{"photo":{"premises":["image","where"],"conclusion":"proof"},"log":{"premises":["proof"],"conclusion":"list"},"observe":{"premises":["sight"],"conclusion":"list"}},
+"objections":{"blur":{"by":"smudge","kind":"undermine","target":"sight"}},
+"states":{"eye":{"grants":["sight"],"expected":"conditional"},"dirty":{"grants":["sight","smudge"],"expected":"unsupported"},"unplaced":{"grants":["sight","smudge","image"],"expected":"unsupported"},"placed":{"grants":["sight","smudge","image","where"],"expected":"conditional"},"two":{"grants":["sight","image","where"],"expected":"conditional"}},
+"probes":[["eye","dirty"],["dirty","unplaced"],["unplaced","placed"],["placed","two"],["eye","two"]]
+},
+{
+"topic":"compost_gate",
+"genre":"debate",
+"rationale":"The proposal to keep the gate shut directly opposes opening it. The separate entrance answers the safety inference from the lorry, without disputing its arrival.",
+"lines":{
+"need":"Bea: Half the gardeners on the compost rota can only get here before work.",
+"idea":"Bea: Let's open the side gate at seven tomorrow so they can get their turn.",
+"truck":"Omar: The gravel lorry is due to reverse into the yard at seven sharp.",
+"no":"Omar: For everyone's safety we should keep that gate locked at seven tomorrow.",
+"path":"Bea: How would the lorry pose a danger to people coming through that gate when a brick wall separates the entire footpath from the yard?",
+"extra":"Bea: Besides, we promised the school group access through that gate at seven tomorrow."
+},
+"thesis":"idea",
+"steps":{"rota":{"premises":["need"],"conclusion":"idea"},"safety":{"premises":["truck"],"conclusion":"no"},"school":{"premises":["extra"],"conclusion":"idea"}},
+"objections":{"lock":{"by":"no","kind":"rebut","target":"idea"},"separate":{"by":"path","kind":"undercut","target":"safety"}},
+"states":{"gardeners":{"grants":["need"],"expected":"conditional"},"lorry":{"grants":["need","truck"],"expected":"defeated"},"promise":{"grants":["need","truck","extra"],"expected":"defeated"},"wall":{"grants":["need","truck","extra","path"],"expected":"conditional"},"school_only":{"grants":["truck","extra","path"],"expected":"conditional"},"no_reason":{"grants":["truck","path"],"expected":"unsupported"}},
+"probes":[["gardeners","lorry"],["lorry","promise"],["promise","wall"],["wall","school_only"],["school_only","no_reason"],["gardeners","school_only"]]
+},
+{
+"topic":"seed_swap",
+"genre":"debate",
+"rationale":"The treasurer's count is direct evidence for the stock claim, so the unreliable count can be set aside while the sealed cases independently establish the quantity. The stock and the booking cap jointly support the offer.",
+"lines":{
+"stock":"Ruth: By my count as treasurer we've got at least sixty packets of beans in reserve.",
+"error":"Ben: I wouldn't trust that count, since you went down the donations sheet twice with the same pencil and never marked where you stopped.",
+"cases":"Ruth: All right, but I can show you three unopened cartons under the stage.",
+"contents":"Ruth: Each of those cartons holds twenty packets of our reserve beans.",
+"cap":"Ben: We've closed bookings at thirty families, including the one that signed up by post.",
+"offer":"Ben: In that case we can offer every family two packets at the swap."
+},
+"thesis":"offer",
+"steps":{"multiply":{"premises":["cases","contents"],"conclusion":"stock"},"divide":{"premises":["stock","cap"],"conclusion":"offer"}},
+"objections":{"audit":{"by":"error","kind":"undermine","target":"stock"}},
+"states":{"counted":{"grants":["stock","cap"],"expected":"conditional"},"questioned":{"grants":["stock","cap","error"],"expected":"unsupported"},"boxes":{"grants":["stock","cap","error","cases"],"expected":"unsupported"},"sealed":{"grants":["stock","cap","error","cases","contents"],"expected":"conditional"},"open":{"grants":["stock","error","cases","contents"],"expected":"unsupported"},"both":{"grants":["stock","cap","cases","contents"],"expected":"conditional"}},
+"probes":[["counted","questioned"],["questioned","boxes"],["boxes","sealed"],["sealed","open"],["sealed","both"],["counted","both"]]
+}
+]

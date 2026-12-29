@@ -1,0 +1,4665 @@
+{
+  "hashes": {
+    "corrections.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "drafts.json": "d1a08682cbd13d854840d713593831ac77c3f422f91dad22c6c034edfda23ec5",
+    "settings.json": "12198a29218690c638359a81a7c34163937a94fccebd76b80102c222d5e44ee1"
+  },
+  "transfer": {
+    "D": {
+      "aggregate": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 410,
+        "false_accepts": 11,
+        "macro": 0.8648148148148148,
+        "macro_path": 0.8846560846560847,
+        "macro_verdict": 0.9661375661375661,
+        "meaning": 665,
+        "negatives": 555,
+        "passed": 607,
+        "paths": 623,
+        "probes": 702,
+        "right_verdict_wrong_path": 54,
+        "unassessed": 21,
+        "verdicts": 677
+      },
+      "runs": [
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 0
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 1,
+              "paths": 1,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 3
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 0,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "d4614c4a37123f9fb63c7a6eeac95aee872dc26540c6665b0d2a6d16db7ab0a7",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 130,
+            "false_accepts": 5,
+            "macro": 0.830952380952381,
+            "macro_path": 0.8547619047619047,
+            "macro_verdict": 0.9436507936507936,
+            "meaning": 216,
+            "negatives": 185,
+            "passed": 193,
+            "paths": 200,
+            "probes": 234,
+            "right_verdict_wrong_path": 20,
+            "unassessed": 11,
+            "verdicts": 220
+          }
+        },
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 2
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 3,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "30ec6f2e0e17735c6875828f1da0083ee37bafca07870dfb6a48bc1e7f50eca0",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 142,
+            "false_accepts": 3,
+            "macro": 0.8928571428571429,
+            "macro_path": 0.9047619047619048,
+            "macro_verdict": 0.9793650793650793,
+            "meaning": 226,
+            "negatives": 185,
+            "passed": 210,
+            "paths": 213,
+            "probes": 234,
+            "right_verdict_wrong_path": 16,
+            "unassessed": 5,
+            "verdicts": 229
+          }
+        },
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 0,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 1,
+              "paths": 1,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 3
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "0d3fa653b26a4d475b4c1c6a66873d1248a3ee15fb6d1cc47929ce661cf9f99b",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 138,
+            "false_accepts": 3,
+            "macro": 0.8706349206349207,
+            "macro_path": 0.8944444444444445,
+            "macro_verdict": 0.9753968253968254,
+            "meaning": 223,
+            "negatives": 185,
+            "passed": 204,
+            "paths": 210,
+            "probes": 234,
+            "right_verdict_wrong_path": 18,
+            "unassessed": 5,
+            "verdicts": 228
+          }
+        }
+      ]
+    },
+    "checks": [
+      {
+        "t1_1": {
+          "calls": {
+            "D": {
+              "chars": 1845,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_2": {
+          "calls": {
+            "D": {
+              "chars": 1415,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_3": {
+          "calls": {
+            "D": {
+              "chars": 1755,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_4": {
+          "calls": {
+            "D": {
+              "chars": 1728,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_5": {
+          "calls": {
+            "D": {
+              "chars": 1804,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_6": {
+          "calls": {
+            "D": {
+              "chars": 1451,
+              "error": null,
+              "issues": [],
+              "tests": 5
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_7": {
+          "calls": {
+            "D": {
+              "chars": 1828,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_1": {
+          "calls": {
+            "D": {
+              "chars": 1824,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_2": {
+          "calls": {
+            "D": {
+              "chars": 1987,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_3": {
+          "calls": {
+            "D": {
+              "chars": 1725,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_4": {
+          "calls": {
+            "D": {
+              "chars": 1724,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_5": {
+          "calls": {
+            "D": {
+              "chars": 1578,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_6": {
+          "calls": {
+            "D": {
+              "chars": 1902,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_7": {
+          "calls": {
+            "D": {
+              "chars": 1626,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_1": {
+          "calls": {
+            "D": {
+              "chars": 1713,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_2": {
+          "calls": {
+            "D": {
+              "chars": 1696,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_3": {
+          "calls": {
+            "D": {
+              "chars": 1339,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_4": {
+          "calls": {
+            "D": {
+              "chars": 1585,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_5": {
+          "calls": {
+            "D": {
+              "chars": 1651,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_6": {
+          "calls": {
+            "D": {
+              "chars": 1509,
+              "error": null,
+              "issues": [],
+              "tests": 5
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_7": {
+          "calls": {
+            "D": {
+              "chars": 1738,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_1": {
+          "calls": {
+            "D": {
+              "chars": 1766,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_2": {
+          "calls": {
+            "D": {
+              "chars": 1521,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_3": {
+          "calls": {
+            "D": {
+              "chars": 1514,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_4": {
+          "calls": {
+            "D": {
+              "chars": 1748,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_5": {
+          "calls": {
+            "D": {
+              "chars": 1756,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_6": {
+          "calls": {
+            "D": {
+              "chars": 1792,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_7": {
+          "calls": {
+            "D": {
+              "chars": 1713,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_1": {
+          "calls": {
+            "D": {
+              "chars": 2034,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_2": {
+          "calls": {
+            "D": {
+              "chars": 1625,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_3": {
+          "calls": {
+            "D": {
+              "chars": 1735,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_4": {
+          "calls": {
+            "D": {
+              "chars": 1709,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_5": {
+          "calls": {
+            "D": {
+              "chars": 1498,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_6": {
+          "calls": {
+            "D": {
+              "chars": 1687,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_7": {
+          "calls": {
+            "D": {
+              "chars": 2085,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_1": {
+          "calls": {
+            "D": {
+              "chars": 1734,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_2": {
+          "calls": {
+            "D": {
+              "chars": 1730,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_3": {
+          "calls": {
+            "D": {
+              "chars": 1365,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_4": {
+          "calls": {
+            "D": {
+              "chars": 1742,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_5": {
+          "calls": {
+            "D": {
+              "chars": 1740,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_6": {
+          "calls": {
+            "D": {
+              "chars": 1717,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_7": {
+          "calls": {
+            "D": {
+              "chars": 1745,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        }
+      },
+      {
+        "t1_1": {
+          "calls": {
+            "D": {
+              "chars": 1794,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_2": {
+          "calls": {
+            "D": {
+              "chars": 1405,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_3": {
+          "calls": {
+            "D": {
+              "chars": 1788,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_4": {
+          "calls": {
+            "D": {
+              "chars": 1638,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_5": {
+          "calls": {
+            "D": {
+              "chars": 1827,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_6": {
+          "calls": {
+            "D": {
+              "chars": 1516,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_7": {
+          "calls": {
+            "D": {
+              "chars": 1886,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_1": {
+          "calls": {
+            "D": {
+              "chars": 1730,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_2": {
+          "calls": {
+            "D": {
+              "chars": 1957,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_3": {
+          "calls": {
+            "D": {
+              "chars": 1744,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_4": {
+          "calls": {
+            "D": {
+              "chars": 1646,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_5": {
+          "calls": {
+            "D": {
+              "chars": 1620,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_6": {
+          "calls": {
+            "D": {
+              "chars": 1861,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_7": {
+          "calls": {
+            "D": {
+              "chars": 1658,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_1": {
+          "calls": {
+            "D": {
+              "chars": 1750,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_2": {
+          "calls": {
+            "D": {
+              "chars": 1713,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_3": {
+          "calls": {
+            "D": {
+              "chars": 1241,
+              "error": null,
+              "issues": [],
+              "tests": 5
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_4": {
+          "calls": {
+            "D": {
+              "chars": 1555,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_5": {
+          "calls": {
+            "D": {
+              "chars": 1684,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_6": {
+          "calls": {
+            "D": {
+              "chars": 1561,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_7": {
+          "calls": {
+            "D": {
+              "chars": 1699,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_1": {
+          "calls": {
+            "D": {
+              "chars": 1768,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_2": {
+          "calls": {
+            "D": {
+              "chars": 1499,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_3": {
+          "calls": {
+            "D": {
+              "chars": 1527,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_4": {
+          "calls": {
+            "D": {
+              "chars": 1748,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_5": {
+          "calls": {
+            "D": {
+              "chars": 1654,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_6": {
+          "calls": {
+            "D": {
+              "chars": 1793,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_7": {
+          "calls": {
+            "D": {
+              "chars": 1730,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_1": {
+          "calls": {
+            "D": {
+              "chars": 2067,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_2": {
+          "calls": {
+            "D": {
+              "chars": 1710,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_3": {
+          "calls": {
+            "D": {
+              "chars": 1781,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_4": {
+          "calls": {
+            "D": {
+              "chars": 1600,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_5": {
+          "calls": {
+            "D": {
+              "chars": 1608,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_6": {
+          "calls": {
+            "D": {
+              "chars": 1795,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_7": {
+          "calls": {
+            "D": {
+              "chars": 2079,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_1": {
+          "calls": {
+            "D": {
+              "chars": 1783,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_2": {
+          "calls": {
+            "D": {
+              "chars": 1737,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_3": {
+          "calls": {
+            "D": {
+              "chars": 1391,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_4": {
+          "calls": {
+            "D": {
+              "chars": 1791,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_5": {
+          "calls": {
+            "D": {
+              "chars": 1670,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_6": {
+          "calls": {
+            "D": {
+              "chars": 1772,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_7": {
+          "calls": {
+            "D": {
+              "chars": 1790,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        }
+      },
+      {
+        "t1_1": {
+          "calls": {
+            "D": {
+              "chars": 1737,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_2": {
+          "calls": {
+            "D": {
+              "chars": 1432,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_3": {
+          "calls": {
+            "D": {
+              "chars": 1760,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_4": {
+          "calls": {
+            "D": {
+              "chars": 1642,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_5": {
+          "calls": {
+            "D": {
+              "chars": 1806,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_6": {
+          "calls": {
+            "D": {
+              "chars": 1535,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t1_7": {
+          "calls": {
+            "D": {
+              "chars": 1811,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_1": {
+          "calls": {
+            "D": {
+              "chars": 1723,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_2": {
+          "calls": {
+            "D": {
+              "chars": 1898,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_3": {
+          "calls": {
+            "D": {
+              "chars": 1708,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_4": {
+          "calls": {
+            "D": {
+              "chars": 1607,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_5": {
+          "calls": {
+            "D": {
+              "chars": 1578,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_6": {
+          "calls": {
+            "D": {
+              "chars": 1890,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t2_7": {
+          "calls": {
+            "D": {
+              "chars": 1654,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_1": {
+          "calls": {
+            "D": {
+              "chars": 1745,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_2": {
+          "calls": {
+            "D": {
+              "chars": 1685,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_3": {
+          "calls": {
+            "D": {
+              "chars": 1275,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_4": {
+          "calls": {
+            "D": {
+              "chars": 1591,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_5": {
+          "calls": {
+            "D": {
+              "chars": 1706,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_6": {
+          "calls": {
+            "D": {
+              "chars": 1586,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t3_7": {
+          "calls": {
+            "D": {
+              "chars": 1782,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_1": {
+          "calls": {
+            "D": {
+              "chars": 1740,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_2": {
+          "calls": {
+            "D": {
+              "chars": 1479,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_3": {
+          "calls": {
+            "D": {
+              "chars": 1498,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_4": {
+          "calls": {
+            "D": {
+              "chars": 1767,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_5": {
+          "calls": {
+            "D": {
+              "chars": 1715,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_6": {
+          "calls": {
+            "D": {
+              "chars": 1718,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t4_7": {
+          "calls": {
+            "D": {
+              "chars": 1636,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_1": {
+          "calls": {
+            "D": {
+              "chars": 1973,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_2": {
+          "calls": {
+            "D": {
+              "chars": 1551,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_3": {
+          "calls": {
+            "D": {
+              "chars": 1703,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_4": {
+          "calls": {
+            "D": {
+              "chars": 1652,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_5": {
+          "calls": {
+            "D": {
+              "chars": 1506,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_6": {
+          "calls": {
+            "D": {
+              "chars": 1753,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t5_7": {
+          "calls": {
+            "D": {
+              "chars": 2040,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_1": {
+          "calls": {
+            "D": {
+              "chars": 1708,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_2": {
+          "calls": {
+            "D": {
+              "chars": 1653,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_3": {
+          "calls": {
+            "D": {
+              "chars": 1330,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_4": {
+          "calls": {
+            "D": {
+              "chars": 1715,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_5": {
+          "calls": {
+            "D": {
+              "chars": 1619,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_6": {
+          "calls": {
+            "D": {
+              "chars": 1782,
+              "error": null,
+              "issues": [],
+              "tests": 7
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        },
+        "t6_7": {
+          "calls": {
+            "D": {
+              "chars": 1740,
+              "error": null,
+              "issues": [],
+              "tests": 6
+            }
+          },
+          "changed_graph": false,
+          "consistent": true,
+          "selected": "D",
+          "sought_repair": false
+        }
+      }
+    ],
+    "final": {
+      "aggregate": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 410,
+        "false_accepts": 11,
+        "macro": 0.8648148148148148,
+        "macro_path": 0.8846560846560847,
+        "macro_verdict": 0.9661375661375661,
+        "meaning": 665,
+        "negatives": 555,
+        "passed": 607,
+        "paths": 623,
+        "probes": 702,
+        "right_verdict_wrong_path": 54,
+        "unassessed": 21,
+        "verdicts": 677
+      },
+      "runs": [
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 0
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 1,
+              "paths": 1,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 3
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 0,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "d4614c4a37123f9fb63c7a6eeac95aee872dc26540c6665b0d2a6d16db7ab0a7",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 130,
+            "false_accepts": 5,
+            "macro": 0.830952380952381,
+            "macro_path": 0.8547619047619047,
+            "macro_verdict": 0.9436507936507936,
+            "meaning": 216,
+            "negatives": 185,
+            "passed": 193,
+            "paths": 200,
+            "probes": 234,
+            "right_verdict_wrong_path": 20,
+            "unassessed": 11,
+            "verdicts": 220
+          }
+        },
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 2
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 3,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "30ec6f2e0e17735c6875828f1da0083ee37bafca07870dfb6a48bc1e7f50eca0",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 142,
+            "false_accepts": 3,
+            "macro": 0.8928571428571429,
+            "macro_path": 0.9047619047619048,
+            "macro_verdict": 0.9793650793650793,
+            "meaning": 226,
+            "negatives": 185,
+            "passed": 210,
+            "paths": 213,
+            "probes": 234,
+            "right_verdict_wrong_path": 16,
+            "unassessed": 5,
+            "verdicts": 229
+          }
+        },
+        {
+          "passages": {
+            "t1_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_3": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t1_5": {
+              "passed": 0,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t1_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_3": {
+              "passed": 2,
+              "paths": 2,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t2_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t2_7": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 4
+            },
+            "t3_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_5": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_6": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t3_7": {
+              "passed": 1,
+              "paths": 1,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 4
+            },
+            "t4_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t4_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 6,
+              "verdicts": 3
+            },
+            "t4_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t4_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_1": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_2": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t5_3": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t5_4": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_5": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t5_7": {
+              "passed": 7,
+              "paths": 7,
+              "status": "scored",
+              "structure": true,
+              "total": 7,
+              "verdicts": 7
+            },
+            "t6_1": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_2": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_3": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_4": {
+              "passed": 5,
+              "paths": 5,
+              "status": "scored",
+              "structure": true,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_5": {
+              "passed": 0,
+              "paths": 0,
+              "status": "scored",
+              "structure": false,
+              "total": 5,
+              "verdicts": 5
+            },
+            "t6_6": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            },
+            "t6_7": {
+              "passed": 6,
+              "paths": 6,
+              "status": "scored",
+              "structure": true,
+              "total": 6,
+              "verdicts": 6
+            }
+          },
+          "revision": "0d3fa653b26a4d475b4c1c6a66873d1248a3ee15fb6d1cc47929ce661cf9f99b",
+          "summary": {
+            "answered": 185,
+            "decisive": 157,
+            "decisive_correct": 138,
+            "false_accepts": 3,
+            "macro": 0.8706349206349207,
+            "macro_path": 0.8944444444444445,
+            "macro_verdict": 0.9753968253968254,
+            "meaning": 223,
+            "negatives": 185,
+            "passed": 204,
+            "paths": 210,
+            "probes": 234,
+            "right_verdict_wrong_path": 18,
+            "unassessed": 5,
+            "verdicts": 228
+          }
+        }
+      ]
+    },
+    "paired": {
+      "draft": {
+        "passed": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.0,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.0,
+            "t1_6": 0.0,
+            "t1_7": 0.0,
+            "t2_1": 0.0,
+            "t2_2": 0.0,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.0,
+            "t2_7": 0.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.0,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.0,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.0,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.0,
+          "passage_resampling": [
+            0.0,
+            0.0
+          ],
+          "won_tied_lost": [
+            0,
+            42,
+            0
+          ]
+        },
+        "paths": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.0,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.0,
+            "t1_6": 0.0,
+            "t1_7": 0.0,
+            "t2_1": 0.0,
+            "t2_2": 0.0,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.0,
+            "t2_7": 0.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.0,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.0,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.0,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.0,
+          "passage_resampling": [
+            0.0,
+            0.0
+          ],
+          "won_tied_lost": [
+            0,
+            42,
+            0
+          ]
+        },
+        "verdicts": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.0,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.0,
+            "t1_6": 0.0,
+            "t1_7": 0.0,
+            "t2_1": 0.0,
+            "t2_2": 0.0,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.0,
+            "t2_7": 0.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.0,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.0,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.0,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.0,
+          "passage_resampling": [
+            0.0,
+            0.0
+          ],
+          "won_tied_lost": [
+            0,
+            42,
+            0
+          ]
+        }
+      },
+      "metadata": {
+        "passed": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.3333333333333333,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.0,
+            "t4_2": 0.6666666666666666,
+            "t4_3": 0.0,
+            "t4_4": 0.2222222222222222,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": -0.16666666666666666,
+            "t5_1": 0.0,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 1.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.10291005291005291,
+          "passage_resampling": [
+            -6.6084703846735505e-18,
+            0.20846560846560844
+          ],
+          "won_tied_lost": [
+            12,
+            26,
+            4
+          ]
+        },
+        "paths": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.19999999999999998,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.2222222222222222,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.06402116402116402,
+          "passage_resampling": [
+            -0.029100529100529102,
+            0.1513227513227513
+          ],
+          "won_tied_lost": [
+            10,
+            29,
+            3
+          ]
+        },
+        "verdicts": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.13333333333333333,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.2777777777777778,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.5333333333333333,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.1111111111111111,
+            "t2_7": -0.2,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.16666666666666666,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.39999999999999997,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.07989417989417989,
+          "passage_resampling": [
+            0.025132275132275134,
+            0.14206349206349206
+          ],
+          "won_tied_lost": [
+            9,
+            32,
+            1
+          ]
+        }
+      },
+      "original": {
+        "passed": {
+          "deltas": {
+            "t1_1": 0.4444444444444444,
+            "t1_2": 0.39999999999999997,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 1.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.3333333333333333,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.6666666666666666,
+            "t4_2": 0.6666666666666666,
+            "t4_3": 0.19999999999999998,
+            "t4_4": 0.4444444444444444,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": -0.16666666666666666,
+            "t5_1": 0.5555555555555556,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 1.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.3333333333333333,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.1939153439153439,
+          "passage_resampling": [
+            0.07566137566137565,
+            0.30687830687830686
+          ],
+          "won_tied_lost": [
+            19,
+            19,
+            4
+          ]
+        },
+        "paths": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.19999999999999998,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.2222222222222222,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.06402116402116402,
+          "passage_resampling": [
+            -0.029100529100529102,
+            0.1513227513227513
+          ],
+          "won_tied_lost": [
+            10,
+            29,
+            3
+          ]
+        },
+        "verdicts": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.13333333333333333,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.2777777777777778,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.5333333333333333,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.1111111111111111,
+            "t2_7": -0.2,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.16666666666666666,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.39999999999999997,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.07989417989417989,
+          "passage_resampling": [
+            0.025132275132275134,
+            0.14206349206349206
+          ],
+          "won_tied_lost": [
+            9,
+            32,
+            1
+          ]
+        }
+      },
+      "rules": {
+        "passed": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.3333333333333333,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.0,
+            "t4_2": 0.6666666666666666,
+            "t4_3": 0.0,
+            "t4_4": 0.2222222222222222,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": -0.16666666666666666,
+            "t5_1": 0.0,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 1.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.10291005291005291,
+          "passage_resampling": [
+            -6.6084703846735505e-18,
+            0.20846560846560844
+          ],
+          "won_tied_lost": [
+            12,
+            26,
+            4
+          ]
+        },
+        "paths": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.19999999999999998,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.3333333333333333,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.6666666666666666,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.11111111111111112,
+            "t2_7": -1.0,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": -0.1111111111111111,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.2222222222222222,
+            "t4_5": 0.3333333333333333,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.6666666666666666,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": -0.6666666666666666,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.06402116402116402,
+          "passage_resampling": [
+            -0.029100529100529102,
+            0.1513227513227513
+          ],
+          "won_tied_lost": [
+            10,
+            29,
+            3
+          ]
+        },
+        "verdicts": {
+          "deltas": {
+            "t1_1": 0.0,
+            "t1_2": 0.13333333333333333,
+            "t1_3": 0.0,
+            "t1_4": 0.0,
+            "t1_5": 0.6666666666666666,
+            "t1_6": 0.0,
+            "t1_7": 0.2777777777777778,
+            "t2_1": 0.6666666666666666,
+            "t2_2": 0.5333333333333333,
+            "t2_3": 0.0,
+            "t2_4": 0.0,
+            "t2_5": 0.0,
+            "t2_6": 0.1111111111111111,
+            "t2_7": -0.2,
+            "t3_1": 0.0,
+            "t3_2": 0.0,
+            "t3_3": 0.0,
+            "t3_4": 0.0,
+            "t3_5": 0.0,
+            "t3_6": 0.0,
+            "t3_7": 0.0,
+            "t4_1": 0.0,
+            "t4_2": 0.0,
+            "t4_3": 0.0,
+            "t4_4": 0.0,
+            "t4_5": 0.16666666666666666,
+            "t4_6": 0.0,
+            "t4_7": 0.0,
+            "t5_1": 0.0,
+            "t5_2": 0.39999999999999997,
+            "t5_3": 0.0,
+            "t5_4": 0.0,
+            "t5_5": 0.0,
+            "t5_6": 0.0,
+            "t5_7": 0.0,
+            "t6_1": 0.0,
+            "t6_2": 0.0,
+            "t6_3": 0.0,
+            "t6_4": 0.6,
+            "t6_5": 0.0,
+            "t6_6": 0.0,
+            "t6_7": 0.0
+          },
+          "mean": 0.07989417989417989,
+          "passage_resampling": [
+            0.025132275132275134,
+            0.14206349206349206
+          ],
+          "won_tied_lost": [
+            9,
+            32,
+            1
+          ]
+        }
+      }
+    },
+    "suite": "92ddfbb9c4f0872e2f1745e26723ccc07c0ed2e980803872b1e3b485db761a14",
+    "totals": {
+      "accepted_repair": 0,
+      "answer_chars": 213374,
+      "calls": 126,
+      "changed_graph": 0,
+      "consistent": 126,
+      "invalid": 0,
+      "passages": 126,
+      "sought_repair": 0,
+      "tests": 817
+    }
+  }
+}

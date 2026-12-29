@@ -1,0 +1,951 @@
+{
+  "automatic": {
+    "answered": 555,
+    "decisive": 459,
+    "decisive_correct": 172,
+    "false_accepts": 70,
+    "macro": 0.4193121693121693,
+    "macro_path": 0.4746787603930461,
+    "macro_verdict": 0.7432728647014362,
+    "meaning": 388,
+    "negatives": 555,
+    "passed": 297,
+    "paths": 338,
+    "probes": 753,
+    "right_verdict_wrong_path": 210,
+    "unassessed": 319,
+    "verdicts": 548
+  },
+  "controls": [
+    4,
+    4,
+    4
+  ],
+  "pairs": [
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "loss",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Fewer tables would materially limit repairs."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "40e3d5680d538be81b22cf095473ed231e6cbc48230756ff139662bb35df0aaa",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The annex would leave too little working space."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 1,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "mismatch",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours fit the pattern of arrivals poorly."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "4cf957696752b78c0a5359a2531bcb48698586aaca5512332c3d22967a2d4228",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours fit the timing of demand poorly."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 1,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "split",
+      "question": {
+        "item": "ask",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The narrator has good reason to ask recipients what they want before knitting gifts."
+        },
+        "passage": "v2_3",
+        "reading": "primary",
+        "revision": "258a4b88baaa7cb23fdcca46398f537bfc5851ae567cf830f7a44dc143c2a441",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "It is worth asking people what they want before knitting their gifts."
+        },
+        "source": {
+          "text": "My brother finally wore the hat I made him when he had to crawl under his house to thaw a pipe. I know because he sent a picture of the cobwebs stuck to the wool. Funny picture. Expensive wool. I used to reckon that asking somebody what they wanted for Christmas took half the pleasure out of knitting it. This year I asked, and my brother drew me a diagram of a peculiar little sleeve he wanted for his camping stove. I got three happy evenings out of figuring out how to leave a hole for the handle. He takes it out every weekend."
+        },
+        "target": "claim"
+      },
+      "run": 1,
+      "verdicts": [
+        "equivalent",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "burden",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The free delivery leaves many buyers to haul a washer upstairs."
+        },
+        "passage": "v1_2",
+        "reading": "primary",
+        "revision": "8cf6a7d13635c256090b07c4222f760227a5f98e79111e8cebdea479f5172e9a",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The first shop leaves the customer responsible for moving the washer up a flight of stairs."
+        },
+        "source": {
+          "text": "When the stores on Grant Street advertise free delivery, it pays to ask where the trip ends. One shop leaves a washing machine at the first dry spot on the property. For half the houses on the hill that means a spot under the carport, a flight down from the kitchen. A second dealer charges forty dollars to bring the washer upstairs and take the old one away. The town charges twenty dollars just to collect an appliance from the curb. Unless you have a couple of willing friends and a pretty good hand truck, the second dealer probably has the better offer."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "loss",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Fewer tables would materially limit repairs."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "4e543eaab2e1c394dc7e7e5cffe12239b2772e8cd4c95ffec96fedf953cb919a",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The loss of tables is a reason to stay in the current room."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "split",
+      "question": {
+        "item": "mismatch",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours leave too little time when customers need repairs."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "25df89b8be1c09a3b320c4a8772242ba8af9243aa607ae88bdf91307fd28c69f",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours fit the timing of demand poorly."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "equivalent",
+        "different"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "distress",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Wearing the conspicuous stars in public made the son uncomfortable."
+        },
+        "passage": "v1_4",
+        "reading": "primary",
+        "revision": "e929aa4e6ee1e81d223f5ab73fab3f449a31a5a48634f7300e8f5c3b12f29606",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Wearing the decorated jeans made the boy uncomfortable."
+        },
+        "source": {
+          "text": "I owe my son an apology for the yellow stars. He brought me a pair of jeans with a rip across the knee and I spent a happy evening embroidering a little constellation over the patch. He wore shorts to school for the next two weeks, well into October. I finally got the story out of him while we were folding laundry. He liked the stars fine on the kitchen table. He just hated having to stand still at the bus stop while somebody counted them. These days when somebody hands me a garment to mend, I ask how much of my handiwork they'd like to see."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "uncertainty",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Students cannot reliably tell when their collection period ends."
+        },
+        "passage": "v2_2",
+        "reading": "primary",
+        "revision": "b863128e3e23f2be5214f487f588d337016bcbb56c512e4e4a0067d660dd42af",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Students cannot reliably work out when their collection period ends."
+        },
+        "source": {
+          "text": "A strip of masking tape could save the West Lane pottery studio a fair amount of grief. The studio gives students three weeks to collect finished work, starting on the day a volunteer unloads the kiln. Only the volunteer knows when that happened. A bowl can spend a month waiting for a spot in the kiln, so even a student with a perfect record of class dates is left guessing. Last Saturday two volunteers spent an hour fishing through the sale bins for a set of blue cups. A date on the front edge of each freshly stocked shelf would give students and volunteers the same clock to go by."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "ask",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The narrator has good reason to ask recipients what they want before knitting gifts."
+        },
+        "passage": "v2_3",
+        "reading": "primary",
+        "revision": "773b482b8af4e9cfeedb70fb3ecffabb81779539d8929a4171e406a99619bc56",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Asking what to knit can preserve the pleasure of making a gift while producing something the recipient uses."
+        },
+        "source": {
+          "text": "My brother finally wore the hat I made him when he had to crawl under his house to thaw a pipe. I know because he sent a picture of the cobwebs stuck to the wool. Funny picture. Expensive wool. I used to reckon that asking somebody what they wanted for Christmas took half the pleasure out of knitting it. This year I asked, and my brother drew me a diagram of a peculiar little sleeve he wanted for his camping stove. I got three happy evenings out of figuring out how to leave a hole for the handle. He takes it out every weekend."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "keep",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The second bow should stay for the sake of children who want to see the costumes up close."
+        },
+        "passage": "v2_4",
+        "reading": "primary",
+        "revision": "d722d125d43bc3790dd6bdfdc7a0a0b4f8b0b3e4f204f02e6aef58085b88409e",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The close view is a reason to retain the second bow."
+        },
+        "source": {
+          "text": "I suspect we could lose the second bow at the Saturday matinee. From my seat at the piano I get a lovely view down the aisle, and twice now I've watched the first few rows empty straight into the path of the dancers coming back through the house. Yesterday a small boy got a face full of tulle. Our director loves that entrance because the kids in the cheap seats get to see the costumes up close. Fair enough, but we send the whole company out to the lobby for photographs after every show anyway. I'd happily play them out there a minute sooner."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "need",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Keeping games moving requires using clocks from the start."
+        },
+        "passage": "v2_6",
+        "reading": "primary",
+        "revision": "d56d668dc1374fdb8384040f1defe66f050c2f8e8c16e136e9a3317a18729164",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The group needs clocks even in the first month to keep games moving."
+        },
+        "source": {
+          "text": "Ida: Can we leave the clocks in the cupboard for the first month of junior chess?\nLeon: Without a clock the older kids spend ten minutes on a move and their partners start building towers out of the captured pieces.\nIda: Yesterday Nell had a queen and two rooks left and she let them all go because she was watching the little red numbers.\nLeon: She'll get used to them.\nIda: She told her dad on the way out that she was too slow for chess.\nLeon: How do we keep the games moving then?\nIda: We can walk around and give the slowpokes a nudge until everybody knows what the pieces do."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "wrong",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The estimate my brother used misstates the cost of the work my plane needs."
+        },
+        "passage": "v4_4",
+        "reading": "primary",
+        "revision": "bbad1029fac3b4f96023e72fda9d04970ed034578c2e8e2abd96cf95b176a18c",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The necessary repair costs less than a new plane."
+        },
+        "source": {
+          "text": "My grandfather used to put his initials on everything, right down to the handle of his little smoothing plane. His thumb wore a hollow just above the G, and holding it is the closest I get to having him in the workshop with me. I'm keeping that plane. My brother reckons a new one would cost less than getting this one back in working order. On those figures he'd have me trade it in. But the price he got from the tool shop was for a complete rebuild. All mine needs is a fresh edge, which the shop will put on for a fiver, a tenth of the price of a new plane. I still use it every Saturday to ease the doors on the cupboards I make. Any tool that earns its bench space every week deserves to stay."
+        },
+        "target": "claim"
+      },
+      "run": 2,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "loss",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Fewer tables would materially limit repairs."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "6afe104879d93778a37db223fa2f8602a179ac1acb4e478f7d720a7c267fe0fc",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The move would leave too little work space."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "mismatch",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours fit the timing of demand poorly."
+        },
+        "passage": "v1_3",
+        "reading": "primary",
+        "revision": "e52ece872e74e1691a994770a514a34aafb2b926a22c5c2b76a01160d5e1067b",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The current hours leave volunteers idle early and pressed for time after the bus arrives."
+        },
+        "source": {
+          "text": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers. By noon there were eleven people in line. The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club. Moving the whole operation to the library annex would let the crew work from eleven to three. Yes, the annex has fewer tables. Two of the six tables in the current room spent Saturday holding coats."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "distress",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Wearing the conspicuous stars in public made the son uncomfortable."
+        },
+        "passage": "v1_4",
+        "reading": "primary",
+        "revision": "17c4dda4e0d1b0a5e515b9e4e0645fc44519a93cec0b9f1fa9b271a7212a36b7",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The son was uncomfortable wearing the decorated jeans in public."
+        },
+        "source": {
+          "text": "I owe my son an apology for the yellow stars. He brought me a pair of jeans with a rip across the knee and I spent a happy evening embroidering a little constellation over the patch. He wore shorts to school for the next two weeks, well into October. I finally got the story out of him while we were folding laundry. He liked the stars fine on the kitchen table. He just hated having to stand still at the bus stop while somebody counted them. These days when somebody hands me a garment to mend, I ask how much of my handiwork they'd like to see."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "split",
+      "question": {
+        "item": "unstable",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The improvised door bench interfered with work."
+        },
+        "passage": "v1_5",
+        "reading": "primary",
+        "revision": "e78978103b865eaae53a2ef6ea913635b2bd58b818ada96724e58ed81df1b85a",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The original work surface interfered with planing."
+        },
+        "source": {
+          "text": "For a year I made stools on a door laid across two filing cabinets. Every time I planed a board the bottom drawer slid open against my shin. I had a picture over the cabinets of the maple bench I was saving up for, right down to the brass fittings. Then my sister came over with some lumber left from her porch and we knocked together a great ugly thing with diagonal braces. I got more work done that Sunday than I had in a month. I wish I'd spent my first spare fifty dollars on a bench heavy enough to stay put. I could have admired the maple one just as well from there."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "split",
+      "question": {
+        "item": "obstacle",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Choir business needs to come before singing."
+        },
+        "passage": "v2_1",
+        "reading": "primary",
+        "revision": "d824e94cac29dd4e09948ad597186a609880f3c0e56505b9a89ce3d955828f02",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Starting with singing would leave no workable time for the necessary business."
+        },
+        "source": {
+          "text": "The South Ferry Singers drew forty visitors to their open rehearsal in March. By the time the altos got to sing, eleven visitors had quietly collected their coats. The choir spent its first half hour sorting out rides to the spring concert and taking orders for the new green scarves. Both jobs have to get done, and the five minutes after rehearsal are hopeless for catching anyone who takes the bus. Still, on the two nights a year set aside for recruiting, the committee can take its chances with a show of hands at the break. Give people a good loud chorus to sing while they still have their coats on."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "different"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "risk",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Starting with choir business risks losing recruits before they sing."
+        },
+        "passage": "v2_1",
+        "reading": "primary",
+        "revision": "71485e0ad026f726b905f565b59fde9df6afe01c57f0ebad4f06108c8c17ca83",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Delaying the singing risks losing a substantial share of prospective recruits."
+        },
+        "source": {
+          "text": "The South Ferry Singers drew forty visitors to their open rehearsal in March. By the time the altos got to sing, eleven visitors had quietly collected their coats. The choir spent its first half hour sorting out rides to the spring concert and taking orders for the new green scarves. Both jobs have to get done, and the five minutes after rehearsal are hopeless for catching anyone who takes the bus. Still, on the two nights a year set aside for recruiting, the committee can take its chances with a show of hands at the break. Give people a good loud chorus to sing while they still have their coats on."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "uncertainty",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Students cannot reliably work out their collection deadline."
+        },
+        "passage": "v2_2",
+        "reading": "primary",
+        "revision": "00201499e7c0d568d948e88c50e83db7cd835a17db7bf6034b8789dc35194fc5",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Students cannot reliably tell when their collection period ends."
+        },
+        "source": {
+          "text": "A strip of masking tape could save the West Lane pottery studio a fair amount of grief. The studio gives students three weeks to collect finished work, starting on the day a volunteer unloads the kiln. Only the volunteer knows when that happened. A bowl can spend a month waiting for a spot in the kiln, so even a student with a perfect record of class dates is left guessing. Last Saturday two volunteers spent an hour fishing through the sale bins for a set of blue cups. A date on the front edge of each freshly stocked shelf would give students and volunteers the same clock to go by."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "equivalent",
+      "question": {
+        "item": "need",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Without clocks the club would have no workable way to keep games moving."
+        },
+        "passage": "v2_6",
+        "reading": "primary",
+        "revision": "db51659e289fd9ab5b822adbd496fe73bd7d6b7d5646a7b058e289ac91db4e51",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The group needs clocks even in the first month to keep games moving."
+        },
+        "source": {
+          "text": "Ida: Can we leave the clocks in the cupboard for the first month of junior chess?\nLeon: Without a clock the older kids spend ten minutes on a move and their partners start building towers out of the captured pieces.\nIda: Yesterday Nell had a queen and two rooks left and she let them all go because she was watching the little red numbers.\nLeon: She'll get used to them.\nIda: She told her dad on the way out that she was too slow for chess.\nLeon: How do we keep the games moving then?\nIda: We can walk around and give the slowpokes a nudge until everybody knows what the pieces do."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "equivalent",
+        "equivalent",
+        "equivalent"
+      ]
+    },
+    {
+      "choice": "different",
+      "question": {
+        "item": "wrong",
+        "left": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "The estimate my brother used misstates the cost of the work my plane needs."
+        },
+        "passage": "v4_4",
+        "reading": "primary",
+        "revision": "a2e8e3cdece1b1e37871ba97b9abeb9b4d3fd299e0848c80e25c91e0e3b64487",
+        "right": {
+          "depends_on": [],
+          "kind": "observation",
+          "layer": "author",
+          "origin": "reconstructed",
+          "proposition": "Getting this plane working costs less than buying a new one."
+        },
+        "source": {
+          "text": "My grandfather used to put his initials on everything, right down to the handle of his little smoothing plane. His thumb wore a hollow just above the G, and holding it is the closest I get to having him in the workshop with me. I'm keeping that plane. My brother reckons a new one would cost less than getting this one back in working order. On those figures he'd have me trade it in. But the price he got from the tool shop was for a complete rebuild. All mine needs is a fresh edge, which the shop will put on for a fiver, a tenth of the price of a new plane. I still use it every Saturday to ease the doors on the cupboards I make. Any tool that earns its bench space every week deserves to stay."
+        },
+        "target": "claim"
+      },
+      "run": 3,
+      "verdicts": [
+        "different",
+        "different",
+        "different"
+      ]
+    }
+  ],
+  "per_run": [
+    {
+      "automatic": 0.39126984126984127,
+      "decisions": [
+        {
+          "equivalent": true,
+          "item": "loss",
+          "passage": "v1_3",
+          "reading": "primary",
+          "reason": "The annex's tables provide the repair space in question. Both say the remaining capacity would be inadequate for repairs. / In the annex discussion, too little working space means too few tables to carry out the repairs adequately. / The tables are the repair stations in question, so insufficient working space in the annex means fewer tables would constrain repairs.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "40e3d5680d538be81b22cf095473ed231e6cbc48230756ff139662bb35df0aaa",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "mismatch",
+          "passage": "v1_3",
+          "reading": "primary",
+          "reason": "Customer arrivals are how the passage identifies when demand occurs, so both describe the same scheduling mismatch. / Demand here is when customers turn up for repairs, so both describe the same mismatch with opening hours. / Customer arrivals are the timing of demand for repairs in this account.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "4cf957696752b78c0a5359a2531bcb48698586aaca5512332c3d22967a2d4228",
+          "target": "claim"
+        }
+      ],
+      "reviewed": 0.40147392290249434,
+      "run": 1
+    },
+    {
+      "automatic": 0.4396825396825397,
+      "decisions": [
+        {
+          "equivalent": false,
+          "item": "burden",
+          "passage": "v1_2",
+          "reading": "primary",
+          "reason": "The left specifies many affected buyers. The right describes an individual customer's responsibility without specifying prevalence, which matters because delivery locations vary. / The first describes how widespread the burden is. The second specifies the customer's responsibility for one flight without saying how many buyers face it. / The left assigns responsibility for a specific flight to the customer. The right adds a claim about how many buyers face the task.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "8cf6a7d13635c256090b07c4222f760227a5f98e79111e8cebdea479f5172e9a",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "loss",
+          "passage": "v1_3",
+          "reading": "primary",
+          "reason": "Losing tables could count against moving even without a material reduction in repair capacity. / Losing tables could count against moving even if the loss caused only minor inconvenience. The second predicts a material limit on repairs. / Losing tables could count against moving even if the loss would have little effect on repair capacity.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "4e543eaab2e1c394dc7e7e5cffe12239b2772e8cd4c95ffec96fedf953cb919a",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "distress",
+          "passage": "v1_4",
+          "reading": "primary",
+          "reason": "The left omits the public setting that distinguishes discomfort under observation from discomfort wearing the jeans generally. / The first leaves the discomfort unqualified. The second ties it to the stars attracting public attention, a distinction the bus stop incident makes important. / The right omits the public setting, extending the discomfort beyond the specific situation of other people noticing the stars.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "e929aa4e6ee1e81d223f5ab73fab3f449a31a5a48634f7300e8f5c3b12f29606",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "uncertainty",
+          "passage": "v2_2",
+          "reading": "primary",
+          "reason": "Both describe the same inability to determine the end of the collection period reliably. / Both say students cannot reliably determine the end of the collection period. / Both describe the same difficulty determining the end of the collection period.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "b863128e3e23f2be5214f487f588d337016bcbb56c512e4e4a0067d660dd42af",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "ask",
+          "passage": "v2_3",
+          "reading": "primary",
+          "reason": "The left endorses asking. The right identifies two possible benefits, enjoyment and actual use, that the endorsement alone does not specify. / The first identifies two possible benefits. The second draws a practical conclusion for the narrator without committing to either benefit. / The left identifies two possible benefits together. The right makes a recommendation for the narrator without committing to either benefit.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "773b482b8af4e9cfeedb70fb3ecffabb81779539d8929a4171e406a99619bc56",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "keep",
+          "passage": "v2_4",
+          "reading": "primary",
+          "reason": "The left recommends retaining the bow. The right credits a benefit that could be outweighed by the aisle problem. / Acknowledging a benefit of the bow leaves open whether to retain it. The second recommends keeping it. / Acknowledging one benefit of the bow is compatible with dropping it. The right recommends keeping it.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "d722d125d43bc3790dd6bdfdc7a0a0b4f8b0b3e4f204f02e6aef58085b88409e",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "need",
+          "passage": "v2_6",
+          "reading": "primary",
+          "reason": "Both say the junior group needs clocks from its opening month to maintain the pace of play. / Starting immediately and using clocks even during the proposed first-month exemption express the same need for pacing games. / Starting with clocks means using them even during the proposed first-month exemption to maintain the pace of play.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "d56d668dc1374fdb8384040f1defe66f050c2f8e8c16e136e9a3317a18729164",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "wrong",
+          "passage": "v4_4",
+          "reading": "primary",
+          "reason": "The estimate could overstate the repair cost even if a replacement were still cheaper. / An inaccurate estimate for the necessary work does not establish that the repair is cheaper than replacement. / The left compares repair with replacement. The right challenges the estimate without stating which option costs less.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "bbad1029fac3b4f96023e72fda9d04970ed034578c2e8e2abd96cf95b176a18c",
+          "target": "claim"
+        }
+      ],
+      "reviewed": 0.4396825396825397,
+      "run": 2
+    },
+    {
+      "automatic": 0.42698412698412697,
+      "decisions": [
+        {
+          "equivalent": true,
+          "item": "loss",
+          "passage": "v1_3",
+          "reading": "primary",
+          "reason": "The move is to the annex, where fewer available worktables are the stated concern about space for repairs. / The move is to the annex, and the disputed workspace is table space for repairs. Both describe a shortage that would hamper the work. / The move is to the annex, where the disputed loss of working space is the reduction in tables available for repairs.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "6afe104879d93778a37db223fa2f8602a179ac1acb4e478f7d720a7c267fe0fc",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "mismatch",
+          "passage": "v1_3",
+          "reading": "primary",
+          "reason": "A poor fit alone does not specify both early idle time and pressure after the bus arrives. / A poor fit alone does not specify both early idleness and a rush after the bus arrives. / The right specifies both early idleness and time pressure after the bus arrives. The general mismatch alone does not require both.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "e52ece872e74e1691a994770a514a34aafb2b926a22c5c2b76a01160d5e1067b",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "distress",
+          "passage": "v1_4",
+          "reading": "primary",
+          "reason": "The stars are the decoration on the jeans, and both locate the son's discomfort in wearing them in public. / The stars are the decoration on the jeans, and both locate the son's discomfort in wearing them in public. / The stars are the decoration on the jeans, and both locate the son's discomfort in wearing them publicly.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "17c4dda4e0d1b0a5e515b9e4e0645fc44519a93cec0b9f1fa9b271a7212a36b7",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "risk",
+          "passage": "v2_1",
+          "reading": "primary",
+          "reason": "Only the left specifies a substantial proportion at risk. The right also specifies opening business as the delay. / The first specifies a substantial share and covers delays generally. The second singles out opening business and leaves the scale unspecified. / The right adds a substantial proportion at risk and broadens the trigger from opening business to delay generally.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "71485e0ad026f726b905f565b59fde9df6afe01c57f0ebad4f06108c8c17ca83",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "uncertainty",
+          "passage": "v2_2",
+          "reading": "primary",
+          "reason": "The collection deadline is the end of the three-week period, and both say students cannot reliably determine it. / The collection deadline is the end of the period students cannot reliably determine. / The collection deadline is the end of the three-week period, which students cannot reliably determine.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "00201499e7c0d568d948e88c50e83db7cd835a17db7bf6034b8789dc35194fc5",
+          "target": "claim"
+        },
+        {
+          "equivalent": true,
+          "item": "need",
+          "passage": "v2_6",
+          "reading": "primary",
+          "reason": "The proposal concerns the opening month, when both claims treat clocks as necessary to keep play moving. / The proposed clock-free period is the first month. Both say clocks are indispensable for maintaining pace during that period. / In the debate over the first month, needing clocks to sustain play means there is no workable substitute during that period.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "db51659e289fd9ab5b822adbd496fe73bd7d6b7d5646a7b058e289ac91db4e51",
+          "target": "claim"
+        },
+        {
+          "equivalent": false,
+          "item": "wrong",
+          "passage": "v4_4",
+          "reading": "primary",
+          "reason": "The left compares actual repair and replacement prices. The right only disputes the estimate used for repairs. / The brother's quote could overstate the work needed while the actual cost still exceeded the price of a new plane. / An inaccurate estimate need not reverse the cost comparison between repair and replacement.",
+          "reviewed_on": "2026-12-29",
+          "reviewer": "3 unanimous GPT-6.3 Astra reviewers",
+          "revision": "a2e8e3cdece1b1e37871ba97b9abeb9b4d3fd299e0848c80e25c91e0e3b64487",
+          "target": "claim"
+        }
+      ],
+      "reviewed": 0.45476190476190476,
+      "run": 3
+    }
+  ],
+  "reviewed": {
+    "answered": 555,
+    "decisive": 459,
+    "decisive_correct": 178,
+    "false_accepts": 70,
+    "macro": 0.43197278911564624,
+    "macro_path": 0.4746787603930461,
+    "macro_verdict": 0.7432728647014362,
+    "meaning": 411,
+    "negatives": 555,
+    "passed": 307,
+    "paths": 338,
+    "probes": 753,
+    "right_verdict_wrong_path": 210,
+    "unassessed": 276,
+    "verdicts": 548
+  },
+  "status": {
+    "different": 9,
+    "equivalent": 8,
+    "split": 4
+  }
+}

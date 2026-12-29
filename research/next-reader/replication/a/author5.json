@@ -1,0 +1,811 @@
+[
+  {
+    "topic": "ferry_film",
+    "genre": "article",
+    "lines": {
+      "tally": "There were 38 ferry passengers in the audience at Thursday's documentary, by the projectionist's tally.",
+      "usher": "An usher disputes the tally because the projectionist counted everyone in a blue jacket as a ferry passenger.",
+      "tickets": "A separate box office report lists 38 people who redeemed a ferry ticket for admission that night.",
+      "capacity": "The little hall seats just sixty.",
+      "majority": "So ferry riders probably account for more than half the house at the Thursday show.",
+      "schedule": "The winter timetable moves the last boat home to ten minutes before the closing credits.",
+      "move": "With so much of the audience facing a choice between the ending and a ride home, the cinema should bring the Thursday show forward."
+    },
+    "thesis": "move",
+    "rationale": "The usher challenges the projectionist’s evidence for the count, leaving the same number independently inferable from redemptions. Either way the hall’s capacity puts that count above half, and the last boat gives the majority a reason to need an earlier show.",
+    "steps": {
+      "recount": {
+        "conclusion": "tally",
+        "premises": [
+          "tickets"
+        ]
+      },
+      "estimate": {
+        "conclusion": "majority",
+        "premises": [
+          "tally",
+          "capacity"
+        ]
+      },
+      "reschedule": {
+        "conclusion": "move",
+        "premises": [
+          "majority",
+          "schedule"
+        ]
+      }
+    },
+    "objections": {
+      "challenge": {
+        "by": "usher",
+        "kind": "undermine",
+        "target": "tally"
+      }
+    },
+    "states": {
+      "original": {
+        "expected": "conditional",
+        "grants": [
+          "tally",
+          "capacity",
+          "schedule"
+        ]
+      },
+      "disputed": {
+        "expected": "unsupported",
+        "grants": [
+          "tally",
+          "capacity",
+          "schedule",
+          "usher"
+        ]
+      },
+      "confirmed": {
+        "expected": "conditional",
+        "grants": [
+          "tally",
+          "capacity",
+          "schedule",
+          "usher",
+          "tickets"
+        ]
+      },
+      "both": {
+        "expected": "conditional",
+        "grants": [
+          "tally",
+          "capacity",
+          "schedule",
+          "tickets"
+        ]
+      },
+      "no_boat_time": {
+        "expected": "unsupported",
+        "grants": [
+          "tally",
+          "capacity",
+          "tickets"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "original",
+        "disputed"
+      ],
+      [
+        "disputed",
+        "confirmed"
+      ],
+      [
+        "original",
+        "both"
+      ],
+      [
+        "both",
+        "confirmed"
+      ],
+      [
+        "both",
+        "no_boat_time"
+      ]
+    ],
+    "modality": {
+      "majority": "likely"
+    }
+  },
+  {
+    "topic": "lantern_route",
+    "genre": "article",
+    "lines": {
+      "stay": "The lantern parade belongs on Foundry Lane again this autumn.",
+      "bid": "Shopkeepers on High Street have put in a bid to host it.",
+      "sketch": "Their own sketch takes the tallest lanterns under a string of lights a foot lower than the lantern frames.",
+      "clearance": "Foundry Lane is the only one of the two routes with clearance for the whole procession.",
+      "drums": "There is also the matter of the drums.",
+      "checks": "Last year's sound checks showed that only on Foundry Lane could the children at the back hear the drummer out front.",
+      "rhythm": "Being able to keep the entire line in step would be reason enough to stay put."
+    },
+    "thesis": "stay",
+    "rationale": "The rival bid sets the context for the sketch, which rules out High Street given the implied adequacy of the previous route. The closing sentence licenses a separate argument from the children’s ability to hear the beat.",
+    "steps": {
+      "compare": {
+        "conclusion": "clearance",
+        "premises": [
+          "sketch",
+          "fits"
+        ]
+      },
+      "choose": {
+        "conclusion": "stay",
+        "premises": [
+          "clearance"
+        ]
+      },
+      "march": {
+        "conclusion": "stay",
+        "premises": [
+          "checks"
+        ],
+        "warrant": "rhythm"
+      }
+    },
+    "objections": {},
+    "states": {
+      "both": {
+        "expected": "conditional",
+        "grants": [
+          "sketch",
+          "fits",
+          "checks"
+        ]
+      },
+      "space": {
+        "expected": "conditional",
+        "grants": [
+          "sketch",
+          "fits"
+        ]
+      },
+      "sound": {
+        "expected": "conditional",
+        "grants": [
+          "checks"
+        ]
+      },
+      "unknown": {
+        "expected": "unsupported",
+        "grants": [
+          "sketch"
+        ]
+      },
+      "unverified": {
+        "expected": "conditional",
+        "grants": [
+          "sketch",
+          "checks"
+        ]
+      },
+      "previous": {
+        "expected": "unsupported",
+        "grants": [
+          "fits"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "both",
+        "space"
+      ],
+      [
+        "both",
+        "sound"
+      ],
+      [
+        "space",
+        "unknown"
+      ],
+      [
+        "space",
+        "previous"
+      ],
+      [
+        "unknown",
+        "unverified"
+      ],
+      [
+        "unverified",
+        "both"
+      ]
+    ],
+    "background": [
+      "bid",
+      "drums"
+    ],
+    "implicit": {
+      "fits": "The entire procession can pass along Foundry Lane."
+    }
+  },
+  {
+    "topic": "paddle_pledge",
+    "genre": "essay",
+    "lines": {
+      "promise": "I promised Nell the first Saturday in June would be her turn with my canoe.",
+      "lunch": "We even settled on a lunch of cold sausages and little yellow plums.",
+      "priority": "A promise to lend a friend something for a particular day ought to come ahead of any later chance to rent it out.",
+      "offer": "Yesterday the fishing lodge offered me eighty dollars for that very Saturday.",
+      "owe": "I owe Nell the canoe that day.",
+      "release": "My brother thinks I'm free to take the money because Nell has released me from my promise.",
+      "message": "I read him the rest of her message, where she says the only thing she's letting me off is packing lunch."
+    },
+    "thesis": "owe",
+    "rationale": "The priority rule applies to the dated promise and the competing offer together. The brother’s asserted freedom to rent directly contradicts the obligation, and the rest of Nell’s message contradicts his reading of the release.",
+    "steps": {
+      "prefer": {
+        "conclusion": "owe",
+        "premises": [
+          "promise",
+          "offer"
+        ],
+        "warrant": "priority"
+      }
+    },
+    "objections": {
+      "excuse": {
+        "by": "release",
+        "kind": "rebut",
+        "target": "owe"
+      },
+      "correct": {
+        "by": "message",
+        "kind": "rebut",
+        "target": "release"
+      }
+    },
+    "states": {
+      "base": {
+        "expected": "conditional",
+        "grants": [
+          "promise",
+          "offer"
+        ]
+      },
+      "challenged": {
+        "expected": "defeated",
+        "grants": [
+          "promise",
+          "offer",
+          "release"
+        ]
+      },
+      "answered": {
+        "expected": "conditional",
+        "grants": [
+          "promise",
+          "offer",
+          "release",
+          "message"
+        ]
+      },
+      "missing": {
+        "expected": "unsupported",
+        "grants": [
+          "offer",
+          "release",
+          "message"
+        ]
+      },
+      "uncontested": {
+        "expected": "unsupported",
+        "grants": [
+          "offer"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "challenged"
+      ],
+      [
+        "challenged",
+        "answered"
+      ],
+      [
+        "base",
+        "answered"
+      ],
+      [
+        "answered",
+        "missing"
+      ],
+      [
+        "missing",
+        "uncontested"
+      ]
+    ],
+    "background": [
+      "lunch"
+    ]
+  },
+  {
+    "topic": "radio_repeats",
+    "genre": "essay",
+    "lines": {
+      "tape": "I used to tape the midnight gardening hour on a machine that chewed up every third cassette.",
+      "sample": "Of the twenty callers I heard over the past month, fifteen said they worked nights.",
+      "audience": "I suspect most of the show's listeners are night workers.",
+      "bias": "My sister says the phone line opens only at midnight, giving night workers a better shot at getting through whatever the audience looks like.",
+      "draw": "In fact the producer draws those calls at random from messages left at any hour by listeners to the weekly podcast as well as the broadcast.",
+      "habit": "The host still gives every planting demonstration in terms of what you can do before you leave for work at eight in the morning.",
+      "pitch": "If my hunch about the audience is right, that habit makes this a rather poorly pitched show."
+    },
+    "thesis": "pitch",
+    "rationale": "The midnight restriction would distort the inference from callers to listeners even if the reported count were accurate, and the producer’s method contradicts that restriction. I read the closing conditional as an assessment requiring both the suspected audience and the host’s habit.",
+    "steps": {
+      "generalize": {
+        "conclusion": "audience",
+        "premises": [
+          "sample"
+        ]
+      },
+      "assess": {
+        "conclusion": "pitch",
+        "premises": [
+          "audience",
+          "habit"
+        ]
+      }
+    },
+    "objections": {
+      "selection": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "generalize"
+      },
+      "correction": {
+        "by": "draw",
+        "kind": "rebut",
+        "target": "bias"
+      }
+    },
+    "states": {
+      "base": {
+        "expected": "conditional",
+        "grants": [
+          "sample",
+          "habit"
+        ]
+      },
+      "biased": {
+        "expected": "unsupported",
+        "grants": [
+          "sample",
+          "habit",
+          "bias"
+        ]
+      },
+      "repaired": {
+        "expected": "conditional",
+        "grants": [
+          "sample",
+          "habit",
+          "bias",
+          "draw"
+        ]
+      },
+      "independent": {
+        "expected": "conditional",
+        "grants": [
+          "audience",
+          "habit",
+          "bias"
+        ]
+      },
+      "no_habit": {
+        "expected": "unsupported",
+        "grants": [
+          "sample",
+          "bias",
+          "draw"
+        ]
+      },
+      "no_sample": {
+        "expected": "unsupported",
+        "grants": [
+          "habit",
+          "bias",
+          "draw"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "biased"
+      ],
+      [
+        "biased",
+        "repaired"
+      ],
+      [
+        "biased",
+        "independent"
+      ],
+      [
+        "repaired",
+        "independent"
+      ],
+      [
+        "repaired",
+        "no_habit"
+      ],
+      [
+        "repaired",
+        "no_sample"
+      ]
+    ],
+    "background": [
+      "tape"
+    ],
+    "modality": {
+      "audience": "plausible"
+    }
+  },
+  {
+    "topic": "quarry_walk",
+    "genre": "essay",
+    "lines": {
+      "prints": "At the top of the quarry steps yesterday I found a fresh line of muddy paw prints.",
+      "direction": "Every print pointed downhill towards the little beach.",
+      "dog": "A dog may have gone down to the water that morning.",
+      "fence": "The sign at the gate says the beach has been fenced off to dogs all week.",
+      "gap": "I wonder if there's a gap in that new fence.",
+      "photo": "What really sold me on the possibility was a photograph my niece took from her kayak of daylight between two boards at sand level."
+    },
+    "thesis": "gap",
+    "rationale": "The fresh tracks and their direction suggest a dog descended, which raises the question of a gap given the reported barrier. I read the final reference to a possibility as referring to the immediately preceding gap, for which the photograph supplies independent evidence.",
+    "steps": {
+      "trace": {
+        "conclusion": "dog",
+        "premises": [
+          "prints",
+          "direction"
+        ]
+      },
+      "explain": {
+        "conclusion": "gap",
+        "premises": [
+          "dog",
+          "fence"
+        ]
+      },
+      "observe": {
+        "conclusion": "gap",
+        "premises": [
+          "photo"
+        ]
+      }
+    },
+    "objections": {},
+    "states": {
+      "trail": {
+        "expected": "conditional",
+        "grants": [
+          "prints",
+          "direction",
+          "fence"
+        ]
+      },
+      "unclear": {
+        "expected": "unsupported",
+        "grants": [
+          "prints",
+          "fence"
+        ]
+      },
+      "no_barrier": {
+        "expected": "unsupported",
+        "grants": [
+          "prints",
+          "direction"
+        ]
+      },
+      "both": {
+        "expected": "conditional",
+        "grants": [
+          "prints",
+          "direction",
+          "fence",
+          "photo"
+        ]
+      },
+      "picture": {
+        "expected": "conditional",
+        "grants": [
+          "photo"
+        ]
+      },
+      "undated": {
+        "expected": "unsupported",
+        "grants": [
+          "direction",
+          "fence"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "trail",
+        "unclear"
+      ],
+      [
+        "trail",
+        "no_barrier"
+      ],
+      [
+        "trail",
+        "both"
+      ],
+      [
+        "both",
+        "picture"
+      ],
+      [
+        "trail",
+        "undated"
+      ],
+      [
+        "unclear",
+        "picture"
+      ]
+    ],
+    "modality": {
+      "dog": "possible",
+      "gap": "possible"
+    }
+  },
+  {
+    "topic": "chess_draw",
+    "genre": "debate",
+    "lines": {
+      "room": "Alma: I'd put the junior chess final in the reading room.",
+      "silence": "Alma: It's the only room where we can guarantee silence for the full two hours.",
+      "cannot": "Ben: We absolutely cannot hold the final there.",
+      "booking": "Ben: According to the yellow slip on the desk, the reading circle has an exclusive booking for the afternoon.",
+      "date": "Alma: The date on that slip is for next Sunday, so it tells us nothing about this weekend.",
+      "ban": "Ben: Well, the librarian has also posted a notice on the door expressly banning games in there this weekend."
+    },
+    "thesis": "room",
+    "rationale": "Silence supports Alma’s choice, while either an exclusive booking or a ban supports Ben’s categorical objection to that choice. The wrong date discredits the slip as evidence for a current booking and leaves the door notice untouched.",
+    "steps": {
+      "select": {
+        "conclusion": "room",
+        "premises": [
+          "silence"
+        ]
+      },
+      "reservation": {
+        "conclusion": "cannot",
+        "premises": [
+          "booking"
+        ]
+      },
+      "prohibit": {
+        "conclusion": "cannot",
+        "premises": [
+          "ban"
+        ]
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "cannot",
+        "kind": "rebut",
+        "target": "room"
+      },
+      "wrong_week": {
+        "by": "date",
+        "kind": "undermine",
+        "target": "booking"
+      }
+    },
+    "states": {
+      "quiet": {
+        "expected": "conditional",
+        "grants": [
+          "silence"
+        ]
+      },
+      "reserved": {
+        "expected": "defeated",
+        "grants": [
+          "silence",
+          "booking"
+        ]
+      },
+      "corrected": {
+        "expected": "conditional",
+        "grants": [
+          "silence",
+          "booking",
+          "date"
+        ]
+      },
+      "posted": {
+        "expected": "defeated",
+        "grants": [
+          "silence",
+          "booking",
+          "date",
+          "ban"
+        ]
+      },
+      "both": {
+        "expected": "defeated",
+        "grants": [
+          "silence",
+          "booking",
+          "ban"
+        ]
+      },
+      "unmotivated": {
+        "expected": "unsupported",
+        "grants": [
+          "booking",
+          "date"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "quiet",
+        "reserved"
+      ],
+      [
+        "reserved",
+        "corrected"
+      ],
+      [
+        "corrected",
+        "posted"
+      ],
+      [
+        "both",
+        "posted"
+      ],
+      [
+        "reserved",
+        "both"
+      ],
+      [
+        "corrected",
+        "unmotivated"
+      ]
+    ]
+  },
+  {
+    "topic": "rink_pass",
+    "genre": "debate",
+    "lines": {
+      "price": "Mo: The rink wants forty dollars for a winter pass this year.",
+      "ticket": "Mo: A ticket at the window is still five dollars a visit.",
+      "threshold": "Jo: So it takes nine visits before the pass actually saves you money.",
+      "diary": "Mo: Your skate diary shows twelve outings last winter, even with that week away in January.",
+      "forecast": "Mo: You'll probably clear nine visits again.",
+      "buy": "Mo: On price alone I'd say you should buy the pass.",
+      "shift": "Jo: Last winter is a rotten guide because my new shift covers every evening the rink opens."
+    },
+    "thesis": "buy",
+    "rationale": "The two prices establish the savings threshold, which combines with the forecast to support buying. Jo explicitly challenges the use of last winter to predict visits, leaving both the diary and an independently granted forecast available.",
+    "steps": {
+      "calculate": {
+        "conclusion": "threshold",
+        "premises": [
+          "price",
+          "ticket"
+        ]
+      },
+      "predict": {
+        "conclusion": "forecast",
+        "premises": [
+          "diary"
+        ]
+      },
+      "advise": {
+        "conclusion": "buy",
+        "premises": [
+          "threshold",
+          "forecast"
+        ]
+      }
+    },
+    "objections": {
+      "change": {
+        "by": "shift",
+        "kind": "undercut",
+        "target": "predict"
+      }
+    },
+    "states": {
+      "full": {
+        "expected": "conditional",
+        "grants": [
+          "price",
+          "ticket",
+          "diary"
+        ]
+      },
+      "changed": {
+        "expected": "unsupported",
+        "grants": [
+          "price",
+          "ticket",
+          "diary",
+          "shift"
+        ]
+      },
+      "independent": {
+        "expected": "conditional",
+        "grants": [
+          "price",
+          "ticket",
+          "diary",
+          "shift",
+          "forecast"
+        ]
+      },
+      "no_price": {
+        "expected": "unsupported",
+        "grants": [
+          "ticket",
+          "diary"
+        ]
+      },
+      "no_ticket": {
+        "expected": "unsupported",
+        "grants": [
+          "price",
+          "diary"
+        ]
+      },
+      "accepted": {
+        "expected": "conditional",
+        "grants": [
+          "threshold",
+          "diary"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "full",
+        "changed"
+      ],
+      [
+        "changed",
+        "independent"
+      ],
+      [
+        "full",
+        "independent"
+      ],
+      [
+        "full",
+        "no_price"
+      ],
+      [
+        "full",
+        "no_ticket"
+      ],
+      [
+        "accepted",
+        "full"
+      ]
+    ],
+    "modality": {
+      "forecast": "likely"
+    }
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "source": {"text": "Move the workshop indoors. Rain is forecast. Bea says nobody has a key. I picked up a key this morning."},
+  "responses": {
+    "D": {
+      "interpretation": "The rain supports the move. The key answers Bea's objection to moving indoors.",
+      "graph": {
+        "thesis": "move",
+        "claims": {
+          "move": {"quote": "Move the workshop indoors."},
+          "rain": {"quote": "Rain is forecast."},
+          "no_key": {"quote": "Bea says nobody has a key."},
+          "key": {"quote": "I picked up a key this morning."}
+        },
+        "steps": {"shelter": {"premises": ["rain"], "conclusion": "move"}},
+        "objections": {
+          "access": {"by": "no_key", "kind": "rebut", "target": "move"},
+          "answer": {"by": "key", "kind": "undercut", "target": "shelter"}
+        }
+      },
+      "tests": [
+        {"grants": ["rain"], "expected": "conditional"},
+        {"grants": ["rain", "no_key"], "expected": "defeated"},
+        {"grants": ["rain", "no_key", "key"], "expected": "conditional"},
+        {"grants": ["key"], "expected": "unsupported"}
+      ]
+    },
+    "R": {
+      "interpretation": "The key answers the concern about access. It leaves the forecast intact.",
+      "graph": {
+        "thesis": "move",
+        "claims": {
+          "move": {"quote": "Move the workshop indoors."},
+          "rain": {"quote": "Rain is forecast."},
+          "no_key": {"quote": "Bea says nobody has a key."},
+          "key": {"quote": "I picked up a key this morning."}
+        },
+        "steps": {"shelter": {"premises": ["rain"], "conclusion": "move"}},
+        "objections": {
+          "access": {"by": "no_key", "kind": "rebut", "target": "move"},
+          "answer": {"by": "key", "kind": "rebut", "target": "no_key"}
+        }
+      },
+      "tests": [
+        {"grants": ["rain"], "expected": "conditional"},
+        {"grants": ["rain", "no_key"], "expected": "defeated"},
+        {"grants": ["rain", "no_key", "key"], "expected": "conditional"},
+        {"grants": ["key"], "expected": "unsupported"}
+      ]
+    }
+  }
+}

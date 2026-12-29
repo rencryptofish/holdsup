@@ -1,0 +1,7 @@
+# Choosing the reader for the blind comparison
+
+We examined three sets of development results before choosing a fourth and final direct prompt. The earlier candidates are preserved with every output. The test set from six new authors has passed mechanical checks. Its prose, reference graphs and predictions have not been inspected by the coordinator. The later test will use all 42 cases.
+
+Before scoring the fourth development run, the choice is to rank the four direct strategies by three-run mean full fidelity over all 42 known passages, with equal weight per passage. Require the new reader to improve full fidelity and exact paths over the prior GPT-6.3 revised prompt on each known set. Prefer the higher exact path score when full scores tie. Keep the two collections separate in reporting. The exploratory rewrites of saved answers never enter selection. Record the winning prompt and the fresh suite fingerprints before collecting test answers.
+
+The comparison on fresh passages is between the winning prompt and the prior revised prompt with identical worked examples, batch ordering, reader model, effort, and certainty review. Keep three matched runs in each arm. Store all drafts before generating reviews. Score only after both arms are collected. Inspect the combined heuristic proposal separately as a diagnostic. No results from the fresh collection may select the prompt or change the v1 scorer.

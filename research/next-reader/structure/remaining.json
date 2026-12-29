@@ -1,0 +1,334 @@
+{
+  "gpt-6.3.existing.roles": {
+    "graphs": 54,
+    "support_differences": [
+      {
+        "expected": [
+          "petition [] -> claim",
+          "traffic [typical] -> claim"
+        ],
+        "observed": [
+          "petition [] -> claim",
+          "traffic [] -> claim"
+        ],
+        "passage": "a03",
+        "run": 1
+      },
+      {
+        "expected": [
+          "petition [] -> claim",
+          "traffic [typical] -> claim"
+        ],
+        "observed": [
+          "petition [] -> claim",
+          "traffic [] -> claim"
+        ],
+        "passage": "a03",
+        "run": 2
+      },
+      {
+        "expected": [
+          "petition [] -> claim",
+          "traffic [typical] -> claim"
+        ],
+        "observed": [
+          "petition [] -> claim",
+          "traffic [] -> claim"
+        ],
+        "passage": "a03",
+        "run": 3
+      },
+      {
+        "expected": [
+          "crowd [sample] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "observed": [
+          "crowd [] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "passage": "e01",
+        "run": 1
+      },
+      {
+        "expected": [
+          "crowd [sample] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "observed": [
+          "crowd [] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "passage": "e01",
+        "run": 2
+      },
+      {
+        "expected": [
+          "crowd [sample] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "observed": [
+          "crowd [] -> forecast",
+          "forecast [] -> claim",
+          "pledge [] -> claim"
+        ],
+        "passage": "e01",
+        "run": 3
+      },
+      {
+        "expected": [
+          "yield [comparable] -> claim"
+        ],
+        "observed": [
+          "yield [] -> claim"
+        ],
+        "passage": "e03",
+        "run": 1
+      },
+      {
+        "expected": [
+          "yield [comparable] -> claim"
+        ],
+        "observed": [
+          "yield [] -> claim"
+        ],
+        "passage": "e03",
+        "run": 2
+      },
+      {
+        "expected": [
+          "yield [comparable] -> claim"
+        ],
+        "observed": [
+          "yield [] -> claim"
+        ],
+        "passage": "e03",
+        "run": 3
+      },
+      {
+        "expected": [
+          "reach [] -> claim",
+          "receipts [distinct] -> reach",
+          "witness [] -> reach"
+        ],
+        "observed": [
+          "reach [] -> claim",
+          "receipts [] -> reach",
+          "witness [] -> reach"
+        ],
+        "passage": "e05",
+        "run": 1
+      },
+      {
+        "expected": [
+          "reach [] -> claim",
+          "receipts [distinct] -> reach",
+          "witness [] -> reach"
+        ],
+        "observed": [
+          "reach [] -> claim",
+          "receipts [] -> reach",
+          "witness [] -> reach"
+        ],
+        "passage": "e05",
+        "run": 2
+      },
+      {
+        "expected": [
+          "reach [] -> claim",
+          "receipts [distinct] -> reach",
+          "witness [] -> reach"
+        ],
+        "observed": [
+          "reach [] -> claim",
+          "receipts [] -> reach",
+          "witness [] -> reach"
+        ],
+        "passage": "e05",
+        "run": 3
+      },
+      {
+        "expected": [
+          "line [typical] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "observed": [
+          "line [] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "passage": "b02",
+        "run": 1
+      },
+      {
+        "expected": [
+          "line [typical] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "observed": [
+          "line [] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "passage": "b02",
+        "run": 2
+      },
+      {
+        "expected": [
+          "line [typical] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "observed": [
+          "line [] -> normal",
+          "normal [] -> claim",
+          "orders [] -> claim"
+        ],
+        "passage": "b02",
+        "run": 3
+      },
+      {
+        "expected": [
+          "residents + rights [] -> claim"
+        ],
+        "observed": [
+          "extra:c7 + residents + rights [] -> claim"
+        ],
+        "passage": "b05",
+        "run": 3
+      }
+    ]
+  },
+  "gpt-6.3.natural.roles": {
+    "graphs": 72,
+    "support_differences": [
+      {
+        "expected": [
+          "beginners [] -> cause",
+          "jump [] -> cause",
+          "pact + press [] -> rival"
+        ],
+        "observed": [
+          "beginners [] -> cause",
+          "jump + pact + press [] -> rival",
+          "jump [] -> cause"
+        ],
+        "passage": "a04",
+        "run": 1
+      },
+      {
+        "expected": [
+          "beginners [] -> cause",
+          "jump [] -> cause",
+          "pact + press [] -> rival"
+        ],
+        "observed": [
+          "beginners [] -> cause",
+          "jump + pact + press [] -> rival",
+          "jump [] -> cause"
+        ],
+        "passage": "a04",
+        "run": 2
+      },
+      {
+        "expected": [
+          "closed + locked [] -> reject",
+          "poll [] -> choose"
+        ],
+        "observed": [
+          "closed + locked [] -> reject",
+          "extra:c3 [] -> extra:c10",
+          "poll [] -> choose"
+        ],
+        "passage": "a09",
+        "run": 1
+      },
+      {
+        "expected": [
+          "member + rule + total [] -> entitle",
+          "sky + snow [] -> total"
+        ],
+        "observed": [
+          "extra:c1 + sky + snow [] -> total",
+          "member + rule + total [] -> entitle"
+        ],
+        "passage": "a11",
+        "run": 2
+      },
+      {
+        "expected": [
+          "field + kit + nell [] -> leader",
+          "leader + promise [] -> start"
+        ],
+        "observed": [
+          "kit + nell [] -> leader",
+          "leader + promise [] -> start"
+        ],
+        "passage": "b07",
+        "run": 3
+      },
+      {
+        "expected": [
+          "bayside + rooks [] -> better",
+          "better + rule + tied [] -> place"
+        ],
+        "observed": [
+          "bayside + rooks [] -> better",
+          "better + rule + tied [] -> place",
+          "extra:c10 [] -> extra:c7"
+        ],
+        "passage": "b11",
+        "run": 1
+      },
+      {
+        "expected": [
+          "gap + restricted [] -> shortage",
+          "laptops + pupils [] -> gap",
+          "late [] -> delay"
+        ],
+        "observed": [
+          "gap [] -> shortage",
+          "laptops + pupils + restricted [] -> gap",
+          "late [] -> delay"
+        ],
+        "passage": "b12",
+        "run": 1
+      },
+      {
+        "expected": [
+          "gap + restricted [] -> shortage",
+          "laptops + pupils [] -> gap",
+          "late [] -> delay"
+        ],
+        "observed": [
+          "gap + restricted [] -> shortage",
+          "laptops + pupils + restricted [] -> gap",
+          "late [] -> delay"
+        ],
+        "passage": "b12",
+        "run": 2
+      },
+      {
+        "expected": [
+          "gap + restricted [] -> shortage",
+          "laptops + pupils [] -> gap",
+          "late [] -> delay"
+        ],
+        "observed": [
+          "gap [] -> shortage",
+          "laptops + pupils + restricted [] -> gap",
+          "late [] -> delay"
+        ],
+        "passage": "b12",
+        "run": 3
+      }
+    ]
+  }
+}

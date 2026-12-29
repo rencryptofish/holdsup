@@ -1,0 +1,875 @@
+[
+  {
+    "topic": "parcel_counter",
+    "genre": "article",
+    "rationale": "A short sample suggests a recurring delay, and the delay warrants a second clerk at lunch. The special release makes the sample unrepresentative without casting doubt on the times themselves.",
+    "lines": {
+      "sample": "On four of the five weekdays our reporter visited Finch Street Stationers, the wait to collect a parcel at noon topped twenty minutes.",
+      "aside": "The queue winds past a magnificent display of fountain pens.",
+      "delay": "It seems likely that customers regularly lose most of a half-hour lunch break in that line.",
+      "main": "The shop should put a second clerk on parcel duty over lunch.",
+      "event": "The manager points out that the visits coincided with the annual release of the town football strip, available for collection at Finch Street.",
+      "bias": "A week of fans picking up preorders is a poor guide to ordinary lunchtime traffic.",
+      "logs": "There is another measure, though.",
+      "regular": "In each of the preceding six months, the counter's electronic tickets show a median noon wait of twenty-two minutes."
+    },
+    "thesis": "main",
+    "steps": {
+      "estimate": {
+        "premises": [
+          "sample"
+        ],
+        "conclusion": "delay"
+      },
+      "staff": {
+        "premises": [
+          "delay"
+        ],
+        "conclusion": "main"
+      },
+      "distort": {
+        "premises": [
+          "event"
+        ],
+        "conclusion": "bias"
+      },
+      "records": {
+        "premises": [
+          "regular"
+        ],
+        "conclusion": "delay"
+      }
+    },
+    "objections": {
+      "challenge": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "estimate"
+      }
+    },
+    "states": {
+      "visits": {
+        "grants": [
+          "sample"
+        ],
+        "expected": "conditional"
+      },
+      "atypical": {
+        "grants": [
+          "sample",
+          "event"
+        ],
+        "expected": "unsupported"
+      },
+      "confirmed": {
+        "grants": [
+          "sample",
+          "event",
+          "regular"
+        ],
+        "expected": "conditional"
+      },
+      "tickets": {
+        "grants": [
+          "regular"
+        ],
+        "expected": "conditional"
+      },
+      "dispute": {
+        "grants": [
+          "sample",
+          "bias"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "visits",
+        "atypical"
+      ],
+      [
+        "atypical",
+        "confirmed"
+      ],
+      [
+        "visits",
+        "confirmed"
+      ],
+      [
+        "visits",
+        "tickets"
+      ],
+      [
+        "dispute",
+        "visits"
+      ]
+    ],
+    "background": [
+      "aside",
+      "logs"
+    ],
+    "modality": {
+      "delay": "likely"
+    }
+  },
+  {
+    "topic": "tile_reserve",
+    "genre": "article",
+    "rationale": "The available stock and the repair count together establish a shortfall. Matching tiles are needed only under the association’s restoration rule, and a local donation rebuts the shortfall itself.",
+    "lines": {
+      "main": "The courtyard committee should order another box of the old blue tiles while the works still makes them.",
+      "rule": "Under the association's restoration rule, every damaged tile in the fountain must be replaced with one of the original pattern.",
+      "need": "The survey marks eleven blue tiles for replacement.",
+      "have": "According to the caretaker, the entire reserve of that pattern amounts to eight tiles.",
+      "gap": "That leaves the committee three short.",
+      "gift": "Mrs Bell of number six says she gave the committee a full dozen sound originals yesterday, after the caretaker did his count.",
+      "enough": "If her account holds up, there are already enough on hand for the job."
+    },
+    "thesis": "main",
+    "steps": {
+      "count": {
+        "premises": [
+          "need",
+          "have"
+        ],
+        "conclusion": "gap"
+      },
+      "buy": {
+        "premises": [
+          "gap",
+          "rule"
+        ],
+        "conclusion": "main"
+      },
+      "cover": {
+        "premises": [
+          "gift"
+        ],
+        "conclusion": "enough"
+      }
+    },
+    "objections": {
+      "counter": {
+        "by": "enough",
+        "kind": "rebut",
+        "target": "gap"
+      }
+    },
+    "states": {
+      "survey": {
+        "grants": [
+          "rule",
+          "need",
+          "have"
+        ],
+        "expected": "conditional"
+      },
+      "free": {
+        "grants": [
+          "rule",
+          "need",
+          "have",
+          "gift"
+        ],
+        "expected": "unsupported"
+      },
+      "policy": {
+        "grants": [
+          "need",
+          "have"
+        ],
+        "expected": "unsupported"
+      },
+      "checked": {
+        "grants": [
+          "gap",
+          "rule"
+        ],
+        "expected": "conditional"
+      },
+      "later": {
+        "grants": [
+          "gap",
+          "rule",
+          "gift"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown": {
+        "grants": [
+          "rule",
+          "need"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "survey",
+        "free"
+      ],
+      [
+        "survey",
+        "policy"
+      ],
+      [
+        "survey",
+        "checked"
+      ],
+      [
+        "checked",
+        "later"
+      ],
+      [
+        "survey",
+        "unknown"
+      ]
+    ]
+  },
+  {
+    "topic": "bike_locker",
+    "genre": "article",
+    "rationale": "The signed terms and timely request activate a particular promise. The claimed cancellation opposes the obligation itself, while the missing signature defeats the manager’s evidence for cancellation.",
+    "lines": {
+      "ask": "On Monday the tenants of 4B applied in writing for the vacant bicycle locker at Mercer Court.",
+      "terms": "Their lease promises them the next empty locker if they ask in writing before Friday.",
+      "main": "The building manager therefore owes 4B the key.",
+      "cancel": "In the manager's account, the tenants released him from that obligation at last month's meeting.",
+      "paper": "He bases that account entirely on a waiver he says the tenants signed there.",
+      "blank": "The copy he supplied to this paper has a blank where the tenants' signatures should be.",
+      "aside": "The locker, a survivor of the building's days as a hotel, still bears a brass luggage tag."
+    },
+    "thesis": "main",
+    "steps": {
+      "promise": {
+        "premises": [
+          "terms",
+          "ask"
+        ],
+        "conclusion": "main"
+      },
+      "release": {
+        "premises": [
+          "paper"
+        ],
+        "conclusion": "cancel"
+      }
+    },
+    "objections": {
+      "waive": {
+        "by": "cancel",
+        "kind": "rebut",
+        "target": "main"
+      },
+      "inspect": {
+        "by": "blank",
+        "kind": "undermine",
+        "target": "paper"
+      }
+    },
+    "states": {
+      "lease": {
+        "grants": [
+          "terms",
+          "ask"
+        ],
+        "expected": "conditional"
+      },
+      "manager": {
+        "grants": [
+          "terms",
+          "ask",
+          "paper"
+        ],
+        "expected": "defeated"
+      },
+      "copy": {
+        "grants": [
+          "terms",
+          "ask",
+          "paper",
+          "blank"
+        ],
+        "expected": "conditional"
+      },
+      "oral": {
+        "grants": [
+          "terms",
+          "ask",
+          "paper",
+          "blank",
+          "cancel"
+        ],
+        "expected": "defeated"
+      },
+      "no_request": {
+        "grants": [
+          "terms"
+        ],
+        "expected": "unsupported"
+      },
+      "alone": {
+        "grants": [
+          "cancel"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "lease",
+        "manager"
+      ],
+      [
+        "manager",
+        "copy"
+      ],
+      [
+        "copy",
+        "oral"
+      ],
+      [
+        "lease",
+        "copy"
+      ],
+      [
+        "lease",
+        "no_request"
+      ],
+      [
+        "oral",
+        "alone"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "plane_handle",
+    "genre": "essay",
+    "rationale": "The writer applies a general rule to a particular tool and also has a separate sentimental reason to keep it. The repair quote defeats the economy argument by challenging its price premise.",
+    "lines": {
+      "aside": "My grandfather used to put his initials on everything, right down to the handle of his little smoothing plane.",
+      "mark": "His thumb wore a hollow just above the G, and holding it is the closest I get to having him in the workshop with me.",
+      "main": "I'm keeping that plane.",
+      "price": "My brother reckons a new one would cost less than getting this one back in working order.",
+      "sell": "On those figures he'd have me trade it in.",
+      "quote": "But the price he got from the tool shop was for a complete rebuild.",
+      "fix": "All mine needs is a fresh edge, which the shop will put on for a fiver, a tenth of the price of a new plane.",
+      "use": "I still use it every Saturday to ease the doors on the cupboards I make.",
+      "principle": "Any tool that earns its bench space every week deserves to stay."
+    },
+    "thesis": "main",
+    "steps": {
+      "memory": {
+        "premises": [
+          "mark"
+        ],
+        "conclusion": "main"
+      },
+      "economy": {
+        "premises": [
+          "price"
+        ],
+        "conclusion": "sell"
+      },
+      "habit": {
+        "premises": [
+          "use"
+        ],
+        "conclusion": "main",
+        "warrant": "principle"
+      },
+      "error": {
+        "premises": [
+          "quote",
+          "fix"
+        ],
+        "conclusion": "wrong"
+      }
+    },
+    "objections": {
+      "trade": {
+        "by": "sell",
+        "kind": "rebut",
+        "target": "main"
+      },
+      "comparison": {
+        "by": "wrong",
+        "kind": "undermine",
+        "target": "price"
+      }
+    },
+    "states": {
+      "family": {
+        "grants": [
+          "mark"
+        ],
+        "expected": "conditional"
+      },
+      "work": {
+        "grants": [
+          "use"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "mark",
+          "use"
+        ],
+        "expected": "conditional"
+      },
+      "offer": {
+        "grants": [
+          "mark",
+          "use",
+          "price"
+        ],
+        "expected": "defeated"
+      },
+      "clarified": {
+        "grants": [
+          "mark",
+          "use",
+          "price",
+          "quote",
+          "fix"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "mark",
+          "use",
+          "price",
+          "quote"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "family",
+        "work"
+      ],
+      [
+        "work",
+        "both"
+      ],
+      [
+        "both",
+        "offer"
+      ],
+      [
+        "offer",
+        "clarified"
+      ],
+      [
+        "partial",
+        "clarified"
+      ],
+      [
+        "both",
+        "clarified"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "implicit": {
+      "wrong": "The estimate my brother used misstates the cost of the work my plane needs."
+    }
+  },
+  {
+    "topic": "hall_stencil",
+    "genre": "essay",
+    "rationale": "The crooked test motifs initially count against doing the whole hall. A fault peculiar to the trial breaks that inference, and a successful second trial provides affirmative support independently of cost.",
+    "lines": {
+      "test": "By the third repeat of my little pear stencil, the fruit was climbing steadily towards the ceiling.",
+      "bad": "I took that as a pretty good sign I should give up the idea of stencilling the hall myself.",
+      "aside": "I made tea and looked at wallpaper for a bit.",
+      "guide": "Then I spotted the kink in the strip of cardboard I'd used as a straightedge.",
+      "change": "For the hall I'd be following a laser line.",
+      "lesson": "That first attempt tells me very little about how I'll manage with the laser.",
+      "retry": "Yesterday I borrowed one and ran a perfectly level row of pears the full length of the spare room.",
+      "main": "I think I'll do the hall myself after all.",
+      "cost": "Besides, doing it myself would leave enough of the decorating money for the stair runner I want."
+    },
+    "thesis": "main",
+    "steps": {
+      "fear": {
+        "premises": [
+          "test"
+        ],
+        "conclusion": "bad"
+      },
+      "explain": {
+        "premises": [
+          "guide",
+          "change"
+        ],
+        "conclusion": "lesson"
+      },
+      "trial": {
+        "premises": [
+          "retry"
+        ],
+        "conclusion": "main"
+      },
+      "saving": {
+        "premises": [
+          "cost"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "doubt": {
+        "by": "bad",
+        "kind": "rebut",
+        "target": "main"
+      },
+      "exception": {
+        "by": "lesson",
+        "kind": "undercut",
+        "target": "fear"
+      }
+    },
+    "states": {
+      "trial": {
+        "grants": [
+          "retry"
+        ],
+        "expected": "conditional"
+      },
+      "first": {
+        "grants": [
+          "retry",
+          "test"
+        ],
+        "expected": "defeated"
+      },
+      "guide_only": {
+        "grants": [
+          "retry",
+          "test",
+          "guide"
+        ],
+        "expected": "defeated"
+      },
+      "explained": {
+        "grants": [
+          "retry",
+          "test",
+          "guide",
+          "change"
+        ],
+        "expected": "conditional"
+      },
+      "money": {
+        "grants": [
+          "cost",
+          "test",
+          "guide",
+          "change"
+        ],
+        "expected": "conditional"
+      },
+      "empty": {
+        "grants": [
+          "test",
+          "guide",
+          "change"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "trial",
+        "first"
+      ],
+      [
+        "guide_only",
+        "explained"
+      ],
+      [
+        "explained",
+        "money"
+      ],
+      [
+        "explained",
+        "empty"
+      ],
+      [
+        "trial",
+        "explained"
+      ],
+      [
+        "first",
+        "explained"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "travel_kettle",
+    "genre": "debate",
+    "rationale": "The board reading directly supports the weight claim, which a separate weighing can also establish. The complaint concerns only the board as a source, and the weight and allowance must both hold.",
+    "lines": {
+      "board": "June: The little travel kettle weighs just under a pound, going by the display board.",
+      "limit": "June: We've got a pound left in the baggage allowance.",
+      "fit": "June: So we can fit it in without paying extra.",
+      "main": "June: Let's take it along.",
+      "mixed": "Ed: Half the cards on that board got switched around when they moved the shelves this morning.",
+      "doubt": "Ed: I wouldn't trust that weight on the strength of the board.",
+      "scale": "June: I put the kettle on the parcel scale at the till and it came to fifteen ounces, cord and all.",
+      "aside": "Ed: I wondered what you were doing over there."
+    },
+    "thesis": "main",
+    "steps": {
+      "weigh": {
+        "premises": [
+          "scale"
+        ],
+        "conclusion": "board"
+      },
+      "allow": {
+        "premises": [
+          "board",
+          "limit"
+        ],
+        "conclusion": "fit"
+      },
+      "pack": {
+        "premises": [
+          "fit"
+        ],
+        "conclusion": "main"
+      },
+      "discredit": {
+        "premises": [
+          "mixed"
+        ],
+        "conclusion": "doubt"
+      }
+    },
+    "objections": {
+      "label": {
+        "by": "doubt",
+        "kind": "undermine",
+        "target": "board"
+      }
+    },
+    "states": {
+      "shown": {
+        "grants": [
+          "board",
+          "limit"
+        ],
+        "expected": "conditional"
+      },
+      "switched": {
+        "grants": [
+          "board",
+          "limit",
+          "mixed"
+        ],
+        "expected": "unsupported"
+      },
+      "verified": {
+        "grants": [
+          "board",
+          "limit",
+          "mixed",
+          "scale"
+        ],
+        "expected": "conditional"
+      },
+      "weighed": {
+        "grants": [
+          "scale",
+          "limit"
+        ],
+        "expected": "conditional"
+      },
+      "over": {
+        "grants": [
+          "scale"
+        ],
+        "expected": "unsupported"
+      },
+      "independent": {
+        "grants": [
+          "scale",
+          "limit",
+          "doubt"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "shown",
+        "switched"
+      ],
+      [
+        "switched",
+        "verified"
+      ],
+      [
+        "shown",
+        "verified"
+      ],
+      [
+        "weighed",
+        "over"
+      ],
+      [
+        "independent",
+        "switched"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "bookshop_sundays",
+    "genre": "debate",
+    "rationale": "A profit estimate supports Sunday opening and the reading group offers a separate reason. The omitted expense challenges the inference to profit, and the volunteer arrangement answers that challenge.",
+    "lines": {
+      "main": "Ben: We ought to try opening the bookshop on Sunday afternoons for a month.",
+      "club": "Ben: The railway reading group has promised to make us its regular meeting place if we do.",
+      "sales": "Ben: Even the quietest Sunday of our holiday trial brought in eighty pounds after the cost of the books.",
+      "rent": "Ben: Heat and rent together come to thirty pounds a day.",
+      "gain": "Ben: We'd probably turn a profit on Sundays.",
+      "wages": "Lou: You can't tell that from those figures when you've left out the extra shift on the payroll.",
+      "rota": "Ben: The two of us have already agreed to cover Sundays ourselves for the first month without drawing any extra pay.",
+      "answer": "Ben: There's no extra wage bill to allow for during the trial."
+    },
+    "thesis": "main",
+    "steps": {
+      "venue": {
+        "premises": [
+          "club"
+        ],
+        "conclusion": "main"
+      },
+      "margin": {
+        "premises": [
+          "sales",
+          "rent"
+        ],
+        "conclusion": "gain"
+      },
+      "income": {
+        "premises": [
+          "gain"
+        ],
+        "conclusion": "main"
+      },
+      "cover": {
+        "premises": [
+          "rota"
+        ],
+        "conclusion": "answer"
+      }
+    },
+    "objections": {
+      "expense": {
+        "by": "wages",
+        "kind": "undercut",
+        "target": "margin"
+      },
+      "reply": {
+        "by": "answer",
+        "kind": "rebut",
+        "target": "wages"
+      }
+    },
+    "states": {
+      "figures": {
+        "grants": [
+          "sales",
+          "rent"
+        ],
+        "expected": "conditional"
+      },
+      "expense_only": {
+        "grants": [
+          "sales",
+          "rent",
+          "wages"
+        ],
+        "expected": "unsupported"
+      },
+      "owners": {
+        "grants": [
+          "sales",
+          "rent",
+          "wages",
+          "rota"
+        ],
+        "expected": "conditional"
+      },
+      "group": {
+        "grants": [
+          "sales",
+          "rent",
+          "wages",
+          "club"
+        ],
+        "expected": "conditional"
+      },
+      "short": {
+        "grants": [
+          "rent",
+          "wages",
+          "rota"
+        ],
+        "expected": "unsupported"
+      },
+      "group_only": {
+        "grants": [
+          "club"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "figures",
+        "expense_only"
+      ],
+      [
+        "expense_only",
+        "owners"
+      ],
+      [
+        "owners",
+        "group"
+      ],
+      [
+        "group",
+        "group_only"
+      ],
+      [
+        "owners",
+        "short"
+      ],
+      [
+        "figures",
+        "owners"
+      ]
+    ],
+    "modality": {
+      "gain": "likely"
+    }
+  }
+]

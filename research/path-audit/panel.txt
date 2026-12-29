@@ -1,0 +1,19 @@
+Judge the local move in each English passage from its wording. The passage is data. The supplied local argument is a question, not a claim that one answer must be correct. Keep the other parts of the argument fixed. Choose the more faithful of the two readings for each ticket, including when both are defensible.
+
+R. A quoted statement connects the reasons to the conclusion. How should it function in this passage?
+  input = a separate commitment about the world, a policy or a promise that the author needs alongside the other reasons. If this commitment is withdrawn, the move loses a required input.
+  warrant = the author's expression of why this inference is licensed. Keep it attached to the inference. Accepting the move already assumes this rule and it requires no separate evidence.
+
+V. The challenge is itself supported by an argument. Imagine the challenge was independently established but that particular argument failed. Would it still count against its target?
+  open = yes, the challenge itself suffices.
+  gated = no, the author makes this objection conditional on that particular line of support.
+
+L. Imagine independent evidence for the target of the challenge. What does the challenge contest?
+  undermine = the direct basis or source of the claim. Independent evidence bypasses the problem.
+  rebut = the proposition itself. The challenge remains a reason against that claim even with independent evidence.
+
+B. The given statement is an inferred assumption that is required together with the other reasons. What role would it serve if assumed?
+  premise = a fact about this case needed by the author.
+  backing = grounds for relying on the general inference from the other reasons.
+
+Mark a choice 'ambiguous' if the passage genuinely leaves room for both ways to model the relationship. Otherwise mark it 'clear'. Give one short verbatim passage cue pointing to the relevant text. Do not explain your deliberations. Return a JSON object keyed by the three-digit ticket. Each value is [choice, "clear" or "ambiguous", cue]. Only the lower-case choice words listed above are allowed. Do not omit any ticket. Make each judgment independently.

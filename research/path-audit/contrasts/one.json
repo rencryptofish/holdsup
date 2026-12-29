@@ -1,0 +1,122 @@
+[
+  {
+    "genre": "article",
+    "kind": "R",
+    "order": [
+      "p",
+      "change",
+      "q"
+    ],
+    "sentences": {
+      "input": "The fair board has promised a stall this year to every group that gave a free demonstration last year.",
+      "p": "Last year the Hill Street weavers gave a free demonstration on a handloom at the West End Craft Fair.",
+      "q": "The Hill Street weavers should get a stall at this year's fair.",
+      "warrant": "Any group that gives a free demonstration at a craft fair deserves a stall at the next one."
+    },
+    "speakers": {},
+    "topic": "weavers_stall"
+  },
+  {
+    "genre": "essay",
+    "kind": "R",
+    "order": [
+      "q",
+      "p",
+      "change"
+    ],
+    "sentences": {
+      "input": "I promised that dance to whoever taught me the steps.",
+      "p": "She taught me to waltz in her kitchen with the table pushed up against the stove.",
+      "q": "I should save the first waltz at tonight's block party for my sister.",
+      "warrant": "The first waltz of the evening ought to go to the person who taught you the steps."
+    },
+    "speakers": {},
+    "topic": "first_waltz"
+  },
+  {
+    "genre": "essay",
+    "kind": "V",
+    "order": [
+      "p",
+      "q",
+      "t",
+      "change"
+    ],
+    "sentences": {
+      "gated": "I see a clash with the choir in that entry, a strike against the move only if the station's own calendar shows it.",
+      "open": "I see a clash with the choir in that entry, a strike against the move no matter how the clash comes to light.",
+      "p": "Sunlight reaches every easel in the old station's waiting room.",
+      "q": "I'd like to move our Tuesday sketch group there.",
+      "t": "The station's booking calendar lists choir practice in that room at our usual hour."
+    },
+    "speakers": {},
+    "topic": "sketch_group"
+  },
+  {
+    "genre": "debate",
+    "kind": "V",
+    "order": [
+      "q",
+      "p",
+      "t",
+      "change"
+    ],
+    "sentences": {
+      "gated": "That means the quilt's too big, and I'd count that against entering it only if the judge's mat showed it.",
+      "open": "That means the quilt's too big, and I'd count that against entering it no matter how we checked the size.",
+      "p": "Our quilt won the blue ribbon for patchwork at the town fair.",
+      "q": "I think we should enter our quilt in the county show.",
+      "t": "Both ends of our quilt ran past the limit marks when the show judge spread it on the sizing mat."
+    },
+    "speakers": {
+      "change": "Nina",
+      "p": "Jo",
+      "q": "Jo",
+      "t": "Nina"
+    },
+    "topic": "patchwork_quilt"
+  },
+  {
+    "genre": "debate",
+    "kind": "L",
+    "order": [
+      "p",
+      "q",
+      "change",
+      "t"
+    ],
+    "sentences": {
+      "p": "Lena taught the entire spring pottery course on her own, according to the studio register.",
+      "q": "I think Lena should lead our next pottery course.",
+      "rebut": "Lena didn't teach a single lesson in the spring course.",
+      "t": "I took the spring course, and Lena taught every lesson on her own.",
+      "undermine": "The studio register names the person who booked the room, whoever actually taught the class."
+    },
+    "speakers": {
+      "change": "Iris",
+      "p": "Sam",
+      "q": "Sam",
+      "t": "Sam"
+    },
+    "topic": "pottery_teacher"
+  },
+  {
+    "genre": "article",
+    "kind": "L",
+    "order": [
+      "q",
+      "p",
+      "change",
+      "t"
+    ],
+    "sentences": {
+      "p": "Every painting in this year's show sold on opening night, according to the town arts bulletin.",
+      "q": "The Old Depot Gallery should host another watercolor show next spring.",
+      "rebut": "The gallery manager says several paintings remained unsold when the doors closed on opening night.",
+      "t": "The gallery's handwritten receipt book records an opening-night sale for every painting in the show.",
+      "undermine": "The gallery manager says the bulletin counted red dots as sales even though the dots can also mark temporary holds."
+    },
+    "speakers": {},
+    "topic": "watercolor_sales"
+  }
+]

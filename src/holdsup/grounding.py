@@ -559,7 +559,8 @@ def check_passage(
 
 
 _BOUNDARY = re.compile(r"(?<=[.!?])\s+|\n+(?=[\w '.-]{1,60}:\s)")
-_SPEAKER = re.compile(r"(?:^|[.!?]\s+)([\w '.-]{1,60}):\s*")
+# A colon between digits belongs to a time or ratio, even at the start of a line.
+_SPEAKER = re.compile(r"(?:^|[.!?]\s+)([\w '.-]{1,60}):")
 
 
 def _surrounding(text: str, start: int, end: int) -> tuple[int, int]:
@@ -593,8 +594,12 @@ def _inspect(source: Source | None, claim: Claim) -> Grounding:
             left, right = _surrounding(source.text, start, end)
             result.context_start, result.context_end = left, right
             result.context = source.text[left:right]
-            line = source.text[:start].rsplit("\n", 1)[-1]
-            for named in _SPEAKER.finditer(line):
+            line_start = source.text.rfind("\n", 0, start) + 1
+            for named in _SPEAKER.finditer(source.text[line_start:start]):
+                # A quote may itself start immediately after the colon.
+                after = line_start + named.end()
+                if named[1][-1].isdecimal() and source.text[after : after + 1].isdecimal():
+                    continue
                 speaker = named[1].strip()
         else:
             result.location = "ambiguous"

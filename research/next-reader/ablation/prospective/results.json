@@ -1,0 +1,1172 @@
+{
+  "no_tests": {
+    "aggregate": {
+      "answered": 645,
+      "decisive": 489,
+      "decisive_correct": 375,
+      "false_accepts": 26,
+      "macro": 0.79724111866969,
+      "macro_path": 0.8369236583522298,
+      "macro_verdict": 0.9544595616024187,
+      "meaning": 719,
+      "negatives": 645,
+      "passed": 624,
+      "paths": 656,
+      "probes": 789,
+      "right_verdict_wrong_path": 96,
+      "unassessed": 39,
+      "verdicts": 752
+    },
+    "runs": [
+      {
+        "chars": 53238,
+        "passages": {
+          "p1_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_6": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p1_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p2_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_4": {
+            "passed": 0,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_6": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_7": {
+            "passed": 0,
+            "paths": 0,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_1": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_5": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_6": {
+            "passed": 3,
+            "paths": 3,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_7": {
+            "passed": 4,
+            "paths": 4,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p4_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 5
+          },
+          "p4_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p5_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p5_7": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p6_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_3": {
+            "passed": 5,
+            "paths": 5,
+            "status": "scored",
+            "total": 5,
+            "verdicts": 5
+          },
+          "p6_4": {
+            "passed": 0,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_6": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_7": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          }
+        },
+        "revision": "951ef0447e86985ff21e5ce73b83e228f633f128ed7e81e8f1103b4154dbf844",
+        "summary": {
+          "answered": 215,
+          "decisive": 163,
+          "decisive_correct": 122,
+          "false_accepts": 3,
+          "macro": 0.7766439909297053,
+          "macro_path": 0.8242630385487528,
+          "macro_verdict": 0.9852607709750567,
+          "meaning": 244,
+          "negatives": 215,
+          "passed": 203,
+          "paths": 215,
+          "probes": 263,
+          "right_verdict_wrong_path": 44,
+          "unassessed": 13,
+          "verdicts": 259
+        }
+      },
+      {
+        "chars": 52338,
+        "passages": {
+          "p1_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_5": {
+            "passed": 0,
+            "paths": 0,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p1_6": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p2_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_5": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p2_6": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_7": {
+            "passed": 0,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_1": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_6": {
+            "passed": 3,
+            "paths": 3,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_7": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 2
+          },
+          "p4_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 5
+          },
+          "p4_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p5_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_2": {
+            "passed": 3,
+            "paths": 3,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p5_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p5_7": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p6_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_3": {
+            "passed": 5,
+            "paths": 5,
+            "status": "scored",
+            "total": 5,
+            "verdicts": 5
+          },
+          "p6_4": {
+            "passed": 0,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_6": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_7": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          }
+        },
+        "revision": "323b23dfc6cbb823988e1184f93d6e753edc6c93e5dffc9f2e6b9f1b2f0e317e",
+        "summary": {
+          "answered": 215,
+          "decisive": 163,
+          "decisive_correct": 124,
+          "false_accepts": 6,
+          "macro": 0.7902494331065759,
+          "macro_path": 0.8378684807256236,
+          "macro_verdict": 0.9603174603174603,
+          "meaning": 238,
+          "negatives": 215,
+          "passed": 206,
+          "paths": 219,
+          "probes": 263,
+          "right_verdict_wrong_path": 33,
+          "unassessed": 19,
+          "verdicts": 252
+        }
+      },
+      {
+        "chars": 52442,
+        "passages": {
+          "p1_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p1_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_6": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p1_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p2_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_6": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p2_7": {
+            "passed": 0,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_1": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_2": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_4": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p3_6": {
+            "passed": 3,
+            "paths": 3,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p3_7": {
+            "passed": 4,
+            "paths": 4,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p4_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p4_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 5
+          },
+          "p4_7": {
+            "passed": 7,
+            "paths": 7,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 7
+          },
+          "p5_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_2": {
+            "passed": 0,
+            "paths": 0,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 0
+          },
+          "p5_3": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_5": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p5_6": {
+            "passed": 1,
+            "paths": 1,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 5
+          },
+          "p5_7": {
+            "passed": 0,
+            "paths": 0,
+            "status": "scored",
+            "total": 7,
+            "verdicts": 0
+          },
+          "p6_1": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_2": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_3": {
+            "passed": 5,
+            "paths": 5,
+            "status": "scored",
+            "total": 5,
+            "verdicts": 5
+          },
+          "p6_4": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_5": {
+            "passed": 0,
+            "paths": 0,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 0
+          },
+          "p6_6": {
+            "passed": 2,
+            "paths": 2,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          },
+          "p6_7": {
+            "passed": 6,
+            "paths": 6,
+            "status": "scored",
+            "total": 6,
+            "verdicts": 6
+          }
+        },
+        "revision": "08c425c564168997128d4e023790f35515ae9822598b9a88b69f80dae1a938c3",
+        "summary": {
+          "answered": 215,
+          "decisive": 163,
+          "decisive_correct": 129,
+          "false_accepts": 17,
+          "macro": 0.8248299319727891,
+          "macro_path": 0.8486394557823129,
+          "macro_verdict": 0.9178004535147393,
+          "meaning": 237,
+          "negatives": 215,
+          "passed": 215,
+          "paths": 222,
+          "probes": 263,
+          "right_verdict_wrong_path": 19,
+          "unassessed": 7,
+          "verdicts": 241
+        }
+      }
+    ]
+  },
+  "paired": {
+    "passed": {
+      "deltas": {
+        "p1_1": 0.0,
+        "p1_2": 0.0,
+        "p1_3": 0.0,
+        "p1_4": 0.0,
+        "p1_5": 0.0,
+        "p1_6": 0.2222222222222222,
+        "p1_7": 0.0,
+        "p2_1": 0.0,
+        "p2_2": 0.0,
+        "p2_3": 0.0,
+        "p2_4": -0.6666666666666666,
+        "p2_5": 0.2222222222222222,
+        "p2_6": 0.0,
+        "p2_7": 0.0,
+        "p3_1": 0.0,
+        "p3_2": 0.0,
+        "p3_3": 0.0,
+        "p3_4": 0.0,
+        "p3_5": 0.0,
+        "p3_6": 0.0,
+        "p3_7": 0.0,
+        "p4_1": 0.0,
+        "p4_2": 0.0,
+        "p4_3": 0.0,
+        "p4_4": 0.0,
+        "p4_5": 0.0,
+        "p4_6": 0.2857142857142857,
+        "p4_7": 0.0,
+        "p5_1": 0.0,
+        "p5_2": 0.5,
+        "p5_3": 0.0,
+        "p5_4": 0.0,
+        "p5_5": 0.0,
+        "p5_6": 0.8333333333333334,
+        "p5_7": 0.9047619047619048,
+        "p6_1": 0.0,
+        "p6_2": 0.0,
+        "p6_3": -0.6666666666666666,
+        "p6_4": 0.0,
+        "p6_5": 0.3333333333333333,
+        "p6_6": 0.6666666666666666,
+        "p6_7": 0.2777777777777778
+      },
+      "mean": 0.06934996220710507,
+      "passage_resampling": [
+        -0.013227513227513223,
+        0.15665154950869237
+      ],
+      "won_tied_lost": [
+        9,
+        31,
+        2
+      ]
+    },
+    "paths": {
+      "deltas": {
+        "p1_1": 0.0,
+        "p1_2": 0.0,
+        "p1_3": 0.0,
+        "p1_4": 0.0,
+        "p1_5": 0.0,
+        "p1_6": 0.2222222222222222,
+        "p1_7": 0.0,
+        "p2_1": 0.0,
+        "p2_2": 0.0,
+        "p2_3": 0.0,
+        "p2_4": -0.3333333333333333,
+        "p2_5": 0.2222222222222222,
+        "p2_6": 0.0,
+        "p2_7": 0.0,
+        "p3_1": 0.0,
+        "p3_2": 0.0,
+        "p3_3": 0.0,
+        "p3_4": 0.0,
+        "p3_5": 0.0,
+        "p3_6": 0.0,
+        "p3_7": 0.2857142857142857,
+        "p4_1": 0.0,
+        "p4_2": 0.0,
+        "p4_3": 0.0,
+        "p4_4": 0.0,
+        "p4_5": 0.0,
+        "p4_6": 0.2857142857142857,
+        "p4_7": 0.0,
+        "p5_1": 0.0,
+        "p5_2": 0.5,
+        "p5_3": 0.0,
+        "p5_4": 0.0,
+        "p5_5": 0.0,
+        "p5_6": 0.8333333333333334,
+        "p5_7": 0.9047619047619048,
+        "p6_1": 0.0,
+        "p6_2": 0.0,
+        "p6_3": 0.0,
+        "p6_4": 0.0,
+        "p6_5": 0.3333333333333333,
+        "p6_6": 0.6666666666666666,
+        "p6_7": 0.2777777777777778
+      },
+      "mean": 0.09996220710506425,
+      "passage_resampling": [
+        0.03231292517006803,
+        0.17611489040060468
+      ],
+      "won_tied_lost": [
+        10,
+        31,
+        1
+      ]
+    },
+    "verdicts": {
+      "deltas": {
+        "p1_1": 0.0,
+        "p1_2": 0.0,
+        "p1_3": 0.0,
+        "p1_4": 0.0,
+        "p1_5": 0.0,
+        "p1_6": 0.05555555555555555,
+        "p1_7": 0.0,
+        "p2_1": 0.0,
+        "p2_2": 0.0,
+        "p2_3": 0.0,
+        "p2_4": -0.16666666666666666,
+        "p2_5": 0.05555555555555555,
+        "p2_6": 0.0,
+        "p2_7": 0.0,
+        "p3_1": 0.0,
+        "p3_2": 0.0,
+        "p3_3": 0.0,
+        "p3_4": 0.0,
+        "p3_5": 0.0,
+        "p3_6": 0.0,
+        "p3_7": 0.0,
+        "p4_1": 0.0,
+        "p4_2": 0.0,
+        "p4_3": 0.0,
+        "p4_4": 0.0,
+        "p4_5": 0.0,
+        "p4_6": 0.09523809523809523,
+        "p4_7": 0.0,
+        "p5_1": 0.0,
+        "p5_2": 0.3888888888888889,
+        "p5_3": 0.0,
+        "p5_4": 0.0,
+        "p5_5": 0.0,
+        "p5_6": 0.16666666666666666,
+        "p5_7": 0.3333333333333333,
+        "p6_1": 0.0,
+        "p6_2": 0.0,
+        "p6_3": 0.0,
+        "p6_4": 0.0,
+        "p6_5": 0.3333333333333333,
+        "p6_6": 0.0,
+        "p6_7": 0.0
+      },
+      "mean": 0.030045351473922902,
+      "passage_resampling": [
+        0.0026455026455026454,
+        0.06216931216931217
+      ],
+      "won_tied_lost": [
+        7,
+        34,
+        1
+      ]
+    }
+  },
+  "response_chars": {
+    "no_tests": 158018,
+    "with_tests": 209609
+  },
+  "sections": {
+    "all": {
+      "final": {
+        "invalid": 0,
+        "passed": 0.8665910808767952,
+        "paths": 0.936885865457294,
+        "verdicts": 0.9845049130763417
+      },
+      "no_tests": {
+        "invalid": 0,
+        "passed": 0.79724111866969,
+        "paths": 0.8369236583522298,
+        "verdicts": 0.9544595616024187
+      },
+      "with_tests": {
+        "invalid": 0,
+        "passed": 0.8665910808767952,
+        "paths": 0.936885865457294,
+        "verdicts": 0.9845049130763417
+      }
+    }
+  },
+  "sha256": "e8b30fd42f8881de3d01976815480a60e29603c473ff6daeaab80e5b6958b3c2",
+  "suite": "7841e21e4a6fb3cfd8e2ecb7219a101258ff30b34e3b31659a9fbcdfbbe4f08d"
+}

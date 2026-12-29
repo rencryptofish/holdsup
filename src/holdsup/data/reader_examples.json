@@ -1,0 +1,237 @@
+[
+  {
+    "source": {
+      "text": "The pool has a booking for Saturday.\nA lifeguard has signed up for the shift.\nTogether these arrangements allow the swim to go ahead.\nThe café will open at noon."
+    },
+    "thesis": "claim",
+    "claims": {
+      "booking": {
+        "proposition": "The pool has a booking for Saturday.",
+        "quote": "The pool has a booking for Saturday."
+      },
+      "guard": {
+        "proposition": "A lifeguard has signed up for the shift.",
+        "quote": "A lifeguard has signed up for the shift."
+      },
+      "claim": {
+        "proposition": "Together these arrangements allow the swim to go ahead.",
+        "quote": "Together these arrangements allow the swim to go ahead."
+      },
+      "cafe": {
+        "proposition": "The café will open at noon.",
+        "quote": "The café will open at noon."
+      }
+    },
+    "steps": {
+      "arrange": {
+        "premises": [
+          "booking",
+          "guard"
+        ],
+        "conclusion": "claim"
+      }
+    }
+  },
+  {
+    "source": {
+      "text": "We should keep the local radio station.\nThe station records local musicians.\nIt also broadcasts storm alerts."
+    },
+    "thesis": "claim",
+    "claims": {
+      "claim": {
+        "proposition": "We should keep the local radio station.",
+        "quote": "We should keep the local radio station."
+      },
+      "music": {
+        "proposition": "The station records local musicians.",
+        "quote": "The station records local musicians."
+      },
+      "alerts": {
+        "proposition": "It also broadcasts storm alerts.",
+        "quote": "It also broadcasts storm alerts."
+      }
+    },
+    "steps": {
+      "culture": {
+        "premises": [
+          "music"
+        ],
+        "conclusion": "claim"
+      },
+      "safety": {
+        "premises": [
+          "alerts"
+        ],
+        "conclusion": "claim"
+      }
+    }
+  },
+  {
+    "source": {
+      "text": "Ro: The scan shows a leak.\nRo: We should shut the valve.\nJo: The scanner was out of calibration.\nRo: A certificate confirms that the scanner was in calibration."
+    },
+    "thesis": "claim",
+    "claims": {
+      "scan": {
+        "proposition": "The scan shows a leak.",
+        "quote": "The scan shows a leak.",
+        "speaker": "Ro"
+      },
+      "claim": {
+        "proposition": "We should shut the valve.",
+        "quote": "We should shut the valve.",
+        "speaker": "Ro"
+      },
+      "fault": {
+        "proposition": "The scanner was out of calibration.",
+        "quote": "The scanner was out of calibration.",
+        "speaker": "Jo"
+      },
+      "certificate": {
+        "proposition": "A certificate confirms that the scanner was in calibration.",
+        "quote": "A certificate confirms that the scanner was in calibration.",
+        "speaker": "Ro"
+      }
+    },
+    "steps": {
+      "detect": {
+        "premises": [
+          "scan"
+        ],
+        "conclusion": "claim"
+      }
+    },
+    "objections": {
+      "error": {
+        "by": "fault",
+        "kind": "undercut",
+        "target": "detect"
+      },
+      "answer": {
+        "by": "certificate",
+        "kind": "rebut",
+        "target": "fault"
+      }
+    }
+  },
+  {
+    "source": {
+      "text": "Nearly every copy of the first issue has been reserved online.\nThe publisher expects to sell nearly every copy."
+    },
+    "thesis": "claim",
+    "claims": {
+      "reserved": {
+        "proposition": "Nearly every copy of the first issue has been reserved online.",
+        "quote": "Nearly every copy of the first issue has been reserved online."
+      },
+      "claim": {
+        "proposition": "The publisher expects to sell nearly every copy.",
+        "quote": "The publisher expects to sell nearly every copy."
+      },
+      "follow": {
+        "proposition": "People who reserve copies usually complete their purchases.",
+        "origin": "reconstructed"
+      }
+    },
+    "steps": {
+      "forecast": {
+        "premises": [
+          "reserved"
+        ],
+        "conclusion": "claim",
+        "warrant": "A reservation predicts a sale when customers follow through.",
+        "backing": [
+          "follow"
+        ]
+      }
+    }
+  },
+  {
+    "source": {
+      "text": "A free bus is available next Tuesday.\nI would schedule the field trip for next Tuesday.\nThe district has scheduled compulsory exams for that day.\nThe library will be closed on Friday."
+    },
+    "thesis": "claim",
+    "claims": {
+      "bus": {
+        "proposition": "A free bus is available next Tuesday.",
+        "quote": "A free bus is available next Tuesday."
+      },
+      "claim": {
+        "proposition": "I would schedule the field trip for next Tuesday.",
+        "quote": "I would schedule the field trip for next Tuesday."
+      },
+      "exam": {
+        "proposition": "The district has scheduled compulsory exams for that day.",
+        "quote": "The district has scheduled compulsory exams for that day."
+      },
+      "library": {
+        "proposition": "The library will be closed on Friday.",
+        "quote": "The library will be closed on Friday."
+      }
+    },
+    "steps": {
+      "travel": {
+        "premises": [
+          "bus"
+        ],
+        "conclusion": "claim"
+      }
+    },
+    "objections": {
+      "conflict": {
+        "by": "exam",
+        "kind": "rebut",
+        "target": "claim"
+      }
+    }
+  },
+  {
+    "source": {
+      "text": "Ada: The bakery paid its stall fee.\nAda: The bakery qualifies for a stall.\nCam: The ledger entry is a duplicate.\nAda: I have the signed receipt for the fee."
+    },
+    "thesis": "claim",
+    "claims": {
+      "paid": {
+        "proposition": "The bakery paid its stall fee.",
+        "quote": "The bakery paid its stall fee.",
+        "speaker": "Ada"
+      },
+      "claim": {
+        "proposition": "The bakery qualifies for a stall.",
+        "quote": "The bakery qualifies for a stall.",
+        "speaker": "Ada"
+      },
+      "duplicate": {
+        "proposition": "The ledger entry is a duplicate.",
+        "quote": "The ledger entry is a duplicate.",
+        "speaker": "Cam"
+      },
+      "receipt": {
+        "proposition": "I have the signed receipt for the fee.",
+        "quote": "I have the signed receipt for the fee.",
+        "speaker": "Ada"
+      }
+    },
+    "steps": {
+      "qualify": {
+        "premises": [
+          "paid"
+        ],
+        "conclusion": "claim"
+      },
+      "verify": {
+        "premises": [
+          "receipt"
+        ],
+        "conclusion": "paid"
+      }
+    },
+    "objections": {
+      "discount": {
+        "by": "duplicate",
+        "kind": "undermine",
+        "target": "paid"
+      }
+    }
+  }
+]

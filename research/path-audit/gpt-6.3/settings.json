@@ -1,0 +1,21 @@
+{
+  "date_utc": "2026-12-29",
+  "runner": "Codex subagents",
+  "model_override": "gpt-6.3-astra",
+  "reasoning_effort": "medium",
+  "provider_snapshot": null,
+  "temperature": null,
+  "fork_turns": "none",
+  "batch_message": "Work only in {directory}. Read instructions.txt, passages.jsonl and suffix.txt there. Each JSONL line is [ticket, input]. Apply the instructions and suffix independently to each input. Write answers.json there as one JSON object mapping each two-digit ticket to its requested JSON object. Make every interpretive decision yourself from the provided texts. You may use local code for mechanical copying of quotations and format checks. Do not inspect other files, directories, the repository, other agents' work or outside sources. Do not delegate. Check all 21 tickets are present. Reply with completion status only.",
+  "order_seeds": [16591, 33145, 8629],
+  "review_order_offset": 10007,
+  "arms": ["stock", "roles"],
+  "stages": ["D", "M"],
+  "batch_size": 21,
+  "batches_per_arm_per_stage_per_run": 2,
+  "demonstrations": 6,
+  "package_version": "0.6.0",
+  "package_git_commit": "7b59119d3b0ed25c39a0bbc1c633c11aad360e10",
+  "python": "3.13.13",
+  "plan_sha256": "86c9000058076caaa684834d669e9ef8c6fbd6958102dcc8c2b396c298af0fdf"
+}

@@ -1,0 +1,876 @@
+[
+  {
+    "topic": "library_pickup",
+    "genre": "article",
+    "rationale": "The deadline and closures explain why Saturday is the only practical chance, which makes the stated Tuesday opening a second opportunity. The queue concern qualifies the desirability of an extension without disputing its effect, and the apparent generosity is a rhetorical lead-in.",
+    "lines": {
+      "deadline": "A book that arrives at the Alder Street branch on Thursday afternoon goes back into circulation on Tuesday morning if nobody claims it.",
+      "generous": "That sounds like a generous stretch until you try to pick it up.",
+      "closures": "The branch closes at four on Fridays and stays shut on Sundays and Mondays.",
+      "saturday": "For anyone who works downtown until five, the whole business hinges on Saturday.",
+      "queues": "The library board is right to worry about long queues for popular books.",
+      "extend": "But it could give readers a second shot at collecting their orders simply by keeping Thursday arrivals on the shelf through Tuesday evening, when the branch is open until eight."
+    },
+    "thesis": "extend",
+    "steps": {
+      "window": {
+        "premises": [
+          "deadline",
+          "closures"
+        ],
+        "conclusion": "saturday"
+      },
+      "opportunity": {
+        "premises": [
+          "saturday"
+        ],
+        "conclusion": "extend"
+      }
+    },
+    "objections": {},
+    "states": {
+      "schedule": {
+        "grants": [
+          "deadline",
+          "closures"
+        ],
+        "expected": "conditional"
+      },
+      "hours": {
+        "grants": [
+          "closures"
+        ],
+        "expected": "unsupported"
+      },
+      "rule": {
+        "grants": [
+          "deadline"
+        ],
+        "expected": "unsupported"
+      },
+      "experience": {
+        "grants": [
+          "saturday"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "deadline",
+          "closures",
+          "saturday"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "schedule",
+        "hours"
+      ],
+      [
+        "schedule",
+        "rule"
+      ],
+      [
+        "schedule",
+        "experience"
+      ],
+      [
+        "schedule",
+        "both"
+      ],
+      [
+        "rule",
+        "both"
+      ]
+    ],
+    "background": [
+      "generous",
+      "queues"
+    ]
+  },
+  {
+    "topic": "school_photos",
+    "genre": "article",
+    "rationale": "The two package prices together motivate an individual option, and possible new sales offer a separate commercial reason. I read the reason to keep the arrangement as a conservative objection to changing its terms, which the prospect of sales weakens because an added option could also help fundraising.",
+    "lines": {
+      "wallet": "The cheapest way to get a copy of your child's school portrait at Whitcomb Elementary costs $28 and leaves you with eight identical pictures small enough to tuck into a wallet.",
+      "frame": "Want one for a frame?",
+      "bundle": "That'll be $42, and you still get the eight little ones.",
+      "commission": "The parent club earns a handsome commission on these packages, enough last fall to cover the buses for two field trips.",
+      "keep": "There's good reason to keep the arrangement going.",
+      "request": "When the contract comes up in May, though, the club should insist on a price for a single print.",
+      "sales": "It might even pick up a few sales from families who currently send the order envelope straight to the recycling bin."
+    },
+    "thesis": "request",
+    "steps": {
+      "cost": {
+        "premises": [
+          "wallet",
+          "bundle"
+        ],
+        "conclusion": "request"
+      },
+      "market": {
+        "premises": [
+          "sales"
+        ],
+        "conclusion": "request"
+      },
+      "funding": {
+        "premises": [
+          "commission"
+        ],
+        "conclusion": "keep"
+      },
+      "resist": {
+        "premises": [
+          "keep"
+        ],
+        "conclusion": "unchanged"
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "unchanged",
+        "kind": "rebut",
+        "target": "request"
+      },
+      "answer": {
+        "by": "sales",
+        "kind": "undercut",
+        "target": "resist"
+      }
+    },
+    "states": {
+      "pricing": {
+        "grants": [
+          "wallet",
+          "bundle"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "wallet"
+        ],
+        "expected": "unsupported"
+      },
+      "funded": {
+        "grants": [
+          "wallet",
+          "bundle",
+          "commission"
+        ],
+        "expected": "defeated"
+      },
+      "expanded": {
+        "grants": [
+          "wallet",
+          "bundle",
+          "commission",
+          "sales"
+        ],
+        "expected": "conditional"
+      },
+      "commercial": {
+        "grants": [
+          "commission",
+          "sales"
+        ],
+        "expected": "conditional"
+      },
+      "alternative": {
+        "grants": [
+          "wallet",
+          "bundle",
+          "sales"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "pricing",
+        "partial"
+      ],
+      [
+        "pricing",
+        "funded"
+      ],
+      [
+        "funded",
+        "expanded"
+      ],
+      [
+        "expanded",
+        "commercial"
+      ],
+      [
+        "pricing",
+        "alternative"
+      ],
+      [
+        "partial",
+        "commercial"
+      ]
+    ],
+    "background": [
+      "frame"
+    ],
+    "implicit": {
+      "unchanged": "The club should renew the existing package terms without asking for a single-print option."
+    },
+    "modality": {
+      "sales": "possible"
+    }
+  },
+  {
+    "topic": "porch_lights",
+    "genre": "essay",
+    "rationale": "The bedroom intrusion and the obscured step each illustrate why aim matters, and the successful adjustment shows what to recommend in either case. The initial campaign and darkness explain the occasion for the advice without arguing against it.",
+    "lines": {
+      "campaign": "I'm the one who went door to door asking everybody on Lilac Row to leave a porch light on.",
+      "dark": "I'd had to walk the last block home by the light of my phone once too often.",
+      "bedroom": "Then the Doyles put in a pair of floodlights and I got to see my bedroom ceiling in remarkable detail at two in the morning.",
+      "glare": "From the sidewalk the glare was so fierce I could barely make out the bottom step of their stoop.",
+      "tilt": "Last week Ed tilted both lamps down to find a screw he'd dropped and we liked the effect so much we left them that way.",
+      "advice": "I'd add a line about where to aim the light if I ever made the rounds again."
+    },
+    "thesis": "advice",
+    "steps": {
+      "intrusion": {
+        "premises": [
+          "bedroom",
+          "tilt"
+        ],
+        "conclusion": "advice"
+      },
+      "visibility": {
+        "premises": [
+          "glare",
+          "tilt"
+        ],
+        "conclusion": "advice"
+      }
+    },
+    "objections": {},
+    "states": {
+      "all": {
+        "grants": [
+          "bedroom",
+          "glare",
+          "tilt"
+        ],
+        "expected": "conditional"
+      },
+      "indoors": {
+        "grants": [
+          "bedroom",
+          "tilt"
+        ],
+        "expected": "conditional"
+      },
+      "outside": {
+        "grants": [
+          "glare",
+          "tilt"
+        ],
+        "expected": "conditional"
+      },
+      "harms": {
+        "grants": [
+          "bedroom",
+          "glare"
+        ],
+        "expected": "unsupported"
+      },
+      "trial": {
+        "grants": [
+          "tilt"
+        ],
+        "expected": "unsupported"
+      },
+      "step": {
+        "grants": [
+          "glare"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "all",
+        "indoors"
+      ],
+      [
+        "all",
+        "outside"
+      ],
+      [
+        "all",
+        "harms"
+      ],
+      [
+        "outside",
+        "step"
+      ],
+      [
+        "indoors",
+        "trial"
+      ],
+      [
+        "harms",
+        "step"
+      ]
+    ],
+    "background": [
+      "campaign",
+      "dark"
+    ]
+  },
+  {
+    "topic": "pool_spectators",
+    "genre": "essay",
+    "rationale": "The quick lesson from watching and the earlier misunderstanding together make a case for watching at the outset. I take the conceded distraction as a reason against admitting parents generally, with the first lesson a limited exception that weakens the leap from distraction to excluding them even then.",
+    "lines": {
+      "bench": "For the first three weeks of my son's swimming lessons I sat on a bench in the changing room with a dozen other parents and a very loud hand dryer.",
+      "coach": "Coach Nell had asked us to stay off the deck because the kids kept looking over for approval after every kick.",
+      "fair": "Fair enough.",
+      "insight": "On the last day she let us in to watch, and in ten minutes I learned what she'd meant all summer by telling me to practice bubbles with Leo in the bath.",
+      "straw": "I'd been blowing them through a straw.",
+      "wish": "I wish she'd let us watch the first lesson too."
+    },
+    "thesis": "wish",
+    "steps": {
+      "learning": {
+        "premises": [
+          "insight",
+          "straw"
+        ],
+        "conclusion": "wish"
+      },
+      "restriction": {
+        "premises": [
+          "coach"
+        ],
+        "conclusion": "exclude"
+      }
+    },
+    "objections": {
+      "opposition": {
+        "by": "exclude",
+        "kind": "rebut",
+        "target": "wish"
+      },
+      "exception": {
+        "by": "insight",
+        "kind": "undercut",
+        "target": "restriction"
+      }
+    },
+    "states": {
+      "case": {
+        "grants": [
+          "insight",
+          "straw"
+        ],
+        "expected": "conditional"
+      },
+      "practice": {
+        "grants": [
+          "straw"
+        ],
+        "expected": "unsupported"
+      },
+      "general": {
+        "grants": [
+          "coach",
+          "straw"
+        ],
+        "expected": "defeated"
+      },
+      "exceptional": {
+        "grants": [
+          "coach",
+          "insight",
+          "straw"
+        ],
+        "expected": "conditional"
+      },
+      "observation": {
+        "grants": [
+          "coach",
+          "insight"
+        ],
+        "expected": "unsupported"
+      },
+      "explicit": {
+        "grants": [
+          "insight",
+          "straw",
+          "exclude"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "case",
+        "practice"
+      ],
+      [
+        "practice",
+        "general"
+      ],
+      [
+        "general",
+        "exceptional"
+      ],
+      [
+        "case",
+        "exceptional"
+      ],
+      [
+        "exceptional",
+        "observation"
+      ],
+      [
+        "exceptional",
+        "explicit"
+      ]
+    ],
+    "background": [
+      "bench",
+      "fair"
+    ],
+    "implicit": {
+      "exclude": "Parents should stay off the deck even during the first lesson."
+    }
+  },
+  {
+    "topic": "park_chess",
+    "genre": "debate",
+    "rationale": "I read Sal’s question as a hypothesis that Inez supports with the promised return of two players, while the sightline explains how playground seating would help. Rob’s prediction directly opposes the site and the hedge challenges his basis for expecting stray balls, while the sycamore question merely asks for a comparison.",
+    "lines": {
+      "proposal": "Inez: Can we put the new chess tables over by the playground?",
+      "ball": "Rob: You'll have a ball knocking the pieces over every five minutes.",
+      "hedge": "Inez: There's a hedge along the whole north side.",
+      "trees": "Rob: What's wrong with the spot under the sycamores where the club meets now?",
+      "swings": "Inez: I can see the swings from that hedge and so can half the people who come to play on Sundays.",
+      "players": "Sal: You think we'd get more players if people could bring the kids along?",
+      "return": "Inez: Well, you'd get me and my brother back for a start."
+    },
+    "thesis": "proposal",
+    "steps": {
+      "attendance": {
+        "premises": [
+          "return"
+        ],
+        "conclusion": "players"
+      },
+      "location": {
+        "premises": [
+          "swings",
+          "players"
+        ],
+        "conclusion": "proposal"
+      }
+    },
+    "objections": {
+      "risk": {
+        "by": "ball",
+        "kind": "rebut",
+        "target": "proposal"
+      },
+      "barrier": {
+        "by": "hedge",
+        "kind": "undermine",
+        "target": "ball"
+      }
+    },
+    "states": {
+      "reason": {
+        "grants": [
+          "swings",
+          "return"
+        ],
+        "expected": "conditional"
+      },
+      "riskier": {
+        "grants": [
+          "swings",
+          "return",
+          "ball"
+        ],
+        "expected": "defeated"
+      },
+      "protected": {
+        "grants": [
+          "swings",
+          "return",
+          "ball",
+          "hedge"
+        ],
+        "expected": "conditional"
+      },
+      "view": {
+        "grants": [
+          "swings",
+          "ball",
+          "hedge"
+        ],
+        "expected": "unsupported"
+      },
+      "forecast": {
+        "grants": [
+          "swings",
+          "players"
+        ],
+        "expected": "conditional"
+      },
+      "people": {
+        "grants": [
+          "return"
+        ],
+        "expected": "unsupported"
+      },
+      "blocked": {
+        "grants": [
+          "swings",
+          "players",
+          "ball"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "reason",
+        "riskier"
+      ],
+      [
+        "riskier",
+        "protected"
+      ],
+      [
+        "protected",
+        "view"
+      ],
+      [
+        "reason",
+        "forecast"
+      ],
+      [
+        "reason",
+        "people"
+      ],
+      [
+        "forecast",
+        "blocked"
+      ],
+      [
+        "riskier",
+        "blocked"
+      ]
+    ],
+    "background": [
+      "trees"
+    ]
+  },
+  {
+    "topic": "cafeteria_menu",
+    "genre": "debate",
+    "rationale": "Repeated wins and shortages support ending the vote together, but the sole voting opportunity and removing tacos instead each count against ending it. I read the kitchen question as suggesting an easier fix that undercuts Dev’s inference until the oven limit answers it, while liking tacos alone does not answer the shortage.",
+    "lines": {
+      "drop": "Dev: I say we drop the student vote on Friday lunch.",
+      "voice": "Mara: That's the only thing the fourth graders get to vote on all year!",
+      "wins": "Dev: We put tacos up against baked potatoes in September and tacos have won every week since.",
+      "taste": "Mara: So the kids like tacos.",
+      "shortage": "Dev: The early lunch gets all the crunchy shells and by the time my class gets there we're eating beans out of a paper cup.",
+      "tell": "Mara: Have you told the kitchen how many shells you need?",
+      "capacity": "Dev: Twice, and Bev says she can only fit six trays in the oven.",
+      "remove": "Mara: Then let's take tacos off the ballot and give the potatoes a fighting chance."
+    },
+    "thesis": "drop",
+    "steps": {
+      "pattern": {
+        "premises": [
+          "wins",
+          "shortage"
+        ],
+        "conclusion": "drop"
+      },
+      "menu": {
+        "premises": [
+          "wins",
+          "shortage",
+          "capacity",
+          "voice"
+        ],
+        "conclusion": "remove"
+      }
+    },
+    "objections": {
+      "participation": {
+        "by": "voice",
+        "kind": "rebut",
+        "target": "drop"
+      },
+      "alternative": {
+        "by": "remove",
+        "kind": "rebut",
+        "target": "drop"
+      },
+      "supply": {
+        "by": "tell",
+        "kind": "undercut",
+        "target": "pattern"
+      },
+      "limit": {
+        "by": "capacity",
+        "kind": "undermine",
+        "target": "tell"
+      }
+    },
+    "states": {
+      "problem": {
+        "grants": [
+          "wins",
+          "shortage"
+        ],
+        "expected": "conditional"
+      },
+      "preference": {
+        "grants": [
+          "wins"
+        ],
+        "expected": "unsupported"
+      },
+      "fix": {
+        "grants": [
+          "wins",
+          "shortage",
+          "tell"
+        ],
+        "expected": "unsupported"
+      },
+      "answered": {
+        "grants": [
+          "wins",
+          "shortage",
+          "tell",
+          "capacity"
+        ],
+        "expected": "conditional"
+      },
+      "civic": {
+        "grants": [
+          "wins",
+          "shortage",
+          "voice"
+        ],
+        "expected": "defeated"
+      },
+      "ballot": {
+        "grants": [
+          "wins",
+          "shortage",
+          "remove"
+        ],
+        "expected": "defeated"
+      },
+      "full": {
+        "grants": [
+          "wins",
+          "shortage",
+          "tell",
+          "capacity",
+          "voice"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "problem",
+        "preference"
+      ],
+      [
+        "problem",
+        "fix"
+      ],
+      [
+        "fix",
+        "answered"
+      ],
+      [
+        "problem",
+        "answered"
+      ],
+      [
+        "problem",
+        "civic"
+      ],
+      [
+        "problem",
+        "ballot"
+      ],
+      [
+        "civic",
+        "full"
+      ]
+    ],
+    "background": [
+      "taste"
+    ]
+  },
+  {
+    "topic": "laundry_room_hours",
+    "genre": "debate",
+    "rationale": "The need for more time and the location of the noisy machine jointly support the split schedule, with Glen’s willingness to try it offering separate support for a trial. I treat ten as an alternative that weakens the timing inference until Rosa points out its dependence on instant access, and the zipper complaint as directed at the original unrestricted proposal.",
+    "lines": {
+      "late": "Rosa: The building association ought to let us run the dryers until eleven.",
+      "zipper": "Glen: Come sit in my kitchen sometime and listen to a jacket zipper go round and round.",
+      "wash": "Rosa: I get home at eight and the wash alone takes fifty minutes.",
+      "ten": "Kit: Would ten do it?",
+      "immediate": "Rosa: Sure, provided I get a machine the minute I walk in.",
+      "wall": "Glen: The one against my wall is the one that keeps me up.",
+      "compromise": "Kit: How about we leave the two by the courtyard on until eleven and keep the timer on Glen's side set for nine?",
+      "trial": "Glen: I'd give that a month."
+    },
+    "thesis": "compromise",
+    "steps": {
+      "timing": {
+        "premises": [
+          "wash"
+        ],
+        "conclusion": "late"
+      },
+      "split": {
+        "premises": [
+          "late",
+          "wall"
+        ],
+        "conclusion": "compromise"
+      },
+      "experiment": {
+        "premises": [
+          "trial"
+        ],
+        "conclusion": "compromise"
+      }
+    },
+    "objections": {
+      "noise": {
+        "by": "zipper",
+        "kind": "rebut",
+        "target": "late"
+      },
+      "specific": {
+        "by": "wall",
+        "kind": "undermine",
+        "target": "zipper"
+      },
+      "shorter": {
+        "by": "ten",
+        "kind": "undercut",
+        "target": "timing"
+      },
+      "access": {
+        "by": "immediate",
+        "kind": "undermine",
+        "target": "ten"
+      }
+    },
+    "states": {
+      "splitcase": {
+        "grants": [
+          "wash",
+          "wall"
+        ],
+        "expected": "conditional"
+      },
+      "tenonly": {
+        "grants": [
+          "wash",
+          "wall",
+          "ten"
+        ],
+        "expected": "unsupported"
+      },
+      "delay": {
+        "grants": [
+          "wash",
+          "wall",
+          "ten",
+          "immediate"
+        ],
+        "expected": "conditional"
+      },
+      "noisy": {
+        "grants": [
+          "wash",
+          "wall",
+          "zipper"
+        ],
+        "expected": "conditional"
+      },
+      "objection": {
+        "grants": [
+          "wash",
+          "zipper"
+        ],
+        "expected": "unsupported"
+      },
+      "test": {
+        "grants": [
+          "trial"
+        ],
+        "expected": "conditional"
+      },
+      "combined": {
+        "grants": [
+          "wash",
+          "wall",
+          "ten",
+          "immediate",
+          "zipper",
+          "trial"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "splitcase",
+        "tenonly"
+      ],
+      [
+        "tenonly",
+        "delay"
+      ],
+      [
+        "splitcase",
+        "noisy"
+      ],
+      [
+        "noisy",
+        "objection"
+      ],
+      [
+        "delay",
+        "combined"
+      ],
+      [
+        "combined",
+        "test"
+      ],
+      [
+        "objection",
+        "test"
+      ]
+    ]
+  }
+]

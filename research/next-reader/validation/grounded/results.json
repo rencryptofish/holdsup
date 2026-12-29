@@ -1,0 +1,1070 @@
+{
+  "checksums": {
+    "drafts.json": "14339a2070fb4b962430bd9efd5f3acf08933f2c916e2ecf8f2e9c0bfb6411c1",
+    "reviews.json": "beba01016ef32fa1e90d10dc9f7af5e387892a05d313f4488bebba7bc3c4a0b2",
+    "settings.json": "c23515129011af5439b2543321312784ded39a550dbc4274f5112d716bdae515"
+  },
+  "validation": {
+    "aggregate": {
+      "D": {
+        "answered": 555,
+        "decisive": 459,
+        "decisive_correct": 100,
+        "false_accepts": 79,
+        "macro": 0.2441798941798942,
+        "macro_path": 0.38994708994708993,
+        "macro_verdict": 0.6517762660619804,
+        "meaning": 296,
+        "negatives": 555,
+        "passed": 174,
+        "paths": 276,
+        "probes": 753,
+        "right_verdict_wrong_path": 203,
+        "unassessed": 295,
+        "verdicts": 479
+      },
+      "M": {
+        "answered": 555,
+        "decisive": 459,
+        "decisive_correct": 129,
+        "false_accepts": 79,
+        "macro": 0.3208994708994709,
+        "macro_path": 0.38994708994708993,
+        "macro_verdict": 0.6517762660619804,
+        "meaning": 389,
+        "negatives": 555,
+        "passed": 229,
+        "paths": 276,
+        "probes": 753,
+        "right_verdict_wrong_path": 203,
+        "unassessed": 295,
+        "verdicts": 479
+      }
+    },
+    "reviews": {
+      "edited": 30,
+      "invalid_review": 3,
+      "unchanged": 93
+    },
+    "runs": [
+      {
+        "D": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 28,
+          "false_accepts": 23,
+          "macro": 0.20634920634920634,
+          "macro_path": 0.3341269841269841,
+          "macro_verdict": 0.623922902494331,
+          "meaning": 94,
+          "negatives": 185,
+          "passed": 49,
+          "paths": 79,
+          "probes": 251,
+          "right_verdict_wrong_path": 74,
+          "unassessed": 101,
+          "verdicts": 153
+        },
+        "D_revision": "2c5439a221c33642550ad7c6afd78d22f6594ece0fd2e2d50cb0a2976ef23fac",
+        "M": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 38,
+          "false_accepts": 23,
+          "macro": 0.2857142857142857,
+          "macro_path": 0.3341269841269841,
+          "macro_verdict": 0.623922902494331,
+          "meaning": 125,
+          "negatives": 185,
+          "passed": 68,
+          "paths": 79,
+          "probes": 251,
+          "right_verdict_wrong_path": 74,
+          "unassessed": 101,
+          "verdicts": 153
+        },
+        "M_revision": "dec5fe4455941e7f65a2e13fc4f4c417d2fc782fdaa47b02bf193ee2c1a3f09c",
+        "passages": {
+          "v1_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v1_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v1_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 3
+          },
+          "v1_4": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v1_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v1_6": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v1_7": {
+            "meaning": 1,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v2_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v2_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 1
+          },
+          "v2_4": {
+            "meaning": 4,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v2_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_6": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_7": {
+            "meaning": 2,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v3_1": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 1
+          },
+          "v3_2": {
+            "meaning": 4,
+            "passed": 2,
+            "paths": 2,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v3_3": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_4": {
+            "meaning": 3,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 5
+          },
+          "v3_6": {
+            "meaning": 3,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 4
+          },
+          "v3_7": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 0
+          },
+          "v4_1": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_2": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_3": {
+            "meaning": 6,
+            "passed": 2,
+            "paths": 2,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v4_4": {
+            "meaning": 6,
+            "passed": 5,
+            "paths": 5,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v4_5": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v4_6": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_7": {
+            "meaning": 6,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 1
+          },
+          "v5_1": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 1,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_3": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v5_6": {
+            "meaning": 1,
+            "passed": 1,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_7": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_1": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 0
+          },
+          "v6_2": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_3": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_5": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 3
+          },
+          "v6_6": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_7": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          }
+        },
+        "reviews": {
+          "edited": 10,
+          "invalid_review": 1,
+          "unchanged": 31
+        }
+      },
+      {
+        "D": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 35,
+          "false_accepts": 33,
+          "macro": 0.24841269841269842,
+          "macro_path": 0.3873015873015873,
+          "macro_verdict": 0.6439909297052154,
+          "meaning": 101,
+          "negatives": 185,
+          "passed": 59,
+          "paths": 91,
+          "probes": 251,
+          "right_verdict_wrong_path": 67,
+          "unassessed": 97,
+          "verdicts": 158
+        },
+        "D_revision": "c9bf73d13cf20fc54a5b2edd769e521e1c2dac51dfd51ae496cb5afba6d1b0c2",
+        "M": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 44,
+          "false_accepts": 33,
+          "macro": 0.3198412698412698,
+          "macro_path": 0.3873015873015873,
+          "macro_verdict": 0.6439909297052154,
+          "meaning": 132,
+          "negatives": 185,
+          "passed": 76,
+          "paths": 91,
+          "probes": 251,
+          "right_verdict_wrong_path": 67,
+          "unassessed": 97,
+          "verdicts": 158
+        },
+        "M_revision": "9327e412278ff97a46d8046a3a8fa9d39da99f4235eb9e3fd4bf4a5310a82cc8",
+        "passages": {
+          "v1_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v1_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 0
+          },
+          "v1_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 3
+          },
+          "v1_4": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v1_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v1_6": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v1_7": {
+            "meaning": 1,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v2_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v2_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v2_4": {
+            "meaning": 4,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v2_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_6": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_7": {
+            "meaning": 1,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 3
+          },
+          "v3_1": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 1
+          },
+          "v3_2": {
+            "meaning": 4,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_3": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_4": {
+            "meaning": 3,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 5
+          },
+          "v3_6": {
+            "meaning": 3,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v3_7": {
+            "meaning": 3,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v4_1": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_2": {
+            "meaning": 5,
+            "passed": 3,
+            "paths": 3,
+            "total": 5,
+            "verdicts": 4
+          },
+          "v4_3": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v4_4": {
+            "meaning": 6,
+            "passed": 2,
+            "paths": 2,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v4_5": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v4_6": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_7": {
+            "meaning": 6,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 1
+          },
+          "v5_1": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_3": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 0
+          },
+          "v5_6": {
+            "meaning": 1,
+            "passed": 1,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_7": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_1": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 0
+          },
+          "v6_2": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_3": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_5": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v6_6": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_7": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          }
+        },
+        "reviews": {
+          "edited": 10,
+          "invalid_review": 1,
+          "unchanged": 31
+        }
+      },
+      {
+        "D": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 37,
+          "false_accepts": 23,
+          "macro": 0.2777777777777778,
+          "macro_path": 0.44841269841269843,
+          "macro_verdict": 0.6874149659863945,
+          "meaning": 101,
+          "negatives": 185,
+          "passed": 66,
+          "paths": 106,
+          "probes": 251,
+          "right_verdict_wrong_path": 62,
+          "unassessed": 97,
+          "verdicts": 168
+        },
+        "D_revision": "bc4db0d56d9e5365b668ad33b076492a7e078f74790fa1670170eb256cee8647",
+        "M": {
+          "answered": 185,
+          "decisive": 153,
+          "decisive_correct": 47,
+          "false_accepts": 23,
+          "macro": 0.35714285714285715,
+          "macro_path": 0.44841269841269843,
+          "macro_verdict": 0.6874149659863945,
+          "meaning": 132,
+          "negatives": 185,
+          "passed": 85,
+          "paths": 106,
+          "probes": 251,
+          "right_verdict_wrong_path": 62,
+          "unassessed": 97,
+          "verdicts": 168
+        },
+        "M_revision": "87a4fa2286b505bd8104bdae6a97a425f37bf6916754619f4c8c7f1b4362aec2",
+        "passages": {
+          "v1_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v1_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v1_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 3
+          },
+          "v1_4": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v1_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v1_6": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v1_7": {
+            "meaning": 1,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 1
+          },
+          "v2_1": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v2_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v2_3": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v2_4": {
+            "meaning": 4,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v2_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_6": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v2_7": {
+            "meaning": 1,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 0
+          },
+          "v3_1": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v3_2": {
+            "meaning": 4,
+            "passed": 2,
+            "paths": 2,
+            "total": 6,
+            "verdicts": 3
+          },
+          "v3_3": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v3_4": {
+            "meaning": 3,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v3_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 5
+          },
+          "v3_6": {
+            "meaning": 3,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 4
+          },
+          "v3_7": {
+            "meaning": 3,
+            "passed": 0,
+            "paths": 0,
+            "total": 7,
+            "verdicts": 2
+          },
+          "v4_1": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_2": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 4
+          },
+          "v4_3": {
+            "meaning": 6,
+            "passed": 2,
+            "paths": 2,
+            "total": 6,
+            "verdicts": 2
+          },
+          "v4_4": {
+            "meaning": 6,
+            "passed": 5,
+            "paths": 5,
+            "total": 6,
+            "verdicts": 5
+          },
+          "v4_5": {
+            "meaning": 6,
+            "passed": 0,
+            "paths": 0,
+            "total": 6,
+            "verdicts": 4
+          },
+          "v4_6": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v4_7": {
+            "meaning": 6,
+            "passed": 1,
+            "paths": 1,
+            "total": 6,
+            "verdicts": 1
+          },
+          "v5_1": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_2": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_3": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v5_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_5": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_6": {
+            "meaning": 1,
+            "passed": 1,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v5_7": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_1": {
+            "meaning": 5,
+            "passed": 0,
+            "paths": 0,
+            "total": 5,
+            "verdicts": 0
+          },
+          "v6_2": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_3": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_4": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_5": {
+            "meaning": 5,
+            "passed": 5,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          },
+          "v6_6": {
+            "meaning": 6,
+            "passed": 6,
+            "paths": 6,
+            "total": 6,
+            "verdicts": 6
+          },
+          "v6_7": {
+            "meaning": 0,
+            "passed": 0,
+            "paths": 5,
+            "total": 5,
+            "verdicts": 5
+          }
+        },
+        "reviews": {
+          "edited": 10,
+          "invalid_review": 1,
+          "unchanged": 31
+        }
+      }
+    ],
+    "suite_revision": "6dde3e5296ea3b063bfdbc4c83262b4e55a3b4f71338bd492a13e83ebbb6210b"
+  }
+}

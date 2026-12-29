@@ -7,6 +7,7 @@ import pytest
 from holdsup import (
     Argument,
     Claim,
+    PassageInput,
     Proposition,
     audit_fidelity,
     extract_passage,
@@ -189,3 +190,77 @@ def test_cli_inputs_and_schemas(capfd, monkeypatch):
     assert "D" in call("extract", "-", obj={"source": {"text": "Stay here."}})["pending"]
     out = call("fidelity-audit", "-", "--split", "development", obj={"predictions": {}})
     assert out["automatic_fidelity"] == 0 and out["conservative_false_support"] == 1
+
+
+def test_dependency_reader_examples_without_answer_data():
+    suite = load_fidelity_suite()
+    samples = [c.reference for c in suite.select("development").values()]
+    passage = next(iter(suite.passages().values()))
+    prompt = extract_passage(passage, strategy="dependencies").pending["D"]
+    assert (
+        prompt
+        == extract_passage(passage, strategy="dependencies", examples=samples).pending["D"]
+    )
+    assert all(sample.source.text in prompt.replace("\\n", "\n") for sample in samples)
+    assert "probes" not in prompt and "expected" not in prompt
+    assert all(
+        item.text not in prompt.replace("\\n", "\n")
+        for item in suite.passages().values()
+        if item != passage
+    )
+    same = extract_passage(samples[0].source, strategy="dependencies").pending["D"]
+    assert same.replace("\\n", "\n").count(samples[0].source.text) == 1
+    with pytest.raises(ValueError, match="worked examples"):
+        extract_passage(samples[0].source, strategy="dependencies", examples=samples)
+    with pytest.raises(ValueError, match="unknown passage strategy"):
+        extract_passage(passage, strategy="unknown")
+
+
+def test_dependencies_cli_and_saved_review_agree_with_callable(tmp_path, capsys):
+    job = json.loads((EXAMPLES / "passage.json").read_bytes())
+    source = job["source"]["text"]
+    path = tmp_path / "passage.json"
+    for options, flags in (({}, ["--dependencies"]), ({"strategy": "dependencies"}, [])):
+        path.write_text(json.dumps({"source": job["source"], **options}))
+        assert main(["extract", str(path), *flags]) == 0
+        result = json.loads(capsys.readouterr().out)
+        assert result["pending"] == extract_passage(source, strategy="dependencies").pending
+    path.write_text(
+        json.dumps({"source": job["source"], "strategy": "dependencies", "examples": []})
+    )
+    assert main(["extract", str(path)]) == 0
+    assert "worked examples" not in json.loads(capsys.readouterr().out)["pending"]["D"]
+    assert main(["extract", str(path), "--sentences"]) != 0
+    assert "whole-passage" in capsys.readouterr().err
+    answers = {"D": job["responses"]["D"], "M": {}}
+    replay = extract_passage(source, strategy="dependencies", reviews=["M"], responses=answers)
+    calls = iter(json.dumps(answer) for answer in answers.values())
+    live = extract_passage(
+        source, lambda _: next(calls), strategy="dependencies", reviews=["M"]
+    )
+    assert live.readings["D"] and live.readings == replay.readings
+    assert [c.prompt_sha256 for c in live.calls] == [c.prompt_sha256 for c in replay.calls]
+    assert all(not c.error for c in live.calls)
+
+
+def test_dependency_request_round_trip_and_offline_example():
+    job = PassageInput.from_json((EXAMPLES / "dependencies.json").read_bytes())
+    assert job.strategy == "dependencies" and len(job.examples) == 6
+    replay = PassageInput.from_json(job.model_dump_json())
+    assert replay == job
+    assert PassageInput(source=job.source).examples == []
+    bare = PassageInput(source=job.source, strategy="dependencies", examples=[])
+    assert PassageInput.from_json(bare.model_dump_json()).examples == []
+    run = extract_passage(
+        replay.source,
+        strategy=replay.strategy,
+        reviews=replay.reviews,
+        responses=replay.responses,
+        examples=replay.examples,
+    )
+    graph = run.readings["M"]
+    assert graph and graph.steps["qualify"].premises == ["promise", "move"]
+    assert graph.objections["wrong_year"].target == "move"
+    assert graph.claims["refund"].meaning.modality == "likely"
+    with pytest.raises(ValueError):
+        PassageInput.from_json('{"strategy": "dependencies"}')

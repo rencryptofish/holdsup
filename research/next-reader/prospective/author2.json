@@ -1,0 +1,863 @@
+[
+  {
+    "topic": "bandstand_plaque",
+    "genre": "article",
+    "rationale": "The archive warning spoils the direct dating on the print, leaving the same date recoverable from two details in the image. An earlier performance rules out the wording on the plaque.",
+    "lines": {
+      "plaque": "A brass plate now credits the Dock Street Band with giving the first concert in Park Square in 1936.",
+      "picture": "A photograph in the library shows the mill orchestra playing to a seated crowd in that very square.",
+      "date": "The library caption dates the scene to 1934.",
+      "warning": "Archivist Joan Bell cautions that the volunteer who wrote that caption used the date on an unrelated envelope.",
+      "banner": "Look above the trombones and you can make out a banner for the town’s centenary parade.",
+      "event": "The parade took place just once, in 1934.",
+      "earlier": "It looks likely that the square hosted a concert before 1936.",
+      "edit": "The parks board should drop the word “first” from the plate."
+    },
+    "thesis": "edit",
+    "steps": {
+      "identify": {
+        "premises": [
+          "banner",
+          "event"
+        ],
+        "conclusion": "date"
+      },
+      "compare": {
+        "premises": [
+          "picture",
+          "date"
+        ],
+        "conclusion": "earlier"
+      },
+      "correct": {
+        "premises": [
+          "earlier",
+          "plaque"
+        ],
+        "conclusion": "edit"
+      }
+    },
+    "objections": {
+      "misfile": {
+        "by": "warning",
+        "kind": "undermine",
+        "target": "date"
+      }
+    },
+    "states": {
+      "caption": {
+        "grants": [
+          "picture",
+          "plaque",
+          "date"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "picture",
+          "plaque",
+          "date",
+          "warning"
+        ],
+        "expected": "unsupported"
+      },
+      "restored": {
+        "grants": [
+          "picture",
+          "plaque",
+          "date",
+          "warning",
+          "banner",
+          "event"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "picture",
+          "plaque",
+          "date",
+          "warning",
+          "banner"
+        ],
+        "expected": "unsupported"
+      },
+      "visual": {
+        "grants": [
+          "picture",
+          "plaque",
+          "banner",
+          "event"
+        ],
+        "expected": "conditional"
+      },
+      "unlocated": {
+        "grants": [
+          "plaque",
+          "banner",
+          "event"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "caption",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "restored"
+      ],
+      [
+        "restored",
+        "partial"
+      ],
+      [
+        "restored",
+        "visual"
+      ],
+      [
+        "visual",
+        "unlocated"
+      ],
+      [
+        "caption",
+        "visual"
+      ]
+    ],
+    "modality": {
+      "earlier": "likely"
+    }
+  },
+  {
+    "topic": "repair_cafe_hours",
+    "genre": "article",
+    "rationale": "A tally of visitors suggests a wider preference that would justify a change of hours. The distribution of ballots challenges generalization alone, and the second mailing answers that objection.",
+    "lines": {
+      "proposal": "Saturday mornings would probably suit most of the repair café’s regulars better than Thursday evenings.",
+      "tally": "Of forty regulars who returned a ballot, thirty chose Saturday.",
+      "aside": "The café turns five next month.",
+      "skew": "According to two volunteers, only members of the Saturday sewing circle got ballots.",
+      "mail": "But the mailing log shows that a second batch went to every regular outside the circle before voting opened.",
+      "policy": "The committee has agreed to book whichever slot suits the majority of regulars.",
+      "book": "On those terms it ought to reserve the hall for Saturday mornings."
+    },
+    "thesis": "book",
+    "steps": {
+      "project": {
+        "premises": [
+          "tally"
+        ],
+        "conclusion": "proposal"
+      },
+      "apply": {
+        "premises": [
+          "policy",
+          "proposal"
+        ],
+        "conclusion": "book"
+      }
+    },
+    "objections": {
+      "selection": {
+        "by": "skew",
+        "kind": "undercut",
+        "target": "project"
+      },
+      "coverage": {
+        "by": "mail",
+        "kind": "rebut",
+        "target": "skew"
+      }
+    },
+    "states": {
+      "vote": {
+        "grants": [
+          "policy",
+          "tally"
+        ],
+        "expected": "conditional"
+      },
+      "biased": {
+        "grants": [
+          "policy",
+          "tally",
+          "skew"
+        ],
+        "expected": "unsupported"
+      },
+      "answer": {
+        "grants": [
+          "policy",
+          "tally",
+          "skew",
+          "mail"
+        ],
+        "expected": "conditional"
+      },
+      "survey": {
+        "grants": [
+          "policy",
+          "tally",
+          "skew",
+          "proposal"
+        ],
+        "expected": "conditional"
+      },
+      "no_rule": {
+        "grants": [
+          "tally",
+          "skew",
+          "mail"
+        ],
+        "expected": "unsupported"
+      },
+      "direct": {
+        "grants": [
+          "proposal",
+          "policy"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "vote",
+        "biased"
+      ],
+      [
+        "biased",
+        "answer"
+      ],
+      [
+        "biased",
+        "survey"
+      ],
+      [
+        "answer",
+        "no_rule"
+      ],
+      [
+        "survey",
+        "direct"
+      ],
+      [
+        "vote",
+        "direct"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "modality": {
+      "proposal": "likely"
+    }
+  },
+  {
+    "topic": "quilt_credit",
+    "genre": "essay",
+    "rationale": "The writer applies a rule about promises to a particular undertaking. A space limit is offered against the proposed credit, and the shorter layout rebuts the claim that it cannot fit.",
+    "lines": {
+      "linen": "I still have a pocketful of little blue triangles from the river quilt.",
+      "label": "I ought to put all eight stitchers’ names on the exhibition card.",
+      "limit": "Our curator says there’s no room on the card for eight names.",
+      "trial": "Yesterday I set the names in two columns at the usual type size and had a line left over.",
+      "promise": "When I took the quilt away for the show, I gave the women my word that each would get a credit on that card.",
+      "rule": "If you give somebody your word about a public credit, you ought to keep it."
+    },
+    "thesis": "label",
+    "steps": {
+      "honor": {
+        "premises": [
+          "promise"
+        ],
+        "conclusion": "label",
+        "warrant": "rule"
+      }
+    },
+    "objections": {
+      "space": {
+        "by": "limit",
+        "kind": "rebut",
+        "target": "label"
+      },
+      "example": {
+        "by": "trial",
+        "kind": "rebut",
+        "target": "limit"
+      }
+    },
+    "states": {
+      "pledge": {
+        "grants": [
+          "promise"
+        ],
+        "expected": "conditional"
+      },
+      "crowded": {
+        "grants": [
+          "promise",
+          "limit"
+        ],
+        "expected": "defeated"
+      },
+      "proof": {
+        "grants": [
+          "promise",
+          "limit",
+          "trial"
+        ],
+        "expected": "conditional"
+      },
+      "nothing": {
+        "grants": [
+          "trial",
+          "limit"
+        ],
+        "expected": "unsupported"
+      },
+      "obstacle": {
+        "grants": [
+          "limit"
+        ],
+        "expected": "defeated"
+      },
+      "blank": {
+        "grants": [],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "pledge",
+        "crowded"
+      ],
+      [
+        "crowded",
+        "proof"
+      ],
+      [
+        "pledge",
+        "proof"
+      ],
+      [
+        "proof",
+        "nothing"
+      ],
+      [
+        "obstacle",
+        "nothing"
+      ],
+      [
+        "blank",
+        "obstacle"
+      ]
+    ],
+    "background": [
+      "linen"
+    ]
+  },
+  {
+    "topic": "borrowed_mandolin",
+    "genre": "essay",
+    "rationale": "A comparison of rental fees with the purchase price supports a savings estimate. Either economy or the unusually comfortable fit is enough for this author, and the disputed discount bears only on the savings.",
+    "lines": {
+      "fit": "My left hand can reach every fret I need on the little mandolin at the pawnbroker’s without a single twinge.",
+      "buy": "For that alone I think I ought to buy it.",
+      "aside": "It has a ridiculous pink tassel.",
+      "rent": "I’ve already booked a year of lessons, and renting an instrument for the year would run me $240.",
+      "price": "The pawnbroker wants $110, case included.",
+      "saving": "By my reckoning I’d save $130 buying the thing.",
+      "motive": "That much of a saving would settle the matter for me even if I had two perfectly good wrists.",
+      "discount": "My brother insists I’d save only ten dollars once the school’s rental discount kicked in."
+    },
+    "thesis": "buy",
+    "steps": {
+      "comfort": {
+        "premises": [
+          "fit"
+        ],
+        "conclusion": "buy"
+      },
+      "subtract": {
+        "premises": [
+          "rent",
+          "price"
+        ],
+        "conclusion": "saving"
+      },
+      "economy": {
+        "premises": [
+          "saving"
+        ],
+        "conclusion": "buy",
+        "warrant": "motive"
+      }
+    },
+    "objections": {
+      "challenge": {
+        "by": "discount",
+        "kind": "rebut",
+        "target": "saving"
+      }
+    },
+    "states": {
+      "both": {
+        "grants": [
+          "fit",
+          "rent",
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "money": {
+        "grants": [
+          "rent",
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "wrist": {
+        "grants": [
+          "fit"
+        ],
+        "expected": "conditional"
+      },
+      "disputed": {
+        "grants": [
+          "rent",
+          "price",
+          "discount"
+        ],
+        "expected": "unsupported"
+      },
+      "safe": {
+        "grants": [
+          "fit",
+          "rent",
+          "price",
+          "discount"
+        ],
+        "expected": "conditional"
+      },
+      "missing": {
+        "grants": [
+          "rent"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "both",
+        "money"
+      ],
+      [
+        "both",
+        "wrist"
+      ],
+      [
+        "money",
+        "disputed"
+      ],
+      [
+        "disputed",
+        "safe"
+      ],
+      [
+        "safe",
+        "both"
+      ],
+      [
+        "money",
+        "missing"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "pottery_stamp",
+    "genre": "essay",
+    "rationale": "Two observations together identify a tool as the likely source of the mark. The workshop practice blocks the move from tool to maker while leaving the identification intact.",
+    "lines": {
+      "guess": "For years I thought it quite possible that June made my soup bowl.",
+      "mark": "There’s a tiny hare pressed into the foot, with a nick across its left ear.",
+      "match": "Of all the hare stamps in the guild cupboard, only June’s has that nick.",
+      "tool": "I’d still say the impression probably came from June’s stamp.",
+      "habit": "I used to take the owner of a stamp for the maker of the pot.",
+      "shared": "Then I spent a morning at the guild and watched every potter at the long table borrow the same stamp in turn.",
+      "caution": "In a room like that, the tool can’t tell me whose hands shaped the clay.",
+      "aside": "The bowl is just the right size for a late supper."
+    },
+    "thesis": "guess",
+    "steps": {
+      "trace": {
+        "premises": [
+          "mark",
+          "match"
+        ],
+        "conclusion": "tool"
+      },
+      "attribute": {
+        "premises": [
+          "tool"
+        ],
+        "conclusion": "guess",
+        "warrant": "habit"
+      },
+      "explain": {
+        "premises": [
+          "shared"
+        ],
+        "conclusion": "caution"
+      }
+    },
+    "objections": {
+      "block": {
+        "by": "caution",
+        "kind": "undercut",
+        "target": "attribute"
+      }
+    },
+    "states": {
+      "stamp": {
+        "grants": [
+          "tool"
+        ],
+        "expected": "conditional"
+      },
+      "clues": {
+        "grants": [
+          "mark",
+          "match"
+        ],
+        "expected": "conditional"
+      },
+      "lesson": {
+        "grants": [
+          "mark",
+          "match",
+          "shared"
+        ],
+        "expected": "unsupported"
+      },
+      "known": {
+        "grants": [
+          "tool",
+          "shared"
+        ],
+        "expected": "unsupported"
+      },
+      "one": {
+        "grants": [
+          "mark"
+        ],
+        "expected": "unsupported"
+      },
+      "doubt": {
+        "grants": [
+          "tool",
+          "caution"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "stamp",
+        "clues"
+      ],
+      [
+        "clues",
+        "lesson"
+      ],
+      [
+        "lesson",
+        "known"
+      ],
+      [
+        "stamp",
+        "known"
+      ],
+      [
+        "clues",
+        "one"
+      ],
+      [
+        "stamp",
+        "doubt"
+      ]
+    ],
+    "modality": {
+      "guess": "possible",
+      "tool": "likely"
+    },
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "choir_bus",
+    "genre": "debate",
+    "rationale": "Walking time and the timetable give a deadline for leaving, which matters because the singers have no other ride. A reserved shuttle challenges the claim of a sole option, and its cancellation disposes of that objection.",
+    "lines": {
+      "choice": "Ada: Let’s finish choir practice by eight this winter.",
+      "protest": "Gus: I love that last half hour of singing.",
+      "only": "Ada: The village bus is the only ride home for our three youngest singers.",
+      "bus_time": "Gus: That leaves the stop at eight fifteen.",
+      "walk": "Ada: It takes them a full fifteen minutes to walk from the vestry to the stop.",
+      "deadline": "Gus: Fair enough, they’d have to leave by eight to catch it.",
+      "van": "Gus: But the youth club has a van booked to take those three home at half past eight.",
+      "cancel": "Ada: The club cancelled that booking yesterday when the driver quit."
+    },
+    "thesis": "choice",
+    "steps": {
+      "timing": {
+        "premises": [
+          "walk",
+          "bus_time"
+        ],
+        "conclusion": "deadline"
+      },
+      "plan": {
+        "premises": [
+          "deadline",
+          "only"
+        ],
+        "conclusion": "choice"
+      }
+    },
+    "objections": {
+      "alternative": {
+        "by": "van",
+        "kind": "rebut",
+        "target": "only"
+      },
+      "withdrawn": {
+        "by": "cancel",
+        "kind": "rebut",
+        "target": "van"
+      }
+    },
+    "states": {
+      "initial": {
+        "grants": [
+          "walk",
+          "bus_time",
+          "only"
+        ],
+        "expected": "conditional"
+      },
+      "ride": {
+        "grants": [
+          "walk",
+          "bus_time",
+          "only",
+          "van"
+        ],
+        "expected": "unsupported"
+      },
+      "off": {
+        "grants": [
+          "walk",
+          "bus_time",
+          "only",
+          "van",
+          "cancel"
+        ],
+        "expected": "conditional"
+      },
+      "agreed": {
+        "grants": [
+          "deadline",
+          "only"
+        ],
+        "expected": "conditional"
+      },
+      "late": {
+        "grants": [
+          "only",
+          "bus_time"
+        ],
+        "expected": "unsupported"
+      },
+      "rejected": {
+        "grants": [
+          "deadline",
+          "only",
+          "van"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "initial",
+        "ride"
+      ],
+      [
+        "ride",
+        "off"
+      ],
+      [
+        "initial",
+        "agreed"
+      ],
+      [
+        "agreed",
+        "rejected"
+      ],
+      [
+        "off",
+        "initial"
+      ],
+      [
+        "initial",
+        "late"
+      ]
+    ],
+    "background": [
+      "protest"
+    ]
+  },
+  {
+    "topic": "printmaking_fee",
+    "genre": "debate",
+    "rationale": "The projected surplus depends on both print sales and cost. A subsidy makes the surplus unnecessary as a reason to waive the fee, while a binding requirement to charge would defeat the waiver on either route.",
+    "lines": {
+      "grant": "Vic: The arts trust will cover every penny of the beginners’ printing session if we let people in free.",
+      "open": "Vic: I’d waive the door charge on the strength of that offer.",
+      "terms": "Sal: Our lease requires us to charge admission to every workshop in the building.",
+      "exception": "Vic: Read the rider we signed in May, which exempts all printing workshops from that clause.",
+      "orders": "Sal: We’ve sold thirty souvenir prints for five pounds each already.",
+      "cost": "Sal: Paper, ink and room hire together come to ninety pounds, and that’s the lot.",
+      "balance": "Sal: So print sales alone leave us sixty pounds to spare.",
+      "reason": "Sal: With that sort of cushion I’d happily let everybody in free even if the trust backs out."
+    },
+    "thesis": "open",
+    "steps": {
+      "sponsor": {
+        "premises": [
+          "grant"
+        ],
+        "conclusion": "open"
+      },
+      "calculate": {
+        "premises": [
+          "orders",
+          "cost"
+        ],
+        "conclusion": "balance"
+      },
+      "fund": {
+        "premises": [
+          "balance"
+        ],
+        "conclusion": "open",
+        "warrant": "reason"
+      }
+    },
+    "objections": {
+      "mandate": {
+        "by": "terms",
+        "kind": "rebut",
+        "target": "open"
+      },
+      "waiver": {
+        "by": "exception",
+        "kind": "rebut",
+        "target": "terms"
+      }
+    },
+    "states": {
+      "offer": {
+        "grants": [
+          "grant"
+        ],
+        "expected": "conditional"
+      },
+      "receipts": {
+        "grants": [
+          "orders",
+          "cost"
+        ],
+        "expected": "conditional"
+      },
+      "blocked": {
+        "grants": [
+          "orders",
+          "cost",
+          "grant",
+          "terms"
+        ],
+        "expected": "defeated"
+      },
+      "rider": {
+        "grants": [
+          "orders",
+          "cost",
+          "grant",
+          "terms",
+          "exception"
+        ],
+        "expected": "conditional"
+      },
+      "sold": {
+        "grants": [
+          "orders"
+        ],
+        "expected": "unsupported"
+      },
+      "cash": {
+        "grants": [
+          "orders",
+          "cost",
+          "terms"
+        ],
+        "expected": "defeated"
+      },
+      "both": {
+        "grants": [
+          "orders",
+          "cost",
+          "grant"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "offer",
+        "receipts"
+      ],
+      [
+        "both",
+        "blocked"
+      ],
+      [
+        "blocked",
+        "rider"
+      ],
+      [
+        "receipts",
+        "sold"
+      ],
+      [
+        "cash",
+        "blocked"
+      ],
+      [
+        "receipts",
+        "cash"
+      ],
+      [
+        "both",
+        "rider"
+      ]
+    ]
+  }
+]

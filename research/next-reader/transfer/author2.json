@@ -1,0 +1,814 @@
+[
+  {
+    "topic": "bindery_overtime",
+    "genre": "article",
+    "rationale": "The disputed clock record supplies one source for the late finish. The calibration problem undermines that source alone, so independent observations of the crew can still establish eligibility under the agreement.",
+    "lines": {
+      "pay": "The bindery owes its Friday crew a ride home at company expense.",
+      "rule": "Under the new agreement, any crew kept at work past the last bus gets a paid ride.",
+      "bus": "On Fridays the last bus leaves the mill gate at eleven.",
+      "late": "The crew was still on duty after eleven last Friday, if the punch clock is anything to go by.",
+      "fault": "The union itself has warned against relying on that clock for Friday, when it was running nearly an hour fast.",
+      "film": "There’s also a film of the entire crew feeding the stitcher, made by a student shooting a documentary about the mill.",
+      "time": "The student’s sound log puts that shot at eleven twenty that night."
+    },
+    "thesis": "pay",
+    "steps": {
+      "confirm": {
+        "premises": [
+          "film",
+          "time"
+        ],
+        "conclusion": "late"
+      },
+      "qualify": {
+        "premises": [
+          "late",
+          "bus"
+        ],
+        "conclusion": "pay",
+        "warrant": "rule"
+      }
+    },
+    "objections": {
+      "dispute": {
+        "by": "fault",
+        "kind": "undermine",
+        "target": "late"
+      }
+    },
+    "states": {
+      "cards": {
+        "grants": [
+          "late",
+          "bus"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "late",
+          "bus",
+          "fault"
+        ],
+        "expected": "unsupported"
+      },
+      "restored": {
+        "grants": [
+          "late",
+          "bus",
+          "fault",
+          "film",
+          "time"
+        ],
+        "expected": "conditional"
+      },
+      "unplaced": {
+        "grants": [
+          "late",
+          "bus",
+          "fault",
+          "film"
+        ],
+        "expected": "unsupported"
+      },
+      "camera": {
+        "grants": [
+          "bus",
+          "film",
+          "time"
+        ],
+        "expected": "conditional"
+      },
+      "missing": {
+        "grants": [
+          "film",
+          "time"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "cards",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "restored"
+      ],
+      [
+        "restored",
+        "unplaced"
+      ],
+      [
+        "restored",
+        "camera"
+      ],
+      [
+        "camera",
+        "missing"
+      ],
+      [
+        "cards",
+        "camera"
+      ]
+    ]
+  },
+  {
+    "topic": "kiosk_induction",
+    "genre": "article",
+    "rationale": "The trial supports a general forecast about new hires. The selection objection attacks that generalization, and the account of recruitment contradicts the objection.",
+    "lines": {
+      "scene": "The old ticket kiosk at Pier Four has taken up residence in a classroom, complete with its little brass bell.",
+      "sample": "In a trial there last month, 28 of 30 new ferry clerks issued a family pass without help after a single practice sale.",
+      "forecast": "One practice sale will probably be enough for most incoming clerks to handle a family pass on their own.",
+      "selection": "A supervisor questions whether that success rate travels beyond the classroom, saying the instructors picked out the quickest learners for the trial.",
+      "roll": "The sign-in sheets show that every single clerk hired across the fleet last month took part.",
+      "plan": "With just ten minutes available for family passes, the training office should schedule one practice sale per recruit this summer.",
+      "cost": "A second round would eat up the only time left in those ten minutes to cover refunds, a required topic."
+    },
+    "thesis": "plan",
+    "steps": {
+      "extend": {
+        "premises": [
+          "sample"
+        ],
+        "conclusion": "forecast"
+      },
+      "schedule": {
+        "premises": [
+          "forecast",
+          "cost"
+        ],
+        "conclusion": "plan"
+      }
+    },
+    "objections": {
+      "bias": {
+        "by": "selection",
+        "kind": "undercut",
+        "target": "extend"
+      },
+      "answer": {
+        "by": "roll",
+        "kind": "rebut",
+        "target": "selection"
+      }
+    },
+    "states": {
+      "trial": {
+        "grants": [
+          "sample",
+          "cost"
+        ],
+        "expected": "conditional"
+      },
+      "skew": {
+        "grants": [
+          "sample",
+          "cost",
+          "selection"
+        ],
+        "expected": "unsupported"
+      },
+      "census": {
+        "grants": [
+          "sample",
+          "cost",
+          "selection",
+          "roll"
+        ],
+        "expected": "conditional"
+      },
+      "extra": {
+        "grants": [
+          "sample",
+          "selection",
+          "roll"
+        ],
+        "expected": "unsupported"
+      },
+      "forecast_only": {
+        "grants": [
+          "forecast",
+          "cost",
+          "selection"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "trial",
+        "skew"
+      ],
+      [
+        "skew",
+        "census"
+      ],
+      [
+        "census",
+        "extra"
+      ],
+      [
+        "trial",
+        "census"
+      ],
+      [
+        "skew",
+        "forecast_only"
+      ]
+    ],
+    "background": [
+      "scene"
+    ],
+    "modality": {
+      "forecast": "likely"
+    }
+  },
+  {
+    "topic": "radio_promise",
+    "genre": "essay",
+    "rationale": "The promise applies to this particular recording because it is a solo. The claim that the promise was waived challenges its continuing force, and the narrow wording of the release defeats that claim.",
+    "lines": {
+      "scene": "I spent Sunday morning picking a squeak out of the opening bars of our station jingle.",
+      "request": "At lunch my producer asked me to put the clean take on the air tonight.",
+      "word": "I gave Sal my word that I’d get her approval before airing any solo she taped here.",
+      "solo": "That sweet little run on the cornet is Sal playing all by herself in our booth.",
+      "need": "I owe her a chance to sign off on this take before it goes out.",
+      "waiver": "My producer says Sal released me from that promise in a note she left on the console.",
+      "note": "I have the note in my pocket, and the only thing it lets me skip is the credit at the end.",
+      "silence": "I haven’t heard back from Sal about the take yet.",
+      "hold": "Until I do, I ought to keep it off the air."
+    },
+    "thesis": "hold",
+    "steps": {
+      "apply": {
+        "premises": [
+          "word",
+          "solo"
+        ],
+        "conclusion": "need"
+      },
+      "wait": {
+        "premises": [
+          "need",
+          "silence"
+        ],
+        "conclusion": "hold"
+      }
+    },
+    "objections": {
+      "released": {
+        "by": "waiver",
+        "kind": "rebut",
+        "target": "need"
+      },
+      "scope": {
+        "by": "note",
+        "kind": "rebut",
+        "target": "waiver"
+      }
+    },
+    "states": {
+      "promise": {
+        "grants": [
+          "word",
+          "solo",
+          "silence"
+        ],
+        "expected": "conditional"
+      },
+      "excused": {
+        "grants": [
+          "word",
+          "solo",
+          "silence",
+          "waiver"
+        ],
+        "expected": "unsupported"
+      },
+      "read": {
+        "grants": [
+          "word",
+          "solo",
+          "silence",
+          "waiver",
+          "note"
+        ],
+        "expected": "conditional"
+      },
+      "unknown": {
+        "grants": [
+          "word",
+          "silence"
+        ],
+        "expected": "unsupported"
+      },
+      "approval": {
+        "grants": [
+          "need",
+          "silence"
+        ],
+        "expected": "conditional"
+      },
+      "reply_unknown": {
+        "grants": [
+          "word",
+          "solo",
+          "waiver",
+          "note"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "promise",
+        "excused"
+      ],
+      [
+        "excused",
+        "read"
+      ],
+      [
+        "promise",
+        "unknown"
+      ],
+      [
+        "promise",
+        "approval"
+      ],
+      [
+        "read",
+        "reply_unknown"
+      ]
+    ],
+    "background": [
+      "scene",
+      "request"
+    ]
+  },
+  {
+    "topic": "dispatch_desk",
+    "genre": "essay",
+    "rationale": "Two traces together suggest that someone is reading the printouts, while the dispatchers’ own request independently supports keeping them. Routine disposal explains the traces without contradicting actual readership.",
+    "lines": {
+      "question": "Somebody put a yellow sticker on my desk printer last week, the office equivalent of a chalk mark on a tree.",
+      "plea": "I’d keep printing the overnight road closures for the dispatch desk.",
+      "stack": "I leave six copies by the kettle at dawn.",
+      "empty": "By the time I get back from the garage at seven, the tray is bare.",
+      "read": "I suspect at least a few dispatchers still consult the paper list.",
+      "clean": "Mind you, the cleaners sweep loose paper into the recycling bin at six thirty, so an empty tray tells me very little.",
+      "vote": "What really settles it for me is that all six dispatchers asked for the print run to continue when we sat down to plan the move upstairs."
+    },
+    "thesis": "plea",
+    "steps": {
+      "infer": {
+        "premises": [
+          "stack",
+          "empty"
+        ],
+        "conclusion": "read"
+      },
+      "use": {
+        "premises": [
+          "read"
+        ],
+        "conclusion": "plea"
+      },
+      "ask": {
+        "premises": [
+          "vote"
+        ],
+        "conclusion": "plea"
+      }
+    },
+    "objections": {
+      "disposal": {
+        "by": "clean",
+        "kind": "undercut",
+        "target": "infer"
+      }
+    },
+    "states": {
+      "clues": {
+        "grants": [
+          "stack",
+          "empty"
+        ],
+        "expected": "conditional"
+      },
+      "swept": {
+        "grants": [
+          "stack",
+          "empty",
+          "clean"
+        ],
+        "expected": "unsupported"
+      },
+      "both": {
+        "grants": [
+          "stack",
+          "empty",
+          "vote"
+        ],
+        "expected": "conditional"
+      },
+      "request": {
+        "grants": [
+          "stack",
+          "empty",
+          "clean",
+          "vote"
+        ],
+        "expected": "conditional"
+      },
+      "seen": {
+        "grants": [
+          "read",
+          "clean"
+        ],
+        "expected": "conditional"
+      },
+      "bare": {
+        "grants": [
+          "empty"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "clues",
+        "swept"
+      ],
+      [
+        "clues",
+        "both"
+      ],
+      [
+        "both",
+        "request"
+      ],
+      [
+        "swept",
+        "request"
+      ],
+      [
+        "swept",
+        "seen"
+      ],
+      [
+        "clues",
+        "bare"
+      ]
+    ],
+    "background": [
+      "question"
+    ],
+    "modality": {
+      "read": "plausible"
+    }
+  },
+  {
+    "topic": "relief_double",
+    "genre": "essay",
+    "rationale": "The financial calculation requires both the pay and the expense. A separate scheduling conflict suffices to turn down the shift even if the pay improves.",
+    "lines": {
+      "offer": "I get an extra sixty dollars for taking the Sunday double at the laundry.",
+      "care": "The cheapest sitter I can get for those extra hours charges seventy-five.",
+      "loss": "I’d come home fifteen dollars poorer for doing the boss a favor.",
+      "turn": "I’m going to turn down the extra shift.",
+      "habit": "I usually say yes before he’s even finished asking.",
+      "clash": "There’s another snag even if he doubles the money, since the shift overlaps my last evening class.",
+      "exam": "That’s when we sit the only qualifying exam for the boiler license.",
+      "priority": "I won’t give up my one shot at that license for a few more hours on the clock."
+    },
+    "thesis": "turn",
+    "steps": {
+      "subtract": {
+        "premises": [
+          "offer",
+          "care"
+        ],
+        "conclusion": "loss"
+      },
+      "expense": {
+        "premises": [
+          "loss"
+        ],
+        "conclusion": "turn"
+      },
+      "conflict": {
+        "premises": [
+          "clash",
+          "exam",
+          "priority"
+        ],
+        "conclusion": "turn"
+      }
+    },
+    "objections": {},
+    "states": {
+      "budget": {
+        "grants": [
+          "offer",
+          "care"
+        ],
+        "expected": "conditional"
+      },
+      "income": {
+        "grants": [
+          "offer"
+        ],
+        "expected": "unsupported"
+      },
+      "school": {
+        "grants": [
+          "clash",
+          "exam",
+          "priority"
+        ],
+        "expected": "conditional"
+      },
+      "together": {
+        "grants": [
+          "offer",
+          "care",
+          "clash",
+          "exam",
+          "priority"
+        ],
+        "expected": "conditional"
+      },
+      "unclear": {
+        "grants": [
+          "offer",
+          "clash",
+          "priority"
+        ],
+        "expected": "unsupported"
+      },
+      "net": {
+        "grants": [
+          "loss"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "budget",
+        "income"
+      ],
+      [
+        "budget",
+        "together"
+      ],
+      [
+        "together",
+        "school"
+      ],
+      [
+        "school",
+        "unclear"
+      ],
+      [
+        "budget",
+        "net"
+      ]
+    ],
+    "background": [
+      "habit"
+    ]
+  },
+  {
+    "topic": "warehouse_intercom",
+    "genre": "debate",
+    "rationale": "The quiet alternative directly opposes the proposed announcement. The changed route of the line makes the proposed quiet alternative unavailable, countering its factual basis.",
+    "lines": {
+      "call": "Mira: Let’s call the loading bay over the warehouse speakers now.",
+      "rush": "Mira: The bay needs the corrected crate count in the next two minutes.",
+      "fast": "Mira: We can count on a broadcast to reach everyone at the bay in seconds.",
+      "quiet": "Len: Leave the speakers off this time.",
+      "option": "Len: We can get the count straight to the bay in seconds on the desk phone.",
+      "noise": "Len: A broadcast would drown out the listening test we’ve got going in the next aisle.",
+      "change": "Mira: That phone now rings in the shipping office across town, and they’ve got no way to patch us through to the bay."
+    },
+    "thesis": "call",
+    "steps": {
+      "announce": {
+        "premises": [
+          "rush",
+          "fast"
+        ],
+        "conclusion": "call"
+      },
+      "avoid": {
+        "premises": [
+          "option",
+          "noise"
+        ],
+        "conclusion": "quiet"
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "quiet",
+        "kind": "rebut",
+        "target": "call"
+      },
+      "unavailable": {
+        "by": "change",
+        "kind": "rebut",
+        "target": "option"
+      }
+    },
+    "states": {
+      "urgent": {
+        "grants": [
+          "rush",
+          "fast"
+        ],
+        "expected": "conditional"
+      },
+      "conflict": {
+        "grants": [
+          "rush",
+          "fast",
+          "option",
+          "noise"
+        ],
+        "expected": "defeated"
+      },
+      "rerouted": {
+        "grants": [
+          "rush",
+          "fast",
+          "option",
+          "noise",
+          "change"
+        ],
+        "expected": "conditional"
+      },
+      "test": {
+        "grants": [
+          "rush",
+          "fast",
+          "noise"
+        ],
+        "expected": "conditional"
+      },
+      "direct": {
+        "grants": [
+          "rush",
+          "fast",
+          "quiet",
+          "change"
+        ],
+        "expected": "defeated"
+      },
+      "delay": {
+        "grants": [
+          "fast",
+          "noise",
+          "change"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "urgent",
+        "conflict"
+      ],
+      [
+        "conflict",
+        "rerouted"
+      ],
+      [
+        "urgent",
+        "test"
+      ],
+      [
+        "rerouted",
+        "direct"
+      ],
+      [
+        "test",
+        "delay"
+      ],
+      [
+        "conflict",
+        "direct"
+      ]
+    ]
+  },
+  {
+    "topic": "mentoring_credit",
+    "genre": "debate",
+    "rationale": "Attendance qualifies Pat for credit under the stated policy. The automatic signature weakens the move from the log to attendance, while the instructor’s account supports attendance independently.",
+    "lines": {
+      "log": "Jo: I found Pat’s name signed in the mentoring log for Tuesday.",
+      "present": "Jo: That puts Pat at Tuesday’s whole session.",
+      "auto": "Ned: You can’t tell that from a signature the booking system adds the minute you reserve a seat.",
+      "witness": "Jo: Well, I ran that session and watched Pat work with a new hire from the introductions right through the closing exercise.",
+      "policy": "Ned: We give a full hour of mentoring credit to anyone who stays for the entire session.",
+      "award": "Ned: In that case Pat should get the full hour."
+    },
+    "thesis": "award",
+    "steps": {
+      "attendance": {
+        "premises": [
+          "log"
+        ],
+        "conclusion": "present"
+      },
+      "observe": {
+        "premises": [
+          "witness"
+        ],
+        "conclusion": "present"
+      },
+      "credit": {
+        "premises": [
+          "present",
+          "policy"
+        ],
+        "conclusion": "award"
+      }
+    },
+    "objections": {
+      "reservation": {
+        "by": "auto",
+        "kind": "undercut",
+        "target": "attendance"
+      }
+    },
+    "states": {
+      "book": {
+        "grants": [
+          "log",
+          "policy"
+        ],
+        "expected": "conditional"
+      },
+      "automatic": {
+        "grants": [
+          "log",
+          "policy",
+          "auto"
+        ],
+        "expected": "unsupported"
+      },
+      "observed": {
+        "grants": [
+          "log",
+          "policy",
+          "auto",
+          "witness"
+        ],
+        "expected": "conditional"
+      },
+      "personal": {
+        "grants": [
+          "witness",
+          "policy"
+        ],
+        "expected": "conditional"
+      },
+      "no_policy": {
+        "grants": [
+          "witness",
+          "log",
+          "auto"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "book",
+        "automatic"
+      ],
+      [
+        "automatic",
+        "observed"
+      ],
+      [
+        "observed",
+        "personal"
+      ],
+      [
+        "observed",
+        "no_policy"
+      ],
+      [
+        "book",
+        "personal"
+      ]
+    ]
+  }
+]

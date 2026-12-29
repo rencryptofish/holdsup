@@ -1,0 +1,42 @@
+{
+  "profile": "focused",
+  "sha256": {
+    "../path-audit/contrasts/roles.txt": "5136e91a1574dad776fbe9e256d40bedb79137a9c4d4976181173e7e93544dca",
+    "../path-audit/gpt-6.3/results.json": "cbe6f65d398a43598921c65d4bd1676e3015dea8dcd1df2c18433aecbb32c89d",
+    "dependencies/results.json": "b02e65256650b04865067a4160fdb0f6a295f7c51f03e7b5004be45c64224d88",
+    "evidence/results.json": "c5559ce2c04c204834c175d2b8e8add873ddd48d2a5bc9a443a0cb8fe60d84d6",
+    "focused/results.json": "5f3f6533232c96c71b52e2d03afc4e8159a240b04e4d5a216533c8b7e7e036aa",
+    "plan.md": "d88479f38879510a28746f78f74cd8d5734ebce4c199e694a1ee4733df26e643",
+    "prompts/focused.txt": "d5f6f20d341bde1f394fbaff29dd9c1cde28fa64522282dbc691c3072678d44f",
+    "selection.md": "cf9cdefcdcc47980c453eb9aeb817b52b2b781ee4b08b05de18cf80304d4dc51",
+    "trace/results.json": "df4cea0152ae701b951207e392bd81da47c5d68840efc92a7abdd23b6570ba15",
+    "transfer.json": "657289984530c783ae310e40f6ecd67a58716d20c747a23dcb0e103f46af84b4",
+    "transfer/authors.md": "6a39ce6156e061173a9170a29723084eb540a9c4d76c85e8367852dc78cf6c3b"
+  },
+  "table": {
+    "dependencies": {
+      "eligible": true,
+      "macro": 0.634920634920635,
+      "macro_path": 0.7482993197278912,
+      "macro_verdict": 0.904572940287226
+    },
+    "evidence": {
+      "eligible": false,
+      "macro": 0.5107709750566893,
+      "macro_path": 0.655328798185941,
+      "macro_verdict": 0.8297430083144368
+    },
+    "focused": {
+      "eligible": true,
+      "macro": 0.7123582766439909,
+      "macro_path": 0.8092970521541949,
+      "macro_verdict": 0.9406651549508692
+    },
+    "trace": {
+      "eligible": true,
+      "macro": 0.6569916855631142,
+      "macro_path": 0.8029100529100529,
+      "macro_verdict": 0.9366969009826152
+    }
+  }
+}

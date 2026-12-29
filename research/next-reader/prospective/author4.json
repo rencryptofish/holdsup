@@ -1,0 +1,821 @@
+[
+  {
+    "topic": "alder_returns",
+    "genre": "article",
+    "rationale": "The custodian questions the desk tally behind the overflow report, leaving the independent photographic evidence intact. Overflow warrants an extra collection only in combination with the available van stop.",
+    "lines": {
+      "report": "According to a tally at the circulation desk, the Alder Street book drop filled to the lip on each of the last three Sundays.",
+      "record": "The branch custodian cautions that the clerk copied those figures from a sheet without dates.",
+      "pictures": "Three photographs taken by the Sunday cleaner, each stamped with the date of a different one of those Sundays, show books wedged against the flap.",
+      "marker": "The green paint on that flap is barely a month old.",
+      "van": "The interbranch van already passes Alder Street on Sunday afternoons with ten minutes to spare.",
+      "pickup": "Given the repeated trouble and that opening in the schedule, the library should add a Sunday pickup at Alder Street."
+    },
+    "thesis": "pickup",
+    "steps": {
+      "confirm": {
+        "premises": [
+          "pictures"
+        ],
+        "conclusion": "report"
+      },
+      "route": {
+        "premises": [
+          "report",
+          "van"
+        ],
+        "conclusion": "pickup"
+      }
+    },
+    "objections": {
+      "doubt": {
+        "by": "record",
+        "kind": "undermine",
+        "target": "report"
+      }
+    },
+    "states": {
+      "desk": {
+        "grants": [
+          "report",
+          "van"
+        ],
+        "expected": "conditional"
+      },
+      "query": {
+        "grants": [
+          "report",
+          "van",
+          "record"
+        ],
+        "expected": "unsupported"
+      },
+      "both": {
+        "grants": [
+          "report",
+          "van",
+          "record",
+          "pictures"
+        ],
+        "expected": "conditional"
+      },
+      "camera": {
+        "grants": [
+          "pictures",
+          "van"
+        ],
+        "expected": "conditional"
+      },
+      "books": {
+        "grants": [
+          "pictures"
+        ],
+        "expected": "unsupported"
+      },
+      "joint": {
+        "grants": [
+          "report",
+          "van",
+          "pictures"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "desk",
+        "query"
+      ],
+      [
+        "query",
+        "both"
+      ],
+      [
+        "desk",
+        "joint"
+      ],
+      [
+        "camera",
+        "books"
+      ],
+      [
+        "joint",
+        "camera"
+      ],
+      [
+        "joint",
+        "both"
+      ]
+    ],
+    "background": [
+      "marker"
+    ]
+  },
+  {
+    "topic": "mending_circle",
+    "genre": "essay",
+    "rationale": "My promise and the actual turnout together commit me to going back. The proposed substitution would release me from that conclusion, but the phone call rules out the substitution.",
+    "lines": {
+      "returning": "I owe the mending circle another evening at the machine.",
+      "aside": "I still have a little crescent of blue chalk on my good trousers from the first one.",
+      "promise": "I gave June my word that if even two people brought coats to the first session, I’d come back to teach buttonholes on Thursday.",
+      "crowd": "Three boys from the rowing club turned up with their winter coats folded over their arms.",
+      "release": "My sister says I’m off the hook because June has taken over Thursday’s lesson.",
+      "call": "I had June on the phone this morning and she was quite firm that she hadn’t agreed to take my place."
+    },
+    "thesis": "returning",
+    "steps": {
+      "bound": {
+        "premises": [
+          "promise",
+          "crowd"
+        ],
+        "conclusion": "returning"
+      }
+    },
+    "objections": {
+      "excuse": {
+        "by": "release",
+        "kind": "rebut",
+        "target": "returning"
+      },
+      "deny": {
+        "by": "call",
+        "kind": "rebut",
+        "target": "release"
+      }
+    },
+    "states": {
+      "word": {
+        "grants": [
+          "promise"
+        ],
+        "expected": "unsupported"
+      },
+      "met": {
+        "grants": [
+          "promise",
+          "crowd"
+        ],
+        "expected": "conditional"
+      },
+      "free": {
+        "grants": [
+          "promise",
+          "crowd",
+          "release"
+        ],
+        "expected": "defeated"
+      },
+      "again": {
+        "grants": [
+          "promise",
+          "crowd",
+          "release",
+          "call"
+        ],
+        "expected": "conditional"
+      },
+      "attend": {
+        "grants": [
+          "crowd"
+        ],
+        "expected": "unsupported"
+      },
+      "claim": {
+        "grants": [
+          "release"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "word",
+        "met"
+      ],
+      [
+        "attend",
+        "met"
+      ],
+      [
+        "met",
+        "free"
+      ],
+      [
+        "free",
+        "again"
+      ],
+      [
+        "met",
+        "again"
+      ],
+      [
+        "claim",
+        "free"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "commons_music",
+    "genre": "debate",
+    "rationale": "The sample supports an audience estimate that favors keeping the slot. A booking bias challenges the extrapolation, and the dated schedule answers that objection.",
+    "lines": {
+      "sample": "Rosa: I counted at least forty people listening all the way through each of the four noon concerts I dropped in on this term.",
+      "typical": "Rosa: We probably get a crowd of forty for a typical noon concert in the Commons.",
+      "keep": "Rosa: For an audience that size I’d keep the noon slot next term.",
+      "bias": "Len: You can’t judge an ordinary lunch hour by those four shows when you picked them all for the big names on the bill.",
+      "reply": "Rosa: I penciled my four dates into the duty roster in August, a full month before anybody had booked a single act."
+    },
+    "thesis": "keep",
+    "steps": {
+      "estimate": {
+        "premises": [
+          "sample"
+        ],
+        "conclusion": "typical"
+      },
+      "policy": {
+        "premises": [
+          "typical"
+        ],
+        "conclusion": "keep"
+      }
+    },
+    "objections": {
+      "selection": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "estimate"
+      },
+      "dates": {
+        "by": "reply",
+        "kind": "rebut",
+        "target": "bias"
+      }
+    },
+    "states": {
+      "visits": {
+        "grants": [
+          "sample"
+        ],
+        "expected": "conditional"
+      },
+      "skew": {
+        "grants": [
+          "sample",
+          "bias"
+        ],
+        "expected": "unsupported"
+      },
+      "early": {
+        "grants": [
+          "sample",
+          "bias",
+          "reply"
+        ],
+        "expected": "conditional"
+      },
+      "headcount": {
+        "grants": [
+          "typical",
+          "bias"
+        ],
+        "expected": "conditional"
+      },
+      "empty": {
+        "grants": [
+          "bias",
+          "reply"
+        ],
+        "expected": "unsupported"
+      },
+      "check": {
+        "grants": [
+          "sample",
+          "typical",
+          "bias"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "visits",
+        "skew"
+      ],
+      [
+        "skew",
+        "early"
+      ],
+      [
+        "visits",
+        "early"
+      ],
+      [
+        "skew",
+        "check"
+      ],
+      [
+        "early",
+        "empty"
+      ],
+      [
+        "headcount",
+        "skew"
+      ]
+    ],
+    "modality": {
+      "typical": "likely"
+    }
+  },
+  {
+    "topic": "map_room_fees",
+    "genre": "article",
+    "rationale": "The public access principle applies once the map room qualifies as the sole local viewing site. A separate restriction in the gift agreement also suffices on its own.",
+    "lines": {
+      "rule": "Wherever a town offers just one place to inspect its public records, looking at them there ought to be free.",
+      "only": "The college map room is now the only place in town where people can consult the original public survey rolls.",
+      "archive": "The county archive sent its entire set to the college in May.",
+      "others": "Until that move the archive and the college were the only local holders of originals, both open to visitors.",
+      "waive": "The college should drop its two-dollar viewing fee for those rolls.",
+      "gift": "There’s a contractual reason too, since the deed of gift expressly requires the college to allow free inspection of the rolls."
+    },
+    "thesis": "waive",
+    "steps": {
+      "site": {
+        "premises": [
+          "archive",
+          "others"
+        ],
+        "conclusion": "only"
+      },
+      "access": {
+        "premises": [
+          "only"
+        ],
+        "conclusion": "waive",
+        "warrant": "rule"
+      },
+      "terms": {
+        "premises": [
+          "gift"
+        ],
+        "conclusion": "waive"
+      }
+    },
+    "objections": {},
+    "states": {
+      "history": {
+        "grants": [
+          "archive",
+          "others"
+        ],
+        "expected": "conditional"
+      },
+      "move": {
+        "grants": [
+          "archive"
+        ],
+        "expected": "unsupported"
+      },
+      "prior": {
+        "grants": [
+          "others"
+        ],
+        "expected": "unsupported"
+      },
+      "deed": {
+        "grants": [
+          "gift"
+        ],
+        "expected": "conditional"
+      },
+      "complete": {
+        "grants": [
+          "gift",
+          "archive",
+          "others"
+        ],
+        "expected": "conditional"
+      },
+      "today": {
+        "grants": [
+          "only"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "history",
+        "move"
+      ],
+      [
+        "history",
+        "prior"
+      ],
+      [
+        "history",
+        "complete"
+      ],
+      [
+        "complete",
+        "deed"
+      ],
+      [
+        "history",
+        "today"
+      ],
+      [
+        "move",
+        "deed"
+      ]
+    ]
+  },
+  {
+    "topic": "pottery_stamps",
+    "genre": "essay",
+    "rationale": "The stamp and the timing of its use jointly date the bowl. Kit challenges the inference from the mark, while the photograph independently establishes the date.",
+    "lines": {
+      "memory": "I went to the student pottery sale looking for a butter dish and came home with a puzzle.",
+      "stamp": "Under the foot of my brown bowl is the little crooked acorn stamp.",
+      "start": "Our old instructor remembers introducing that stamp to our class in the autumn of my freshman year.",
+      "date": "That would put the making of my bowl no earlier than my first term.",
+      "tin": "My classmate Kit points out that the acorn had been in circulation for years before our class arrived, so it’s no use as a lower limit.",
+      "photo": "Luckily I have a dated snapshot from that first December of my roommate shaping this very bowl on the wheel."
+    },
+    "thesis": "date",
+    "steps": {
+      "dating": {
+        "premises": [
+          "stamp",
+          "start"
+        ],
+        "conclusion": "date"
+      },
+      "image": {
+        "premises": [
+          "photo"
+        ],
+        "conclusion": "date"
+      }
+    },
+    "objections": {
+      "limit": {
+        "by": "tin",
+        "kind": "undercut",
+        "target": "dating"
+      }
+    },
+    "states": {
+      "mark": {
+        "grants": [
+          "stamp",
+          "start"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "stamp",
+          "start",
+          "tin"
+        ],
+        "expected": "unsupported"
+      },
+      "snap": {
+        "grants": [
+          "photo"
+        ],
+        "expected": "conditional"
+      },
+      "saved": {
+        "grants": [
+          "photo",
+          "stamp",
+          "start",
+          "tin"
+        ],
+        "expected": "conditional"
+      },
+      "together": {
+        "grants": [
+          "photo",
+          "stamp",
+          "start"
+        ],
+        "expected": "conditional"
+      },
+      "metal": {
+        "grants": [
+          "stamp"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "mark",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "saved"
+      ],
+      [
+        "mark",
+        "together"
+      ],
+      [
+        "together",
+        "snap"
+      ],
+      [
+        "metal",
+        "mark"
+      ],
+      [
+        "saved",
+        "together"
+      ]
+    ]
+  },
+  {
+    "topic": "dormitory_laundry",
+    "genre": "debate",
+    "rationale": "The allocation decision follows from an unmet need paired with a small price difference. The claim that the machines can take cards contradicts the unmet need, but the manager’s explanation challenges that claim in turn.",
+    "lines": {
+      "order": "Noah: Let’s order the coin rolls for the dorm desk this week.",
+      "price": "Noah: The bank charges just a dollar over face value for the whole batch.",
+      "need": "Noah: Residents still need quarters to do laundry downstairs.",
+      "slots": "Noah: The only payment option on every machine down there is a coin slot.",
+      "card": "Tess: Actually, the laundry room takes student cards now.",
+      "sign": "Tess: There’s a new sign over the washers advertising card payments.",
+      "scope": "Noah: The manager told me the new sign applies only to the detergent dispenser and none of the washers accept cards."
+    },
+    "thesis": "order",
+    "steps": {
+      "pay": {
+        "premises": [
+          "slots"
+        ],
+        "conclusion": "need"
+      },
+      "buy": {
+        "premises": [
+          "need",
+          "price"
+        ],
+        "conclusion": "order"
+      },
+      "read": {
+        "premises": [
+          "sign"
+        ],
+        "conclusion": "card"
+      }
+    },
+    "objections": {
+      "counter": {
+        "by": "card",
+        "kind": "rebut",
+        "target": "need"
+      },
+      "manager": {
+        "by": "scope",
+        "kind": "rebut",
+        "target": "card"
+      }
+    },
+    "states": {
+      "coins": {
+        "grants": [
+          "slots",
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "notice": {
+        "grants": [
+          "slots",
+          "price",
+          "sign"
+        ],
+        "expected": "unsupported"
+      },
+      "clarify": {
+        "grants": [
+          "slots",
+          "price",
+          "sign",
+          "scope"
+        ],
+        "expected": "conditional"
+      },
+      "expense": {
+        "grants": [
+          "slots",
+          "sign",
+          "scope"
+        ],
+        "expected": "unsupported"
+      },
+      "direct": {
+        "grants": [
+          "need",
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "wrong": {
+        "grants": [
+          "need",
+          "price",
+          "card"
+        ],
+        "expected": "unsupported"
+      },
+      "corrected": {
+        "grants": [
+          "need",
+          "price",
+          "card",
+          "scope"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "coins",
+        "notice"
+      ],
+      [
+        "notice",
+        "clarify"
+      ],
+      [
+        "clarify",
+        "expense"
+      ],
+      [
+        "coins",
+        "direct"
+      ],
+      [
+        "direct",
+        "wrong"
+      ],
+      [
+        "wrong",
+        "corrected"
+      ],
+      [
+        "clarify",
+        "corrected"
+      ]
+    ]
+  },
+  {
+    "topic": "seed_library_demand",
+    "genre": "article",
+    "rationale": "Unfilled requests indicate demand beyond the stock, subject to a reservation about duplicate counting. A separate pledge to supply a specific school and its unfilled order also make a case for replenishment, while a ban on further acquisitions opposes the recommendation itself.",
+    "lines": {
+      "ledger": "The branch seed library recorded 36 unfilled requests for dwarf beans on Saturday.",
+      "duplicate": "Its volunteer coordinator warns that the tally includes repeated attempts by the same gardener, making it a poor guide to the scale of demand.",
+      "shortage": "On the figures alone, a substantial shortage seems plausible.",
+      "buy": "The branch should buy another box of dwarf bean packets this week.",
+      "pledge": "For one thing, the branch promised to supply Elm School’s entire gardening class by Friday.",
+      "school": "The school is still ten packets short and the branch has none left.",
+      "freeze": "The treasurer objects that the branch must make no further seed purchases this month under the spending freeze."
+    },
+    "thesis": "buy",
+    "steps": {
+      "infer": {
+        "premises": [
+          "ledger"
+        ],
+        "conclusion": "shortage"
+      },
+      "stock": {
+        "premises": [
+          "shortage"
+        ],
+        "conclusion": "buy"
+      },
+      "honor": {
+        "premises": [
+          "pledge",
+          "school"
+        ],
+        "conclusion": "buy"
+      }
+    },
+    "objections": {
+      "count": {
+        "by": "duplicate",
+        "kind": "undercut",
+        "target": "infer"
+      },
+      "rule": {
+        "by": "freeze",
+        "kind": "rebut",
+        "target": "buy"
+      }
+    },
+    "states": {
+      "tally": {
+        "grants": [
+          "ledger"
+        ],
+        "expected": "conditional"
+      },
+      "repeat": {
+        "grants": [
+          "ledger",
+          "duplicate"
+        ],
+        "expected": "unsupported"
+      },
+      "schoolcase": {
+        "grants": [
+          "pledge",
+          "school"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "ledger",
+          "pledge",
+          "school"
+        ],
+        "expected": "conditional"
+      },
+      "still": {
+        "grants": [
+          "ledger",
+          "duplicate",
+          "pledge",
+          "school"
+        ],
+        "expected": "conditional"
+      },
+      "frozen": {
+        "grants": [
+          "ledger",
+          "duplicate",
+          "pledge",
+          "school",
+          "freeze"
+        ],
+        "expected": "defeated"
+      },
+      "partial": {
+        "grants": [
+          "ledger",
+          "duplicate",
+          "school"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "tally",
+        "repeat"
+      ],
+      [
+        "repeat",
+        "still"
+      ],
+      [
+        "both",
+        "still"
+      ],
+      [
+        "still",
+        "frozen"
+      ],
+      [
+        "schoolcase",
+        "both"
+      ],
+      [
+        "partial",
+        "still"
+      ],
+      [
+        "tally",
+        "both"
+      ]
+    ],
+    "modality": {
+      "shortage": "plausible"
+    }
+  }
+]

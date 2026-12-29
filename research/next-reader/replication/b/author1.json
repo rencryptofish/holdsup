@@ -1,0 +1,1060 @@
+[
+  {
+    "topic": "fabric_by_the_repeat",
+    "genre": "article",
+    "lines": {
+      "risk": "A yard of striped cloth can be plenty for two cushion covers and still leave you a stripe short.",
+      "aim": "Say you want the fat blue band down the middle of each seat.",
+      "layout": "Lay the first paper pattern over that band, then look for the next blue band far enough away to clear the edge of the paper.",
+      "waste": "On a bold print you may have to skip six inches of perfectly good cloth.",
+      "advice": "Take both paper patterns to the shop and lay them out before the clerk cuts your order.",
+      "chart": "The little chart on the back of the envelope has no idea where you want your stripes."
+    },
+    "thesis": "advice",
+    "rationale": "Centering both stripes forces a search for a second usable band, and the possible gap explains why a yard might fall short. I read the chart’s limitation as a further premise for checking before cutting, since the writer never recommends trusting the chart.",
+    "steps": {
+      "example": {
+        "premises": [
+          "aim",
+          "layout",
+          "waste"
+        ],
+        "conclusion": "risk"
+      },
+      "precaution": {
+        "premises": [
+          "risk",
+          "chart"
+        ],
+        "conclusion": "advice"
+      }
+    },
+    "objections": {},
+    "states": {
+      "example_full": {
+        "grants": [
+          "aim",
+          "layout",
+          "waste",
+          "chart"
+        ],
+        "expected": "conditional"
+      },
+      "no_gap": {
+        "grants": [
+          "aim",
+          "layout",
+          "chart"
+        ],
+        "expected": "unsupported"
+      },
+      "no_chart": {
+        "grants": [
+          "aim",
+          "layout",
+          "waste"
+        ],
+        "expected": "unsupported"
+      },
+      "general": {
+        "grants": [
+          "risk",
+          "chart"
+        ],
+        "expected": "conditional"
+      },
+      "no_aim": {
+        "grants": [
+          "layout",
+          "waste",
+          "chart"
+        ],
+        "expected": "unsupported"
+      },
+      "no_layout": {
+        "grants": [
+          "aim",
+          "waste",
+          "chart"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "example_full",
+        "no_gap"
+      ],
+      [
+        "example_full",
+        "no_chart"
+      ],
+      [
+        "example_full",
+        "general"
+      ],
+      [
+        "example_full",
+        "no_aim"
+      ],
+      [
+        "example_full",
+        "no_layout"
+      ],
+      [
+        "no_gap",
+        "no_chart"
+      ]
+    ],
+    "modality": {
+      "risk": "possible",
+      "waste": "possible"
+    }
+  },
+  {
+    "topic": "appliance_delivery",
+    "genre": "article",
+    "lines": {
+      "ask": "When the stores on Grant Street advertise free delivery, it pays to ask where the trip ends.",
+      "limit": "One shop leaves a washing machine at the first dry spot on the property.",
+      "stairs": "For half the houses on the hill that means a spot under the carport, a flight down from the kitchen.",
+      "service": "A second dealer charges forty dollars to bring the washer upstairs and take the old one away.",
+      "curb": "The town charges twenty dollars just to collect an appliance from the curb.",
+      "verdict": "Unless you have a couple of willing friends and a pretty good hand truck, the second dealer probably has the better offer."
+    },
+    "thesis": "verdict",
+    "rationale": "The hill example makes the extra carry concrete, and the curb fee puts the price of both services in perspective. I take the closing comparison as the main judgment and help with a hand truck as an exception to that inference, since it leaves the prices intact.",
+    "steps": {
+      "compare": {
+        "premises": [
+          "limit",
+          "stairs",
+          "service",
+          "curb"
+        ],
+        "conclusion": "verdict"
+      },
+      "scope": {
+        "premises": [
+          "limit",
+          "stairs",
+          "service"
+        ],
+        "conclusion": "ask"
+      }
+    },
+    "objections": {
+      "exception": {
+        "by": "help",
+        "kind": "undercut",
+        "target": "compare"
+      }
+    },
+    "states": {
+      "standard": {
+        "grants": [
+          "limit",
+          "stairs",
+          "service",
+          "curb"
+        ],
+        "expected": "conditional"
+      },
+      "friends": {
+        "grants": [
+          "limit",
+          "stairs",
+          "service",
+          "curb",
+          "help"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown_fee": {
+        "grants": [
+          "limit",
+          "stairs",
+          "service"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown_carry": {
+        "grants": [
+          "limit",
+          "service",
+          "curb"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown_limit": {
+        "grants": [
+          "stairs",
+          "service",
+          "curb"
+        ],
+        "expected": "unsupported"
+      },
+      "unknown_offer": {
+        "grants": [
+          "limit",
+          "stairs",
+          "curb"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "standard",
+        "friends"
+      ],
+      [
+        "standard",
+        "unknown_fee"
+      ],
+      [
+        "standard",
+        "unknown_carry"
+      ],
+      [
+        "unknown_fee",
+        "friends"
+      ],
+      [
+        "standard",
+        "unknown_limit"
+      ],
+      [
+        "standard",
+        "unknown_offer"
+      ]
+    ],
+    "implicit": {
+      "help": "The buyer has a couple of willing friends and a pretty good hand truck."
+    },
+    "modality": {
+      "verdict": "likely"
+    }
+  },
+  {
+    "topic": "repair_cafe_hours",
+    "genre": "article",
+    "lines": {
+      "quiet": "Last Saturday the volunteers at the Linden repair café spent their first hour drinking coffee and fixing a radio that belongs to one of the volunteers.",
+      "queue": "By noon there were eleven people in line.",
+      "bus": "The bus from the estates gets in at eleven twenty, and the café closes at one to make room for the junior chess club.",
+      "annex": "Moving the whole operation to the library annex would let the crew work from eleven to three.",
+      "fewer": "Yes, the annex has fewer tables.",
+      "coats": "Two of the six tables in the current room spent Saturday holding coats."
+    },
+    "thesis": "move",
+    "rationale": "The unused opening hour and the noon line indicate a mismatch, and the bus and closing times explain why later hours at the annex would help. Fewer tables count against moving, while the coats challenge the inference that losing tables matters for repairs.",
+    "steps": {
+      "pattern": {
+        "premises": [
+          "quiet",
+          "queue"
+        ],
+        "conclusion": "mismatch"
+      },
+      "schedule": {
+        "premises": [
+          "mismatch",
+          "bus",
+          "annex"
+        ],
+        "conclusion": "move"
+      },
+      "capacity": {
+        "premises": [
+          "fewer"
+        ],
+        "conclusion": "loss"
+      }
+    },
+    "objections": {
+      "cost": {
+        "by": "loss",
+        "kind": "rebut",
+        "target": "move"
+      },
+      "unused": {
+        "by": "coats",
+        "kind": "undercut",
+        "target": "capacity"
+      }
+    },
+    "states": {
+      "base": {
+        "grants": [
+          "quiet",
+          "queue",
+          "bus",
+          "annex"
+        ],
+        "expected": "conditional"
+      },
+      "objection": {
+        "grants": [
+          "quiet",
+          "queue",
+          "bus",
+          "annex",
+          "fewer"
+        ],
+        "expected": "defeated"
+      },
+      "reply": {
+        "grants": [
+          "quiet",
+          "queue",
+          "bus",
+          "annex",
+          "fewer",
+          "coats"
+        ],
+        "expected": "conditional"
+      },
+      "short": {
+        "grants": [
+          "quiet",
+          "bus",
+          "annex",
+          "fewer",
+          "coats"
+        ],
+        "expected": "unsupported"
+      },
+      "timing": {
+        "grants": [
+          "quiet",
+          "queue",
+          "annex"
+        ],
+        "expected": "unsupported"
+      },
+      "accepted": {
+        "grants": [
+          "mismatch",
+          "bus",
+          "annex"
+        ],
+        "expected": "conditional"
+      },
+      "loss_given": {
+        "grants": [
+          "quiet",
+          "queue",
+          "bus",
+          "annex",
+          "loss",
+          "coats"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "objection"
+      ],
+      [
+        "objection",
+        "reply"
+      ],
+      [
+        "reply",
+        "short"
+      ],
+      [
+        "base",
+        "timing"
+      ],
+      [
+        "base",
+        "accepted"
+      ],
+      [
+        "reply",
+        "loss_given"
+      ],
+      [
+        "base",
+        "reply"
+      ]
+    ],
+    "implicit": {
+      "move": "The repair café should move to the library annex.",
+      "mismatch": "The current hours leave the volunteers idle early and pressed for time later.",
+      "loss": "The move would sacrifice useful repair space."
+    }
+  },
+  {
+    "topic": "visible_mending",
+    "genre": "essay",
+    "lines": {
+      "sorry": "I owe my son an apology for the yellow stars.",
+      "sewing": "He brought me a pair of jeans with a rip across the knee and I spent a happy evening embroidering a little constellation over the patch.",
+      "shorts": "He wore shorts to school for the next two weeks, well into October.",
+      "laundry": "I finally got the story out of him while we were folding laundry.",
+      "liked": "He liked the stars fine on the kitchen table.",
+      "attention": "He just hated having to stand still at the bus stop while somebody counted them.",
+      "practice": "These days when somebody hands me a garment to mend, I ask how much of my handiwork they'd like to see."
+    },
+    "thesis": "sorry",
+    "rationale": "The shorts suggest that the visible repair made the jeans hard to wear, and the bus stop account supplies a separate, stronger reason for that reading. Liking the design at home weakens the inference from clothing choice alone but leaves the account of unwanted attention intact, which also explains the new practice.",
+    "steps": {
+      "behavior": {
+        "premises": [
+          "shorts"
+        ],
+        "conclusion": "discomfort"
+      },
+      "report": {
+        "premises": [
+          "attention"
+        ],
+        "conclusion": "discomfort"
+      },
+      "responsibility": {
+        "premises": [
+          "sewing",
+          "discomfort"
+        ],
+        "conclusion": "sorry"
+      },
+      "lesson": {
+        "premises": [
+          "sewing",
+          "discomfort"
+        ],
+        "conclusion": "practice"
+      }
+    },
+    "objections": {
+      "taste": {
+        "by": "liked",
+        "kind": "undercut",
+        "target": "behavior"
+      }
+    },
+    "states": {
+      "behavior_only": {
+        "grants": [
+          "shorts",
+          "sewing"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "shorts",
+          "sewing",
+          "liked"
+        ],
+        "expected": "unsupported"
+      },
+      "account": {
+        "grants": [
+          "attention",
+          "sewing",
+          "liked"
+        ],
+        "expected": "conditional"
+      },
+      "full": {
+        "grants": [
+          "shorts",
+          "sewing",
+          "liked",
+          "attention"
+        ],
+        "expected": "conditional"
+      },
+      "no_link": {
+        "grants": [
+          "shorts",
+          "liked",
+          "attention"
+        ],
+        "expected": "unsupported"
+      },
+      "combined": {
+        "grants": [
+          "shorts",
+          "sewing",
+          "attention"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "behavior_only",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "full"
+      ],
+      [
+        "account",
+        "full"
+      ],
+      [
+        "full",
+        "no_link"
+      ],
+      [
+        "combined",
+        "full"
+      ],
+      [
+        "behavior_only",
+        "combined"
+      ]
+    ],
+    "background": [
+      "laundry"
+    ],
+    "implicit": {
+      "discomfort": "Wearing the decorated jeans in public made the son uncomfortable."
+    }
+  },
+  {
+    "topic": "first_workbench",
+    "genre": "essay",
+    "lines": {
+      "setup": "For a year I made stools on a door laid across two filing cabinets.",
+      "drawer": "Every time I planed a board the bottom drawer slid open against my shin.",
+      "dream": "I had a picture over the cabinets of the maple bench I was saving up for, right down to the brass fittings.",
+      "build": "Then my sister came over with some lumber left from her porch and we knocked together a great ugly thing with diagonal braces.",
+      "output": "I got more work done that Sunday than I had in a month.",
+      "wish": "I wish I'd spent my first spare fifty dollars on a bench heavy enough to stay put.",
+      "admire": "I could have admired the maple one just as well from there."
+    },
+    "thesis": "wish",
+    "rationale": "The drawer shows what was wrong with the makeshift support, and the productive Sunday shows the value of an ordinary braced bench. Saving for maple gives a reason to wait, but the last sentence challenges that reason by separating admiration from the need to postpone a useful purchase.",
+    "steps": {
+      "problem": {
+        "premises": [
+          "setup",
+          "drawer"
+        ],
+        "conclusion": "trouble"
+      },
+      "trial": {
+        "premises": [
+          "build",
+          "output"
+        ],
+        "conclusion": "benefit"
+      },
+      "regret": {
+        "premises": [
+          "trouble",
+          "benefit"
+        ],
+        "conclusion": "wish"
+      },
+      "saving": {
+        "premises": [
+          "dream"
+        ],
+        "conclusion": "wait"
+      }
+    },
+    "objections": {
+      "delay": {
+        "by": "wait",
+        "kind": "rebut",
+        "target": "wish"
+      },
+      "compatible": {
+        "by": "admire",
+        "kind": "undercut",
+        "target": "saving"
+      }
+    },
+    "states": {
+      "work": {
+        "grants": [
+          "setup",
+          "drawer",
+          "build",
+          "output"
+        ],
+        "expected": "conditional"
+      },
+      "goal": {
+        "grants": [
+          "setup",
+          "drawer",
+          "build",
+          "output",
+          "dream"
+        ],
+        "expected": "defeated"
+      },
+      "both": {
+        "grants": [
+          "setup",
+          "drawer",
+          "build",
+          "output",
+          "dream",
+          "admire"
+        ],
+        "expected": "conditional"
+      },
+      "no_trial": {
+        "grants": [
+          "setup",
+          "drawer",
+          "build",
+          "dream",
+          "admire"
+        ],
+        "expected": "unsupported"
+      },
+      "no_problem": {
+        "grants": [
+          "setup",
+          "build",
+          "output"
+        ],
+        "expected": "unsupported"
+      },
+      "summary": {
+        "grants": [
+          "trouble",
+          "benefit"
+        ],
+        "expected": "conditional"
+      },
+      "delay_given": {
+        "grants": [
+          "trouble",
+          "benefit",
+          "wait",
+          "admire"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "work",
+        "goal"
+      ],
+      [
+        "goal",
+        "both"
+      ],
+      [
+        "both",
+        "no_trial"
+      ],
+      [
+        "work",
+        "no_problem"
+      ],
+      [
+        "work",
+        "summary"
+      ],
+      [
+        "both",
+        "delay_given"
+      ],
+      [
+        "work",
+        "both"
+      ]
+    ],
+    "implicit": {
+      "trouble": "The improvised work surface got in the way of work.",
+      "benefit": "A simple braced bench improved productivity.",
+      "wait": "The hoped-for maple bench made it worth postponing a cheaper bench purchase."
+    }
+  },
+  {
+    "topic": "matching_dishes",
+    "genre": "debate",
+    "lines": {
+      "white": "Rosa: Get the plain white plates they sell singly.",
+      "cheaper": "Dev: The box of eight with the green rims costs twelve dollars less.",
+      "breaks": "Rosa: We broke three plates last year and I want to be able to buy replacements.",
+      "five": "Dev: We could live with five plates for the two of us.",
+      "guests": "Rosa: Your sisters come for supper every Thursday with all four kids.",
+      "mix": "Dev: Fine, we can buy a few white ones when the time comes.",
+      "rocking": "Rosa: Remember how the little blue plates rocked on top of the old dinner plates every time we opened the drawer?",
+      "check": "Dev: I'll see if the white ones stack with the green ones before we take the box."
+    },
+    "thesis": "white",
+    "rationale": "Rosa’s replacement concern supports singly sold plates and counters the case for the cheaper box. Dev challenges the need for matching replacements in two ways, and the guests answer the first while the drawer incident challenges the second until Dev proposes checking the fit.",
+    "steps": {
+      "choose": {
+        "premises": [
+          "need"
+        ],
+        "conclusion": "white"
+      },
+      "history": {
+        "premises": [
+          "breaks"
+        ],
+        "conclusion": "need"
+      },
+      "price": {
+        "premises": [
+          "cheaper"
+        ],
+        "conclusion": "box"
+      },
+      "small": {
+        "premises": [
+          "five"
+        ],
+        "conclusion": "enough"
+      },
+      "substitute": {
+        "premises": [
+          "mix"
+        ],
+        "conclusion": "workable"
+      },
+      "drawer": {
+        "premises": [
+          "rocking"
+        ],
+        "conclusion": "risk"
+      }
+    },
+    "objections": {
+      "competition": {
+        "by": "box",
+        "kind": "rebut",
+        "target": "white"
+      },
+      "replace": {
+        "by": "need",
+        "kind": "undercut",
+        "target": "price"
+      },
+      "quantity": {
+        "by": "enough",
+        "kind": "rebut",
+        "target": "need"
+      },
+      "company": {
+        "by": "guests",
+        "kind": "undercut",
+        "target": "small"
+      },
+      "flexibility": {
+        "by": "workable",
+        "kind": "rebut",
+        "target": "need"
+      },
+      "stack": {
+        "by": "risk",
+        "kind": "undercut",
+        "target": "substitute"
+      },
+      "test": {
+        "by": "check",
+        "kind": "undercut",
+        "target": "drawer"
+      }
+    },
+    "states": {
+      "start": {
+        "grants": [
+          "breaks",
+          "cheaper"
+        ],
+        "expected": "conditional"
+      },
+      "small_home": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "five"
+        ],
+        "expected": "defeated"
+      },
+      "visits": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "five",
+          "guests"
+        ],
+        "expected": "conditional"
+      },
+      "mixed": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "five",
+          "guests",
+          "mix"
+        ],
+        "expected": "defeated"
+      },
+      "concern": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "five",
+          "guests",
+          "mix",
+          "rocking"
+        ],
+        "expected": "conditional"
+      },
+      "tested": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "five",
+          "guests",
+          "mix",
+          "rocking",
+          "check"
+        ],
+        "expected": "defeated"
+      },
+      "no_price": {
+        "grants": [
+          "breaks",
+          "five"
+        ],
+        "expected": "unsupported"
+      },
+      "second_only": {
+        "grants": [
+          "breaks",
+          "cheaper",
+          "mix"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "start",
+        "small_home"
+      ],
+      [
+        "small_home",
+        "visits"
+      ],
+      [
+        "visits",
+        "mixed"
+      ],
+      [
+        "mixed",
+        "concern"
+      ],
+      [
+        "concern",
+        "tested"
+      ],
+      [
+        "small_home",
+        "no_price"
+      ],
+      [
+        "mixed",
+        "second_only"
+      ]
+    ],
+    "implicit": {
+      "need": "There is a practical reason to choose a pattern that can be replaced individually.",
+      "box": "They should buy the cheaper green-rimmed set.",
+      "enough": "They can manage without replacing broken plates.",
+      "workable": "Adding white plates to the green set later is an adequate solution.",
+      "risk": "The risk of an awkward stack makes the proposed mix impractical."
+    }
+  },
+  {
+    "topic": "shared_tool_shed",
+    "genre": "debate",
+    "lines": {
+      "lock": "Nell: I'd like the garden club to put a combination lock on the tool shed.",
+      "leak": "Omar: Half the neighborhood will know the number by June.",
+      "known": "Kit: Half the neighborhood knows we keep the key in a flowerpot.",
+      "missing": "Nell: Except on Tuesday when someone took it home and six of us had to share the little shovel I keep in my trunk.",
+      "spare": "Omar: A spare key in the office would cost us two bucks.",
+      "office": "Kit: Who's in the office at seven on a Sunday morning?",
+      "cat": "Omar: Just the cat, I suppose.",
+      "renew": "Nell: Give everybody the number when they pay their dues and we can change it each spring."
+    },
+    "thesis": "lock",
+    "rationale": "The missing key and the plan for distributing a code support the lock, while the familiar flowerpot weakens the comparative secrecy objection. The cheap spare offers a rival solution, and I take the Sunday question and the answer together as challenging its availability.",
+    "steps": {
+      "access": {
+        "premises": [
+          "missing"
+        ],
+        "conclusion": "lock"
+      },
+      "plan": {
+        "premises": [
+          "renew"
+        ],
+        "conclusion": "lock"
+      },
+      "security": {
+        "premises": [
+          "leak"
+        ],
+        "conclusion": "worse"
+      },
+      "alternative": {
+        "premises": [
+          "spare"
+        ],
+        "conclusion": "backup"
+      },
+      "hours": {
+        "premises": [
+          "office",
+          "cat"
+        ],
+        "conclusion": "closed"
+      }
+    },
+    "objections": {
+      "privacy": {
+        "by": "worse",
+        "kind": "rebut",
+        "target": "lock"
+      },
+      "comparison": {
+        "by": "known",
+        "kind": "undercut",
+        "target": "security"
+      },
+      "cost": {
+        "by": "backup",
+        "kind": "rebut",
+        "target": "lock"
+      },
+      "weekend": {
+        "by": "closed",
+        "kind": "undercut",
+        "target": "alternative"
+      }
+    },
+    "states": {
+      "incident": {
+        "grants": [
+          "missing"
+        ],
+        "expected": "conditional"
+      },
+      "security_only": {
+        "grants": [
+          "missing",
+          "leak"
+        ],
+        "expected": "defeated"
+      },
+      "comparison_given": {
+        "grants": [
+          "missing",
+          "leak",
+          "known"
+        ],
+        "expected": "conditional"
+      },
+      "cheap": {
+        "grants": [
+          "missing",
+          "leak",
+          "known",
+          "spare"
+        ],
+        "expected": "defeated"
+      },
+      "question": {
+        "grants": [
+          "missing",
+          "leak",
+          "known",
+          "spare",
+          "office"
+        ],
+        "expected": "defeated"
+      },
+      "answered": {
+        "grants": [
+          "missing",
+          "leak",
+          "known",
+          "spare",
+          "office",
+          "cat"
+        ],
+        "expected": "conditional"
+      },
+      "full": {
+        "grants": [
+          "missing",
+          "leak",
+          "known",
+          "spare",
+          "office",
+          "cat",
+          "renew"
+        ],
+        "expected": "conditional"
+      },
+      "plan_only": {
+        "grants": [
+          "renew"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "incident",
+        "security_only"
+      ],
+      [
+        "security_only",
+        "comparison_given"
+      ],
+      [
+        "comparison_given",
+        "cheap"
+      ],
+      [
+        "cheap",
+        "question"
+      ],
+      [
+        "question",
+        "answered"
+      ],
+      [
+        "answered",
+        "full"
+      ],
+      [
+        "full",
+        "plan_only"
+      ]
+    ],
+    "implicit": {
+      "worse": "A combination lock would make the shed less secure than the current arrangement.",
+      "backup": "An inexpensive office spare is an adequate alternative to the combination lock.",
+      "closed": "No one is available to hand out an office key early on Sunday."
+    }
+  }
+]

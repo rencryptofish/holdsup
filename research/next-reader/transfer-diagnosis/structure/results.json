@@ -1,0 +1,1827 @@
+{
+  "existing": {
+    "focused": {
+      "alignment": {
+        "extra_implicit": 6,
+        "missing_implicit": 3,
+        "missing_stated": 0
+      },
+      "oracle_by_issue": {},
+      "variants": {
+        "all": {
+          "changed": {
+            "a03/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 4,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "a03/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 4,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "a03/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 4,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "b02/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 2
+            },
+            "b02/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 2
+            },
+            "b02/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 2
+            },
+            "e01/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 6,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e01/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 6,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e01/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 6,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e03/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 3,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e03/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 4,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e03/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 3,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "e05/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "e05/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "e05/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 114,
+          "false_accepts": 44,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.5964726631393298,
+          "macro_verdict": 0.8099647266313933,
+          "passed": 196,
+          "paths": 196,
+          "probes": 333,
+          "verdicts": 269
+        },
+        "archived": {
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "disputed_sample": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "disputed_sample_and_labels": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "singleton": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "turn_labels": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "two_explicit": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        },
+        "two_explicit_and_labels": {
+          "changed": {},
+          "decisive_correct": 114,
+          "false_accepts": 2,
+          "macro": 0.5964726631393298,
+          "macro_path": 0.7701940035273369,
+          "macro_verdict": 0.8774250440917107,
+          "passed": 196,
+          "paths": 257,
+          "probes": 333,
+          "verdicts": 293
+        }
+      }
+    },
+    "reference": {
+      "claims": 105,
+      "graphs": 18,
+      "implicit": 5,
+      "implicit_backing": 5,
+      "implicit_premises": 0,
+      "linked_steps": 11,
+      "parallel_conclusions": 10,
+      "stated_warrants": 3,
+      "steps": 38
+    },
+    "roles": {
+      "alignment": {
+        "extra_implicit": 0,
+        "missing_implicit": 15,
+        "missing_stated": 0
+      },
+      "oracle_by_issue": {},
+      "variants": {
+        "all": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "archived": {
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "disputed_sample": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "disputed_sample_and_labels": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "singleton": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "turn_labels": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "two_explicit": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        },
+        "two_explicit_and_labels": {
+          "changed": {},
+          "decisive_correct": 113,
+          "false_accepts": 42,
+          "macro": 0.560405643738977,
+          "macro_path": 0.560405643738977,
+          "macro_verdict": 0.7980599647266314,
+          "passed": 182,
+          "paths": 182,
+          "probes": 333,
+          "verdicts": 265
+        }
+      }
+    }
+  },
+  "natural": {
+    "focused": {
+      "alignment": {
+        "extra_implicit": 1,
+        "missing_implicit": 0,
+        "missing_stated": 0
+      },
+      "oracle_by_issue": {},
+      "variants": {
+        "all": {
+          "changed": {
+            "a11/1": {
+              "passed_gained": 0,
+              "passed_lost": 7,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "a11/2": {
+              "passed_gained": 0,
+              "passed_lost": 7,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "a11/3": {
+              "passed_gained": 0,
+              "passed_lost": 7,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "b01/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 7,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "b07/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            },
+            "b07/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 7,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            },
+            "b07/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            }
+          },
+          "decisive_correct": 234,
+          "false_accepts": 12,
+          "macro": 0.7576058201058201,
+          "macro_path": 0.783068783068783,
+          "macro_verdict": 0.9761904761904762,
+          "passed": 370,
+          "paths": 382,
+          "probes": 489,
+          "verdicts": 477
+        },
+        "archived": {
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8386243386243386,
+          "macro_verdict": 0.9880952380952381,
+          "passed": 391,
+          "paths": 410,
+          "probes": 489,
+          "verdicts": 483
+        },
+        "disputed_sample": {
+          "changed": {},
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8386243386243386,
+          "macro_verdict": 0.9880952380952381,
+          "passed": 391,
+          "paths": 410,
+          "probes": 489,
+          "verdicts": 483
+        },
+        "disputed_sample_and_labels": {
+          "changed": {},
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8386243386243386,
+          "macro_verdict": 0.9880952380952381,
+          "passed": 391,
+          "paths": 410,
+          "probes": 489,
+          "verdicts": 483
+        },
+        "singleton": {
+          "changed": {
+            "b01/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 7,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "b07/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            }
+          },
+          "decisive_correct": 249,
+          "false_accepts": 1,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8525132275132276,
+          "macro_verdict": 0.998015873015873,
+          "passed": 391,
+          "paths": 417,
+          "probes": 489,
+          "verdicts": 488
+        },
+        "turn_labels": {
+          "changed": {},
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8386243386243386,
+          "macro_verdict": 0.9880952380952381,
+          "passed": 391,
+          "paths": 410,
+          "probes": 489,
+          "verdicts": 483
+        },
+        "two_explicit": {
+          "changed": {
+            "b01/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 7,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8525132275132276,
+          "macro_verdict": 1.0,
+          "passed": 391,
+          "paths": 417,
+          "probes": 489,
+          "verdicts": 489
+        },
+        "two_explicit_and_labels": {
+          "changed": {
+            "b01/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 7,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 249,
+          "false_accepts": 0,
+          "macro": 0.7992724867724867,
+          "macro_path": 0.8525132275132276,
+          "macro_verdict": 1.0,
+          "passed": 391,
+          "paths": 417,
+          "probes": 489,
+          "verdicts": 489
+        }
+      }
+    },
+    "reference": {
+      "claims": 170,
+      "graphs": 24,
+      "implicit": 2,
+      "implicit_backing": 0,
+      "implicit_premises": 2,
+      "linked_steps": 37,
+      "parallel_conclusions": 9,
+      "stated_warrants": 0,
+      "steps": 65
+    },
+    "roles": {
+      "alignment": {
+        "extra_implicit": 0,
+        "missing_implicit": 1,
+        "missing_stated": 12
+      },
+      "oracle_by_issue": {},
+      "variants": {
+        "all": {
+          "changed": {
+            "a11/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 1,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "a11/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "a11/3": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 1,
+              "verdicts_gained": 0,
+              "verdicts_lost": 3
+            },
+            "b07/1": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 3,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            },
+            "b07/2": {
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 3,
+              "verdicts_gained": 0,
+              "verdicts_lost": 1
+            }
+          },
+          "decisive_correct": 144,
+          "false_accepts": 28,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.5681216931216931,
+          "macro_verdict": 0.9305555555555556,
+          "passed": 238,
+          "paths": 276,
+          "probes": 489,
+          "verdicts": 454
+        },
+        "archived": {
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "disputed_sample": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "disputed_sample_and_labels": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "singleton": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "turn_labels": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "two_explicit": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        },
+        "two_explicit_and_labels": {
+          "changed": {},
+          "decisive_correct": 144,
+          "false_accepts": 20,
+          "macro": 0.48908730158730157,
+          "macro_path": 0.583994708994709,
+          "macro_verdict": 0.9464285714285714,
+          "passed": 238,
+          "paths": 284,
+          "probes": 489,
+          "verdicts": 462
+        }
+      }
+    }
+  },
+  "transfer": {
+    "focused": {
+      "alignment": {
+        "extra_implicit": 8,
+        "missing_implicit": 0,
+        "missing_stated": 0
+      },
+      "oracle_by_issue": {
+        "added_backing": {
+          "graphs": 7,
+          "passed_gained": 39,
+          "passed_lost": 0,
+          "paths_gained": 39,
+          "paths_lost": 0,
+          "verdicts_gained": 31,
+          "verdicts_lost": 0
+        },
+        "added_premise": {
+          "graphs": 1,
+          "passed_gained": 6,
+          "passed_lost": 0,
+          "paths_gained": 6,
+          "paths_lost": 0,
+          "verdicts_gained": 5,
+          "verdicts_lost": 0
+        },
+        "attachment": {
+          "graphs": 6,
+          "passed_gained": 32,
+          "passed_lost": 0,
+          "paths_gained": 32,
+          "paths_lost": 0,
+          "verdicts_gained": 9,
+          "verdicts_lost": 0
+        },
+        "split_linked": {
+          "graphs": 5,
+          "passed_gained": 26,
+          "passed_lost": 0,
+          "paths_gained": 26,
+          "paths_lost": 0,
+          "verdicts_gained": 22,
+          "verdicts_lost": 0
+        },
+        "warrant_as_premise": {
+          "graphs": 6,
+          "passed_gained": 18,
+          "passed_lost": 0,
+          "paths_gained": 36,
+          "paths_lost": 0,
+          "verdicts_gained": 33,
+          "verdicts_lost": 0
+        },
+        "warrant_turn_label": {
+          "graphs": 2,
+          "passed_gained": 14,
+          "passed_lost": 0,
+          "paths_gained": 0,
+          "paths_lost": 0,
+          "verdicts_gained": 0,
+          "verdicts_lost": 0
+        }
+      },
+      "variants": {
+        "all": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_3/2": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_3/3": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_5/2": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 337,
+          "false_accepts": 17,
+          "macro": 0.725925925925926,
+          "macro_path": 0.7656084656084656,
+          "macro_verdict": 0.9095238095238095,
+          "passed": 507,
+          "paths": 539,
+          "probes": 702,
+          "verdicts": 635
+        },
+        "archived": {
+          "decisive_correct": 303,
+          "false_accepts": 17,
+          "macro": 0.6624338624338625,
+          "macro_path": 0.7021164021164021,
+          "macro_verdict": 0.8587301587301587,
+          "passed": 462,
+          "paths": 494,
+          "probes": 702,
+          "verdicts": 599
+        },
+        "disputed_sample": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 325,
+          "false_accepts": 17,
+          "macro": 0.7021164021164021,
+          "macro_path": 0.7417989417989418,
+          "macro_verdict": 0.8896825396825396,
+          "passed": 489,
+          "paths": 521,
+          "probes": 702,
+          "verdicts": 620
+        },
+        "disputed_sample_and_labels": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_7/1": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_7/3": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 335,
+          "false_accepts": 17,
+          "macro": 0.717989417989418,
+          "macro_path": 0.7417989417989418,
+          "macro_verdict": 0.8896825396825396,
+          "passed": 503,
+          "paths": 521,
+          "probes": 702,
+          "verdicts": 620
+        },
+        "oracle_support": {
+          "changed": {
+            "t1_1/1": {
+              "issue": "added_backing",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_3/2": {
+              "issue": "added_backing",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_3/3": {
+              "issue": "added_backing",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_5/1": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_5/2": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_5/3": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_7/2": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t1_7/3": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_1/1": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_1/2": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_1/3": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "issue": "added_backing",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t2_2/3": {
+              "issue": "split_linked",
+              "passed_gained": 2,
+              "passed_lost": 0,
+              "paths_gained": 2,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t2_6/1": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t2_6/3": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "issue": "added_backing",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_7/2": {
+              "issue": "attachment",
+              "passed_gained": 4,
+              "passed_lost": 0,
+              "paths_gained": 4,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "issue": "added_backing",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_5/1": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t4_5/2": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t4_5/3": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "issue": "added_backing",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_5/2": {
+              "issue": "added_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t5_7/1": {
+              "issue": "warrant_turn_label",
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_7/3": {
+              "issue": "warrant_turn_label",
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t6_5/2": {
+              "issue": "attachment",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t6_5/3": {
+              "issue": "attachment",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 398,
+          "false_accepts": 3,
+          "macro": 0.8455026455026455,
+          "macro_path": 0.8931216931216931,
+          "macro_verdict": 0.9952380952380953,
+          "passed": 597,
+          "paths": 633,
+          "probes": 702,
+          "verdicts": 699
+        },
+        "singleton": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_5/2": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 329,
+          "false_accepts": 17,
+          "macro": 0.71005291005291,
+          "macro_path": 0.7497354497354497,
+          "macro_verdict": 0.8962962962962963,
+          "passed": 495,
+          "paths": 527,
+          "probes": 702,
+          "verdicts": 625
+        },
+        "turn_labels": {
+          "changed": {
+            "t5_7/1": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_7/3": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 313,
+          "false_accepts": 17,
+          "macro": 0.6783068783068783,
+          "macro_path": 0.7021164021164021,
+          "macro_verdict": 0.8587301587301587,
+          "passed": 476,
+          "paths": 494,
+          "probes": 702,
+          "verdicts": 599
+        },
+        "two_explicit": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_5/2": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 329,
+          "false_accepts": 17,
+          "macro": 0.71005291005291,
+          "macro_path": 0.7497354497354497,
+          "macro_verdict": 0.8962962962962963,
+          "passed": 495,
+          "paths": 527,
+          "probes": 702,
+          "verdicts": 625
+        },
+        "two_explicit_and_labels": {
+          "changed": {
+            "t1_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t3_4/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_1/1": {
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_1/1": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t5_5/2": {
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t5_7/1": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_7/3": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 339,
+          "false_accepts": 17,
+          "macro": 0.725925925925926,
+          "macro_path": 0.7497354497354497,
+          "macro_verdict": 0.8962962962962963,
+          "passed": 509,
+          "paths": 527,
+          "probes": 702,
+          "verdicts": 625
+        }
+      }
+    },
+    "reference": {
+      "claims": 252,
+      "graphs": 42,
+      "implicit": 0,
+      "implicit_backing": 0,
+      "implicit_premises": 0,
+      "linked_steps": 50,
+      "parallel_conclusions": 17,
+      "stated_warrants": 8,
+      "steps": 103
+    },
+    "roles": {
+      "alignment": {
+        "extra_implicit": 0,
+        "missing_implicit": 0,
+        "missing_stated": 0
+      },
+      "oracle_by_issue": {
+        "attachment": {
+          "graphs": 4,
+          "passed_gained": 23,
+          "passed_lost": 0,
+          "paths_gained": 23,
+          "paths_lost": 0,
+          "verdicts_gained": 9,
+          "verdicts_lost": 0
+        },
+        "extra_step": {
+          "graphs": 3,
+          "passed_gained": 5,
+          "passed_lost": 0,
+          "paths_gained": 7,
+          "paths_lost": 0,
+          "verdicts_gained": 0,
+          "verdicts_lost": 0
+        },
+        "merged_routes": {
+          "graphs": 2,
+          "passed_gained": 0,
+          "passed_lost": 0,
+          "paths_gained": 12,
+          "paths_lost": 0,
+          "verdicts_gained": 12,
+          "verdicts_lost": 0
+        },
+        "split_linked": {
+          "graphs": 4,
+          "passed_gained": 17,
+          "passed_lost": 0,
+          "paths_gained": 22,
+          "paths_lost": 0,
+          "verdicts_gained": 17,
+          "verdicts_lost": 0
+        },
+        "warrant_as_premise": {
+          "graphs": 3,
+          "passed_gained": 14,
+          "passed_lost": 0,
+          "paths_gained": 18,
+          "paths_lost": 0,
+          "verdicts_gained": 18,
+          "verdicts_lost": 0
+        },
+        "warrant_turn_label": {
+          "graphs": 1,
+          "passed_gained": 7,
+          "passed_lost": 0,
+          "paths_gained": 0,
+          "paths_lost": 0,
+          "verdicts_gained": 0,
+          "verdicts_lost": 0
+        }
+      },
+      "variants": {
+        "all": {
+          "changed": {},
+          "decisive_correct": 308,
+          "false_accepts": 17,
+          "macro": 0.6708994708994709,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 468,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "archived": {
+          "decisive_correct": 308,
+          "false_accepts": 17,
+          "macro": 0.6708994708994709,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 468,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "disputed_sample": {
+          "changed": {},
+          "decisive_correct": 308,
+          "false_accepts": 17,
+          "macro": 0.6708994708994709,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 468,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "disputed_sample_and_labels": {
+          "changed": {
+            "t5_7/2": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 313,
+          "false_accepts": 17,
+          "macro": 0.6788359788359788,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 475,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "oracle_support": {
+          "changed": {
+            "t1_5/2": {
+              "issue": "merged_routes",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t1_5/3": {
+              "issue": "merged_routes",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t1_7/1": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 5,
+              "verdicts_lost": 0
+            },
+            "t2_1/1": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 2,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_1/2": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_1/3": {
+              "issue": "warrant_as_premise",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 6,
+              "verdicts_lost": 0
+            },
+            "t2_2/1": {
+              "issue": "split_linked",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t2_2/3": {
+              "issue": "split_linked",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t2_6/2": {
+              "issue": "split_linked",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 4,
+              "verdicts_lost": 0
+            },
+            "t4_5/1": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t4_5/2": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t4_5/3": {
+              "issue": "attachment",
+              "passed_gained": 6,
+              "passed_lost": 0,
+              "paths_gained": 6,
+              "paths_lost": 0,
+              "verdicts_gained": 3,
+              "verdicts_lost": 0
+            },
+            "t5_2/1": {
+              "issue": "extra_step",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 1,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_2/2": {
+              "issue": "extra_step",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_2/3": {
+              "issue": "extra_step",
+              "passed_gained": 0,
+              "passed_lost": 0,
+              "paths_gained": 1,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t5_7/2": {
+              "issue": "warrant_turn_label",
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            },
+            "t6_5/1": {
+              "issue": "attachment",
+              "passed_gained": 5,
+              "passed_lost": 0,
+              "paths_gained": 5,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 353,
+          "false_accepts": 4,
+          "macro": 0.7608465608465609,
+          "macro_path": 0.9349206349206349,
+          "macro_verdict": 0.9624338624338624,
+          "passed": 534,
+          "paths": 658,
+          "probes": 702,
+          "verdicts": 677
+        },
+        "singleton": {
+          "changed": {},
+          "decisive_correct": 308,
+          "false_accepts": 17,
+          "macro": 0.6708994708994709,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 468,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "turn_labels": {
+          "changed": {
+            "t5_7/2": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 313,
+          "false_accepts": 17,
+          "macro": 0.6788359788359788,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 475,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "two_explicit": {
+          "changed": {},
+          "decisive_correct": 308,
+          "false_accepts": 17,
+          "macro": 0.6708994708994709,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 468,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        },
+        "two_explicit_and_labels": {
+          "changed": {
+            "t5_7/2": {
+              "passed_gained": 7,
+              "passed_lost": 0,
+              "paths_gained": 0,
+              "paths_lost": 0,
+              "verdicts_gained": 0,
+              "verdicts_lost": 0
+            }
+          },
+          "decisive_correct": 313,
+          "false_accepts": 17,
+          "macro": 0.6788359788359788,
+          "macro_path": 0.8206349206349206,
+          "macro_verdict": 0.8862433862433863,
+          "passed": 475,
+          "paths": 576,
+          "probes": 702,
+          "verdicts": 621
+        }
+      }
+    }
+  }
+}

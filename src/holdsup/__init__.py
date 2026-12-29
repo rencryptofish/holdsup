@@ -68,8 +68,11 @@ from .fidelity_audit import (
     AdditionAssessment,
     Adjudications,
     FidelityAudit,
+    FidelityBreakdown,
+    FidelityOutcome,
     PassageAudit,
     audit_fidelity,
+    fidelity_breakdown,
 )
 from .forecasts import (
     Event,
@@ -143,9 +146,23 @@ from .numeric import (
     compare_precision,
 )
 from .outline import Outline, extract_outline
+from .passage_checks import (
+    CheckedInput,
+    CheckedPassage,
+    CheckedReading,
+    ReadingTest,
+    extract_with_checks,
+)
 from .passage_patch import ImplicitAssumption, ModalityChange, ObjectionChange, PassagePatch
-from .passage_reader import PassageInput, PassageResult, PassageRevision, extract_passage
+from .passage_reader import (
+    PassageInput,
+    PassageResult,
+    PassageRevision,
+    PassageStrategy,
+    extract_passage,
+)
 from .passage_review import PassageDifference, PassagePanel, PassageReview, review_passages
+from .passage_suggestions import PassageSuggestion, PassageSuggestions, suggest_passage_edits
 from .planning import (
     Branch,
     Change,
@@ -193,6 +210,7 @@ from .reviewing import (
     ReviewOptions,
     ReviewTrail,
 )
+from .rule_roles import RuleDifference, compare_rule_roles
 from .scenarios import Scenario, ScenarioQuery, ScenarioResult, robust, withdrawals
 from .schemes import SCHEMES, questions_for
 from .selection import (
@@ -232,6 +250,7 @@ from .uncertainty import (
     ProbabilityResult,
     probability_bounds,
 )
+from .wording import WordingQuestion, wording_questions
 
 __all__ = [
     "SCHEMES",
@@ -254,6 +273,9 @@ __all__ = [
     "ChallengeSensitivity",
     "ChallengeWitness",
     "Change",
+    "CheckedInput",
+    "CheckedPassage",
+    "CheckedReading",
     "Choices",
     "Claim",
     "ClaimRef",
@@ -288,7 +310,9 @@ __all__ = [
     "Faithfulness",
     "FidelityArgument",
     "FidelityAudit",
+    "FidelityBreakdown",
     "FidelityCase",
+    "FidelityOutcome",
     "FidelityProbe",
     "FidelityRate",
     "FidelityResult",
@@ -354,6 +378,9 @@ __all__ = [
     "PassageResult",
     "PassageReview",
     "PassageRevision",
+    "PassageStrategy",
+    "PassageSuggestion",
+    "PassageSuggestions",
     "PathCheck",
     "Plan",
     "PlanQuery",
@@ -373,6 +400,7 @@ __all__ = [
     "Reading",
     "ReadingQuery",
     "ReadingResponse",
+    "ReadingTest",
     "RegisteredEvent",
     "RelationConsensus",
     "RelationEdit",
@@ -394,6 +422,7 @@ __all__ = [
     "RevisionAudit",
     "Robustness",
     "RouteImpact",
+    "RuleDifference",
     "Scenario",
     "ScenarioQuery",
     "ScenarioResult",
@@ -417,6 +446,7 @@ __all__ = [
     "Step",
     "Test",
     "Views",
+    "WordingQuestion",
     "analyze",
     "apply_link_answer",
     "audit_fidelity",
@@ -439,6 +469,7 @@ __all__ = [
     "compare_precision",
     "compare_rates",
     "compare_readings",
+    "compare_rule_roles",
     "compare_views",
     "consensus_relations",
     "decode_relations",
@@ -448,6 +479,8 @@ __all__ = [
     "extract_passage",
     "extract_relations",
     "extract_sentences",
+    "extract_with_checks",
+    "fidelity_breakdown",
     "finding_ids",
     "grade_extractions",
     "inspect_argument",
@@ -470,6 +503,8 @@ __all__ = [
     "sentence_claims",
     "suggest_contextual_literals",
     "suggest_literals",
+    "suggest_passage_edits",
     "validate_edit",
     "withdrawals",
+    "wording_questions",
 ]

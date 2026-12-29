@@ -1,0 +1,3169 @@
+{
+  "readings": {
+    "focused": {
+      "t1_1/1": {
+        "category": "sample_backing_and_target",
+        "extra": [
+          [
+            "festival",
+            "undermine",
+            "extra:rep",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "festival",
+            "undercut",
+            "estimate",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "asked,empty|->pattern:defeasible:GENERAL",
+          "asked,empty|extra:rep->pattern:defeasible:GENERAL"
+        ]
+      },
+      "t1_1/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "dates",
+            "undermine",
+            "festival",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "dates",
+            "rebut",
+            "festival",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p4",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t1_1/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "dates",
+            "undermine",
+            "festival",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "dates",
+            "rebut",
+            "festival",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p4",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t1_2/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "call",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "call",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p4",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t1_2/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "call",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "call",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p4",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t1_2/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "call",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "call",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t1_3/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "record,seats|->full:defeasible:GENERAL",
+          "record,seats|extra:c9->full:defeasible:GENERAL"
+        ]
+      },
+      "t1_3/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "record,seats|->full:defeasible:GENERAL",
+          "record,seats|extra:c7->full:defeasible:GENERAL"
+        ]
+      },
+      "t1_5/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "suspect|->move:defeasible:GENERAL",
+          "extra:c5,suspect|->move:defeasible:GENERAL"
+        ]
+      },
+      "t1_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "suspect|->move:defeasible:GENERAL",
+          "extra:c5,suspect|->move:defeasible:GENERAL"
+        ]
+      },
+      "t1_5/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "suspect|->move:defeasible:GENERAL",
+          "extra:c5,suspect|->move:defeasible:GENERAL"
+        ]
+      },
+      "t1_7/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "ready,wet|->idea:defeasible:GENERAL",
+          "ready|->idea:defeasible:GENERAL",
+          "wet|->idea:defeasible:GENERAL"
+        ]
+      },
+      "t1_7/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "ready,wet|->idea:defeasible:GENERAL",
+          "ready|->idea:defeasible:GENERAL",
+          "wet|->idea:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_2/1": {
+        "category": "sample_backing_and_target",
+        "extra": [
+          [
+            "selection",
+            "undermine",
+            "extra:rep",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "selection",
+            "undercut",
+            "extend",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "sample|->forecast:defeasible:GENERAL",
+          "sample|extra:rep->forecast:defeasible:GENERAL"
+        ]
+      },
+      "t2_2/3": {
+        "category": "other_steps_and_attacks",
+        "extra": [
+          [
+            "roll",
+            "undermine",
+            "selection",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "roll",
+            "rebut",
+            "selection",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "cost,forecast|->plan:defeasible:GENERAL",
+          "cost|->plan:defeasible:GENERAL",
+          "forecast|->plan:defeasible:GENERAL"
+        ]
+      },
+      "t2_3/1": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "waiver",
+            "undercut",
+            "apply",
+            null
+          ],
+          [
+            "note",
+            "undermine",
+            "waiver",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "waiver",
+            "rebut",
+            "need",
+            null
+          ],
+          [
+            "note",
+            "rebut",
+            "waiver",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t2_3/2": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "waiver",
+            "undercut",
+            "apply",
+            null
+          ],
+          [
+            "note",
+            "undermine",
+            "waiver",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "waiver",
+            "rebut",
+            "need",
+            null
+          ],
+          [
+            "note",
+            "rebut",
+            "waiver",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t2_3/3": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "waiver",
+            "undercut",
+            "apply",
+            null
+          ],
+          [
+            "note",
+            "undermine",
+            "waiver",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "waiver",
+            "rebut",
+            "need",
+            null
+          ],
+          [
+            "note",
+            "rebut",
+            "waiver",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t2_6/1": {
+        "category": "attacker_support",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "noise,option|->quiet:defeasible:GENERAL",
+          "noise|->quiet:defeasible:GENERAL",
+          "option|->quiet:defeasible:GENERAL"
+        ]
+      },
+      "t2_6/3": {
+        "category": "attacker_support",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "noise,option|->quiet:defeasible:GENERAL",
+          "noise|->quiet:defeasible:GENERAL",
+          "option|->quiet:defeasible:GENERAL"
+        ]
+      },
+      "t3_4/1": {
+        "category": "sample_backing_and_target",
+        "extra": [
+          [
+            "worry",
+            "undermine",
+            "extra:rep",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "worry",
+            "undercut",
+            "poll",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "steps": [
+          "sample|->guess:defeasible:GENERAL",
+          "sample|extra:rep->guess:defeasible:GENERAL"
+        ]
+      },
+      "t3_7/2": {
+        "category": "attacker_support",
+        "extra": [
+          [
+            "limit",
+            "undercut",
+            "extra:s2",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "limit",
+            "undercut",
+            "diversion",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": [
+          "debt|->priority:defeasible:GENERAL",
+          "debt,gift|->priority:defeasible:GENERAL"
+        ]
+      },
+      "t4_1/1": {
+        "category": "sample_backing_and_target",
+        "extra": [
+          [
+            "bias",
+            "undermine",
+            "extra:rep",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "bias",
+            "undercut",
+            "project",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "steps": [
+          "count|->estimate:defeasible:GENERAL",
+          "count|extra:rep->estimate:defeasible:GENERAL"
+        ]
+      },
+      "t4_1/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "draw",
+            "undermine",
+            "bias",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "draw",
+            "rebut",
+            "bias",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t4_1/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "draw",
+            "undermine",
+            "bias",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "draw",
+            "rebut",
+            "bias",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t4_4/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "denial",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "denial",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p3",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p3",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t4_4/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "denial",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "denial",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p3",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p3",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t4_4/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "denial",
+            "undermine",
+            "release",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "denial",
+            "rebut",
+            "release",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p3",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t4_5/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t4_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t4_5/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t4_6/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "ramp",
+            "undermine",
+            "stairs",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "ramp",
+            "rebut",
+            "stairs",
+            null
+          ]
+        ],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t4_6/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "ramp",
+            "undermine",
+            "stairs",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "ramp",
+            "rebut",
+            "stairs",
+            null
+          ]
+        ],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_1/1": {
+        "category": "sample_backing_and_target",
+        "extra": [
+          [
+            "worry",
+            "undermine",
+            "extra:rep",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "worry",
+            "undercut",
+            "sample",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "logs|->usual:defeasible:GENERAL",
+          "logs|extra:rep->usual:defeasible:GENERAL"
+        ]
+      },
+      "t5_2/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "sister",
+            "undermine",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "undermine",
+            "sister",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "sister",
+            "rebut",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "rebut",
+            "sister",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_2/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "sister",
+            "undermine",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "undermine",
+            "sister",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "sister",
+            "rebut",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "rebut",
+            "sister",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_2/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "sister",
+            "undermine",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "undermine",
+            "sister",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "sister",
+            "rebut",
+            "words",
+            null
+          ],
+          [
+            "tape",
+            "rebut",
+            "sister",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "height,scanner|->stuck:defeasible:GENERAL",
+          "extra:c9,height,scanner|->stuck:defeasible:GENERAL"
+        ]
+      },
+      "t5_7/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "change",
+            "undermine",
+            "area",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "change",
+            "rebut",
+            "area",
+            null
+          ]
+        ],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_7/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "change",
+            "undermine",
+            "area",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "change",
+            "rebut",
+            "area",
+            null
+          ]
+        ],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t5_7/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "change",
+            "undermine",
+            "area",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "change",
+            "rebut",
+            "area",
+            null
+          ]
+        ],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_1/1": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "dates",
+            "undermine",
+            "doubt",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "dates",
+            "rebut",
+            "doubt",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t6_1/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "dates",
+            "undermine",
+            "doubt",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "dates",
+            "rebut",
+            "doubt",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t6_1/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "dates",
+            "undermine",
+            "doubt",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "dates",
+            "rebut",
+            "doubt",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t6_4/1": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "paper",
+            "undermine",
+            "belief",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "belief",
+            "rebut",
+            "founder",
+            null
+          ],
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p5"
+        ],
+        "steps": []
+      },
+      "t6_4/2": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "paper",
+            "undermine",
+            "belief",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_4/3": {
+        "category": "kind_only",
+        "extra": [
+          [
+            "paper",
+            "undermine",
+            "belief",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "steps": [
+          "sight|->list:defeasible:GENERAL",
+          "sight|->proof:defeasible:GENERAL"
+        ]
+      },
+      "t6_5/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "steps": [
+          "sight|->list:defeasible:GENERAL",
+          "sight|->proof:defeasible:GENERAL"
+        ]
+      }
+    },
+    "roles": {
+      "t1_2/3": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "release",
+            "undercut",
+            "due",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "release",
+            "rebut",
+            "resolve",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [
+          "p3"
+        ],
+        "steps": []
+      },
+      "t1_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "glass|->move:defeasible:GENERAL",
+          "suspect|->move:defeasible:GENERAL",
+          "suspect|glass->move:defeasible:GENERAL"
+        ]
+      },
+      "t1_5/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "glass|->move:defeasible:GENERAL",
+          "suspect|->move:defeasible:GENERAL",
+          "suspect|glass->move:defeasible:GENERAL"
+        ]
+      },
+      "t1_7/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "ready,wet|->idea:defeasible:GENERAL",
+          "ready|->idea:defeasible:GENERAL",
+          "wet|->idea:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_1/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "bus,late|->pay:defeasible:GENERAL",
+          "bus,extra:c2,late|->pay:defeasible:GENERAL"
+        ]
+      },
+      "t2_2/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "cost,forecast|->plan:defeasible:GENERAL",
+          "cost|->plan:defeasible:GENERAL",
+          "forecast|->plan:defeasible:GENERAL"
+        ]
+      },
+      "t2_2/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p5"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "cost,forecast|->plan:defeasible:GENERAL",
+          "cost|->plan:defeasible:GENERAL",
+          "forecast|->plan:defeasible:GENERAL"
+        ]
+      },
+      "t2_3/1": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "extra:c2",
+            "rebut",
+            "hold",
+            null
+          ]
+        ],
+        "missed": [],
+        "missed_paths": [],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t2_3/2": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "extra:c2",
+            "rebut",
+            "hold",
+            null
+          ],
+          [
+            "waiver",
+            "undercut",
+            "apply",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "waiver",
+            "rebut",
+            "need",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t2_3/3": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "waiver",
+            "undercut",
+            "apply",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "waiver",
+            "rebut",
+            "need",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t2_6/2": {
+        "category": "attacker_support",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": [
+          "noise,option|->quiet:defeasible:GENERAL",
+          "noise|->quiet:defeasible:GENERAL",
+          "option|->quiet:defeasible:GENERAL"
+        ]
+      },
+      "t3_7/1": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "limit",
+            "rebut",
+            "priority",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "limit",
+            "undercut",
+            "diversion",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": []
+      },
+      "t3_7/2": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "priority",
+            "rebut",
+            "bid",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "priority",
+            "undercut",
+            "funds",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t3_7/3": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "limit",
+            "rebut",
+            "priority",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "limit",
+            "undercut",
+            "diversion",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "steps": []
+      },
+      "t4_4/3": {
+        "category": "other_attacks",
+        "extra": [
+          [
+            "release",
+            "undercut",
+            "bind",
+            null
+          ]
+        ],
+        "missed": [
+          [
+            "release",
+            "rebut",
+            "duty",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p2",
+          "p4"
+        ],
+        "steps": []
+      },
+      "t4_5/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t4_5/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t4_5/3": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p6"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "route,station|->miss:defeasible:GENERAL",
+          "route,sound,station|->miss:defeasible:GENERAL"
+        ]
+      },
+      "t5_2/1": {
+        "category": "other_steps_and_attacks",
+        "extra": [],
+        "missed": [
+          [
+            "tape",
+            "rebut",
+            "sister",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "tape|->words:defeasible:GENERAL"
+        ]
+      },
+      "t5_2/2": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [],
+        "steps": [
+          "tape|->words:defeasible:GENERAL"
+        ]
+      },
+      "t5_2/3": {
+        "category": "other_steps_and_attacks",
+        "extra": [],
+        "missed": [
+          [
+            "tape",
+            "rebut",
+            "sister",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": [
+          "tape|->words:defeasible:GENERAL"
+        ]
+      },
+      "t6_4/1": {
+        "category": "other_attacks",
+        "extra": [],
+        "missed": [
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_4/2": {
+        "category": "other_attacks",
+        "extra": [],
+        "missed": [
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_4/3": {
+        "category": "other_attacks",
+        "extra": [],
+        "missed": [
+          [
+            "paper",
+            "rebut",
+            "belief",
+            null
+          ]
+        ],
+        "missed_paths": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "missed_verdicts": [
+          "p2",
+          "p3",
+          "p4"
+        ],
+        "other_reader_got": [],
+        "steps": []
+      },
+      "t6_5/1": {
+        "category": "other_steps",
+        "extra": [],
+        "missed": [],
+        "missed_paths": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "missed_verdicts": [],
+        "other_reader_got": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ],
+        "steps": [
+          "sight|->list:defeasible:GENERAL",
+          "sight|->proof:defeasible:GENERAL"
+        ]
+      }
+    }
+  },
+  "scores": {
+    "existing": {
+      "all": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 107,
+        "edited_graphs": 24,
+        "false_accepts": 2,
+        "macro": 0.5582010582010581,
+        "macro_path": 0.7380952380952381,
+        "macro_verdict": 0.8311287477954145,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 183,
+        "passed_gains": 8,
+        "passed_losses": 21,
+        "paths": 246,
+        "paths_gains": 10,
+        "paths_losses": 21,
+        "probes": 333,
+        "right_verdict_wrong_path": 32,
+        "unassessed": 114,
+        "verdicts": 278,
+        "verdicts_gains": 0,
+        "verdicts_losses": 15
+      },
+      "derived": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 117,
+        "edited_graphs": 3,
+        "false_accepts": 2,
+        "macro": 0.6057319223985891,
+        "macro_path": 0.7794532627865961,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 199,
+        "passed_gains": 3,
+        "passed_losses": 0,
+        "paths": 260,
+        "paths_gains": 3,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 33,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "focused": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 114,
+        "false_accepts": 2,
+        "macro": 0.5964726631393298,
+        "macro_path": 0.7701940035273369,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 196,
+        "paths": 257,
+        "probes": 333,
+        "right_verdict_wrong_path": 36,
+        "unassessed": 114,
+        "verdicts": 293
+      },
+      "narrow": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 120,
+        "edited_graphs": 11,
+        "false_accepts": 2,
+        "macro": 0.6168430335097002,
+        "macro_path": 0.7905643738977073,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 202,
+        "passed_gains": 6,
+        "passed_losses": 0,
+        "paths": 263,
+        "paths_gains": 6,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 30,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "no_via": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 108,
+        "edited_graphs": 3,
+        "false_accepts": 2,
+        "macro": 0.564726631393298,
+        "macro_path": 0.7384479717813052,
+        "macro_verdict": 0.8694885361552028,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 184,
+        "passed_gains": 0,
+        "passed_losses": 12,
+        "paths": 245,
+        "paths_gains": 0,
+        "paths_losses": 12,
+        "probes": 333,
+        "right_verdict_wrong_path": 45,
+        "unassessed": 114,
+        "verdicts": 290,
+        "verdicts_gains": 0,
+        "verdicts_losses": 3
+      },
+      "reply": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 122,
+        "edited_graphs": 14,
+        "false_accepts": 2,
+        "macro": 0.623015873015873,
+        "macro_path": 0.8029100529100529,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 204,
+        "passed_gains": 8,
+        "passed_losses": 0,
+        "paths": 267,
+        "paths_gains": 10,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 26,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "roles": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 113,
+        "false_accepts": 42,
+        "macro": 0.560405643738977,
+        "macro_path": 0.560405643738977,
+        "macro_verdict": 0.7980599647266314,
+        "meaning": 231,
+        "negatives": 267,
+        "passed": 182,
+        "paths": 182,
+        "probes": 333,
+        "right_verdict_wrong_path": 83,
+        "unassessed": 102,
+        "verdicts": 265
+      },
+      "sample": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 114,
+        "edited_graphs": 0,
+        "false_accepts": 2,
+        "macro": 0.5964726631393298,
+        "macro_path": 0.7701940035273369,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 196,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 257,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 36,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "sample+derived": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 117,
+        "edited_graphs": 3,
+        "false_accepts": 2,
+        "macro": 0.6057319223985891,
+        "macro_path": 0.7794532627865961,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 199,
+        "passed_gains": 3,
+        "passed_losses": 0,
+        "paths": 260,
+        "paths_gains": 3,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 33,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "sample+narrow": {
+        "answered": 267,
+        "decisive": 219,
+        "decisive_correct": 120,
+        "edited_graphs": 11,
+        "false_accepts": 2,
+        "macro": 0.6168430335097002,
+        "macro_path": 0.7905643738977073,
+        "macro_verdict": 0.8774250440917107,
+        "meaning": 219,
+        "negatives": 267,
+        "passed": 202,
+        "passed_gains": 6,
+        "passed_losses": 0,
+        "paths": 263,
+        "paths_gains": 6,
+        "paths_losses": 0,
+        "probes": 333,
+        "right_verdict_wrong_path": 30,
+        "unassessed": 114,
+        "verdicts": 293,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      }
+    },
+    "natural": {
+      "all": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 178,
+        "edited_graphs": 36,
+        "false_accepts": 0,
+        "macro": 0.6220238095238095,
+        "macro_path": 0.6375661375661376,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 303,
+        "passed_gains": 0,
+        "passed_losses": 88,
+        "paths": 310,
+        "paths_gains": 0,
+        "paths_losses": 100,
+        "probes": 489,
+        "right_verdict_wrong_path": 173,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "derived": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 249,
+        "edited_graphs": 0,
+        "false_accepts": 0,
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 391,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 410,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 489,
+        "right_verdict_wrong_path": 73,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "focused": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 249,
+        "false_accepts": 0,
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 391,
+        "paths": 410,
+        "probes": 489,
+        "right_verdict_wrong_path": 73,
+        "unassessed": 21,
+        "verdicts": 483
+      },
+      "narrow": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 241,
+        "edited_graphs": 7,
+        "false_accepts": 0,
+        "macro": 0.7734788359788359,
+        "macro_path": 0.8128306878306878,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 378,
+        "passed_gains": 0,
+        "passed_losses": 13,
+        "paths": 397,
+        "paths_gains": 0,
+        "paths_losses": 13,
+        "probes": 489,
+        "right_verdict_wrong_path": 86,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "no_via": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 249,
+        "edited_graphs": 0,
+        "false_accepts": 0,
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 391,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 410,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 489,
+        "right_verdict_wrong_path": 73,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "reply": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 213,
+        "edited_graphs": 19,
+        "false_accepts": 0,
+        "macro": 0.6987433862433863,
+        "macro_path": 0.7222222222222222,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 341,
+        "passed_gains": 0,
+        "passed_losses": 50,
+        "paths": 352,
+        "paths_gains": 0,
+        "paths_losses": 58,
+        "probes": 489,
+        "right_verdict_wrong_path": 131,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "roles": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 144,
+        "false_accepts": 20,
+        "macro": 0.48908730158730157,
+        "macro_path": 0.583994708994709,
+        "macro_verdict": 0.9464285714285714,
+        "meaning": 340,
+        "negatives": 480,
+        "passed": 238,
+        "paths": 284,
+        "probes": 489,
+        "right_verdict_wrong_path": 178,
+        "unassessed": 93,
+        "verdicts": 462
+      },
+      "sample": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 249,
+        "edited_graphs": 0,
+        "false_accepts": 0,
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 391,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 410,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 489,
+        "right_verdict_wrong_path": 73,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "sample+derived": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 249,
+        "edited_graphs": 0,
+        "false_accepts": 0,
+        "macro": 0.7992724867724867,
+        "macro_path": 0.8386243386243386,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 391,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 410,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 489,
+        "right_verdict_wrong_path": 73,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "sample+narrow": {
+        "answered": 480,
+        "decisive": 318,
+        "decisive_correct": 241,
+        "edited_graphs": 7,
+        "false_accepts": 0,
+        "macro": 0.7734788359788359,
+        "macro_path": 0.8128306878306878,
+        "macro_verdict": 0.9880952380952381,
+        "meaning": 453,
+        "negatives": 480,
+        "passed": 378,
+        "passed_gains": 0,
+        "passed_losses": 13,
+        "paths": 397,
+        "paths_gains": 0,
+        "paths_losses": 13,
+        "probes": 489,
+        "right_verdict_wrong_path": 86,
+        "unassessed": 21,
+        "verdicts": 483,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      }
+    },
+    "transfer": {
+      "all": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 292,
+        "edited_graphs": 54,
+        "false_accepts": 17,
+        "macro": 0.6484126984126984,
+        "macro_path": 0.6880952380952381,
+        "macro_verdict": 0.7962962962962963,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 449,
+        "passed_gains": 52,
+        "passed_losses": 65,
+        "paths": 481,
+        "paths_gains": 52,
+        "paths_losses": 65,
+        "probes": 702,
+        "right_verdict_wrong_path": 75,
+        "unassessed": 36,
+        "verdicts": 556,
+        "verdicts_gains": 0,
+        "verdicts_losses": 43
+      },
+      "derived": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 313,
+        "edited_graphs": 8,
+        "false_accepts": 17,
+        "macro": 0.6894179894179894,
+        "macro_path": 0.7291005291005291,
+        "macro_verdict": 0.8587301587301587,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 480,
+        "passed_gains": 18,
+        "passed_losses": 0,
+        "paths": 512,
+        "paths_gains": 18,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 87,
+        "unassessed": 36,
+        "verdicts": 599,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "focused": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 303,
+        "false_accepts": 17,
+        "macro": 0.6624338624338625,
+        "macro_path": 0.7021164021164021,
+        "macro_verdict": 0.8587301587301587,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 462,
+        "paths": 494,
+        "probes": 702,
+        "right_verdict_wrong_path": 105,
+        "unassessed": 36,
+        "verdicts": 599
+      },
+      "narrow": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 325,
+        "edited_graphs": 19,
+        "false_accepts": 17,
+        "macro": 0.7185185185185186,
+        "macro_path": 0.7582010582010582,
+        "macro_verdict": 0.8587301587301587,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 499,
+        "passed_gains": 37,
+        "passed_losses": 0,
+        "paths": 531,
+        "paths_gains": 37,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 68,
+        "unassessed": 36,
+        "verdicts": 599,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "no_via": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 303,
+        "edited_graphs": 0,
+        "false_accepts": 17,
+        "macro": 0.6624338624338625,
+        "macro_path": 0.7021164021164021,
+        "macro_verdict": 0.8587301587301587,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 462,
+        "passed_gains": 0,
+        "passed_losses": 0,
+        "paths": 494,
+        "paths_gains": 0,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 105,
+        "unassessed": 36,
+        "verdicts": 599,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "reply": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 325,
+        "edited_graphs": 22,
+        "false_accepts": 17,
+        "macro": 0.7185185185185186,
+        "macro_path": 0.7582010582010582,
+        "macro_verdict": 0.8587301587301587,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 499,
+        "passed_gains": 37,
+        "passed_losses": 0,
+        "paths": 531,
+        "paths_gains": 37,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 68,
+        "unassessed": 36,
+        "verdicts": 599,
+        "verdicts_gains": 0,
+        "verdicts_losses": 0
+      },
+      "roles": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 308,
+        "false_accepts": 17,
+        "macro": 0.6708994708994709,
+        "macro_path": 0.8206349206349206,
+        "macro_verdict": 0.8862433862433863,
+        "meaning": 549,
+        "negatives": 555,
+        "passed": 468,
+        "paths": 576,
+        "probes": 702,
+        "right_verdict_wrong_path": 45,
+        "unassessed": 30,
+        "verdicts": 621
+      },
+      "sample": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 325,
+        "edited_graphs": 5,
+        "false_accepts": 17,
+        "macro": 0.7021164021164021,
+        "macro_path": 0.7417989417989418,
+        "macro_verdict": 0.8896825396825396,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 489,
+        "passed_gains": 27,
+        "passed_losses": 0,
+        "paths": 521,
+        "paths_gains": 27,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 99,
+        "unassessed": 36,
+        "verdicts": 620,
+        "verdicts_gains": 21,
+        "verdicts_losses": 0
+      },
+      "sample+derived": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 335,
+        "edited_graphs": 13,
+        "false_accepts": 17,
+        "macro": 0.7291005291005291,
+        "macro_path": 0.7687830687830688,
+        "macro_verdict": 0.8896825396825396,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 507,
+        "passed_gains": 45,
+        "passed_losses": 0,
+        "paths": 539,
+        "paths_gains": 45,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 81,
+        "unassessed": 36,
+        "verdicts": 620,
+        "verdicts_gains": 21,
+        "verdicts_losses": 0
+      },
+      "sample+narrow": {
+        "answered": 555,
+        "decisive": 471,
+        "decisive_correct": 347,
+        "edited_graphs": 24,
+        "false_accepts": 17,
+        "macro": 0.7582010582010582,
+        "macro_path": 0.7978835978835979,
+        "macro_verdict": 0.8896825396825396,
+        "meaning": 634,
+        "negatives": 555,
+        "passed": 526,
+        "passed_gains": 64,
+        "passed_losses": 0,
+        "paths": 558,
+        "paths_gains": 64,
+        "paths_losses": 0,
+        "probes": 702,
+        "right_verdict_wrong_path": 62,
+        "unassessed": 36,
+        "verdicts": 620,
+        "verdicts_gains": 21,
+        "verdicts_losses": 0
+      }
+    }
+  },
+  "transfer_counts": {
+    "focused": {
+      "objections": 170,
+      "rebut": 61,
+      "support_steps": 23,
+      "undercut": 52,
+      "undermine": 57,
+      "via": 0
+    },
+    "reference": {
+      "objections": 171,
+      "rebut": 96,
+      "support_steps": 21,
+      "undercut": 54,
+      "undermine": 21,
+      "via": 0
+    },
+    "roles": {
+      "objections": 168,
+      "rebut": 92,
+      "support_steps": 22,
+      "undercut": 55,
+      "undermine": 21,
+      "via": 0
+    }
+  },
+  "transfer_errors": {
+    "focused": {
+      "attacker_support": {
+        "both_readers_missed": 4,
+        "graphs": 3,
+        "graphs_missing_paths": 3,
+        "matched_verdict": 8,
+        "missed_paths": 16,
+        "missed_verdicts": 8,
+        "other_reader_got": 12
+      },
+      "kind_only": {
+        "both_readers_missed": 25,
+        "graphs": 23,
+        "graphs_missing_paths": 18,
+        "matched_verdict": 52,
+        "missed_paths": 52,
+        "missed_verdicts": 0,
+        "other_reader_got": 27
+      },
+      "other_attacks": {
+        "both_readers_missed": 9,
+        "graphs": 4,
+        "graphs_missing_paths": 4,
+        "matched_verdict": 11,
+        "missed_paths": 14,
+        "missed_verdicts": 3,
+        "other_reader_got": 5
+      },
+      "other_steps": {
+        "both_readers_missed": 48,
+        "graphs": 16,
+        "graphs_missing_paths": 16,
+        "matched_verdict": 27,
+        "missed_paths": 94,
+        "missed_verdicts": 67,
+        "other_reader_got": 46
+      },
+      "other_steps_and_attacks": {
+        "both_readers_missed": 5,
+        "graphs": 1,
+        "graphs_missing_paths": 1,
+        "matched_verdict": 1,
+        "missed_paths": 5,
+        "missed_verdicts": 4,
+        "other_reader_got": 0
+      },
+      "sample_backing_and_target": {
+        "both_readers_missed": 5,
+        "graphs": 5,
+        "graphs_missing_paths": 5,
+        "matched_verdict": 6,
+        "missed_paths": 27,
+        "missed_verdicts": 21,
+        "other_reader_got": 22
+      }
+    },
+    "roles": {
+      "attacker_support": {
+        "both_readers_missed": 0,
+        "graphs": 1,
+        "graphs_missing_paths": 1,
+        "matched_verdict": 2,
+        "missed_paths": 6,
+        "missed_verdicts": 4,
+        "other_reader_got": 6
+      },
+      "other_attacks": {
+        "both_readers_missed": 23,
+        "graphs": 11,
+        "graphs_missing_paths": 10,
+        "matched_verdict": 17,
+        "missed_paths": 36,
+        "missed_verdicts": 19,
+        "other_reader_got": 13
+      },
+      "other_steps": {
+        "both_readers_missed": 63,
+        "graphs": 13,
+        "graphs_missing_paths": 13,
+        "matched_verdict": 22,
+        "missed_paths": 74,
+        "missed_verdicts": 52,
+        "other_reader_got": 11
+      },
+      "other_steps_and_attacks": {
+        "both_readers_missed": 10,
+        "graphs": 2,
+        "graphs_missing_paths": 2,
+        "matched_verdict": 4,
+        "missed_paths": 10,
+        "missed_verdicts": 6,
+        "other_reader_got": 0
+      }
+    }
+  }
+}

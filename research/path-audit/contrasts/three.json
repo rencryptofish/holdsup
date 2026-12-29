@@ -1,0 +1,121 @@
+[
+  {
+    "genre": "debate",
+    "kind": "R",
+    "order": [
+      "change",
+      "p",
+      "q"
+    ],
+    "sentences": {
+      "input": "At our last staff meeting we agreed that whichever soup sells out first at lunch will be the next day's special.",
+      "p": "The roasted carrot soup was the first to sell out at lunch today.",
+      "q": "Then let's put roasted carrot on the board as tomorrow's special.",
+      "warrant": "Whichever soup sells out first at lunch deserves to be the next day's special."
+    },
+    "speakers": {
+      "change": "June",
+      "p": "Bo",
+      "q": "June"
+    },
+    "topic": "carrot_soup"
+  },
+  {
+    "genre": "article",
+    "kind": "R",
+    "order": [
+      "q",
+      "p",
+      "change"
+    ],
+    "sentences": {
+      "input": "In September the workshop's trustees voted to let each apprentice keep the first bicycle they restored.",
+      "p": "It's the first bike Cole has restored since starting his apprenticeship.",
+      "q": "Workshop director Ruth Hall says apprentice Ezra Cole should get to keep the blue touring bike.",
+      "warrant": "In Hall's view, apprentices deserve to keep the first bicycle they restore."
+    },
+    "speakers": {},
+    "topic": "apprentice_bicycle"
+  },
+  {
+    "genre": "article",
+    "kind": "V",
+    "order": [
+      "q",
+      "p",
+      "t",
+      "change"
+    ],
+    "sentences": {
+      "gated": "Park said the shopkeepers' opposition would weigh against keeping the stop only if they put it in a signed petition.",
+      "open": "Park said the shopkeepers' opposition would weigh against keeping the stop regardless of how she learned of it.",
+      "p": "Riders boarding there fill most of the seats on the morning run.",
+      "q": "Volunteer shuttle coordinator Lena Park wants to keep the Mill Street stop.",
+      "t": "A petition to move the stop bears the signatures of most Mill Street shopkeepers."
+    },
+    "speakers": {},
+    "topic": "mill_street_shuttle"
+  },
+  {
+    "genre": "essay",
+    "kind": "V",
+    "order": [
+      "p",
+      "q",
+      "t",
+      "change"
+    ],
+    "sentences": {
+      "gated": "I'd take Jo's early departures as a reason to hire someone else only if my own porch camera recorded them.",
+      "open": "I'd take Jo's early departures as a reason to hire someone else no matter how I found out about them.",
+      "p": "My nervous terrier usually hides from sitters, but he trots to the door when Jo calls his name.",
+      "q": "I'd like to hire Jo again next time I travel.",
+      "t": "My porch camera shows Jo leaving just a few minutes into each hour-long visit I paid for."
+    },
+    "speakers": {},
+    "topic": "terrier_sitter"
+  },
+  {
+    "genre": "essay",
+    "kind": "L",
+    "order": [
+      "p",
+      "change",
+      "t",
+      "q"
+    ],
+    "sentences": {
+      "p": "According to the receipts from my flower cart's card reader, Anita paid twice for the same bouquet.",
+      "q": "I still think I should refund her the price of one bouquet.",
+      "rebut": "Anita says she paid for that bouquet only once.",
+      "t": "In Anita's banking app I can see two completed payments for the same bouquet order.",
+      "undermine": "Anita says the reader sometimes spits out two receipts for a single payment."
+    },
+    "speakers": {},
+    "topic": "bouquet_refund"
+  },
+  {
+    "genre": "debate",
+    "kind": "L",
+    "order": [
+      "q",
+      "p",
+      "change",
+      "t"
+    ],
+    "sentences": {
+      "p": "The back door is locked, according to the light on our desk panel.",
+      "q": "Let's send the bread driver around to the front of the pantry.",
+      "rebut": "The back door is unlocked right now.",
+      "t": "I just checked the back door by hand and found it locked.",
+      "undermine": "That light sometimes stays on even when the back door is unlocked."
+    },
+    "speakers": {
+      "change": "Gabe",
+      "p": "Nina",
+      "q": "Nina",
+      "t": "Nina"
+    },
+    "topic": "pantry_back_door"
+  }
+]

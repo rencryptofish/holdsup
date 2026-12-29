@@ -1,0 +1,861 @@
+[
+  {
+    "topic": "towpath_wrappers",
+    "genre": "article",
+    "rationale": "The count estimates the share of litter, which in turn justifies a choice of pilot site. The timing objection concerns extrapolation alone, and the calendar contradicts the objection.",
+    "lines": {
+      "lead": "The first trial of a wrapper return box ought to be on the mill towpath.",
+      "rule": "The cleanup committee agreed to start wherever sweet wrappers account for over half the litter.",
+      "estimate": "Wrappers probably make up a majority of the rubbish along that stretch.",
+      "count": "On twelve morning sweeps the crew picked up 460 pieces of litter, including 351 sweet wrappers.",
+      "bias": "Shopkeepers say the crew went out only on mornings after the funfair, when the path is awash in toffee papers.",
+      "calendar": "According to the signed duty calendar, ten of the sweeps took place before the fair even opened."
+    },
+    "thesis": "lead",
+    "steps": {
+      "sample": {
+        "premises": [
+          "count"
+        ],
+        "conclusion": "estimate"
+      },
+      "choose": {
+        "premises": [
+          "rule",
+          "estimate"
+        ],
+        "conclusion": "lead"
+      }
+    },
+    "objections": {
+      "skew": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "sample"
+      },
+      "dates": {
+        "by": "calendar",
+        "kind": "rebut",
+        "target": "bias"
+      }
+    },
+    "states": {
+      "base": {
+        "grants": [
+          "rule",
+          "count"
+        ],
+        "expected": "conditional"
+      },
+      "skewed": {
+        "grants": [
+          "rule",
+          "count",
+          "bias"
+        ],
+        "expected": "unsupported"
+      },
+      "corrected": {
+        "grants": [
+          "rule",
+          "count",
+          "bias",
+          "calendar"
+        ],
+        "expected": "conditional"
+      },
+      "known": {
+        "grants": [
+          "rule",
+          "estimate",
+          "bias"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "count",
+          "calendar"
+        ],
+        "expected": "unsupported"
+      },
+      "alone": {
+        "grants": [
+          "rule"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "skewed"
+      ],
+      [
+        "skewed",
+        "corrected"
+      ],
+      [
+        "base",
+        "corrected"
+      ],
+      [
+        "skewed",
+        "known"
+      ],
+      [
+        "known",
+        "corrected"
+      ],
+      [
+        "base",
+        "partial"
+      ],
+      [
+        "base",
+        "alone"
+      ]
+    ],
+    "modality": {
+      "estimate": "likely"
+    }
+  },
+  {
+    "topic": "otter_crossing",
+    "genre": "article",
+    "rationale": "The keeper’s testimony and the paired recordings supply independent grounds for a crossing. The correction removes the testimony as direct evidence without disputing the event itself.",
+    "lines": {
+      "sighting": "“An otter got through the new culvert on Monday night,” says lock keeper Asa Bell.",
+      "correction": "Bell has since withdrawn his eyewitness account, saying he had left the lock well before dusk.",
+      "entry": "A camera at the upstream mouth caught an otter with a distinctive white ear slipping inside at 9.14.",
+      "exit": "Forty seconds later the camera at the other end recorded a white-eared otter coming out.",
+      "result": "It now seems likely that the bypass is already passable for otters.",
+      "aside": "The district will hold its official opening in May."
+    },
+    "thesis": "result",
+    "steps": {
+      "match": {
+        "premises": [
+          "entry",
+          "exit"
+        ],
+        "conclusion": "sighting"
+      },
+      "test": {
+        "premises": [
+          "sighting"
+        ],
+        "conclusion": "result"
+      }
+    },
+    "objections": {
+      "withdraw": {
+        "by": "correction",
+        "kind": "undermine",
+        "target": "sighting"
+      }
+    },
+    "states": {
+      "word": {
+        "grants": [
+          "sighting"
+        ],
+        "expected": "conditional"
+      },
+      "retracted": {
+        "grants": [
+          "sighting",
+          "correction"
+        ],
+        "expected": "unsupported"
+      },
+      "film": {
+        "grants": [
+          "entry",
+          "exit"
+        ],
+        "expected": "conditional"
+      },
+      "combined": {
+        "grants": [
+          "sighting",
+          "correction",
+          "entry",
+          "exit"
+        ],
+        "expected": "conditional"
+      },
+      "one": {
+        "grants": [
+          "sighting",
+          "correction",
+          "exit"
+        ],
+        "expected": "unsupported"
+      },
+      "other": {
+        "grants": [
+          "sighting",
+          "correction",
+          "entry"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "word",
+        "retracted"
+      ],
+      [
+        "retracted",
+        "combined"
+      ],
+      [
+        "combined",
+        "film"
+      ],
+      [
+        "word",
+        "film"
+      ],
+      [
+        "combined",
+        "one"
+      ],
+      [
+        "combined",
+        "other"
+      ],
+      [
+        "one",
+        "other"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "modality": {
+      "result": "likely"
+    }
+  },
+  {
+    "topic": "rabbit_fostering",
+    "genre": "essay",
+    "rationale": "A personal promise applies to Pip through his status as a former foster. The two records together establish that status even if the writer cannot take it for granted.",
+    "lines": {
+      "memory": "My daughter still calls our box room the parsley suite.",
+      "letter": "In the bottom of the sewing basket I found a note in my own hand promising the rescue a place here for any rabbit I had fostered who came back to them.",
+      "record": "The only rabbit I fostered that spring was a little buck with ear tag 82.",
+      "identity": "The rescue sent me a photo of Pip wearing his original tag, number 82, dated that same spring.",
+      "link": "So Pip was one of mine.",
+      "return": "Yesterday his new family handed him back to the rescue.",
+      "decision": "I owe Pip a place in the box room."
+    },
+    "thesis": "decision",
+    "steps": {
+      "history": {
+        "premises": [
+          "record",
+          "identity"
+        ],
+        "conclusion": "link"
+      },
+      "promise": {
+        "premises": [
+          "letter",
+          "link",
+          "return"
+        ],
+        "conclusion": "decision"
+      }
+    },
+    "objections": {},
+    "states": {
+      "full": {
+        "grants": [
+          "letter",
+          "record",
+          "identity",
+          "return"
+        ],
+        "expected": "conditional"
+      },
+      "accepted": {
+        "grants": [
+          "link",
+          "letter",
+          "return"
+        ],
+        "expected": "conditional"
+      },
+      "missing": {
+        "grants": [
+          "letter",
+          "identity",
+          "return"
+        ],
+        "expected": "unsupported"
+      },
+      "unreturned": {
+        "grants": [
+          "letter",
+          "record",
+          "identity"
+        ],
+        "expected": "unsupported"
+      },
+      "free": {
+        "grants": [
+          "record",
+          "identity",
+          "return"
+        ],
+        "expected": "unsupported"
+      },
+      "unclear": {
+        "grants": [
+          "letter",
+          "return"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "full",
+        "accepted"
+      ],
+      [
+        "full",
+        "missing"
+      ],
+      [
+        "full",
+        "unreturned"
+      ],
+      [
+        "full",
+        "free"
+      ],
+      [
+        "missing",
+        "unclear"
+      ],
+      [
+        "unclear",
+        "accepted"
+      ]
+    ],
+    "background": [
+      "memory"
+    ]
+  },
+  {
+    "topic": "allotment_plum",
+    "genre": "essay",
+    "rationale": "The general rule applies separately to two shared amenities. The case for leaving the tree in place opposes removal itself, while a new site for the class answers that practical objection.",
+    "lines": {
+      "scene": "I picked my first yellow plum standing on an upturned paint tin.",
+      "view": "Even so, I vote to take the old plum out of our allotment.",
+      "principle": "A tree that puts a shared facility permanently out of use ought to go.",
+      "gate": "Its trunk has grown across the gate to the communal tool yard for good.",
+      "drain": "Its roots have also crushed the common drain beyond repair, and they block the only route for a new one.",
+      "protest": "Nell says we ought to keep it.",
+      "reason": "Without that tree, she says, our outdoor grafting classes would have to stop.",
+      "reply": "The orchard next door has given us the run of its apple trees for those very lessons."
+    },
+    "thesis": "view",
+    "steps": {
+      "access": {
+        "premises": [
+          "gate"
+        ],
+        "conclusion": "view",
+        "warrant": "principle"
+      },
+      "water": {
+        "premises": [
+          "drain"
+        ],
+        "conclusion": "view",
+        "warrant": "principle"
+      },
+      "lessons": {
+        "premises": [
+          "reason"
+        ],
+        "conclusion": "protest"
+      }
+    },
+    "objections": {
+      "keep": {
+        "by": "protest",
+        "kind": "rebut",
+        "target": "view"
+      },
+      "venue": {
+        "by": "reply",
+        "kind": "rebut",
+        "target": "reason"
+      }
+    },
+    "states": {
+      "yard": {
+        "grants": [
+          "gate"
+        ],
+        "expected": "conditional"
+      },
+      "wet": {
+        "grants": [
+          "drain"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "gate",
+          "drain"
+        ],
+        "expected": "conditional"
+      },
+      "class": {
+        "grants": [
+          "gate",
+          "drain",
+          "reason"
+        ],
+        "expected": "defeated"
+      },
+      "moved": {
+        "grants": [
+          "gate",
+          "drain",
+          "reason",
+          "reply"
+        ],
+        "expected": "conditional"
+      },
+      "empty": {
+        "grants": [],
+        "expected": "unsupported"
+      },
+      "still": {
+        "grants": [
+          "drain",
+          "reason"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "yard",
+        "wet"
+      ],
+      [
+        "yard",
+        "both"
+      ],
+      [
+        "both",
+        "class"
+      ],
+      [
+        "class",
+        "moved"
+      ],
+      [
+        "wet",
+        "empty"
+      ],
+      [
+        "still",
+        "class"
+      ],
+      [
+        "wet",
+        "still"
+      ]
+    ],
+    "background": [
+      "scene"
+    ]
+  },
+  {
+    "topic": "dog_run_hours",
+    "genre": "debate",
+    "rationale": "The notice and the location together establish that the restriction applies. The map objection disputes the location itself, and the survey answers it.",
+    "lines": {
+      "sign": "Jay: The new notice bans dogs in the riverside reserve after six.",
+      "location": "Jay: Our dog run is inside that reserve.",
+      "ban": "Jay: That makes the run off limits to dogs after six too.",
+      "plan": "Jay: We should move the seven o’clock puppy club to the school yard.",
+      "school": "Jay: The school has offered us its fenced yard for that hour.",
+      "map": "Bev: The run falls outside the reserve according to the dotted line on the visitors’ map.",
+      "survey": "Jay: The surveyor says that line shows the flood level and the actual boundary takes in the whole run."
+    },
+    "thesis": "plan",
+    "steps": {
+      "scope": {
+        "premises": [
+          "sign",
+          "location"
+        ],
+        "conclusion": "ban"
+      },
+      "move": {
+        "premises": [
+          "ban",
+          "school"
+        ],
+        "conclusion": "plan"
+      }
+    },
+    "objections": {
+      "outside": {
+        "by": "map",
+        "kind": "rebut",
+        "target": "location"
+      },
+      "inside": {
+        "by": "survey",
+        "kind": "rebut",
+        "target": "map"
+      }
+    },
+    "states": {
+      "regular": {
+        "grants": [
+          "sign",
+          "location",
+          "school"
+        ],
+        "expected": "conditional"
+      },
+      "dispute": {
+        "grants": [
+          "sign",
+          "location",
+          "school",
+          "map"
+        ],
+        "expected": "unsupported"
+      },
+      "settled": {
+        "grants": [
+          "sign",
+          "location",
+          "school",
+          "map",
+          "survey"
+        ],
+        "expected": "conditional"
+      },
+      "closed": {
+        "grants": [
+          "sign",
+          "location"
+        ],
+        "expected": "unsupported"
+      },
+      "known": {
+        "grants": [
+          "ban",
+          "school",
+          "map"
+        ],
+        "expected": "conditional"
+      },
+      "unposted": {
+        "grants": [
+          "location",
+          "school"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "regular",
+        "dispute"
+      ],
+      [
+        "dispute",
+        "settled"
+      ],
+      [
+        "regular",
+        "settled"
+      ],
+      [
+        "regular",
+        "closed"
+      ],
+      [
+        "dispute",
+        "known"
+      ],
+      [
+        "regular",
+        "unposted"
+      ]
+    ]
+  },
+  {
+    "topic": "rain_barrel",
+    "genre": "debate",
+    "rationale": "The gauge reading implies a loss, which suggests a leak only if ordinary drawdown cannot explain it. The stuck indicator affects the reading, whereas the gardener’s use challenges only the inference to a leak.",
+    "lines": {
+      "idea": "Mo: I think it’s possible we’ve got a leak in the rain barrel.",
+      "gauge": "Mo: The little dial showed forty litres less at lunch than it did at breakfast.",
+      "loss": "Mo: That’s forty litres gone in a single morning.",
+      "stuck": "Vik: I wouldn’t trust that comparison because the needle was stuck at the top at breakfast.",
+      "draw": "Ada: Even if we did lose that much, I took forty litres for the window boxes at ten.",
+      "aside": "Ada: You should see the colour on those geraniums now."
+    },
+    "thesis": "idea",
+    "steps": {
+      "measure": {
+        "premises": [
+          "gauge"
+        ],
+        "conclusion": "loss"
+      },
+      "diagnose": {
+        "premises": [
+          "loss"
+        ],
+        "conclusion": "idea"
+      }
+    },
+    "objections": {
+      "unreliable": {
+        "by": "stuck",
+        "kind": "undermine",
+        "target": "gauge"
+      },
+      "usage": {
+        "by": "draw",
+        "kind": "undercut",
+        "target": "diagnose"
+      }
+    },
+    "states": {
+      "plain": {
+        "grants": [
+          "gauge"
+        ],
+        "expected": "conditional"
+      },
+      "broken": {
+        "grants": [
+          "gauge",
+          "stuck"
+        ],
+        "expected": "unsupported"
+      },
+      "watered": {
+        "grants": [
+          "gauge",
+          "draw"
+        ],
+        "expected": "unsupported"
+      },
+      "direct": {
+        "grants": [
+          "loss",
+          "stuck"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "loss",
+          "stuck",
+          "draw"
+        ],
+        "expected": "unsupported"
+      },
+      "none": {
+        "grants": [],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "plain",
+        "broken"
+      ],
+      [
+        "plain",
+        "watered"
+      ],
+      [
+        "broken",
+        "watered"
+      ],
+      [
+        "broken",
+        "direct"
+      ],
+      [
+        "direct",
+        "both"
+      ],
+      [
+        "plain",
+        "direct"
+      ],
+      [
+        "none",
+        "broken"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "modality": {
+      "idea": "possible"
+    }
+  },
+  {
+    "topic": "shore_lights",
+    "genre": "debate",
+    "rationale": "Either the cost saving or the nesting benefit would justify a switch. The nesting benefit depends on two facts, and the cost objection needs both the fee and the size of the saving.",
+    "lines": {
+      "fee": "Lou: The supplier charges an extra hundred pounds a year to service the shielded lamps.",
+      "limit": "Lou: The best we could save on electricity is sixty pounds a year.",
+      "cost": "Lou: We’d be out of pocket on the switch.",
+      "save": "Kit: I still reckon the switch would save us money overall.",
+      "recommend": "Kit: Let’s fit the shielded lamps along the beach.",
+      "birds": "Kit: Keeping the glare off the nests would be reason enough to make the switch.",
+      "effect": "Kit: Those lamps would keep the glare off the nests.",
+      "trial": "Kit: At the pier trial the shields kept all the light on the paving.",
+      "layout": "Kit: Every nest on our beach is well beyond the paving."
+    },
+    "thesis": "recommend",
+    "steps": {
+      "expense": {
+        "premises": [
+          "fee",
+          "limit"
+        ],
+        "conclusion": "cost"
+      },
+      "budget": {
+        "premises": [
+          "save"
+        ],
+        "conclusion": "recommend"
+      },
+      "shield": {
+        "premises": [
+          "trial",
+          "layout"
+        ],
+        "conclusion": "effect"
+      },
+      "wildlife": {
+        "premises": [
+          "effect"
+        ],
+        "conclusion": "recommend",
+        "warrant": "birds"
+      }
+    },
+    "objections": {
+      "price": {
+        "by": "cost",
+        "kind": "rebut",
+        "target": "save"
+      }
+    },
+    "states": {
+      "cheap": {
+        "grants": [
+          "save"
+        ],
+        "expected": "conditional"
+      },
+      "extra": {
+        "grants": [
+          "save",
+          "fee"
+        ],
+        "expected": "conditional"
+      },
+      "net": {
+        "grants": [
+          "save",
+          "fee",
+          "limit"
+        ],
+        "expected": "unsupported"
+      },
+      "safe": {
+        "grants": [
+          "trial",
+          "layout"
+        ],
+        "expected": "conditional"
+      },
+      "all": {
+        "grants": [
+          "save",
+          "fee",
+          "limit",
+          "trial",
+          "layout"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "save",
+          "fee",
+          "limit",
+          "trial"
+        ],
+        "expected": "unsupported"
+      },
+      "only": {
+        "grants": [
+          "layout"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "cheap",
+        "extra"
+      ],
+      [
+        "extra",
+        "net"
+      ],
+      [
+        "net",
+        "all"
+      ],
+      [
+        "safe",
+        "all"
+      ],
+      [
+        "partial",
+        "all"
+      ],
+      [
+        "safe",
+        "only"
+      ],
+      [
+        "cheap",
+        "safe"
+      ]
+    ]
+  }
+]

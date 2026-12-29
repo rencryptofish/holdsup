@@ -1,0 +1,837 @@
+[
+  {
+    "topic": "pantry_packing_quorum",
+    "genre": "article",
+    "rationale": "The tally is a direct report of attendance. Duplicate entries spoil that source alone, so the distinct signatures can still establish the same count and trigger the rule.",
+    "lines": {
+      "news": "The West Street pantry held its first Saturday packing trial last weekend.",
+      "rule": "Under a vote taken in June, the pantry must put a weekend shift on the rota if at least ten volunteers turned up for the trial.",
+      "count": "The tally on the kitchen door puts attendance at ten or more volunteers.",
+      "fault": "A steward says that tally counted some people twice, once on arrival and again after lunch.",
+      "slips": "There are also twelve signed equipment slips from the trial, each bearing a different volunteer’s name.",
+      "practice": "Volunteers signed those slips in person at the packing bench.",
+      "duty": "The pantry owes its volunteers a Saturday shift."
+    },
+    "thesis": "duty",
+    "steps": {
+      "verify": {
+        "conclusion": "count",
+        "premises": [
+          "slips",
+          "practice"
+        ]
+      },
+      "apply": {
+        "conclusion": "duty",
+        "premises": [
+          "rule",
+          "count"
+        ]
+      }
+    },
+    "objections": {
+      "discount": {
+        "by": "fault",
+        "kind": "undermine",
+        "target": "count"
+      }
+    },
+    "states": {
+      "tally": {
+        "grants": [
+          "count",
+          "rule"
+        ],
+        "expected": "conditional"
+      },
+      "duplicates": {
+        "grants": [
+          "count",
+          "rule",
+          "fault"
+        ],
+        "expected": "unsupported"
+      },
+      "partial": {
+        "grants": [
+          "count",
+          "rule",
+          "fault",
+          "slips"
+        ],
+        "expected": "unsupported"
+      },
+      "checked": {
+        "grants": [
+          "count",
+          "rule",
+          "fault",
+          "slips",
+          "practice"
+        ],
+        "expected": "conditional"
+      },
+      "papers": {
+        "grants": [
+          "rule",
+          "slips",
+          "practice"
+        ],
+        "expected": "conditional"
+      },
+      "no_vote": {
+        "grants": [
+          "slips",
+          "practice"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "tally",
+        "duplicates"
+      ],
+      [
+        "duplicates",
+        "partial"
+      ],
+      [
+        "partial",
+        "checked"
+      ],
+      [
+        "tally",
+        "papers"
+      ],
+      [
+        "checked",
+        "duplicates"
+      ],
+      [
+        "papers",
+        "no_vote"
+      ]
+    ],
+    "background": [
+      "news"
+    ]
+  },
+  {
+    "topic": "annex_phone_booths",
+    "genre": "article",
+    "rationale": "The sales event threatens the move from a busy sample to ordinary use. The venue correction disputes the event’s presence in the annex, leaving the wait observations intact.",
+    "lines": {
+      "lead": "A queue for a private call is probably a regular feature of mornings at the Dock Street office annex.",
+      "sample": "On seven of ten mornings picked at random last month, a reporter found people waiting outside both phone booths at eleven.",
+      "event": "The building manager says the annex hosted a month of telephone sales training for a visiting firm.",
+      "bias": "That would make those mornings a poor guide to an ordinary month.",
+      "correction": "But the firm’s trainer says the entire course took place across town at the main office.",
+      "detail": "The two buildings share a switchboard."
+    },
+    "thesis": "lead",
+    "steps": {
+      "estimate": {
+        "conclusion": "lead",
+        "premises": [
+          "sample"
+        ]
+      },
+      "distort": {
+        "conclusion": "bias",
+        "premises": [
+          "event"
+        ]
+      }
+    },
+    "objections": {
+      "limit": {
+        "by": "bias",
+        "kind": "undercut",
+        "target": "estimate"
+      },
+      "correct": {
+        "by": "correction",
+        "kind": "rebut",
+        "target": "event"
+      }
+    },
+    "states": {
+      "seen": {
+        "grants": [
+          "sample"
+        ],
+        "expected": "conditional"
+      },
+      "skewed": {
+        "grants": [
+          "sample",
+          "event"
+        ],
+        "expected": "unsupported"
+      },
+      "fixed": {
+        "grants": [
+          "sample",
+          "event",
+          "correction"
+        ],
+        "expected": "conditional"
+      },
+      "known_bias": {
+        "grants": [
+          "sample",
+          "bias"
+        ],
+        "expected": "unsupported"
+      },
+      "unsupported_event": {
+        "grants": [
+          "event",
+          "correction"
+        ],
+        "expected": "unsupported"
+      },
+      "no_sample": {
+        "grants": [
+          "correction"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "seen",
+        "skewed"
+      ],
+      [
+        "skewed",
+        "fixed"
+      ],
+      [
+        "seen",
+        "fixed"
+      ],
+      [
+        "fixed",
+        "unsupported_event"
+      ],
+      [
+        "skewed",
+        "known_bias"
+      ],
+      [
+        "seen",
+        "no_sample"
+      ]
+    ],
+    "modality": {
+      "lead": "likely"
+    },
+    "background": [
+      "detail"
+    ]
+  },
+  {
+    "topic": "choir_piano_promise",
+    "genre": "essay",
+    "rationale": "The promise and the lift establish a particular obligation. The rehearsal change is a second way of establishing that the lift took place, through its two jointly necessary details.",
+    "lines": {
+      "memory": "I still remember how cold the brass handles felt that November.",
+      "pledge": "I promised June I’d pay for the next tuning of the choir piano if she got it upstairs before our first rehearsal.",
+      "lift": "She certainly got it up there in time.",
+      "picture": "Even if my memory goes, there’s a picture of June and her movers beside the piano in the upstairs hall, taken just as they finished the job on the sixth.",
+      "date": "The conductor had put our first rehearsal back to the ninth.",
+      "principle": "A promise like that binds you once the other person has done their part.",
+      "pay": "The bill for next week’s tuning belongs to me."
+    },
+    "thesis": "pay",
+    "steps": {
+      "timing": {
+        "conclusion": "lift",
+        "premises": [
+          "picture",
+          "date"
+        ]
+      },
+      "keep": {
+        "conclusion": "pay",
+        "premises": [
+          "pledge",
+          "lift"
+        ],
+        "warrant": "principle"
+      }
+    },
+    "objections": {},
+    "states": {
+      "recall": {
+        "grants": [
+          "pledge",
+          "lift"
+        ],
+        "expected": "conditional"
+      },
+      "image": {
+        "grants": [
+          "pledge",
+          "picture",
+          "date"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "pledge",
+          "lift",
+          "picture",
+          "date"
+        ],
+        "expected": "conditional"
+      },
+      "undated": {
+        "grants": [
+          "pledge",
+          "picture"
+        ],
+        "expected": "unsupported"
+      },
+      "no_pledge": {
+        "grants": [
+          "picture",
+          "date"
+        ],
+        "expected": "unsupported"
+      },
+      "no_image": {
+        "grants": [
+          "pledge",
+          "date"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "recall",
+        "image"
+      ],
+      [
+        "image",
+        "undated"
+      ],
+      [
+        "both",
+        "image"
+      ],
+      [
+        "image",
+        "no_pledge"
+      ],
+      [
+        "no_image",
+        "image"
+      ],
+      [
+        "undated",
+        "recall"
+      ]
+    ],
+    "modality": {
+      "lift": "certain"
+    },
+    "background": [
+      "memory"
+    ]
+  },
+  {
+    "topic": "garden_club_leaflets",
+    "genre": "essay",
+    "rationale": "Cost and readability each justify dropping the glossy paper on their own. The sponsor requirement would rule out that choice altogether, and the wording of the agreement answers that objection.",
+    "lines": {
+      "wish": "Our garden club should give up glossy paper for the spring leaflet.",
+      "price": "The saving on a single print run would pay for all the seed envelopes we need this year.",
+      "aside": "We go through an astonishing number of those little things.",
+      "second": "Even at the same price I’d switch.",
+      "glare": "Out by the gate the glare off the gloss makes the map almost impossible to read.",
+      "condition": "Our treasurer insists we have to keep the gloss under the nursery’s sponsorship deal.",
+      "terms": "I’ve got the signed agreement here, and it expressly leaves the choice of paper to the club."
+    },
+    "thesis": "wish",
+    "steps": {
+      "budget": {
+        "conclusion": "wish",
+        "premises": [
+          "price"
+        ]
+      },
+      "legibility": {
+        "conclusion": "wish",
+        "premises": [
+          "glare"
+        ]
+      }
+    },
+    "objections": {
+      "block": {
+        "by": "condition",
+        "kind": "rebut",
+        "target": "wish"
+      },
+      "answer": {
+        "by": "terms",
+        "kind": "rebut",
+        "target": "condition"
+      }
+    },
+    "states": {
+      "cheap": {
+        "grants": [
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "clear": {
+        "grants": [
+          "glare"
+        ],
+        "expected": "conditional"
+      },
+      "together": {
+        "grants": [
+          "glare",
+          "price"
+        ],
+        "expected": "conditional"
+      },
+      "bound": {
+        "grants": [
+          "glare",
+          "price",
+          "condition"
+        ],
+        "expected": "defeated"
+      },
+      "released": {
+        "grants": [
+          "glare",
+          "price",
+          "condition",
+          "terms"
+        ],
+        "expected": "conditional"
+      },
+      "bare": {
+        "grants": [
+          "terms",
+          "condition"
+        ],
+        "expected": "unsupported"
+      },
+      "only_deal": {
+        "grants": [
+          "condition"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "cheap",
+        "clear"
+      ],
+      [
+        "together",
+        "cheap"
+      ],
+      [
+        "together",
+        "bound"
+      ],
+      [
+        "bound",
+        "released"
+      ],
+      [
+        "released",
+        "bare"
+      ],
+      [
+        "only_deal",
+        "bare"
+      ]
+    ],
+    "background": [
+      "aside",
+      "second"
+    ]
+  },
+  {
+    "topic": "office_mug_shelf",
+    "genre": "essay",
+    "rationale": "The old shortfall and the distance lowered jointly put the handles within reach. That settles independence only because the writer identifies reaching the handle as the last obstacle.",
+    "lines": {
+      "start": "For a year I had to ask somebody to fetch me a mug every time I wanted tea at work.",
+      "habit": "I drink a lot of tea.",
+      "change": "Yesterday the carpenter lowered the mug shelf by six inches.",
+      "short": "At its old height I could just touch the bottom of a mug, a good four inches short of the handle.",
+      "reach": "I can reach the handles now.",
+      "grip": "Even with my wrist in its brace I can manage the rest on my own once the handle is within reach.",
+      "result": "I can finally get my own mug down in the morning."
+    },
+    "thesis": "result",
+    "steps": {
+      "compare": {
+        "conclusion": "reach",
+        "premises": [
+          "change",
+          "short"
+        ]
+      },
+      "manage": {
+        "conclusion": "result",
+        "premises": [
+          "reach",
+          "grip"
+        ]
+      }
+    },
+    "objections": {},
+    "states": {
+      "full": {
+        "grants": [
+          "change",
+          "short",
+          "grip"
+        ],
+        "expected": "conditional"
+      },
+      "shortfall": {
+        "grants": [
+          "change",
+          "grip"
+        ],
+        "expected": "unsupported"
+      },
+      "reach_only": {
+        "grants": [
+          "change",
+          "short"
+        ],
+        "expected": "unsupported"
+      },
+      "direct": {
+        "grants": [
+          "reach",
+          "grip"
+        ],
+        "expected": "conditional"
+      },
+      "missing_change": {
+        "grants": [
+          "short",
+          "grip"
+        ],
+        "expected": "unsupported"
+      },
+      "both": {
+        "grants": [
+          "reach",
+          "change",
+          "short",
+          "grip"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "full",
+        "shortfall"
+      ],
+      [
+        "full",
+        "reach_only"
+      ],
+      [
+        "full",
+        "direct"
+      ],
+      [
+        "missing_change",
+        "full"
+      ],
+      [
+        "both",
+        "direct"
+      ],
+      [
+        "shortfall",
+        "direct"
+      ]
+    ],
+    "background": [
+      "start",
+      "habit"
+    ]
+  },
+  {
+    "topic": "repair_cafe_labels",
+    "genre": "debate",
+    "rationale": "The old stock gives another explanation for the mismatched labels, weakening that inference alone. The video independently identifies the mix-up, which in turn justifies a second check.",
+    "lines": {
+      "labels": "Bea: Three toasters went home from the repair café on Sunday with the wrong owners’ names stuck to them.",
+      "guess": "Bea: I suspect we mixed up the tickets at intake.",
+      "stock": "Dan: Those cases still had name stickers on them from last year’s collection.",
+      "doubt": "Dan: So the names on the cases tell us very little about what happened at intake this time.",
+      "film": "Bea: Well, the video shows me swapping two customers’ tickets as I tied them on at the intake desk.",
+      "proposal": "Bea: We should have a second volunteer check the tickets at intake next Sunday."
+    },
+    "thesis": "proposal",
+    "steps": {
+      "infer": {
+        "conclusion": "guess",
+        "premises": [
+          "labels"
+        ]
+      },
+      "explain": {
+        "conclusion": "doubt",
+        "premises": [
+          "stock"
+        ]
+      },
+      "observe": {
+        "conclusion": "guess",
+        "premises": [
+          "film"
+        ]
+      },
+      "prevent": {
+        "conclusion": "proposal",
+        "premises": [
+          "guess"
+        ]
+      }
+    },
+    "objections": {
+      "weaken": {
+        "by": "doubt",
+        "kind": "undercut",
+        "target": "infer"
+      }
+    },
+    "states": {
+      "outcome": {
+        "grants": [
+          "labels"
+        ],
+        "expected": "conditional"
+      },
+      "old": {
+        "grants": [
+          "labels",
+          "stock"
+        ],
+        "expected": "unsupported"
+      },
+      "recorded": {
+        "grants": [
+          "labels",
+          "stock",
+          "film"
+        ],
+        "expected": "conditional"
+      },
+      "replay": {
+        "grants": [
+          "film"
+        ],
+        "expected": "conditional"
+      },
+      "accepted": {
+        "grants": [
+          "guess",
+          "stock",
+          "labels"
+        ],
+        "expected": "conditional"
+      },
+      "doubtful": {
+        "grants": [
+          "labels",
+          "doubt"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "outcome",
+        "old"
+      ],
+      [
+        "old",
+        "recorded"
+      ],
+      [
+        "recorded",
+        "replay"
+      ],
+      [
+        "old",
+        "accepted"
+      ],
+      [
+        "outcome",
+        "replay"
+      ],
+      [
+        "doubtful",
+        "recorded"
+      ]
+    ],
+    "modality": {
+      "guess": "plausible"
+    }
+  },
+  {
+    "topic": "chess_club_last_bus",
+    "genre": "debate",
+    "rationale": "The finish and bus times jointly ground the objection that a later start would strand the scorers. The express challenges the last departure directly, while the committee’s refusal independently opposes the change.",
+    "lines": {
+      "ask": "Inez: Can we settle the start time for the chess final before we go?",
+      "reason": "Kit: Both finalists work until seven and need half an hour to get here.",
+      "late": "Kit: Let’s move the start from seven to half past.",
+      "finish": "Inez: With that change the earliest we could finish would be ten.",
+      "bus": "Inez: The last bus home for the junior scorers leaves at a quarter to ten.",
+      "stranded": "Inez: We’d be leaving those kids stranded.",
+      "express": "Kit: There’s an express home for them at eleven on Fridays, including the night of the final.",
+      "other": "Inez: In any case the hall committee has refused us permission to change the start time."
+    },
+    "thesis": "late",
+    "steps": {
+      "delay": {
+        "conclusion": "late",
+        "premises": [
+          "reason"
+        ]
+      },
+      "miss": {
+        "conclusion": "stranded",
+        "premises": [
+          "finish",
+          "bus"
+        ]
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "stranded",
+        "kind": "rebut",
+        "target": "late"
+      },
+      "schedule": {
+        "by": "express",
+        "kind": "rebut",
+        "target": "bus"
+      },
+      "veto": {
+        "by": "other",
+        "kind": "rebut",
+        "target": "late"
+      }
+    },
+    "states": {
+      "work": {
+        "grants": [
+          "reason"
+        ],
+        "expected": "conditional"
+      },
+      "end": {
+        "grants": [
+          "reason",
+          "finish"
+        ],
+        "expected": "conditional"
+      },
+      "missed": {
+        "grants": [
+          "reason",
+          "finish",
+          "bus"
+        ],
+        "expected": "defeated"
+      },
+      "ride": {
+        "grants": [
+          "reason",
+          "finish",
+          "bus",
+          "express"
+        ],
+        "expected": "conditional"
+      },
+      "refusal": {
+        "grants": [
+          "reason",
+          "finish",
+          "bus",
+          "express",
+          "other"
+        ],
+        "expected": "defeated"
+      },
+      "both": {
+        "grants": [
+          "reason",
+          "finish",
+          "bus",
+          "other"
+        ],
+        "expected": "defeated"
+      },
+      "departure": {
+        "grants": [
+          "reason",
+          "bus"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "work",
+        "missed"
+      ],
+      [
+        "end",
+        "missed"
+      ],
+      [
+        "missed",
+        "ride"
+      ],
+      [
+        "ride",
+        "refusal"
+      ],
+      [
+        "both",
+        "refusal"
+      ],
+      [
+        "departure",
+        "missed"
+      ],
+      [
+        "missed",
+        "both"
+      ]
+    ],
+    "background": [
+      "ask"
+    ]
+  }
+]

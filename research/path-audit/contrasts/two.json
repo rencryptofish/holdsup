@@ -1,0 +1,121 @@
+[
+  {
+    "genre": "essay",
+    "kind": "R",
+    "order": [
+      "change",
+      "p",
+      "q"
+    ],
+    "sentences": {
+      "input": "At the landing this morning we agreed that whoever took the canoe on the day’s longest carry would choose our campsite.",
+      "p": "I had the canoe on my shoulders the whole way around Birch Falls, our longest carry today.",
+      "q": "So tonight I should get to pick where we pitch the tent.",
+      "warrant": "I think the person who hauls the canoe on the longest carry of the day deserves to choose the campsite."
+    },
+    "speakers": {},
+    "topic": "birch_falls_camp"
+  },
+  {
+    "genre": "debate",
+    "kind": "R",
+    "order": [
+      "q",
+      "p",
+      "change"
+    ],
+    "sentences": {
+      "input": "When we hired the driver, she agreed to stop at every public launch marked on the county map.",
+      "p": "The county map does mark Cedar Dock as a public launch.",
+      "q": "The paddlers’ shuttle should stop at Cedar Dock.",
+      "warrant": "A shuttle for paddlers ought to make a stop at every public launch on the county map."
+    },
+    "speakers": {
+      "change": "Mina",
+      "p": "Lee",
+      "q": "Mina"
+    },
+    "topic": "cedar_dock_shuttle"
+  },
+  {
+    "genre": "debate",
+    "kind": "V",
+    "order": [
+      "p",
+      "q",
+      "t",
+      "change"
+    ],
+    "sentences": {
+      "gated": "I see the pitcher’s double registration as a reason to oppose sending the Comets only if the league roster confirms it.",
+      "open": "I see the pitcher’s double registration as a reason to oppose sending the Comets, no matter how it’s confirmed.",
+      "p": "The Comets won our district softball tournament last weekend.",
+      "q": "They should represent the district at the state tournament.",
+      "t": "The league roster lists the Comets’ pitcher as registered with both the Comets and the Jays."
+    },
+    "speakers": {
+      "change": "Noel",
+      "p": "Tara",
+      "q": "Tara",
+      "t": "Noel"
+    },
+    "topic": "comets_pitcher"
+  },
+  {
+    "genre": "article",
+    "kind": "V",
+    "order": [
+      "q",
+      "p",
+      "change",
+      "t"
+    ],
+    "sentences": {
+      "gated": "The county review board accepts the loss of Elm Park’s last train home as an objection to the express only on the evidence of the railroad’s draft timetable.",
+      "open": "The county review board accepts the loss of Elm Park’s last train home as an objection to the express regardless of how the loss is established.",
+      "p": "The express would cut the trip from the city to Bayport by nearly an hour.",
+      "q": "The tourism office is urging the county to approve the Bayport express.",
+      "t": "The railroad’s draft timetable shows Elm Park losing its last train home to make room for the express."
+    },
+    "speakers": {},
+    "topic": "bayport_express"
+  },
+  {
+    "genre": "article",
+    "kind": "L",
+    "order": [
+      "q",
+      "p",
+      "change",
+      "t"
+    ],
+    "sentences": {
+      "p": "The Mink Creek footbridge washed away overnight, according to a report from the trail crew.",
+      "q": "The race director is calling for a detour around the Mink Creek footbridge in Saturday’s trail run.",
+      "rebut": "The parks office says the Mink Creek footbridge stayed in place all night.",
+      "t": "A cabin owner’s porch camera captured the Mink Creek footbridge being swept downstream just after midnight.",
+      "undermine": "The parks office says the trail crew filed its report without checking the crossing."
+    },
+    "speakers": {},
+    "topic": "mink_creek_detour"
+  },
+  {
+    "genre": "essay",
+    "kind": "L",
+    "order": [
+      "p",
+      "change",
+      "t",
+      "q"
+    ],
+    "sentences": {
+      "p": "My aunt June hit the first home run at Linden Field, according to Dad’s old scorebook.",
+      "q": "I still think June should throw out the first pitch at the park’s anniversary game.",
+      "rebut": "My cousin insists that June didn’t hit the first home run at Linden Field.",
+      "t": "I found a recording of the opening game in which the announcer calls June’s shot the first home run in the park’s history.",
+      "undermine": "My cousin says Dad often put the wrong batter’s name next to a home run in that book."
+    },
+    "speakers": {},
+    "topic": "linden_field_anniversary"
+  }
+]

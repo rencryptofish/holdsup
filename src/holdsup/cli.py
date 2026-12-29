@@ -27,7 +27,13 @@ from .fidelity import (
     load_fidelity_suite,
     score_fidelity,
 )
-from .fidelity_audit import Adjudications, FidelityAudit, audit_fidelity
+from .fidelity_audit import (
+    Adjudications,
+    FidelityAudit,
+    FidelityBreakdown,
+    audit_fidelity,
+    fidelity_breakdown,
+)
 from .forecasts import ForecastRegistration, ForecastStudy, calibration_svg, score_forecasts
 from .identity import IdentityQuery, IdentityResult, compare_identity
 from .inspection import Inspection, InspectionQuery
@@ -36,9 +42,11 @@ from .logic import LogicResult, check_entailment
 from .models import Argument, FormalCheck, Model, Review
 from .numeric import BoundQuery, PrecisionQuery, bounds, compare_precision
 from .outline import Outline, extract_outline
+from .passage_checks import CheckedInput, CheckedPassage, extract_with_checks
 from .passage_patch import PassagePatch
 from .passage_reader import PassageInput, PassageResult, PassageRevision, extract_passage
 from .passage_review import PassagePanel, PassageReview, review_passages
+from .passage_suggestions import PassageSuggestions, suggest_passage_edits
 from .planning import Plan, PlanQuery, plan_checks
 from .provenance import bind_review
 from .reader import (
@@ -56,20 +64,25 @@ from .relations import RankedMoves, parse_relations
 from .render import render_dot, render_inspection, render_text
 from .report import Report
 from .reviewing import Requirement, ReviewOptions
+from .rule_roles import compare_rule_roles
 from .scenarios import ScenarioQuery, ScenarioResult
 from .selection import LinkAnswer, RelationReview
 from .sentence_reader import SentencePlan, extract_sentences
 from .sources import SourceAudit, SourcePack, audit_sources, bind_sources
 from .uncertainty import ProbabilityQuery, ProbabilityResult, probability_bounds
+from .wording import WordingQuestion, wording_questions
 
 _SCHEMAS: dict[str, type[Model]] = {
     "passage": PassageInput,
+    "checked-input": CheckedInput,
+    "checked-passage": CheckedPassage,
     "passage-panel": PassagePanel,
     "passage-review": PassageReview,
     "passage-result": PassageResult,
     "sentence-plan": SentencePlan,
     "outline": Outline,
     "literal-report": LiteralReport,
+    "passage-suggestions": PassageSuggestions,
     "relation-panel": RelationPanel,
     "ensemble": EnsembleRequest,
     "ensemble-result": EnsembleResult,
@@ -77,7 +90,9 @@ _SCHEMAS: dict[str, type[Model]] = {
     "passage-patch": PassagePatch,
     "passage-revision": PassageRevision,
     "adjudications": Adjudications,
+    "wording-question": WordingQuestion,
     "fidelity-audit": FidelityAudit,
+    "fidelity-breakdown": FidelityBreakdown,
     "explicit-reading": ExplicitReading,
     "descriptive-reading": DescriptiveReading,
     "stance-reading": StanceReading,
@@ -164,6 +179,20 @@ def _parser() -> argparse.ArgumentParser:
     )
     layout = passage.add_mutually_exclusive_group()
     layout.add_argument("--outline", action="store_true", help="use a compact sentence outline")
+    layout.add_argument(
+        "--roles",
+        dest="strategy",
+        action="store_const",
+        const="roles",
+        help="distinguish local conditions, rules and objection targets in whole passages",
+    )
+    layout.add_argument(
+        "--dependencies",
+        dest="strategy",
+        action="store_const",
+        const="dependencies",
+        help="trace required inputs, objection targets and evidence in whole passages",
+    )
     passage.add_argument(
         "--examples", action="store_true", help="add worked examples to the outline prompt"
     )
@@ -172,6 +201,22 @@ def _parser() -> argparse.ArgumentParser:
     )
     passage.add_argument(
         "--argument", metavar="ARM", help="emit one completed arm or combine edits such as M+O"
+    )
+    checked = commands.add_parser(
+        "check-passage", help="test a reading against its own hypothetical evidence cases"
+    )
+    checked.add_argument("input", help="checked passage request JSON path or - for stdin")
+    checked.add_argument(
+        "--argument", action="store_true", help="emit just the graph if its own tests pass"
+    )
+    suggestions = commands.add_parser(
+        "suggest-passage", help="propose source-anchored speaker and certainty edits"
+    )
+    suggestions.add_argument("input", help="argument JSON path or - for stdin")
+    suggestions.add_argument(
+        "--include-rules",
+        action="store_true",
+        help="also propose treating stated local policies as required claims",
     )
     literal = commands.add_parser(
         "literals",
@@ -190,7 +235,11 @@ def _parser() -> argparse.ArgumentParser:
     audit.add_argument("submission", help="predictions without reviewer decisions")
     audit.add_argument("--suite", help="custom suite JSON")
     audit.add_argument("--split", choices=["development", "held_out"], default="held_out")
-    audit.add_argument("--adjudications", help="separate dated reviewer decisions")
+    review_mode = audit.add_mutually_exclusive_group()
+    review_mode.add_argument("--adjudications", help="separate dated reviewer decisions")
+    review_mode.add_argument(
+        "--wording", action="store_true", help="export unresolved wording pairs for comparison"
+    )
     relations = commands.add_parser(
         "relations", help="request or review numbered argument links"
     )
@@ -227,6 +276,9 @@ def _parser() -> argparse.ArgumentParser:
     level.add_argument("--json", action="store_true", help="print the summary as JSON")
     level.add_argument("--details", action="store_true", help="print every explanation as JSON")
     level.add_argument(
+        "--breakdown", action="store_true", help="group each test by its first failure or pass"
+    )
+    level.add_argument(
         "--explain",
         metavar="CASE/PROBE",
         help="show one change, both verdicts and path differences",
@@ -236,6 +288,12 @@ def _parser() -> argparse.ArgumentParser:
         cmd.add_argument("input", help="query JSON path or - for stdin")
         if name in {"check", "bounds", "precision", "compare"}:
             cmd.add_argument("--timeout-ms", type=int, default=2000)
+        if name == "review-passages":
+            cmd.add_argument(
+                "--rule-roles",
+                action="store_true",
+                help="compare quoted rule roles between the first reading and each alternative",
+            )
         if name == "forecasts":
             cmd.add_argument(
                 "--registration", help="independently saved baseline and event design"
@@ -364,7 +422,20 @@ def _independent(args: argparse.Namespace) -> str:
     elif args.command == "grade":
         result = grade_extractions(ExtractionQuery.from_json(raw))
     elif args.command == "review-passages":
-        result = review_passages(PassagePanel.from_json(raw))
+        panel = PassagePanel.from_json(raw)
+        if args.rule_roles:
+            first, *alternatives = panel.readings
+            return json.dumps(
+                [
+                    {"warrant_reading": a, "premise_reading": b, **match.model_dump()}
+                    for other in alternatives
+                    for a, b in ((first, other), (other, first))
+                    for match in compare_rule_roles(panel.readings[a], panel.readings[b])
+                ],
+                indent=2,
+                ensure_ascii=False,
+            )
+        result = review_passages(panel)
     elif args.command == "identity":
         result = compare_identity(IdentityQuery.from_json(raw))
     elif args.command == "causal":
@@ -455,6 +526,8 @@ def _fidelity(args: argparse.Namespace) -> str:
         result = score_fidelity(suite, submission, split=args.split)
     if args.details:
         return result.model_dump_json(indent=2)
+    if args.breakdown:
+        return fidelity_breakdown(result).model_dump_json(indent=2)
     if args.explain:
         return _explain_trial(suite, result, args.explain)
     if args.json:
@@ -507,6 +580,13 @@ def _run(args: argparse.Namespace) -> str:
             FidelitySuite.from_json(_read(args.suite)) if args.suite else load_fidelity_suite()
         )
         submission = FidelitySubmission.from_json(_read(args.submission))
+        if args.wording:
+            questions = wording_questions(suite, submission, split=args.split)
+            return json.dumps(
+                [q.model_dump(exclude_none=True) for q in questions],
+                indent=2,
+                ensure_ascii=False,
+            )
         reviews = (
             Adjudications.from_json(_read(args.adjudications))
             if args.adjudications
@@ -519,6 +599,21 @@ def _run(args: argparse.Namespace) -> str:
             decisions=reviews.decisions,
             assessments=reviews.assessments,
         ).model_dump_json(indent=2)
+    if args.command == "check-passage":
+        checked_input = CheckedInput.from_json(_read(args.input))
+        checked = extract_with_checks(
+            checked_input.source, responses={k: v for k, v in checked_input.responses.items()}
+        )
+        if args.argument:
+            if not checked.consistent or checked.argument is None:
+                raise ValueError("no consistent graph available. Inspect the full result")
+            return checked.argument.model_dump_json(indent=2, exclude_none=True)
+        return checked.model_dump_json(indent=2, exclude_none=True)
+    if args.command == "suggest-passage":
+        suggestion = suggest_passage_edits(
+            Argument.from_json(_read(args.input)), include_rules=args.include_rules
+        )
+        return suggestion.model_dump_json(indent=2, exclude_none=True)
     if args.command == "literals":
         annotate = suggest_contextual_literals if args.contextual else suggest_literals
         annotated = annotate(Argument.from_json(_read(args.input)))
@@ -526,6 +621,8 @@ def _run(args: argparse.Namespace) -> str:
         return value.model_dump_json(indent=2, exclude_none=True)
     if args.command == "extract":
         passage = PassageInput.from_json(_read(args.input))
+        if passage.strategy != "standard" and (args.sentences or args.outline):
+            raise ValueError(f"the {passage.strategy} strategy requires whole-passage mode")
         if passage.examples and (args.sentences or args.outline):
             raise ValueError("worked graphs require whole-passage mode")
         if args.examples and not args.outline:
@@ -549,8 +646,15 @@ def _run(args: argparse.Namespace) -> str:
                 raise ValueError("--target-first requires --sentences")
             extractions = extract_passage(
                 passage.source,
+                strategy=args.strategy or passage.strategy,
                 reviews=passage.reviews,
-                examples=passage.examples,
+                examples=(
+                    None
+                    if args.strategy
+                    and "examples" not in passage.model_fields_set
+                    and passage.strategy == "standard"
+                    else passage.examples
+                ),
                 responses=passage.responses,
             )
         if args.argument:

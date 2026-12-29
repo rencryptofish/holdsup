@@ -1,0 +1,842 @@
+[
+  {
+    "topic": "orchard_basket_returns",
+    "genre": "article",
+    "rationale": "The count suggests that most baskets come back. The festival changes how well that week represents the season, while the timing of the count answers precisely that objection.",
+    "lines": {
+      "sample": "Of the hundred wooden baskets Orchard Street grocers lent out during the first week of June, customers brought back eighty by Saturday night.",
+      "estimate": "At that rate the shops are likely to get most of their baskets back over the summer.",
+      "doubt": "A few stallholders worry that festival crowds made the week a poor guide to ordinary trade.",
+      "date": "The festival, though, opened on the second Sunday of June, a full eight days after the count closed.",
+      "budget": "The merchants’ club has enough in its kitty to replace up to half the stock.",
+      "main": "So the club can probably get through the season without another collection for baskets."
+    },
+    "thesis": "main",
+    "steps": {
+      "project": {
+        "premises": [
+          "sample"
+        ],
+        "conclusion": "estimate"
+      },
+      "finance": {
+        "premises": [
+          "estimate",
+          "budget"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "skew": {
+        "by": "doubt",
+        "kind": "undercut",
+        "target": "project"
+      },
+      "calendar": {
+        "by": "date",
+        "kind": "rebut",
+        "target": "doubt"
+      }
+    },
+    "states": {
+      "base": {
+        "grants": [
+          "sample",
+          "budget"
+        ],
+        "expected": "conditional"
+      },
+      "festival": {
+        "grants": [
+          "sample",
+          "budget",
+          "doubt"
+        ],
+        "expected": "unsupported"
+      },
+      "dated": {
+        "grants": [
+          "sample",
+          "budget",
+          "doubt",
+          "date"
+        ],
+        "expected": "conditional"
+      },
+      "lean": {
+        "grants": [
+          "sample",
+          "doubt",
+          "date"
+        ],
+        "expected": "unsupported"
+      },
+      "forecast": {
+        "grants": [
+          "estimate",
+          "budget",
+          "doubt"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "festival"
+      ],
+      [
+        "festival",
+        "dated"
+      ],
+      [
+        "base",
+        "dated"
+      ],
+      [
+        "dated",
+        "lean"
+      ],
+      [
+        "festival",
+        "forecast"
+      ],
+      [
+        "forecast",
+        "dated"
+      ]
+    ],
+    "modality": {
+      "estimate": "likely",
+      "main": "likely"
+    }
+  },
+  {
+    "topic": "parcel_room_key",
+    "genre": "debate",
+    "rationale": "Jo questions the source of the key count. Counting the log entries against the receipts establishes the same count independently, and the lease makes that count decisive.",
+    "lines": {
+      "main": "Lena: I think the shoe shop owes us a new key to the parcel room.",
+      "terms": "Lena: Under its lease the shop has to replace any keys it still has out after moving day.",
+      "count": "Lena: According to the caretaker, the shoe shop still had one key out when moving day ended.",
+      "memory": "Jo: I wouldn’t take his word for the number, given how often he mixes us up with the shoe repair place.",
+      "issued": "Lena: Well, the key book shows three signed out to the shoe shop.",
+      "returned": "Lena: The final handover slip lists just two returned by the deadline."
+    },
+    "thesis": "main",
+    "steps": {
+      "tally": {
+        "premises": [
+          "issued",
+          "returned"
+        ],
+        "conclusion": "count"
+      },
+      "obligation": {
+        "premises": [
+          "terms",
+          "count"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "distrust": {
+        "by": "memory",
+        "kind": "undermine",
+        "target": "count"
+      }
+    },
+    "states": {
+      "report": {
+        "grants": [
+          "terms",
+          "count"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "terms",
+          "count",
+          "memory"
+        ],
+        "expected": "unsupported"
+      },
+      "books": {
+        "grants": [
+          "terms",
+          "count",
+          "memory",
+          "issued",
+          "returned"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "terms",
+          "count",
+          "memory",
+          "returned"
+        ],
+        "expected": "unsupported"
+      },
+      "paper": {
+        "grants": [
+          "terms",
+          "issued",
+          "returned"
+        ],
+        "expected": "conditional"
+      },
+      "bare": {
+        "grants": [
+          "issued",
+          "returned"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "report",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "books"
+      ],
+      [
+        "books",
+        "partial"
+      ],
+      [
+        "partial",
+        "doubt"
+      ],
+      [
+        "report",
+        "paper"
+      ],
+      [
+        "paper",
+        "bare"
+      ],
+      [
+        "books",
+        "paper"
+      ]
+    ]
+  },
+  {
+    "topic": "mending_credit",
+    "genre": "essay",
+    "rationale": "The published offer and the matching circumstances jointly establish a specific promise. Its force comes from the principle about keeping promises, while the lost sale is a separate practical reason.",
+    "lines": {
+      "scene": "I was halfway through pinning up a pair of trousers when Mr Bell came in with his old green coat.",
+      "offer": "My little sign in the window offers a free first mend on any coat bought here this year.",
+      "fit": "This was the first repair on a coat he bought off me in March of this year.",
+      "pledge": "That puts me on the hook for a promise to Mr Bell personally.",
+      "rule": "A shopkeeper ought to keep a promise even when the job takes the best part of an afternoon.",
+      "main": "I ought to mend that pocket for free.",
+      "trade": "For that matter, charging him for the work would probably cost me his annual order for the choir robes."
+    },
+    "thesis": "main",
+    "steps": {
+      "match": {
+        "premises": [
+          "offer",
+          "fit"
+        ],
+        "conclusion": "pledge"
+      },
+      "duty": {
+        "premises": [
+          "pledge"
+        ],
+        "conclusion": "main",
+        "warrant": "rule"
+      },
+      "custom": {
+        "premises": [
+          "trade"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {},
+    "states": {
+      "both": {
+        "grants": [
+          "offer",
+          "fit",
+          "trade"
+        ],
+        "expected": "conditional"
+      },
+      "sign": {
+        "grants": [
+          "offer",
+          "fit"
+        ],
+        "expected": "conditional"
+      },
+      "choir": {
+        "grants": [
+          "trade"
+        ],
+        "expected": "conditional"
+      },
+      "incomplete": {
+        "grants": [
+          "fit"
+        ],
+        "expected": "unsupported"
+      },
+      "personal": {
+        "grants": [
+          "pledge"
+        ],
+        "expected": "conditional"
+      },
+      "ad": {
+        "grants": [
+          "offer"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "both",
+        "sign"
+      ],
+      [
+        "both",
+        "choir"
+      ],
+      [
+        "sign",
+        "incomplete"
+      ],
+      [
+        "sign",
+        "ad"
+      ],
+      [
+        "incomplete",
+        "personal"
+      ],
+      [
+        "personal",
+        "sign"
+      ]
+    ],
+    "background": [
+      "scene"
+    ],
+    "modality": {
+      "trade": "likely"
+    }
+  },
+  {
+    "topic": "delivery_bay_dawn",
+    "genre": "article",
+    "rationale": "Either the queue or the missed rounds makes a case for an earlier opening. The noise objection opposes that proposal outright, and the new loading arrangement answers the noise objection.",
+    "lines": {
+      "main": "The council should let the grocers on Quay Lane use the delivery bay from six in the morning.",
+      "queue": "At present a line of vans waiting for the seven o’clock opening blocks the only exit from the lane for nearly an hour.",
+      "rounds": "Even on quiet days the seven o’clock start costs drivers their first round of breakfast deliveries.",
+      "noise": "Upstairs tenants say a six o’clock opening would wake the whole terrace with the clatter of metal carts.",
+      "change": "Under the proposed arrangement, though, all unloading before seven would take place behind closed doors in the soundproofed section of the bay."
+    },
+    "thesis": "main",
+    "steps": {
+      "traffic": {
+        "premises": [
+          "queue"
+        ],
+        "conclusion": "main"
+      },
+      "timing": {
+        "premises": [
+          "rounds"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "sleep": {
+        "by": "noise",
+        "kind": "rebut",
+        "target": "main"
+      },
+      "quiet": {
+        "by": "change",
+        "kind": "rebut",
+        "target": "noise"
+      }
+    },
+    "states": {
+      "vans": {
+        "grants": [
+          "queue"
+        ],
+        "expected": "conditional"
+      },
+      "late": {
+        "grants": [
+          "rounds"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "rounds",
+          "queue"
+        ],
+        "expected": "conditional"
+      },
+      "complaint": {
+        "grants": [
+          "rounds",
+          "queue",
+          "noise"
+        ],
+        "expected": "defeated"
+      },
+      "plan": {
+        "grants": [
+          "rounds",
+          "queue",
+          "noise",
+          "change"
+        ],
+        "expected": "conditional"
+      },
+      "isolated": {
+        "grants": [
+          "queue",
+          "noise"
+        ],
+        "expected": "defeated"
+      },
+      "none": {
+        "grants": [],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "vans",
+        "late"
+      ],
+      [
+        "both",
+        "vans"
+      ],
+      [
+        "both",
+        "complaint"
+      ],
+      [
+        "complaint",
+        "plan"
+      ],
+      [
+        "complaint",
+        "isolated"
+      ],
+      [
+        "vans",
+        "none"
+      ],
+      [
+        "isolated",
+        "vans"
+      ]
+    ]
+  },
+  {
+    "topic": "florist_sunday_pickup",
+    "genre": "essay",
+    "rationale": "The wet rings and fresh cuttings together suggest recent work at the bench. The observed habit of putting bouquets out after cutting connects that work to the forecast, and the wedding order explains why the habit might fail today.",
+    "lines": {
+      "main": "I’d say there’s a fair chance of finding a bunch of sweet peas on the florist’s step this Sunday morning.",
+      "rings": "Through the side window I could see wet rings the size of buckets on the potting bench.",
+      "stems": "Fresh snippets of sweet pea stem lay all over the stool below it.",
+      "work": "It looks as if somebody’s been trimming sweet peas there this morning.",
+      "habit": "On Sundays when the shop trims sweet peas Ella usually sets a few bunches outside for early birds like me.",
+      "aside": "There’s a little brass tin for the money.",
+      "exception": "Then again, today she has a wedding order big enough to swallow every last stem she cuts."
+    },
+    "thesis": "main",
+    "steps": {
+      "trace": {
+        "premises": [
+          "rings",
+          "stems"
+        ],
+        "conclusion": "work"
+      },
+      "predict": {
+        "premises": [
+          "habit",
+          "work"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "reserved": {
+        "by": "exception",
+        "kind": "undercut",
+        "target": "predict"
+      }
+    },
+    "states": {
+      "full": {
+        "grants": [
+          "rings",
+          "stems",
+          "habit"
+        ],
+        "expected": "conditional"
+      },
+      "dry": {
+        "grants": [
+          "stems",
+          "habit"
+        ],
+        "expected": "unsupported"
+      },
+      "clean": {
+        "grants": [
+          "rings",
+          "habit"
+        ],
+        "expected": "unsupported"
+      },
+      "order": {
+        "grants": [
+          "rings",
+          "stems",
+          "habit",
+          "exception"
+        ],
+        "expected": "unsupported"
+      },
+      "seen": {
+        "grants": [
+          "work",
+          "habit"
+        ],
+        "expected": "conditional"
+      },
+      "unfamiliar": {
+        "grants": [
+          "work"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "full",
+        "dry"
+      ],
+      [
+        "full",
+        "clean"
+      ],
+      [
+        "dry",
+        "clean"
+      ],
+      [
+        "full",
+        "order"
+      ],
+      [
+        "full",
+        "seen"
+      ],
+      [
+        "seen",
+        "unfamiliar"
+      ]
+    ],
+    "background": [
+      "aside"
+    ],
+    "modality": {
+      "main": "plausible",
+      "work": "plausible"
+    }
+  },
+  {
+    "topic": "bulk_rice_price",
+    "genre": "debate",
+    "rationale": "The unit prices establish the saving on the rice alone. The bus fare challenges the move to an overall saving, and the pass together with its route coverage removes that challenge.",
+    "lines": {
+      "bags": "Nia: The five-pound sack at the co-op is eight dollars.",
+      "loose": "Nia: Here we pay two dollars a pound for loose rice.",
+      "margin": "Nia: That saves us two dollars on the rice for our usual five pounds.",
+      "main": "Nia: We’d come out ahead on the whole trip if we went over there for it.",
+      "fare": "Cal: You can’t tell that from the shelf prices when we’d have to pay three dollars to ride the bus over.",
+      "pass": "Nia: We bought an all-day ticket this morning.",
+      "valid": "Nia: It covers the co-op bus too.",
+      "free": "Nia: So getting there won’t cost us another cent."
+    },
+    "thesis": "main",
+    "steps": {
+      "compare": {
+        "premises": [
+          "bags",
+          "loose"
+        ],
+        "conclusion": "margin"
+      },
+      "save": {
+        "premises": [
+          "margin"
+        ],
+        "conclusion": "main"
+      },
+      "ride": {
+        "premises": [
+          "pass",
+          "valid"
+        ],
+        "conclusion": "free"
+      }
+    },
+    "objections": {
+      "cost": {
+        "by": "fare",
+        "kind": "undercut",
+        "target": "save"
+      },
+      "answer": {
+        "by": "free",
+        "kind": "rebut",
+        "target": "fare"
+      }
+    },
+    "states": {
+      "grocery": {
+        "grants": [
+          "bags",
+          "loose"
+        ],
+        "expected": "conditional"
+      },
+      "trip": {
+        "grants": [
+          "bags",
+          "loose",
+          "fare"
+        ],
+        "expected": "unsupported"
+      },
+      "ticket": {
+        "grants": [
+          "bags",
+          "loose",
+          "fare",
+          "pass"
+        ],
+        "expected": "unsupported"
+      },
+      "covered": {
+        "grants": [
+          "bags",
+          "loose",
+          "fare",
+          "pass",
+          "valid"
+        ],
+        "expected": "conditional"
+      },
+      "direct": {
+        "grants": [
+          "margin",
+          "fare",
+          "free"
+        ],
+        "expected": "conditional"
+      },
+      "miss": {
+        "grants": [
+          "loose",
+          "fare",
+          "pass",
+          "valid"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "grocery",
+        "trip"
+      ],
+      [
+        "trip",
+        "ticket"
+      ],
+      [
+        "ticket",
+        "covered"
+      ],
+      [
+        "covered",
+        "direct"
+      ],
+      [
+        "covered",
+        "miss"
+      ],
+      [
+        "grocery",
+        "covered"
+      ]
+    ]
+  },
+  {
+    "topic": "bakery_counter_move",
+    "genre": "article",
+    "rationale": "The measurements jointly rule out a clear aisle with the counter in place. The resulting access problem and the separate electrical requirement each support relocation, but the electrical argument depends on retaining the current till.",
+    "lines": {
+      "width": "The gap between the bakery counter and the opposite wall measures just thirty inches.",
+      "need": "The new bread trolley needs thirty-four inches to get through.",
+      "block": "With the counter where it is, staff will have to leave the trolley outside the shop.",
+      "rain": "That would mean unpacking the morning loaves in the rain whenever the weather turns.",
+      "main": "There’s a good case for moving the counter to the back wall.",
+      "power": "That wall is also the only spot in the shop where the old till can plug straight into a socket as the landlord requires.",
+      "retire": "The baker’s plan to retire the old till next week rather spoils that last argument."
+    },
+    "thesis": "main",
+    "steps": {
+      "clearance": {
+        "premises": [
+          "width",
+          "need"
+        ],
+        "conclusion": "block"
+      },
+      "exposure": {
+        "premises": [
+          "block"
+        ],
+        "conclusion": "rain"
+      },
+      "shelter": {
+        "premises": [
+          "rain"
+        ],
+        "conclusion": "main"
+      },
+      "socket": {
+        "premises": [
+          "power"
+        ],
+        "conclusion": "main"
+      }
+    },
+    "objections": {
+      "switch": {
+        "by": "retire",
+        "kind": "undercut",
+        "target": "socket"
+      }
+    },
+    "states": {
+      "bread": {
+        "grants": [
+          "width",
+          "need"
+        ],
+        "expected": "conditional"
+      },
+      "till": {
+        "grants": [
+          "power"
+        ],
+        "expected": "conditional"
+      },
+      "all": {
+        "grants": [
+          "width",
+          "need",
+          "power"
+        ],
+        "expected": "conditional"
+      },
+      "new": {
+        "grants": [
+          "width",
+          "need",
+          "power",
+          "retire"
+        ],
+        "expected": "conditional"
+      },
+      "only": {
+        "grants": [
+          "power",
+          "retire"
+        ],
+        "expected": "unsupported"
+      },
+      "short": {
+        "grants": [
+          "width",
+          "power",
+          "retire"
+        ],
+        "expected": "unsupported"
+      },
+      "outside": {
+        "grants": [
+          "block",
+          "power",
+          "retire"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "bread",
+        "till"
+      ],
+      [
+        "all",
+        "new"
+      ],
+      [
+        "new",
+        "only"
+      ],
+      [
+        "new",
+        "short"
+      ],
+      [
+        "till",
+        "only"
+      ],
+      [
+        "short",
+        "outside"
+      ],
+      [
+        "new",
+        "outside"
+      ]
+    ]
+  }
+]

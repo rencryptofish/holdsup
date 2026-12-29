@@ -1,0 +1,775 @@
+[
+  {
+    "topic": "saturday_bus",
+    "genre": "article",
+    "lines": {
+      "counts": "On four Saturdays in June, an average of 31 passengers rode the last bus out of Mill Square.",
+      "nickname": "The driver still calls that stop the Baths, after the old pool.",
+      "forecast": "Judging by those four runs, the late bus will probably carry at least 25 people on a typical Saturday.",
+      "promise": "The county has promised a six-month extension to any trial service expected to carry 25 or more passengers per trip.",
+      "extension": "That puts the Saturday night run in line for another six months.",
+      "fair": "One wrinkle in that forecast is that all four counts fell during the annual craft fair, when visitors crowd the square well past supper."
+    },
+    "thesis": "extension",
+    "rationale": "The June average supports a likely ridership forecast, which qualifies the run under the county promise. The fair calls into question how well those runs represent ordinary Saturdays while leaving the counts and any independent forecast intact.",
+    "steps": {
+      "project": {
+        "premises": [
+          "counts"
+        ],
+        "conclusion": "forecast"
+      },
+      "qualify": {
+        "premises": [
+          "forecast"
+        ],
+        "conclusion": "extension",
+        "warrant": "promise"
+      }
+    },
+    "objections": {
+      "sampling": {
+        "by": "fair",
+        "kind": "undercut",
+        "target": "project"
+      }
+    },
+    "states": {
+      "sample": {
+        "grants": [
+          "counts"
+        ],
+        "expected": "conditional"
+      },
+      "event": {
+        "grants": [
+          "counts",
+          "fair"
+        ],
+        "expected": "unsupported"
+      },
+      "confirmed": {
+        "grants": [
+          "counts",
+          "fair",
+          "forecast"
+        ],
+        "expected": "conditional"
+      },
+      "direct": {
+        "grants": [
+          "forecast"
+        ],
+        "expected": "conditional"
+      },
+      "missing": {
+        "grants": [],
+        "expected": "unsupported"
+      },
+      "combined": {
+        "grants": [
+          "counts",
+          "forecast"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "sample",
+        "event"
+      ],
+      [
+        "event",
+        "confirmed"
+      ],
+      [
+        "sample",
+        "direct"
+      ],
+      [
+        "missing",
+        "sample"
+      ],
+      [
+        "combined",
+        "confirmed"
+      ],
+      [
+        "combined",
+        "sample"
+      ]
+    ],
+    "background": [
+      "nickname"
+    ],
+    "modality": {
+      "forecast": "likely"
+    }
+  },
+  {
+    "topic": "library_lunch",
+    "genre": "article",
+    "lines": {
+      "duty": "Under its own rules, Ash Street School owes families a lunchtime library session next term.",
+      "rule": "The board requires a school to offer that session if at least twenty families request it in writing by May Day.",
+      "signatures": "According to the school secretary, twenty-three families had put their names to the request by then.",
+      "lapse": "She was working from memory, though, and told us later she often gets the library figure mixed up with the breakfast club tally.",
+      "petition": "The dated petition we inspected on Friday bears the signatures of twenty-three different households, all collected in April."
+    },
+    "thesis": "duty",
+    "rationale": "I take the secretary’s statement as the claim that enough families signed on time, with the board rule licensing the conclusion. Her confusion weakens her testimony alone, so inspecting the petition can independently establish the very same claim.",
+    "steps": {
+      "verify": {
+        "premises": [
+          "petition"
+        ],
+        "conclusion": "signatures"
+      },
+      "apply": {
+        "premises": [
+          "signatures"
+        ],
+        "conclusion": "duty",
+        "warrant": "rule"
+      }
+    },
+    "objections": {
+      "memory": {
+        "by": "lapse",
+        "kind": "undermine",
+        "target": "signatures"
+      }
+    },
+    "states": {
+      "report": {
+        "grants": [
+          "signatures"
+        ],
+        "expected": "conditional"
+      },
+      "doubt": {
+        "grants": [
+          "signatures",
+          "lapse"
+        ],
+        "expected": "unsupported"
+      },
+      "checked": {
+        "grants": [
+          "signatures",
+          "lapse",
+          "petition"
+        ],
+        "expected": "conditional"
+      },
+      "record": {
+        "grants": [
+          "petition",
+          "lapse"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "signatures",
+          "petition"
+        ],
+        "expected": "conditional"
+      },
+      "missing": {
+        "grants": [
+          "lapse"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "report",
+        "doubt"
+      ],
+      [
+        "doubt",
+        "checked"
+      ],
+      [
+        "checked",
+        "record"
+      ],
+      [
+        "both",
+        "checked"
+      ],
+      [
+        "record",
+        "missing"
+      ],
+      [
+        "report",
+        "both"
+      ]
+    ]
+  },
+  {
+    "topic": "public_comment",
+    "genre": "essay",
+    "lines": {
+      "pears": "I spent my first evening at town hall sitting behind a man with a paper bag full of pears.",
+      "timing": "At our hearings the clerk starts the three-minute clock with the first word and leaves it running through every translation.",
+      "disparity": "That gives anyone who needs an interpreter less time to make a case than the rest of us get.",
+      "equality": "Whenever a clock rule gives one group less speaking time, we ought to change it to give everyone the same allowance.",
+      "pause": "I want the clerk to pause the clock while the interpreter speaks.",
+      "delay": "My neighbor objects that those pauses would push us past the hour when the caretaker locks up.",
+      "spare": "But the clerk has already built enough spare time into the evening for every registered speaker to use an interpreter and still finish before lockup."
+    },
+    "thesis": "pause",
+    "rationale": "Counting translation against the speaker creates unequal time, and I read the equal allowance principle as licensing the proposed remedy. The neighbor objects to adopting the pause on practical grounds, and the spare time directly contradicts the predicted delay.",
+    "steps": {
+      "compare": {
+        "premises": [
+          "timing"
+        ],
+        "conclusion": "disparity"
+      },
+      "remedy": {
+        "premises": [
+          "disparity"
+        ],
+        "conclusion": "pause",
+        "warrant": "equality"
+      }
+    },
+    "objections": {
+      "lockup": {
+        "by": "delay",
+        "kind": "rebut",
+        "target": "pause"
+      },
+      "answer": {
+        "by": "spare",
+        "kind": "rebut",
+        "target": "delay"
+      }
+    },
+    "states": {
+      "normal": {
+        "grants": [
+          "timing"
+        ],
+        "expected": "conditional"
+      },
+      "late": {
+        "grants": [
+          "timing",
+          "delay"
+        ],
+        "expected": "defeated"
+      },
+      "answered": {
+        "grants": [
+          "timing",
+          "delay",
+          "spare"
+        ],
+        "expected": "conditional"
+      },
+      "absent": {
+        "grants": [
+          "spare"
+        ],
+        "expected": "unsupported"
+      },
+      "known": {
+        "grants": [
+          "disparity"
+        ],
+        "expected": "conditional"
+      },
+      "combined": {
+        "grants": [
+          "timing",
+          "disparity",
+          "delay",
+          "spare"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "normal",
+        "late"
+      ],
+      [
+        "late",
+        "answered"
+      ],
+      [
+        "normal",
+        "answered"
+      ],
+      [
+        "answered",
+        "absent"
+      ],
+      [
+        "known",
+        "normal"
+      ],
+      [
+        "combined",
+        "answered"
+      ]
+    ]
+  },
+  {
+    "topic": "field_trip",
+    "genre": "essay",
+    "lines": {
+      "pledge": "Back in September I gave my class my word that I would keep our spring outing at the marsh, even if the new gallery opened in time.",
+      "boots": "I can still see the little mud boots lined up under the coat hooks.",
+      "keep": "So I’m sticking with our marsh booking.",
+      "excess": "Even if the children let me off the hook, switching to the gallery would take us over our entire trip budget of $300.",
+      "fare": "For a start, the only coach available for the ride into town costs $240.",
+      "entry": "And the gallery wants another $90 to admit the lot of us, teachers included."
+    },
+    "thesis": "keep",
+    "rationale": "The promise and the budget each independently justify keeping the marsh booking. The hypothetical release illustrates that independence, while the coach and admission prices are needed together to show the overrun.",
+    "steps": {
+      "honor": {
+        "premises": [
+          "pledge"
+        ],
+        "conclusion": "keep"
+      },
+      "total": {
+        "premises": [
+          "fare",
+          "entry"
+        ],
+        "conclusion": "excess"
+      },
+      "afford": {
+        "premises": [
+          "excess"
+        ],
+        "conclusion": "keep"
+      }
+    },
+    "objections": {},
+    "states": {
+      "all": {
+        "grants": [
+          "pledge",
+          "fare",
+          "entry"
+        ],
+        "expected": "conditional"
+      },
+      "released": {
+        "grants": [
+          "fare",
+          "entry"
+        ],
+        "expected": "conditional"
+      },
+      "coach": {
+        "grants": [
+          "fare"
+        ],
+        "expected": "unsupported"
+      },
+      "admission": {
+        "grants": [
+          "entry"
+        ],
+        "expected": "unsupported"
+      },
+      "word": {
+        "grants": [
+          "pledge"
+        ],
+        "expected": "conditional"
+      },
+      "known": {
+        "grants": [
+          "excess"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "all",
+        "released"
+      ],
+      [
+        "all",
+        "word"
+      ],
+      [
+        "released",
+        "coach"
+      ],
+      [
+        "released",
+        "admission"
+      ],
+      [
+        "released",
+        "known"
+      ],
+      [
+        "coach",
+        "word"
+      ]
+    ],
+    "background": [
+      "boots"
+    ]
+  },
+  {
+    "topic": "station_lift",
+    "genre": "debate",
+    "lines": {
+      "outage": "Uma: The lift at North Station will be out all weekend while they change the cables.",
+      "only": "Uma: It’s the only way a wheelchair user can get from the street to the platform.",
+      "shuttle": "Uma: We ought to run an accessible shuttle to the next station for those two days.",
+      "ramp": "Felix: Hang on, the new ramp behind the bakery gives people a second way onto the platform this weekend.",
+      "ban": "Uma: I went round there this morning and the city has posted a notice barring public access to that ramp until Monday’s inspection."
+    },
+    "thesis": "shuttle",
+    "rationale": "The outage calls for a shuttle if the lift is the sole accessible route. Felix disputes that exclusivity, and Uma’s notice contradicts his claim that the ramp is usable this weekend.",
+    "steps": {
+      "replace": {
+        "premises": [
+          "outage",
+          "only"
+        ],
+        "conclusion": "shuttle"
+      }
+    },
+    "objections": {
+      "alternative": {
+        "by": "ramp",
+        "kind": "rebut",
+        "target": "only"
+      },
+      "closure": {
+        "by": "ban",
+        "kind": "rebut",
+        "target": "ramp"
+      }
+    },
+    "states": {
+      "base": {
+        "grants": [
+          "outage",
+          "only"
+        ],
+        "expected": "conditional"
+      },
+      "challenge": {
+        "grants": [
+          "outage",
+          "only",
+          "ramp"
+        ],
+        "expected": "unsupported"
+      },
+      "reply": {
+        "grants": [
+          "outage",
+          "only",
+          "ramp",
+          "ban"
+        ],
+        "expected": "conditional"
+      },
+      "unknown": {
+        "grants": [
+          "outage",
+          "ramp",
+          "ban"
+        ],
+        "expected": "unsupported"
+      },
+      "working": {
+        "grants": [
+          "only",
+          "ramp",
+          "ban"
+        ],
+        "expected": "unsupported"
+      },
+      "unanswered": {
+        "grants": [
+          "outage",
+          "ramp"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "base",
+        "challenge"
+      ],
+      [
+        "challenge",
+        "reply"
+      ],
+      [
+        "base",
+        "reply"
+      ],
+      [
+        "reply",
+        "unknown"
+      ],
+      [
+        "reply",
+        "working"
+      ],
+      [
+        "challenge",
+        "unanswered"
+      ]
+    ]
+  },
+  {
+    "topic": "ballot_box",
+    "genre": "debate",
+    "lines": {
+      "exclude": "Jon: I’d leave the Elm Street box out of the count for the garden committee election.",
+      "seal": "Jon: Look, the lid came in without a numbered seal.",
+      "waiver": "Sal: We waived the seal requirement for boxes carried in by two stewards together, including this one.",
+      "receipt": "Jon: Well, the receipt shows the stewards handed it over at ten past eight.",
+      "deadline": "Jon: Our election rules say we have to set aside any box delivered after eight, whoever brings it.",
+      "noise": "Sal: That clock over the hatch makes an awful racket on the hour."
+    },
+    "thesis": "exclude",
+    "rationale": "The waiver blocks the inference from a missing seal to exclusion without contesting the missing seal itself. Late handover independently warrants exclusion under the rule, and the remark about noise gives no reason to doubt the time.",
+    "steps": {
+      "security": {
+        "premises": [
+          "seal"
+        ],
+        "conclusion": "exclude"
+      },
+      "late": {
+        "premises": [
+          "receipt"
+        ],
+        "conclusion": "exclude",
+        "warrant": "deadline"
+      }
+    },
+    "objections": {
+      "exception": {
+        "by": "waiver",
+        "kind": "undercut",
+        "target": "security"
+      }
+    },
+    "states": {
+      "unsealed": {
+        "grants": [
+          "seal"
+        ],
+        "expected": "conditional"
+      },
+      "excused": {
+        "grants": [
+          "seal",
+          "waiver"
+        ],
+        "expected": "unsupported"
+      },
+      "latebox": {
+        "grants": [
+          "seal",
+          "waiver",
+          "receipt"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "seal",
+          "receipt"
+        ],
+        "expected": "conditional"
+      },
+      "time": {
+        "grants": [
+          "receipt"
+        ],
+        "expected": "conditional"
+      },
+      "empty": {
+        "grants": [
+          "waiver"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "unsealed",
+        "excused"
+      ],
+      [
+        "excused",
+        "latebox"
+      ],
+      [
+        "both",
+        "latebox"
+      ],
+      [
+        "latebox",
+        "time"
+      ],
+      [
+        "both",
+        "unsealed"
+      ],
+      [
+        "time",
+        "empty"
+      ]
+    ],
+    "background": [
+      "noise"
+    ]
+  },
+  {
+    "topic": "homework_club",
+    "genre": "debate",
+    "lines": {
+      "turned": "Bea: For three Tuesdays running I’ve seen half a dozen children turned away from homework club because every seat was taken.",
+      "demand": "Bea: I think it’s likely we could fill another small group on Tuesdays.",
+      "room": "Ed: The music teacher has offered us her room every Tuesday until five.",
+      "open": "Bea: In that case I’d open a second group next week.",
+      "rota": "Ed: The rota has all our approved tutors down to supervise the first group next Tuesday.",
+      "oppose": "Ed: That leaves us with nobody qualified to run a second one, so I’m against opening it next week."
+    },
+    "thesis": "open",
+    "rationale": "The turnaways suggest likely demand, which together with a room supports opening a group. Ed’s final turn draws an explicit opposing recommendation from the rota, so it rebuts opening even if demand and space are established.",
+    "steps": {
+      "estimate": {
+        "premises": [
+          "turned"
+        ],
+        "conclusion": "demand"
+      },
+      "propose": {
+        "premises": [
+          "demand",
+          "room"
+        ],
+        "conclusion": "open"
+      },
+      "staff": {
+        "premises": [
+          "rota"
+        ],
+        "conclusion": "oppose"
+      }
+    },
+    "objections": {
+      "refusal": {
+        "by": "oppose",
+        "kind": "rebut",
+        "target": "open"
+      }
+    },
+    "states": {
+      "plan": {
+        "grants": [
+          "turned",
+          "room"
+        ],
+        "expected": "conditional"
+      },
+      "short": {
+        "grants": [
+          "turned",
+          "room",
+          "rota"
+        ],
+        "expected": "defeated"
+      },
+      "known": {
+        "grants": [
+          "demand",
+          "room"
+        ],
+        "expected": "conditional"
+      },
+      "direct": {
+        "grants": [
+          "demand",
+          "room",
+          "oppose"
+        ],
+        "expected": "defeated"
+      },
+      "nospace": {
+        "grants": [
+          "turned"
+        ],
+        "expected": "unsupported"
+      },
+      "nodemand": {
+        "grants": [
+          "room"
+        ],
+        "expected": "unsupported"
+      },
+      "both": {
+        "grants": [
+          "demand",
+          "room",
+          "turned"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "plan",
+        "short"
+      ],
+      [
+        "plan",
+        "known"
+      ],
+      [
+        "known",
+        "direct"
+      ],
+      [
+        "plan",
+        "nospace"
+      ],
+      [
+        "plan",
+        "nodemand"
+      ],
+      [
+        "plan",
+        "both"
+      ],
+      [
+        "short",
+        "direct"
+      ]
+    ],
+    "modality": {
+      "demand": "likely"
+    }
+  }
+]

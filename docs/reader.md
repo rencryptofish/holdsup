@@ -5,6 +5,10 @@ Use a model to propose a reading. Keep evidence and your decisions about that re
 | Starting point | Python | CLI |
 | --- | --- | --- |
 | Article, essay or transcript with implied premises or multiple claims in one sentence | `extract_passage` | `holdsup extract` |
+| Whole passage with separate grounds and objections | [`extract_passage(..., strategy="roles")`](#trace-the-dependencies-of-a-conclusion) | `holdsup extract --roles` |
+| A reading that includes the model's own hypothetical tests | [`extract_with_checks`](#check-the-graph-against-the-readers-own-examples) | `holdsup check-passage` |
+| Existing reading with potential attribution or rule issues | [`suggest_passage_edits`](#review-source-cues-on-a-copy) | `holdsup suggest-passage` |
+| Whole passage with contested evidence, exceptions or multiple routes to a conclusion | [`extract_passage(..., strategy="dependencies")`](#trace-the-dependencies-of-a-conclusion) | `holdsup extract --dependencies` |
 | Short text with one assertion per sentence | `extract_sentences` | `holdsup extract --sentences` |
 | Multi-step argument with shared premises and one claim per sentence | [`extract_outline`](ensemble.md#map-sentences-to-an-argument) | `holdsup extract --outline` |
 | Already numbered argumentative units with one outgoing move each | `extract_relations` | `holdsup relations` |
@@ -62,6 +66,86 @@ assert revision.objections["difference"].target == "count"
 
 A model producing a complete [Argument](inputs.md) can omit the source. The caller attaches it and validates every stated quote. If a stated claim omits its proposition, the quoted text becomes its proposition. The same shorthand works for explicit `warrant_quote` with `warrant_origin="stated"`. Mark any implied premise as reconstructed, with a proposition and no quote. A step can have several necessary premises and backing. Alternative steps can reuse the same premise. Provide the speaker separately for attributed claims. The reader accepts only defeasible steps. It cannot supply a review, decisions, grants, evidence or verdicts.
 
+### Trace the dependencies of a conclusion
+
+Try `strategy="roles"` or `holdsup extract --roles` for a concise distinction between explicit premises, general rules and attacks on evidence. It performed better than the more detailed dependencies prompt on their blind comparison. The dependencies prompt did well on the development examples. Both use the same graph format, so you can compare their predictions against exactly the same probes.
+
+In the [refund example](../examples/dependencies.json), Mara expects a refund because the theater promised one if the concert moved indoors. If the theater made no promise, moving indoors alone would be insufficient. The draft therefore requires **both** the promise and the move. Tai disputes the date of the email reporting the move. The criticism targets that report and leaves the promise intact. The certainty review preserves Mara's word “probably.”
+
+```sh
+uv run --frozen holdsup extract examples/dependencies.json --argument M
+printf '%s\n' '{"source":{"text":"We should take the train. The road is closed."},"reviews":["M"]}' | uv run --frozen holdsup extract --dependencies -
+```
+
+The first command replays hand-written responses. The second returns a prompt for your own reader. You can also put `"strategy": "dependencies"` in a passage request. In Python, pass a callable as the second argument for live generation, or omit it to inspect the prompt.
+
+```python
+from pathlib import Path
+
+from holdsup import PassageInput, extract_passage
+
+job = PassageInput.from_json(Path("examples/dependencies.json").read_bytes())
+run = extract_passage(
+    job.source, strategy="dependencies", reviews=["M"], responses=job.responses
+)
+graph = run.readings["M"]
+assert graph and graph.steps["qualify"].premises == ["promise", "move"]
+assert graph.objections["wrong_year"].target == "move"
+assert graph.claims["refund"].meaning.modality == "likely"
+```
+
+The [instructions](../src/holdsup/data/dependencies.txt) ask the reader which rules can be withdrawn, which reasons work independently and whether an objection would survive independent proof. Inspect those choices closely. Several readings can fit the same passage. The strategy changes the draft prompt, and the same validator, solver and review permissions apply.
+
+Both strategies include up to six [development examples](../src/holdsup/data/reader_examples.json), skipping a match to the current text. Set `examples=[]` to omit them or supply your own list to replace them. The longer prompt may increase cost. The standard strategy remains the default. Add `reviews=["M"]` to request the second call used in the [GPT-6.3 comparison](../research/next-reader/README.md). No review runs by default.
+
+### Check the graph against the reader's own examples
+
+When an author answers an objection, ask what would happen if the answer held but the objection did too. In the [workshop example](../examples/checked-passage.json), a reader first attaches the key to the inference from rain. The reader also predicts that having the key would settle the access problem. The solver finds the inconsistency. A second reading redirects the response to the objection.
+
+```sh
+uv run --frozen holdsup check-passage examples/checked-passage.json
+uv run --frozen holdsup check-passage examples/checked-passage.json --argument
+```
+
+```python
+from pathlib import Path
+from holdsup import CheckedInput, extract_with_checks
+
+request = CheckedInput.from_json(Path("examples/checked-passage.json").read_bytes())
+result = extract_with_checks(request.source, responses=request.responses)
+print(result.readings["D"].issues)
+assert result.consistent and result.selected == "R"
+argument = result.argument
+```
+
+For live extraction, call `extract_with_checks(text, reader)`. Omit the reader to get a prompt in `pending["D"]`. Supply the answer under `responses["D"]`. If the graph, test format or predicted verdicts fail the checks, an optional second prompt appears at `pending["R"]`. With a callable, the function makes that second call automatically. Provider outages create an error record without a retry.
+
+The reader describes a graph and predicts outcomes under invented grants. The solver temporarily opens the defeasible steps and runs those scenarios. The input, both returned readings when available, and the flags in `issues` support inspection. The function keeps a usable draft when a repair fails. Check `result.consistent` before using `result.argument`. The CLI's `--argument` option requires a consistent reading. Run `holdsup schema checked-input` or `holdsup schema checked-passage` for the formats.
+
+**Agreement with the model's own examples is only a consistency check.** The model can change its prediction or overlook a crucial interpretation. The tests never supply evidence for the actual argument. Use independent cases to measure [counterfactual fidelity](fidelity.md).
+
+### Review source cues on a copy
+
+`suggest_passage_edits(argument)` looks for a narrow set of English cues. In “The usher says the hall is full,” the author may be reporting the usher's words. The helper can suggest removing a redundant dialogue speaker field while preserving the entire quote. It can also propose a plausible degree for an unqualified first-person conjecture. It skips direct dialogue and ambiguous locations. These are heuristics. They cannot decide every pronoun, attribution or indirect report. A colon between digits is treated as part of a time or ratio. Use a space after a numbered dialogue label when the line starts with another number, as in `Panelist 2: 2027 brings change.`
+
+```python
+from holdsup import suggest_passage_edits
+
+proposal = suggest_passage_edits(argument)
+for edit in proposal.suggestions:
+    assert argument.source.text[edit.start : edit.end] == edit.cue
+    print(edit.kind, edit.claim, edit.cue)
+```
+
+The independent copy is in `proposal.argument`. The original is unchanged. Check each suggestion, including the previous speaker if supplied. Offsets count Python string characters with an exclusive end. Changing a speaker can change the identity of a claim in a downstream comparison.
+
+Set `include_rules=True` to consider one more type of edit. A quoted local policy or reported regularity used as a warrant may itself be withdrawable. The proposal puts it among the required premises of that step. The example of a theater promise above illustrates why this can change the outcome. Verify every such change against the source. A broad general principle may belong on the inference itself.
+
+```sh
+uv run --frozen holdsup suggest-passage examples/passage-suggestions.json
+uv run --frozen holdsup suggest-passage examples/passage-suggestions.json --include-rules
+```
+
 ### Review specific parts of a reading
 
 Give a reviewer the source and the same unedited draft for each task. Request the tasks you need under `reviews`. Inspect `calls` for the proposed edits and failures. Each task produces a separate graph in `readings`. The original stays at `D`.
@@ -113,7 +197,29 @@ In this example changing the objection changes the explanation on three of four 
 
 The comparison checks the original source, unique quote occurrences, speaker and claim content before voting. Ambiguous or conflicting readings produce `issues` and no selection. The step comparison aligns premises, conclusion, backing and warrant. Objections keep the kind, target and optional `via` link. Selectors use the same first, link, verdict or path policies as the numbered reader. Run votes on independent draws. The draft and its own revisions are useful for inspecting consequences but are correlated.
 
+When reviewing three independent checked readings, inspect `panel.issues` and `panel.differences`. In a [retrospective comparison](../research/next-reader/triage/README.md), disagreements flagged 58 of 168 passages containing 71% of the failed interventions. Even three matching graphs can share the same omission.
+
 **B** rereads freely, keeping the main claim. **T** can redirect one inference, change one objection's kind or target, or exchange a direct one-premise step for a direct objection from that premise. **G** can split or merge two otherwise identical routes. T and G preserve all claims, warrants and backing. They cannot silently change an inference that an objection already targets or depends on. Every review starts from D.
+
+### Compare a quoted rule
+
+A rule can be a separately withdrawable fact, such as a club's voting policy. A reader may instead attach the same words to an inference as its warrant. If the club's policy is withdrawn, the two readings can give different answers even when the member's renewal is undisputed.
+
+```sh
+uv run --frozen holdsup review-passages examples/rule-roles.json --rule-roles
+```
+
+```python
+from pathlib import Path
+from holdsup import PassagePanel, compare_rule_roles
+
+panel = PassagePanel.from_json(Path("examples/rule-roles.json").read_bytes())
+first, second = panel.readings["principle"], panel.readings["policy"]
+for change in compare_rule_roles(first, second):
+    print(change.quote, change.warrant_step, change.premise_step, change.premise_claim)
+```
+
+Python checks for warrants of the first reading that become required premises in the second. The CLI checks both directions between the first reading and each alternative. Each reported sentence has an exclusive end offset. Only uniquely anchored quotations with the same stated conclusion and other premises match. Steps with backing, paraphrased claims and implied inputs are skipped. This is a structural flag. It does not establish semantic equivalence or select a graph. The [experiment](../research/next-reader/routing/README.md) shows why switching to a different reader can cost correct verdicts.
 
 ### Sentence mode
 
@@ -219,3 +325,13 @@ Coverage is the mean over sources of the fraction of reference claims and object
 Use `--adjudications file.json` for separately supplied dated revision-bound decisions on eligible wording. The automatic result stays available. A separate file enforces a data boundary. Reviewers must still be independent in practice. See [the experimental results](../research/fidelity-next/RESULTS.md) for the measured limitations before adopting any automatic policy.
 
 The same file can contain `assessments` of the entire source. An independent reviewer lists unsupported additions by node ID, including issues outside the active reasoning path. The audit reports the assessed count and withholds `unsupported_addition_rate` until every source has been assessed. See [the two-reviewer procedure](../research/fidelity-next/study.md) for private packets and collection.
+
+### Export unresolved wording for review
+
+```sh
+uv run --frozen holdsup fidelity-audit benchmarks/fidelity.natural.json --suite research/ensemble/natural.json --wording
+```
+
+`wording_questions(suite, submission)` lists unresolved claims and warrants with the same anchor. Each row includes the source and both statements. Their order is independent of which was submitted. The export omits verdicts, scores and reference explanations. It excludes missing material and known mismatches. To blind the reviewer to identifiers too, send just the source, left and right claims under a random ticket.
+
+An independent reviewer can turn an explicit judgment into an `ExtractionDecision` using `question.decision(equivalent=..., reviewer=..., reviewed_on=..., reason=...)`. Skip uncertain pairs. Supply the decisions separately to `audit_fidelity`, or serialize an `Adjudications` object for `--adjudications`. The grader rejects a stale revision. Keep the automatic and reviewed scores separate. A decision about meaning cannot add missing steps or correct an objection target.

@@ -90,6 +90,18 @@ Each case contains `expected` and `observed` traces once per situation. A trial 
 
 A rate is null if its denominator is zero. Keep the false support and unassessed rates together. An abstaining system cannot improve its main score by avoiding difficult articles.
 
+### Locate a failure
+
+Use `fidelity_breakdown(result)` or `--breakdown` to put every intervention in one group. In order, the groups cover missing submissions, invalid graphs, different verdicts, different paths with matching verdicts, meaning issues after both checks agree, and full passes. This order attributes each failure once. It does not establish which edit would fix it.
+
+Each group lists the case and probe IDs, the pooled `count` and a `share` that gives every passage equal weight. The six shares sum to one. The passing share equals the original `score`. The separate `path_score` measures matching explanations across all trials with the same passage weighting, even if the verdict or meaning differs.
+
+```sh
+uv run --frozen holdsup fidelity benchmarks/fidelity.natural.json --suite research/ensemble/natural.json --breakdown
+```
+
+The archived 24-passage submission passes 48 of 163 tests. Of the remaining tests, 15 disagree on the verdicts, 96 agree on the verdicts but miss an explanation, and four differ only in meaning. Use a case and probe ID from the output with `--explain CASE/PROBE` for the actual missing or unexpected reasons. See the [reader comparison](../research/next-reader/README.md) for newer extractions and the [interactive comparison](../research/next-reader/report.html) for examples.
+
 ## How the answer key works
 
 The reference fixes the thesis, alternative routes, joint requirements, warrant backing and the target of each objection. Every situation states its complete set of positive grants and explicit contradictions. A withdrawal removes the direct grant while leaving independent inferences available. A contradiction denies the claim even if it has other support. The thesis itself cannot be granted or denied.

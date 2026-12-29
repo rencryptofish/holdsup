@@ -1,0 +1,809 @@
+[
+  {
+    "topic": "inlet_ferry_connection",
+    "genre": "article",
+    "lines": {
+      "list": "According to the blue timetable at the pier, the last island boat leaves at six on Sundays.",
+      "age": "That timetable still bears last summer’s dates, so take it with a grain of salt.",
+      "ticket": "A reporter bought a ticket yesterday for this Sunday’s final crossing.",
+      "print": "It gives the departure time as 6 p.m.",
+      "coach": "The first Sunday coach from the capital reaches the pier at 6:15.",
+      "miss": "That puts even the earliest coach passengers a quarter of an hour too late.",
+      "main": "The visitor bureau ought to drop its suggestion that Sunday arrivals take the coach straight to the island ferry."
+    },
+    "thesis": "main",
+    "steps": {
+      "confirm": {
+        "conclusion": "list",
+        "premises": [
+          "ticket",
+          "print"
+        ]
+      },
+      "compare": {
+        "conclusion": "miss",
+        "premises": [
+          "list",
+          "coach"
+        ]
+      },
+      "edit": {
+        "conclusion": "main",
+        "premises": [
+          "miss"
+        ]
+      }
+    },
+    "objections": {
+      "doubt": {
+        "by": "age",
+        "kind": "undermine",
+        "target": "list"
+      }
+    },
+    "states": {
+      "board": {
+        "grants": [
+          "list",
+          "coach"
+        ],
+        "expected": "conditional"
+      },
+      "stale": {
+        "grants": [
+          "list",
+          "coach",
+          "age"
+        ],
+        "expected": "unsupported"
+      },
+      "checked": {
+        "grants": [
+          "list",
+          "coach",
+          "age",
+          "ticket",
+          "print"
+        ],
+        "expected": "conditional"
+      },
+      "partial": {
+        "grants": [
+          "list",
+          "coach",
+          "age",
+          "print"
+        ],
+        "expected": "unsupported"
+      },
+      "receipt": {
+        "grants": [
+          "ticket",
+          "print",
+          "coach"
+        ],
+        "expected": "conditional"
+      },
+      "unknown": {
+        "grants": [
+          "ticket",
+          "print"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "board",
+        "stale"
+      ],
+      [
+        "stale",
+        "checked"
+      ],
+      [
+        "checked",
+        "partial"
+      ],
+      [
+        "board",
+        "checked"
+      ],
+      [
+        "receipt",
+        "unknown"
+      ],
+      [
+        "stale",
+        "partial"
+      ]
+    ],
+    "rationale": "The date discredits the posting as evidence of the sailing time. The last sailing can still be established by identifying the ticket and reading its time, which together restore the comparison with the coach."
+  },
+  {
+    "topic": "quay_kayak_sizes",
+    "genre": "article",
+    "lines": {
+      "sample": "Of the forty people who rented kayaks here last Friday, thirty chose the short model.",
+      "estimate": "The short boats are probably the first choice of most customers on a typical Friday.",
+      "issue": "The proprietor says a junior rowing club was there on a group outing, making that Friday a poor guide to ordinary trade.",
+      "cancel": "In fact the club called off its outing on Thursday evening.",
+      "stock": "Just one boat in four on the rack today is a short one.",
+      "main": "Given that gap between supply and preference, the next batch of kayaks for the quay should be mostly short ones."
+    },
+    "thesis": "main",
+    "steps": {
+      "poll": {
+        "conclusion": "estimate",
+        "premises": [
+          "sample"
+        ]
+      },
+      "order": {
+        "conclusion": "main",
+        "premises": [
+          "estimate",
+          "stock"
+        ]
+      }
+    },
+    "objections": {
+      "bias": {
+        "by": "issue",
+        "kind": "undercut",
+        "target": "poll"
+      },
+      "reply": {
+        "by": "cancel",
+        "kind": "rebut",
+        "target": "issue"
+      }
+    },
+    "states": {
+      "survey": {
+        "grants": [
+          "sample",
+          "stock"
+        ],
+        "expected": "conditional"
+      },
+      "event": {
+        "grants": [
+          "sample",
+          "stock",
+          "issue"
+        ],
+        "expected": "unsupported"
+      },
+      "ordinary": {
+        "grants": [
+          "sample",
+          "stock",
+          "issue",
+          "cancel"
+        ],
+        "expected": "conditional"
+      },
+      "nostock": {
+        "grants": [
+          "sample",
+          "issue",
+          "cancel"
+        ],
+        "expected": "unsupported"
+      },
+      "separate": {
+        "grants": [
+          "estimate",
+          "issue",
+          "stock"
+        ],
+        "expected": "conditional"
+      },
+      "nothing": {
+        "grants": [
+          "stock",
+          "issue",
+          "cancel"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "survey",
+        "event"
+      ],
+      [
+        "event",
+        "ordinary"
+      ],
+      [
+        "event",
+        "separate"
+      ],
+      [
+        "ordinary",
+        "nostock"
+      ],
+      [
+        "survey",
+        "ordinary"
+      ],
+      [
+        "event",
+        "nothing"
+      ]
+    ],
+    "rationale": "The reported group visit calls the sample’s representativeness into question without denying the count or the general preference. Cancellation answers that objection, and the recommendation also requires the current mix of boats.",
+    "modality": {
+      "estimate": "likely"
+    }
+  },
+  {
+    "topic": "summit_sketchbook",
+    "genre": "essay",
+    "lines": {
+      "main": "I owe the walking club a new sketchbook.",
+      "rule": "When you use up the last of something the club leaves out for everyone, you replace it.",
+      "habit": "For years I’ve drawn the view from the summit hut in the communal book, always from the same stool.",
+      "aside": "I still can’t get the bend in the river right.",
+      "leaf": "On Tuesday I filled the very last blank page of the club’s communal sketchbook.",
+      "spare": "A search through both drawers and the tin under the sink turned up no spare book.",
+      "last": "So it looks as though I used up the club’s entire supply."
+    },
+    "thesis": "main",
+    "steps": {
+      "supply": {
+        "conclusion": "last",
+        "premises": [
+          "leaf",
+          "spare"
+        ]
+      },
+      "obligation": {
+        "conclusion": "main",
+        "premises": [
+          "last"
+        ],
+        "warrant": "rule"
+      }
+    },
+    "objections": {},
+    "states": {
+      "search": {
+        "grants": [
+          "leaf",
+          "spare"
+        ],
+        "expected": "conditional"
+      },
+      "page": {
+        "grants": [
+          "leaf"
+        ],
+        "expected": "unsupported"
+      },
+      "drawers": {
+        "grants": [
+          "spare"
+        ],
+        "expected": "unsupported"
+      },
+      "known": {
+        "grants": [
+          "last"
+        ],
+        "expected": "conditional"
+      },
+      "both": {
+        "grants": [
+          "leaf",
+          "spare",
+          "last"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "search",
+        "page"
+      ],
+      [
+        "search",
+        "drawers"
+      ],
+      [
+        "page",
+        "drawers"
+      ],
+      [
+        "search",
+        "known"
+      ],
+      [
+        "both",
+        "known"
+      ]
+    ],
+    "rationale": "The last page and the fruitless search jointly suggest exhaustion of the supply. The writer applies a general rule of replacement to that particular act, with the drawing routine serving as scene setting.",
+    "background": [
+      "habit",
+      "aside"
+    ],
+    "modality": {
+      "last": "plausible"
+    }
+  },
+  {
+    "topic": "night_train_berth",
+    "genre": "essay",
+    "lines": {
+      "plan": "My brother wants me to try the cheap seats on the night train again.",
+      "memory": "Last time I sat up all night I slept through the whole first morning in Porto.",
+      "stakes": "This time the one thing I’m going for is a printmaking class that starts at nine on arrival day.",
+      "risk": "I could easily miss the class if I go in a seat.",
+      "main": "I’m booking a bunk this time.",
+      "bonus": "Even if I could count on sleeping upright, I’d take the bunk for the pleasure of having breakfast in bed as the salt flats slide by."
+    },
+    "thesis": "main",
+    "steps": {
+      "forecast": {
+        "conclusion": "risk",
+        "premises": [
+          "memory",
+          "stakes"
+        ]
+      },
+      "avoid": {
+        "conclusion": "main",
+        "premises": [
+          "risk"
+        ]
+      },
+      "pleasure": {
+        "conclusion": "main",
+        "premises": [
+          "bonus"
+        ]
+      }
+    },
+    "objections": {},
+    "states": {
+      "all": {
+        "grants": [
+          "memory",
+          "stakes",
+          "bonus"
+        ],
+        "expected": "conditional"
+      },
+      "riskonly": {
+        "grants": [
+          "memory",
+          "stakes"
+        ],
+        "expected": "conditional"
+      },
+      "treat": {
+        "grants": [
+          "bonus"
+        ],
+        "expected": "conditional"
+      },
+      "past": {
+        "grants": [
+          "memory"
+        ],
+        "expected": "unsupported"
+      },
+      "class": {
+        "grants": [
+          "stakes"
+        ],
+        "expected": "unsupported"
+      },
+      "warning": {
+        "grants": [
+          "risk"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "all",
+        "riskonly"
+      ],
+      [
+        "all",
+        "treat"
+      ],
+      [
+        "riskonly",
+        "past"
+      ],
+      [
+        "riskonly",
+        "class"
+      ],
+      [
+        "warning",
+        "class"
+      ],
+      [
+        "treat",
+        "past"
+      ]
+    ],
+    "rationale": "The earlier lost morning matters because of this trip’s class time. Breakfast is explicitly sufficient on its own, while the brother’s invitation sets the scene.",
+    "background": [
+      "plan"
+    ],
+    "modality": {
+      "risk": "possible"
+    }
+  },
+  {
+    "topic": "cavern_flash_policy",
+    "genre": "debate",
+    "lines": {
+      "main": "Ida: We should let people take pictures without flash on the cavern walk.",
+      "reason": "Ida: It’s the only way visitors can take home a picture of the new crystal gallery.",
+      "ban": "Joel: We ought to keep the ban on all photography.",
+      "jam": "Joel: Every time somebody stops for a picture on those narrow stairs, the whole line backs up.",
+      "change": "Ida: That’s hardly a reason to ban pictures on the walk now that the stairs are behind a locked gate and everybody takes the broad ramp."
+    },
+    "thesis": "main",
+    "steps": {
+      "souvenir": {
+        "conclusion": "main",
+        "premises": [
+          "reason"
+        ]
+      },
+      "traffic": {
+        "conclusion": "ban",
+        "premises": [
+          "jam"
+        ]
+      }
+    },
+    "objections": {
+      "oppose": {
+        "by": "ban",
+        "kind": "rebut",
+        "target": "main"
+      },
+      "route": {
+        "by": "change",
+        "kind": "undercut",
+        "target": "traffic"
+      }
+    },
+    "states": {
+      "allow": {
+        "grants": [
+          "reason"
+        ],
+        "expected": "conditional"
+      },
+      "queue": {
+        "grants": [
+          "reason",
+          "jam"
+        ],
+        "expected": "defeated"
+      },
+      "ramp": {
+        "grants": [
+          "reason",
+          "jam",
+          "change"
+        ],
+        "expected": "conditional"
+      },
+      "policy": {
+        "grants": [
+          "reason",
+          "jam",
+          "change",
+          "ban"
+        ],
+        "expected": "defeated"
+      },
+      "neutral": {
+        "grants": [
+          "jam",
+          "change"
+        ],
+        "expected": "unsupported"
+      },
+      "alone": {
+        "grants": [
+          "jam"
+        ],
+        "expected": "defeated"
+      }
+    },
+    "probes": [
+      [
+        "allow",
+        "queue"
+      ],
+      [
+        "queue",
+        "ramp"
+      ],
+      [
+        "ramp",
+        "policy"
+      ],
+      [
+        "queue",
+        "policy"
+      ],
+      [
+        "ramp",
+        "neutral"
+      ],
+      [
+        "alone",
+        "neutral"
+      ]
+    ],
+    "rationale": "Joel opposes permission outright. Ida challenges only the relevance of the stair bottleneck to current policy, so an independently justified ban would still defeat her proposal."
+  },
+  {
+    "topic": "orchard_tour_voucher",
+    "genre": "debate",
+    "lines": {
+      "term": "Dev: Our orchard tour voucher says it covers everyone in one household.",
+      "move": "Dev: My niece has lived with us since September.",
+      "cover": "Dev: I’m certain she’s covered by our voucher.",
+      "main": "Dev: Let’s leave her off the list of extra tickets to buy.",
+      "fine": "Sal: There’s an age limit of twelve for children on our voucher.",
+      "age": "Sal: She turned thirteen in May.",
+      "limit": "Sal: That puts her outside the deal.",
+      "kind": "Dev: That age limit applies only to the pink school fundraiser vouchers.",
+      "color": "Dev: Ours is one of the green ones from the train station.",
+      "exempt": "Dev: So that restriction doesn’t apply to ours."
+    },
+    "thesis": "main",
+    "steps": {
+      "read": {
+        "conclusion": "cover",
+        "premises": [
+          "term",
+          "move"
+        ]
+      },
+      "buy": {
+        "conclusion": "main",
+        "premises": [
+          "cover"
+        ]
+      },
+      "exclude": {
+        "conclusion": "limit",
+        "premises": [
+          "fine",
+          "age"
+        ]
+      },
+      "exception": {
+        "conclusion": "exempt",
+        "premises": [
+          "kind",
+          "color"
+        ]
+      }
+    },
+    "objections": {
+      "deny": {
+        "by": "limit",
+        "kind": "rebut",
+        "target": "cover"
+      },
+      "answer": {
+        "by": "exempt",
+        "kind": "rebut",
+        "target": "fine"
+      }
+    },
+    "states": {
+      "home": {
+        "grants": [
+          "term",
+          "move"
+        ],
+        "expected": "conditional"
+      },
+      "excluded": {
+        "grants": [
+          "term",
+          "move",
+          "fine",
+          "age"
+        ],
+        "expected": "unsupported"
+      },
+      "green": {
+        "grants": [
+          "term",
+          "move",
+          "fine",
+          "age",
+          "kind",
+          "color"
+        ],
+        "expected": "conditional"
+      },
+      "pink": {
+        "grants": [
+          "term",
+          "move",
+          "fine",
+          "age",
+          "kind"
+        ],
+        "expected": "unsupported"
+      },
+      "missing": {
+        "grants": [
+          "move",
+          "kind",
+          "color",
+          "fine",
+          "age"
+        ],
+        "expected": "unsupported"
+      }
+    },
+    "probes": [
+      [
+        "home",
+        "excluded"
+      ],
+      [
+        "excluded",
+        "green"
+      ],
+      [
+        "green",
+        "pink"
+      ],
+      [
+        "pink",
+        "excluded"
+      ],
+      [
+        "green",
+        "missing"
+      ],
+      [
+        "home",
+        "green"
+      ]
+    ],
+    "rationale": "Sal challenges coverage, which is the basis for omitting a ticket. Dev answers the age objection by combining the rule’s scope and voucher color.",
+    "modality": {
+      "cover": "certain"
+    }
+  },
+  {
+    "topic": "marsh_hide_hours",
+    "genre": "debate",
+    "lines": {
+      "cost": "Bea: We can’t afford to pay an attendant to open the bird hide before dawn.",
+      "offer": "Kit: The photography club has offered to unlock it for free all winter.",
+      "approve": "Kit: The reserve has already cleared the club members as key holders.",
+      "free": "Kit: That gives us a way to open early without spending a penny on staffing.",
+      "light": "Bea: What would anyone see out there at that hour?",
+      "time": "Kit: The cranes leave the marsh at first light.",
+      "need": "Kit: To watch them take off, people need to be settled inside before dawn.",
+      "main": "Kit: With a free opening crew and a reason to get there early, let’s try dawn watches this winter."
+    },
+    "thesis": "main",
+    "steps": {
+      "staff": {
+        "conclusion": "free",
+        "premises": [
+          "offer",
+          "approve"
+        ]
+      },
+      "watch": {
+        "conclusion": "need",
+        "premises": [
+          "time"
+        ]
+      },
+      "trial": {
+        "conclusion": "main",
+        "premises": [
+          "free",
+          "need"
+        ]
+      }
+    },
+    "objections": {},
+    "states": {
+      "winter": {
+        "grants": [
+          "offer",
+          "approve",
+          "time"
+        ],
+        "expected": "conditional"
+      },
+      "nocrew": {
+        "grants": [
+          "time",
+          "approve"
+        ],
+        "expected": "unsupported"
+      },
+      "nokey": {
+        "grants": [
+          "offer",
+          "time"
+        ],
+        "expected": "unsupported"
+      },
+      "nobirds": {
+        "grants": [
+          "offer",
+          "approve"
+        ],
+        "expected": "unsupported"
+      },
+      "known": {
+        "grants": [
+          "free",
+          "need"
+        ],
+        "expected": "conditional"
+      },
+      "staffed": {
+        "grants": [
+          "free",
+          "time"
+        ],
+        "expected": "conditional"
+      }
+    },
+    "probes": [
+      [
+        "winter",
+        "nocrew"
+      ],
+      [
+        "winter",
+        "nokey"
+      ],
+      [
+        "winter",
+        "nobirds"
+      ],
+      [
+        "winter",
+        "known"
+      ],
+      [
+        "staffed",
+        "nobirds"
+      ],
+      [
+        "nokey",
+        "nocrew"
+      ]
+    ],
+    "rationale": "The budget comment and question frame the exchange without disputing the proposed unpaid scheme. Volunteer availability and clearance establish feasibility, which must coincide with a reason to arrive early.",
+    "background": [
+      "cost",
+      "light"
+    ]
+  }
+]

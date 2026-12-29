@@ -1,0 +1,866 @@
+[
+  {
+    "topic": "owl_service",
+    "genre": "article",
+    "rationale": "The sampled loads bear on usual demand only if the festival does not skew the sample. The dates answer that objection, while the season pass count independently establishes demand.",
+    "lines": {
+      "head": "A fourth car on the midnight tram would probably earn its keep.",
+      "floor": "The extra car breaks even with thirty riders beyond the seats in the first three.",
+      "logs": "On nine of the last ten Fridays the conductor counted at least forty people standing all the way to Sheldon.",
+      "usual": "It looks likely that a typical Friday brings at least thirty more passengers than the present cars can seat.",
+      "worry": "One reader thinks the film festival makes those ten runs a poor guide to ordinary traffic.",
+      "dates": "The festival actually closed a full week before the first count.",
+      "passes": "Even setting the counts aside, the mill buys enough guaranteed Friday seats on that very run to put it thirty over capacity every week."
+    },
+    "thesis": "head",
+    "steps": {
+      "sample": {
+        "premises": [
+          "logs"
+        ],
+        "conclusion": "usual"
+      },
+      "margin": {
+        "premises": [
+          "usual",
+          "floor"
+        ],
+        "conclusion": "head"
+      },
+      "contract": {
+        "premises": [
+          "passes"
+        ],
+        "conclusion": "usual"
+      }
+    },
+    "objections": {
+      "bias": {
+        "by": "worry",
+        "kind": "undercut",
+        "target": "sample"
+      },
+      "calendar": {
+        "by": "dates",
+        "kind": "rebut",
+        "target": "worry"
+      }
+    },
+    "states": {
+      "count": {
+        "expected": "conditional",
+        "grants": [
+          "logs",
+          "floor"
+        ]
+      },
+      "festival": {
+        "expected": "unsupported",
+        "grants": [
+          "logs",
+          "floor",
+          "worry"
+        ]
+      },
+      "corrected": {
+        "expected": "conditional",
+        "grants": [
+          "logs",
+          "floor",
+          "worry",
+          "dates"
+        ]
+      },
+      "both": {
+        "expected": "conditional",
+        "grants": [
+          "logs",
+          "floor",
+          "worry",
+          "passes"
+        ]
+      },
+      "cost": {
+        "expected": "unsupported",
+        "grants": [
+          "logs",
+          "worry",
+          "passes"
+        ]
+      },
+      "empty": {
+        "expected": "unsupported",
+        "grants": [
+          "floor"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "count",
+        "festival"
+      ],
+      [
+        "festival",
+        "corrected"
+      ],
+      [
+        "corrected",
+        "both"
+      ],
+      [
+        "festival",
+        "both"
+      ],
+      [
+        "both",
+        "cost"
+      ],
+      [
+        "count",
+        "empty"
+      ]
+    ],
+    "modality": {
+      "head": "likely",
+      "usual": "likely"
+    }
+  },
+  {
+    "topic": "bench_promise",
+    "genre": "essay",
+    "rationale": "The promise commits me to paying only once the specified installation happens. My sister disputes whether I made that promise based on her account of the conversation, and the recording answers her account.",
+    "lines": {
+      "winter": "Last January I spent an uncomfortable hour outside the pool with my bad hip.",
+      "words": "I said I would pay the whole cost of a bench if the club got one bolted down by the shallow end before Easter.",
+      "aside": "My grandson has since learned to float there, a feat that still eludes me.",
+      "sister": "According to my sister I only offered to pass a hat.",
+      "tape": "Luckily the secretary records the meetings, and there I am on the tape saying every penny will come out of my own pocket.",
+      "done": "The club had the bench anchored in just that spot on Palm Sunday.",
+      "due": "I owe the club the price of that bench.",
+      "plan": "So the invoice should come straight to me."
+    },
+    "thesis": "plan",
+    "steps": {
+      "obligation": {
+        "premises": [
+          "words",
+          "done"
+        ],
+        "conclusion": "due"
+      },
+      "billing": {
+        "premises": [
+          "due"
+        ],
+        "conclusion": "plan"
+      }
+    },
+    "objections": {
+      "dispute": {
+        "by": "sister",
+        "kind": "rebut",
+        "target": "words"
+      },
+      "answer": {
+        "by": "tape",
+        "kind": "rebut",
+        "target": "sister"
+      }
+    },
+    "states": {
+      "agreed": {
+        "expected": "conditional",
+        "grants": [
+          "words",
+          "done"
+        ]
+      },
+      "disputed": {
+        "expected": "unsupported",
+        "grants": [
+          "words",
+          "done",
+          "sister"
+        ]
+      },
+      "heard": {
+        "expected": "conditional",
+        "grants": [
+          "words",
+          "done",
+          "sister",
+          "tape"
+        ]
+      },
+      "late": {
+        "expected": "unsupported",
+        "grants": [
+          "words",
+          "sister",
+          "tape"
+        ]
+      },
+      "debt": {
+        "expected": "conditional",
+        "grants": [
+          "due",
+          "sister"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "agreed",
+        "disputed"
+      ],
+      [
+        "disputed",
+        "heard"
+      ],
+      [
+        "heard",
+        "late"
+      ],
+      [
+        "heard",
+        "debt"
+      ],
+      [
+        "agreed",
+        "late"
+      ]
+    ],
+    "background": [
+      "winter",
+      "aside"
+    ]
+  },
+  {
+    "topic": "wharf_gate",
+    "genre": "debate",
+    "rationale": "Nell offers two separate reasons to leave the gate open. The lease would directly require closure, but the expiry defeats that requirement and the fence separately blocks the shortcut argument.",
+    "lines": {
+      "path": "Nell: Leaving the wharf gate open overnight would save the night cleaners a mile on foot.",
+      "open": "Nell: I say we should leave it open overnight.",
+      "close": "Vic: We have to lock it every night under the terms of the fish market lease.",
+      "ended": "Nell: That lease ran out in March, along with its lockup clause.",
+      "blocked": "Vic: Even with the gate wide open the new rail fence cuts off the shortcut halfway along.",
+      "rescue": "Nell: Well, the lifeboat crew still needs an open gate to roll the trailer down to the slipway at a moment’s notice.",
+      "aside": "Vic: I used to row with their skipper."
+    },
+    "thesis": "open",
+    "steps": {
+      "walk": {
+        "premises": [
+          "path"
+        ],
+        "conclusion": "open"
+      },
+      "launch": {
+        "premises": [
+          "rescue"
+        ],
+        "conclusion": "open"
+      }
+    },
+    "objections": {
+      "lease": {
+        "by": "close",
+        "kind": "rebut",
+        "target": "open"
+      },
+      "expiry": {
+        "by": "ended",
+        "kind": "rebut",
+        "target": "close"
+      },
+      "fence": {
+        "by": "blocked",
+        "kind": "rebut",
+        "target": "path"
+      }
+    },
+    "states": {
+      "short": {
+        "expected": "conditional",
+        "grants": [
+          "path"
+        ]
+      },
+      "locked": {
+        "expected": "defeated",
+        "grants": [
+          "path",
+          "close"
+        ]
+      },
+      "lapsed": {
+        "expected": "conditional",
+        "grants": [
+          "path",
+          "close",
+          "ended"
+        ]
+      },
+      "fenced": {
+        "expected": "unsupported",
+        "grants": [
+          "path",
+          "close",
+          "ended",
+          "blocked"
+        ]
+      },
+      "boat": {
+        "expected": "conditional",
+        "grants": [
+          "path",
+          "close",
+          "ended",
+          "blocked",
+          "rescue"
+        ]
+      },
+      "binding": {
+        "expected": "defeated",
+        "grants": [
+          "path",
+          "close",
+          "blocked",
+          "rescue"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "short",
+        "locked"
+      ],
+      [
+        "locked",
+        "lapsed"
+      ],
+      [
+        "lapsed",
+        "fenced"
+      ],
+      [
+        "fenced",
+        "boat"
+      ],
+      [
+        "lapsed",
+        "boat"
+      ],
+      [
+        "binding",
+        "boat"
+      ],
+      [
+        "locked",
+        "binding"
+      ]
+    ],
+    "background": [
+      "aside"
+    ]
+  },
+  {
+    "topic": "drain_camera",
+    "genre": "article",
+    "rationale": "The foreman’s evidence for a blockage is unreliable if he watched the wrong reel. A physical test can still establish that blockage, and the rule for dispatch also requires a threatened building.",
+    "lines": {
+      "reel": "There is a blockage in the Cedar Street drain, according to the foreman’s reading of Tuesday’s camera footage.",
+      "mix": "A check of the reel number suggests he was watching footage of the Cedar Avenue drain across town.",
+      "test": "There is better evidence on the street itself.",
+      "rod": "A steel rod sent in from either end of the straight Cedar Street pipe hit a solid mass at precisely the same point.",
+      "risk": "Water backing up at the inlet is already threatening the basement of the parish hall.",
+      "rule": "Any blocked drain that puts a building at immediate risk merits an emergency callout.",
+      "send": "Public works should dispatch an emergency crew to Cedar Street."
+    },
+    "thesis": "send",
+    "steps": {
+      "physical": {
+        "premises": [
+          "rod"
+        ],
+        "conclusion": "reel"
+      },
+      "dispatch": {
+        "premises": [
+          "reel",
+          "risk"
+        ],
+        "conclusion": "send",
+        "warrant": "rule"
+      }
+    },
+    "objections": {
+      "source": {
+        "by": "mix",
+        "kind": "undermine",
+        "target": "reel"
+      }
+    },
+    "states": {
+      "film": {
+        "expected": "conditional",
+        "grants": [
+          "reel",
+          "risk"
+        ]
+      },
+      "misfiled": {
+        "expected": "unsupported",
+        "grants": [
+          "reel",
+          "risk",
+          "mix"
+        ]
+      },
+      "verified": {
+        "expected": "conditional",
+        "grants": [
+          "reel",
+          "risk",
+          "mix",
+          "rod"
+        ]
+      },
+      "dry": {
+        "expected": "unsupported",
+        "grants": [
+          "reel",
+          "mix",
+          "rod"
+        ]
+      },
+      "field": {
+        "expected": "conditional",
+        "grants": [
+          "rod",
+          "risk"
+        ]
+      },
+      "twice": {
+        "expected": "conditional",
+        "grants": [
+          "reel",
+          "rod",
+          "risk"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "film",
+        "misfiled"
+      ],
+      [
+        "misfiled",
+        "verified"
+      ],
+      [
+        "verified",
+        "dry"
+      ],
+      [
+        "film",
+        "field"
+      ],
+      [
+        "twice",
+        "verified"
+      ],
+      [
+        "misfiled",
+        "field"
+      ]
+    ],
+    "background": [
+      "test"
+    ]
+  },
+  {
+    "topic": "library_pickup",
+    "genre": "essay",
+    "rationale": "The short reach and the high scanner together establish the access problem. Staff assistance challenges the move from that problem to relocation, until the hours show why that remedy fails.",
+    "lines": {
+      "memory": "I can still smell the lemon polish on the old library counter.",
+      "today": "These days I collect my mysteries from a locker on the porch.",
+      "height": "From my chair I can reach fifty inches on a good day.",
+      "scanner": "The only place to scan my card is a glass square fifty-six inches up.",
+      "stuck": "I simply can’t open the locker on my own.",
+      "ask": "A friend reckons that’s hardly a reason to move the scanner when I can ring for a librarian to do it for me.",
+      "hours": "But I get there after my shift at eight, two hours after the last librarian goes home.",
+      "wish": "I’d like the library to lower the scanner."
+    },
+    "thesis": "wish",
+    "steps": {
+      "access": {
+        "premises": [
+          "height",
+          "scanner"
+        ],
+        "conclusion": "stuck"
+      },
+      "request": {
+        "premises": [
+          "stuck"
+        ],
+        "conclusion": "wish"
+      }
+    },
+    "objections": {
+      "help": {
+        "by": "ask",
+        "kind": "undercut",
+        "target": "request"
+      },
+      "timing": {
+        "by": "hours",
+        "kind": "rebut",
+        "target": "ask"
+      }
+    },
+    "states": {
+      "reach": {
+        "expected": "conditional",
+        "grants": [
+          "height",
+          "scanner"
+        ]
+      },
+      "helped": {
+        "expected": "unsupported",
+        "grants": [
+          "height",
+          "scanner",
+          "ask"
+        ]
+      },
+      "night": {
+        "expected": "conditional",
+        "grants": [
+          "height",
+          "scanner",
+          "ask",
+          "hours"
+        ]
+      },
+      "low": {
+        "expected": "unsupported",
+        "grants": [
+          "height",
+          "ask",
+          "hours"
+        ]
+      },
+      "personal": {
+        "expected": "conditional",
+        "grants": [
+          "stuck",
+          "ask",
+          "hours"
+        ]
+      },
+      "unknown": {
+        "expected": "unsupported",
+        "grants": [
+          "scanner"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "reach",
+        "helped"
+      ],
+      [
+        "helped",
+        "night"
+      ],
+      [
+        "night",
+        "low"
+      ],
+      [
+        "night",
+        "personal"
+      ],
+      [
+        "reach",
+        "unknown"
+      ],
+      [
+        "low",
+        "helped"
+      ]
+    ],
+    "background": [
+      "memory",
+      "today"
+    ]
+  },
+  {
+    "topic": "market_chalk",
+    "genre": "essay",
+    "rationale": "The ghost lettering suggests long persistence only given the date of the fair. Fresh tracing spoils that inference, while the quoted cleaning cost gives a separate practical reason to change.",
+    "lines": {
+      "proposal": "Next summer I want our market committee to rent the little wooden signs instead of chalking directions on the square.",
+      "cost": "For one thing, the city’s charge for scrubbing off the chalk now exceeds a whole season’s rent on the signs.",
+      "other": "Then there’s the peculiar staying power of that blue chalk.",
+      "trace": "On my walk this morning I could still read PIE TENT in blue by the horse trough.",
+      "date": "The pie fair ended in June, a good three months ago.",
+      "duration": "Those marks may well last a quarter of a year.",
+      "doubt": "Mind you, if the schoolchildren have been tracing the letters afresh every week, as the caretaker tells me they have, that little experiment proves nothing."
+    },
+    "thesis": "proposal",
+    "steps": {
+      "estimate": {
+        "premises": [
+          "trace",
+          "date"
+        ],
+        "conclusion": "duration"
+      },
+      "stain": {
+        "premises": [
+          "duration"
+        ],
+        "conclusion": "proposal"
+      },
+      "economy": {
+        "premises": [
+          "cost"
+        ],
+        "conclusion": "proposal"
+      }
+    },
+    "objections": {
+      "renewal": {
+        "by": "doubt",
+        "kind": "undercut",
+        "target": "estimate"
+      }
+    },
+    "states": {
+      "sign": {
+        "expected": "conditional",
+        "grants": [
+          "trace",
+          "date"
+        ]
+      },
+      "recent": {
+        "expected": "unsupported",
+        "grants": [
+          "trace"
+        ]
+      },
+      "traced": {
+        "expected": "unsupported",
+        "grants": [
+          "trace",
+          "date",
+          "doubt"
+        ]
+      },
+      "bill": {
+        "expected": "conditional",
+        "grants": [
+          "trace",
+          "date",
+          "doubt",
+          "cost"
+        ]
+      },
+      "combined": {
+        "expected": "conditional",
+        "grants": [
+          "trace",
+          "date",
+          "cost"
+        ]
+      },
+      "known": {
+        "expected": "conditional",
+        "grants": [
+          "duration",
+          "doubt"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "sign",
+        "recent"
+      ],
+      [
+        "sign",
+        "traced"
+      ],
+      [
+        "traced",
+        "bill"
+      ],
+      [
+        "bill",
+        "combined"
+      ],
+      [
+        "combined",
+        "sign"
+      ],
+      [
+        "traced",
+        "known"
+      ]
+    ],
+    "background": [
+      "other"
+    ],
+    "modality": {
+      "duration": "plausible"
+    }
+  },
+  {
+    "topic": "bulky_pickup",
+    "genre": "debate",
+    "rationale": "The depot location and the ferry limit together show that islanders have no legal disposal route. The private service would rebut that conclusion if its advertised area and load allowance both cover the job, but the correction challenges its coverage.",
+    "lines": {
+      "depot": "Asha: The only licensed tip for old sofas is on the mainland.",
+      "limit": "Asha: The ferry won’t take a sofa, even in a van.",
+      "gap": "Asha: That leaves island households with no lawful way to get rid of a sofa.",
+      "service": "Ben: There’s a perfectly legal way off the island for a sofa with Green Barge.",
+      "area": "Ben: Their licensed rubbish collection covers every island in the bay.",
+      "load": "Ben: Their standard load includes one sofa for delivery to the tip.",
+      "change": "Asha: The revised service map specifically excludes our island from their licence.",
+      "principle": "Asha: Where residents have no legal disposal option, the council owes them a collection.",
+      "motion": "Asha: Let’s put a council sofa pickup on the island calendar."
+    },
+    "thesis": "motion",
+    "steps": {
+      "barrier": {
+        "premises": [
+          "depot",
+          "limit"
+        ],
+        "conclusion": "gap"
+      },
+      "carrier": {
+        "premises": [
+          "area",
+          "load"
+        ],
+        "conclusion": "service"
+      },
+      "duty": {
+        "premises": [
+          "gap"
+        ],
+        "conclusion": "motion",
+        "warrant": "principle"
+      }
+    },
+    "objections": {
+      "option": {
+        "by": "service",
+        "kind": "rebut",
+        "target": "gap"
+      },
+      "coverage": {
+        "by": "change",
+        "kind": "rebut",
+        "target": "area"
+      }
+    },
+    "states": {
+      "alone": {
+        "expected": "conditional",
+        "grants": [
+          "depot",
+          "limit"
+        ]
+      },
+      "quote": {
+        "expected": "unsupported",
+        "grants": [
+          "depot",
+          "limit",
+          "area",
+          "load"
+        ]
+      },
+      "correction": {
+        "expected": "conditional",
+        "grants": [
+          "depot",
+          "limit",
+          "area",
+          "load",
+          "change"
+        ]
+      },
+      "missing": {
+        "expected": "conditional",
+        "grants": [
+          "depot",
+          "limit",
+          "area"
+        ]
+      },
+      "confirmed": {
+        "expected": "unsupported",
+        "grants": [
+          "depot",
+          "limit",
+          "area",
+          "load",
+          "change",
+          "service"
+        ]
+      },
+      "unknown": {
+        "expected": "unsupported",
+        "grants": [
+          "limit",
+          "area",
+          "load",
+          "change"
+        ]
+      }
+    },
+    "probes": [
+      [
+        "alone",
+        "quote"
+      ],
+      [
+        "quote",
+        "correction"
+      ],
+      [
+        "quote",
+        "missing"
+      ],
+      [
+        "correction",
+        "confirmed"
+      ],
+      [
+        "correction",
+        "unknown"
+      ],
+      [
+        "missing",
+        "correction"
+      ],
+      [
+        "quote",
+        "confirmed"
+      ]
+    ]
+  }
+]
