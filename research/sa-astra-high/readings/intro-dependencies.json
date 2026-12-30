@@ -1,0 +1,419 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "8a68a530b3f9742c18d5955cdec35b3d7916a91b5bc05e74efecfe287ea80c08",
+      "answer_sha256": "9ae7906cff19f3e224f017b5cf5da196c25d7ce60258dd88fdee5a74b5cdc4a1",
+      "answer": {
+        "thesis": "race",
+        "claims": {
+          "sf": {
+            "quote": {
+              "$span": [
+                73,
+                119
+              ]
+            }
+          },
+          "talk": {
+            "quote": {
+              "$span": [
+                120,
+                260
+              ]
+            }
+          },
+          "plans": {
+            "quote": {
+              "$span": [
+                261,
+                323
+              ]
+            }
+          },
+          "power": {
+            "quote": {
+              "$span": [
+                324,
+                500
+              ]
+            }
+          },
+          "industry": {
+            "quote": {
+              "$span": [
+                501,
+                627
+              ]
+            }
+          },
+          "grid": {
+            "quote": {
+              "$span": [
+                628,
+                825
+              ]
+            }
+          },
+          "race": {
+            "quote": {
+              "$span": [
+                826,
+                849
+              ]
+            }
+          },
+          "reason": {
+            "quote": {
+              "$span": [
+                850,
+                901
+              ]
+            }
+          },
+          "grads": {
+            "quote": {
+              "$span": [
+                902,
+                965
+              ]
+            }
+          },
+          "super": {
+            "quote": {
+              "$span": [
+                966,
+                1090
+              ]
+            }
+          },
+          "project": {
+            "quote": {
+              "$span": [
+                1091,
+                1217
+              ]
+            }
+          },
+          "ccp": {
+            "quote": {
+              "$span": [
+                1218,
+                1309
+              ]
+            }
+          },
+          "few": {
+            "quote": {
+              "$span": [
+                1310,
+                1407
+              ]
+            }
+          },
+          "peak": {
+            "quote": {
+              "$span": [
+                1408,
+                1468
+              ]
+            }
+          },
+          "token": {
+            "quote": {
+              "$span": [
+                1469,
+                1563
+              ]
+            }
+          },
+          "hype": {
+            "quote": {
+              "$span": [
+                1564,
+                1673
+              ]
+            }
+          },
+          "wake": {
+            "quote": {
+              "$span": [
+                1674,
+                1710
+              ]
+            }
+          },
+          "aware": {
+            "quote": {
+              "$span": [
+                1711,
+                1845
+              ]
+            }
+          },
+          "writer": {
+            "quote": {
+              "$span": [
+                1846,
+                1921
+              ]
+            }
+          },
+          "past": {
+            "quote": {
+              "$span": [
+                1922,
+                2085
+              ]
+            }
+          },
+          "open": {
+            "quote": {
+              "$span": [
+                2086,
+                2166
+              ]
+            }
+          },
+          "experts": {
+            "quote": {
+              "$span": [
+                2167,
+                2282
+              ]
+            }
+          },
+          "legacy": {
+            "quote": {
+              "$span": [
+                2283,
+                2412
+              ]
+            }
+          },
+          "ride": {
+            "quote": {
+              "$span": [
+                2413,
+                2494
+              ]
+            }
+          },
+          "scaling": {
+            "origin": "reconstructed",
+            "proposition": "The planned increases in compute will sustain rapid gains in machine reasoning."
+          }
+        },
+        "steps": {
+          "pace": {
+            "premises": [
+              "talk"
+            ],
+            "conclusion": "plans"
+          },
+          "scale": {
+            "premises": [
+              "talk",
+              "plans"
+            ],
+            "conclusion": "industry"
+          },
+          "procure": {
+            "premises": [
+              "power"
+            ],
+            "conclusion": "industry"
+          },
+          "build": {
+            "premises": [
+              "industry"
+            ],
+            "conclusion": "grid"
+          },
+          "mobilize": {
+            "premises": [
+              "industry",
+              "reason"
+            ],
+            "conclusion": "race"
+          },
+          "near": {
+            "premises": [
+              "reason",
+              "plans"
+            ],
+            "conclusion": "grads",
+            "backing": [
+              "scaling"
+            ]
+          },
+          "trend": {
+            "premises": [
+              "grads",
+              "grid"
+            ],
+            "conclusion": "super",
+            "backing": [
+              "scaling"
+            ]
+          },
+          "stakes": {
+            "premises": [
+              "race",
+              "super"
+            ],
+            "conclusion": "project"
+          },
+          "rivalry": {
+            "premises": [
+              "project"
+            ],
+            "conclusion": "ccp"
+          },
+          "discount": {
+            "premises": [
+              "token"
+            ],
+            "conclusion": "hype"
+          },
+          "analysts": {
+            "premises": [
+              "peak"
+            ],
+            "conclusion": "few"
+          },
+          "pundits": {
+            "premises": [
+              "hype"
+            ],
+            "conclusion": "few"
+          },
+          "scarcity": {
+            "premises": [
+              "aware"
+            ],
+            "conclusion": "few"
+          },
+          "record": {
+            "premises": [
+              "past"
+            ],
+            "conclusion": "aware"
+          },
+          "access": {
+            "premises": [
+              "experts"
+            ],
+            "conclusion": "aware"
+          },
+          "location": {
+            "premises": [
+              "aware"
+            ],
+            "conclusion": "sf"
+          },
+          "signal": {
+            "premises": [
+              "talk",
+              "industry"
+            ],
+            "conclusion": "sf"
+          },
+          "visible": {
+            "premises": [
+              "grads"
+            ],
+            "conclusion": "wake"
+          },
+          "impact": {
+            "premises": [
+              "super"
+            ],
+            "conclusion": "ride"
+          },
+          "conflict": {
+            "premises": [
+              "ccp"
+            ],
+            "conclusion": "ride"
+          },
+          "change": {
+            "premises": [
+              "industry",
+              "grid"
+            ],
+            "conclusion": "ride"
+          },
+          "unclear": {
+            "premises": [
+              "open"
+            ],
+            "conclusion": "legacy"
+          }
+        },
+        "objections": {
+          "slow": {
+            "by": "peak",
+            "kind": "rebut",
+            "target": "grid"
+          },
+          "limits": {
+            "by": "token",
+            "kind": "rebut",
+            "target": "reason"
+          },
+          "reply": {
+            "by": "reason",
+            "kind": "rebut",
+            "target": "token"
+          },
+          "ordinary": {
+            "by": "hype",
+            "kind": "rebut",
+            "target": "super"
+          },
+          "caution": {
+            "by": "open",
+            "kind": "undercut",
+            "target": "record"
+          }
+        }
+      }
+    },
+    "M": {
+      "prompt_sha256": "fc94ece5d70df503507cd56a10f2c2f5392727a5e7f3fa2dd7d236610a4930fd",
+      "answer_sha256": "15e3dab1d7e6b27450b73777c2ecc6beb1071ec19e66288e96867fcce7e38172",
+      "answer": {
+        "modalities": {
+          "peak": {
+            "cue": {
+              "$span": [
+                621,
+                626
+              ]
+            },
+            "modality": "possible"
+          },
+          "aware": {
+            "cue": {
+              "$span": [
+                1736,
+                1743
+              ]
+            },
+            "modality": "possible"
+          },
+          "legacy": {
+            "cue": {
+              "$span": [
+                2283,
+                2290
+              ]
+            },
+            "modality": "possible"
+          }
+        }
+      }
+    }
+  }
+}

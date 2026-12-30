@@ -1,0 +1,4819 @@
+{
+  "cases": [
+    {
+      "key": "base",
+      "name": "One shortest route",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [
+          "fastRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    },
+    {
+      "key": "delay",
+      "name": "The final tasks delay automation",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "lag",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "lastMile",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "recover",
+      "name": "Later models finish the job",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "finish",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "lag",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "conditional",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "lastMile",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [
+          "staged"
+        ],
+        "super": [
+          "gradualRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    },
+    {
+      "key": "no_upgrade",
+      "name": "Keep catch-up possible without endorsing the forecast",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "finish",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "lag",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [
+        "gradualRoute"
+      ],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "conditional",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "lastMile",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [
+          "staged"
+        ],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "no_agents",
+      "name": "Models remain expert chatbots",
+      "grants": [
+        "boards",
+        "breakout",
+        "chatOnly",
+        "chips",
+        "danger",
+        "feedback",
+        "finish",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "lag",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "unsupported",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "limitedAgency",
+        "lastMile",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "wait",
+      "name": "Experiments must wait for compute",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual",
+        "wait"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "unsupported",
+        "fast": "unsupported",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "experimentBottleneck"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [],
+        "fast": [],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "economize",
+      "name": "Smaller, better chosen experiments ease the constraint",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "selectivity",
+        "smallTests",
+        "tools",
+        "trend",
+        "virtual",
+        "wait"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "betterUse",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [
+          "fastRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    },
+    {
+      "key": "harder",
+      "name": "More research only maintains progress",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "harder",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "defeated",
+        "fast": "unsupported",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "noAcceleration"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [],
+        "fast": [],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "capacity",
+      "name": "Extra research outpaces diminishing returns",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "harder",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "staff",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "beyondMaintenance",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [
+          "fastRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    },
+    {
+      "key": "no_compression",
+      "name": "Withdraw the inference from copies to research speed",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [
+        "multiplyEffort"
+      ],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "unsupported",
+        "fast": "unsupported",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [],
+        "fast": [],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "no_project",
+      "name": "Withdraw the forecast of a government project",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [
+        "stateResponse"
+      ],
+      "targets": {
+        "agents": "conditional",
+        "agi": "conditional",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [
+          "researcher"
+        ],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [
+          "fastRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "no_2027",
+      "name": "Withdraw the inference to a 2027 researcher",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [
+        "researcher"
+      ],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "bypass_2027",
+      "name": "Allow the staged route without the 2027 inference",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "finish",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "lag",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [
+        "researcher"
+      ],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "conditional",
+        "super": "conditional",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "lastMile",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [
+          "staged"
+        ],
+        "super": [
+          "gradualRoute"
+        ],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    },
+    {
+      "key": "data_wall",
+      "name": "Data availability binds",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "precedent",
+        "preparation",
+        "price",
+        "repetition",
+        "returns",
+        "sales",
+        "scaling",
+        "scarcity",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "dataWall",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "stalled_reply",
+      "name": "Add practice while the research premise is withheld",
+      "grants": [
+        "boards",
+        "breakout",
+        "chips",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "institutions",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "practice",
+        "precedent",
+        "preparation",
+        "price",
+        "repetition",
+        "returns",
+        "sales",
+        "scaling",
+        "scarcity",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "unsupported",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "dataWall",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [],
+        "lead": [
+          "safety"
+        ],
+        "project": [],
+        "projectNeed": [
+          "accountability"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "all",
+      "name": "Every eligible starting claim, including objections",
+      "grants": [
+        "alternative",
+        "boards",
+        "breakout",
+        "capacityChina",
+        "chatOnly",
+        "chips",
+        "coalition",
+        "competition",
+        "danger",
+        "empirical",
+        "exclusive",
+        "experience",
+        "feedback",
+        "finish",
+        "friction",
+        "gas",
+        "giant",
+        "gulf",
+        "harder",
+        "headroom",
+        "institutions",
+        "lag",
+        "leadTime",
+        "lockIn",
+        "margin",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "planned",
+        "practice",
+        "precedent",
+        "preparation",
+        "pressure",
+        "price",
+        "repetition",
+        "retention",
+        "returns",
+        "sales",
+        "scaling",
+        "scarcity",
+        "seizure",
+        "selectivity",
+        "smallTests",
+        "spies",
+        "staff",
+        "tacit",
+        "theft",
+        "tools",
+        "trend",
+        "virtual",
+        "wait",
+        "weakLabs"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "unsupported",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "unsupported",
+        "super": "unsupported",
+        "secure": "conditional",
+        "lead": "conditional",
+        "project": "unsupported",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "unsupported"
+      },
+      "active": [
+        "dataWall",
+        "limitedAgency",
+        "betterUse",
+        "beyondMaintenance",
+        "lastMile",
+        "nationalReturn",
+        "localExpertise",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [],
+        "super": [],
+        "secure": [
+          "protectRecipes"
+        ],
+        "lead": [
+          "freedom",
+          "safety",
+          "safetyMargin"
+        ],
+        "project": [],
+        "projectNeed": [
+          "securityAlone",
+          "accountability",
+          "governSafety",
+          "mobilize"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": []
+      }
+    },
+    {
+      "key": "both_relieved",
+      "name": "Remove the chatbot limit and one basis for a data ceiling",
+      "grants": [
+        "alternative",
+        "boards",
+        "breakout",
+        "capacityChina",
+        "chips",
+        "coalition",
+        "competition",
+        "danger",
+        "empirical",
+        "exclusive",
+        "experience",
+        "feedback",
+        "finish",
+        "friction",
+        "gas",
+        "giant",
+        "gulf",
+        "harder",
+        "headroom",
+        "institutions",
+        "lag",
+        "leadTime",
+        "lockIn",
+        "margin",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "planned",
+        "practice",
+        "precedent",
+        "preparation",
+        "pressure",
+        "price",
+        "repetition",
+        "retention",
+        "returns",
+        "sales",
+        "scaling",
+        "seizure",
+        "selectivity",
+        "smallTests",
+        "spies",
+        "staff",
+        "tacit",
+        "theft",
+        "tools",
+        "trend",
+        "virtual",
+        "wait",
+        "weakLabs"
+      ],
+      "withdrawn_steps": [],
+      "targets": {
+        "agents": "conditional",
+        "agi": "unsupported",
+        "copies": "conditional",
+        "decade": "conditional",
+        "fast": "conditional",
+        "gradual": "conditional",
+        "super": "conditional",
+        "secure": "conditional",
+        "lead": "conditional",
+        "project": "conditional",
+        "projectNeed": "conditional",
+        "defense": "conditional",
+        "realism": "conditional"
+      },
+      "active": [
+        "betterUse",
+        "beyondMaintenance",
+        "lastMile",
+        "nationalReturn",
+        "localExpertise",
+        "tooFast"
+      ],
+      "via": {
+        "agents": [
+          "agency"
+        ],
+        "agi": [],
+        "copies": [
+          "inference"
+        ],
+        "decade": [
+          "multiplyEffort"
+        ],
+        "fast": [
+          "takeoff"
+        ],
+        "gradual": [
+          "staged"
+        ],
+        "super": [
+          "gradualRoute"
+        ],
+        "secure": [
+          "protectRecipes"
+        ],
+        "lead": [
+          "freedom",
+          "safety",
+          "safetyMargin"
+        ],
+        "project": [
+          "stateResponse"
+        ],
+        "projectNeed": [
+          "securityAlone",
+          "accountability",
+          "governSafety",
+          "mobilize"
+        ],
+        "defense": [
+          "layers"
+        ],
+        "realism": [
+          "prepareNow"
+        ]
+      }
+    }
+  ],
+  "pairs": {
+    "super/agi": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "finish",
+              "gas",
+              "headroom",
+              "lag",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "headroom",
+                "investment",
+                "jump",
+                "lag",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "multiplyEffort",
+                "staged",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "finish",
+              "gas",
+              "headroom",
+              "lag",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "gradualRoute",
+              "inference",
+              "multiplyEffort",
+              "staged",
+              "takeoff"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "headroom",
+                "investment",
+                "jump",
+                "lag",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "multiplyEffort",
+                "staged",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "super/decade": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "super/fast": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "super/agents": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "super/lag": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "finish",
+              "gas",
+              "headroom",
+              "lag",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "headroom",
+                "investment",
+                "jump",
+                "lag",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "multiplyEffort",
+                "staged",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "finish",
+              "gas",
+              "headroom",
+              "lag",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "gradualRoute",
+              "inference",
+              "multiplyEffort",
+              "staged",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "headroom",
+                "investment",
+                "jump",
+                "lag",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "multiplyEffort",
+                "staged",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "takeoff"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "price",
+                "returns",
+                "sales",
+                "scaling",
+                "super",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "multiplyEffort",
+                "researcher",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "project/super": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "chips",
+                "compute",
+                "consensus",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "investment",
+                "jump",
+                "militaryTech",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "precedent",
+                "price",
+                "project",
+                "returns",
+                "sales",
+                "scaling",
+                "tools",
+                "trend"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "inference",
+                "militaryEdge",
+                "multiplyEffort",
+                "recognition",
+                "stateResponse",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "chips",
+                "compute",
+                "consensus",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "investment",
+                "jump",
+                "militaryTech",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "precedent",
+                "price",
+                "project",
+                "returns",
+                "sales",
+                "scaling",
+                "tools",
+                "trend"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "inference",
+                "militaryEdge",
+                "multiplyEffort",
+                "recognition",
+                "stateResponse",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "militaryEdge",
+              "multiplyEffort",
+              "recognition",
+              "researcher",
+              "stateResponse",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "chips",
+                "compute",
+                "consensus",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "investment",
+                "jump",
+                "militaryTech",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "precedent",
+                "price",
+                "project",
+                "returns",
+                "sales",
+                "scaling",
+                "tools",
+                "trend"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "inference",
+                "militaryEdge",
+                "multiplyEffort",
+                "recognition",
+                "stateResponse",
+                "takeoff"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "inference",
+              "militaryEdge",
+              "multiplyEffort",
+              "recognition",
+              "stateResponse",
+              "takeoff"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "chips",
+                "compute",
+                "consensus",
+                "copies",
+                "decade",
+                "efficiency",
+                "fast",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "investment",
+                "jump",
+                "militaryTech",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "precedent",
+                "price",
+                "project",
+                "returns",
+                "sales",
+                "scaling",
+                "tools",
+                "trend"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "inference",
+                "militaryEdge",
+                "multiplyEffort",
+                "recognition",
+                "stateResponse",
+                "takeoff"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "secure/agi": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "leadTime",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "returns",
+              "sales",
+              "scaling",
+              "theft",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "efficiency",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "leadTime",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "returns",
+                "sales",
+                "scaling",
+                "secure",
+                "theft",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "protectWeights",
+                "researcher"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "pace",
+              "spies",
+              "weakLabs"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "efficiency",
+                "leak",
+                "pace",
+                "secrets",
+                "secure",
+                "spies",
+                "weakLabs"
+              ],
+              "steps": [
+                "algorithmValue",
+                "continueEfficiency",
+                "exposure",
+                "protectRecipes"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chips",
+              "gas",
+              "headroom",
+              "leadTime",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "returns",
+              "sales",
+              "scaling",
+              "theft",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "protectWeights",
+              "researcher"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "agi",
+                "chips",
+                "compute",
+                "efficiency",
+                "gas",
+                "headroom",
+                "investment",
+                "jump",
+                "leadTime",
+                "newScale",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "returns",
+                "sales",
+                "scaling",
+                "secure",
+                "theft",
+                "tools",
+                "trend",
+                "virtual"
+              ],
+              "steps": [
+                "addGains",
+                "agency",
+                "capacity",
+                "compare",
+                "continueEfficiency",
+                "expandSpending",
+                "protectWeights",
+                "researcher"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "pace",
+              "spies",
+              "weakLabs"
+            ],
+            "steps": [
+              "algorithmValue",
+              "continueEfficiency",
+              "exposure",
+              "protectRecipes"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "efficiency",
+                "leak",
+                "pace",
+                "secrets",
+                "secure",
+                "spies",
+                "weakLabs"
+              ],
+              "steps": [
+                "algorithmValue",
+                "continueEfficiency",
+                "exposure",
+                "protectRecipes"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lead/super": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "breakout",
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "breakout",
+                "lead",
+                "peaceDeal",
+                "stability",
+                "treaty"
+              ],
+              "steps": [
+                "cheat",
+                "safety",
+                "stableOrder"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "breakout",
+              "peaceDeal"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "breakout",
+                "lead",
+                "peaceDeal",
+                "stability",
+                "treaty"
+              ],
+              "steps": [
+                "cheat",
+                "safety",
+                "stableOrder"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "breakout",
+              "chips",
+              "gas",
+              "headroom",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "multiplyEffort",
+              "researcher",
+              "safety",
+              "stableOrder",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "breakout",
+                "lead",
+                "peaceDeal",
+                "stability",
+                "treaty"
+              ],
+              "steps": [
+                "cheat",
+                "safety",
+                "stableOrder"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "breakout",
+              "peaceDeal"
+            ],
+            "steps": [
+              "cheat",
+              "safety",
+              "stableOrder"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "breakout",
+                "lead",
+                "peaceDeal",
+                "stability",
+                "treaty"
+              ],
+              "steps": [
+                "cheat",
+                "safety",
+                "stableOrder"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "projectNeed/project": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "boards",
+                "command",
+                "gulf",
+                "institutions",
+                "militaryTech",
+                "projectNeed"
+              ],
+              "steps": [
+                "accountability",
+                "legitimacy",
+                "militaryEdge"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "boards",
+              "gulf",
+              "institutions",
+              "militaryTech"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "boards",
+                "command",
+                "gulf",
+                "institutions",
+                "militaryTech",
+                "projectNeed"
+              ],
+              "steps": [
+                "accountability",
+                "legitimacy",
+                "militaryEdge"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "chips",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "precedent",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "compare",
+              "continueEfficiency",
+              "expandSpending",
+              "inference",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "recognition",
+              "stateResponse",
+              "takeoff"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "boards",
+                "command",
+                "gulf",
+                "institutions",
+                "militaryTech",
+                "projectNeed"
+              ],
+              "steps": [
+                "accountability",
+                "legitimacy",
+                "militaryEdge"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "boards",
+              "gulf",
+              "institutions",
+              "militaryTech"
+            ],
+            "steps": [
+              "accountability",
+              "legitimacy",
+              "militaryEdge"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "boards",
+                "command",
+                "gulf",
+                "institutions",
+                "militaryTech",
+                "projectNeed"
+              ],
+              "steps": [
+                "accountability",
+                "legitimacy",
+                "militaryEdge"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "realism/super": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "controlGap",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "layers",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "prepareNow",
+              "recognition",
+              "researcher",
+              "safety",
+              "stableOrder",
+              "stateResponse",
+              "supervision",
+              "takeoff",
+              "timing"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "realism/project": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "controlGap",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "layers",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "prepareNow",
+              "recognition",
+              "researcher",
+              "safety",
+              "stableOrder",
+              "stateResponse",
+              "supervision",
+              "takeoff",
+              "timing"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "realism/agi": {
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "finish",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "lag",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lag",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "safety",
+                "stableOrder",
+                "staged",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "controlGap",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "layers",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "prepareNow",
+              "recognition",
+              "researcher",
+              "safety",
+              "stableOrder",
+              "stateResponse",
+              "supervision",
+              "takeoff",
+              "timing"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "finish",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "lag",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "controlGap",
+              "expandSpending",
+              "gradualRoute",
+              "inference",
+              "layers",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "prepareNow",
+              "recognition",
+              "safety",
+              "stableOrder",
+              "staged",
+              "stateResponse",
+              "supervision",
+              "takeoff",
+              "timing"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "finish",
+                "fleet",
+                "gain",
+                "gas",
+                "gradual",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lag",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "gradualRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "safety",
+                "stableOrder",
+                "staged",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "realism/decade": {
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "boards",
+              "breakout",
+              "chips",
+              "danger",
+              "feedback",
+              "gas",
+              "gulf",
+              "headroom",
+              "institutions",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "precedent",
+              "preparation",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "tools",
+              "trend",
+              "virtual"
+            ],
+            "steps": [
+              "accountability",
+              "addGains",
+              "agency",
+              "algorithmScale",
+              "buildFleet",
+              "capacity",
+              "cheat",
+              "compare",
+              "continueEfficiency",
+              "controlGap",
+              "expandSpending",
+              "fastRoute",
+              "inference",
+              "layers",
+              "legitimacy",
+              "militaryEdge",
+              "multiplyEffort",
+              "prepareNow",
+              "recognition",
+              "researcher",
+              "safety",
+              "stableOrder",
+              "stateResponse",
+              "supervision",
+              "takeoff",
+              "timing"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "agents",
+                "agi",
+                "boards",
+                "breakout",
+                "chips",
+                "command",
+                "compute",
+                "consensus",
+                "copies",
+                "danger",
+                "decade",
+                "defense",
+                "earlier",
+                "efficiency",
+                "fast",
+                "feedback",
+                "fleet",
+                "gain",
+                "gas",
+                "gulf",
+                "headroom",
+                "institutions",
+                "investment",
+                "jump",
+                "lead",
+                "militaryTech",
+                "newScale",
+                "opaque",
+                "pace",
+                "pastJump",
+                "pastScale",
+                "peaceDeal",
+                "precedent",
+                "preparation",
+                "price",
+                "project",
+                "projectNeed",
+                "realism",
+                "returns",
+                "rlhf",
+                "sales",
+                "scaling",
+                "stability",
+                "super",
+                "tools",
+                "treaty",
+                "trend",
+                "trust",
+                "virtual"
+              ],
+              "steps": [
+                "accountability",
+                "addGains",
+                "agency",
+                "algorithmScale",
+                "buildFleet",
+                "capacity",
+                "cheat",
+                "compare",
+                "continueEfficiency",
+                "controlGap",
+                "expandSpending",
+                "fastRoute",
+                "inference",
+                "layers",
+                "legitimacy",
+                "militaryEdge",
+                "multiplyEffort",
+                "prepareNow",
+                "recognition",
+                "researcher",
+                "safety",
+                "stableOrder",
+                "stateResponse",
+                "supervision",
+                "takeoff",
+                "timing"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "minimum_removals_from_all": [
+    "chatOnly",
+    "repetition"
+  ],
+  "necessary_removals_from_all": [
+    "chatOnly"
+  ],
+  "challenge_panel": {
+    "toggles": [
+      "chatOnly",
+      "lag",
+      "finish",
+      "wait",
+      "selectivity",
+      "smallTests",
+      "harder",
+      "staff",
+      "scarcity",
+      "repetition"
+    ],
+    "base": [
+      "boards",
+      "breakout",
+      "chips",
+      "danger",
+      "feedback",
+      "gas",
+      "gulf",
+      "headroom",
+      "institutions",
+      "militaryTech",
+      "opaque",
+      "pace",
+      "pastJump",
+      "pastScale",
+      "peaceDeal",
+      "precedent",
+      "preparation",
+      "price",
+      "returns",
+      "sales",
+      "scaling",
+      "tools",
+      "trend",
+      "virtual"
+    ],
+    "cases": 1024,
+    "accepted": {
+      "agents": 512,
+      "agi": 192,
+      "copies": 1024,
+      "decade": 480,
+      "fast": 480,
+      "gradual": 45,
+      "super": 135,
+      "secure": 0,
+      "lead": 1024,
+      "project": 180,
+      "projectNeed": 1024,
+      "defense": 1024,
+      "realism": 135
+    },
+    "super_without_agi": 45
+  }
+}

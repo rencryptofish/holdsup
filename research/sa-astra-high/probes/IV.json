@@ -1,0 +1,1413 @@
+{
+  "A": {
+    "state/project": {
+      "target": "security_domain",
+      "condition": "project_by_28",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "board_failure",
+              "china_effort",
+              "delayed_launch",
+              "policy_shift",
+              "transformative_power"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "board_failure",
+                "china_effort",
+                "consensus",
+                "crisis_recognized",
+                "defense_project",
+                "delayed_launch",
+                "further_leaps",
+                "imminent",
+                "military_shift",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "policy_shift",
+                "project_by_28",
+                "reshape_forces",
+                "security_domain",
+                "startup_unfit",
+                "state_steps_in",
+                "strategic_rivalry",
+                "transformative_power",
+                "wake_up",
+                "washington_alarm",
+                "window_opens"
+              ],
+              "steps": [
+                "approach",
+                "arms_race",
+                "command_failure",
+                "dated_prediction",
+                "defense_priority",
+                "emergency_response",
+                "exception",
+                "fear_in_dc",
+                "forecast_date",
+                "later_progress",
+                "military_integration",
+                "operational_ties",
+                "organized_effort",
+                "political_response",
+                "public_shift",
+                "recognize_race",
+                "strategic_stakes",
+                "visible_progress",
+                "wartime_analogy",
+                "weapons_shift"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "board_failure",
+              "countermeasures"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "board_failure",
+                "countermeasures",
+                "defense_project",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "security_domain",
+                "startup_unfit",
+                "state_steps_in"
+              ],
+              "steps": [
+                "command_failure",
+                "defense_priority",
+                "exception",
+                "operational_ties",
+                "organized_effort",
+                "political_response",
+                "protect_deterrent"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "board_failure",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "policy_shift"
+            ],
+            "steps": [
+              "approach",
+              "command_failure",
+              "command_requirement",
+              "dated_prediction",
+              "fear_in_dc",
+              "forecast_date",
+              "later_progress",
+              "organized_effort",
+              "public_command",
+              "public_shift",
+              "see_emergency",
+              "visible_progress",
+              "warning",
+              "wartime_analogy"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "board_failure",
+                "consensus",
+                "crisis_recognized",
+                "delayed_launch",
+                "democratic_control",
+                "demos",
+                "further_leaps",
+                "imminent",
+                "military_recognition",
+                "need_government",
+                "only_response",
+                "policy_shift",
+                "project_by_28",
+                "security_domain",
+                "startup_unfit",
+                "state_command",
+                "wake_up",
+                "washington_alarm",
+                "window_opens"
+              ],
+              "steps": [
+                "approach",
+                "command_failure",
+                "command_requirement",
+                "dated_prediction",
+                "fear_in_dc",
+                "forecast_date",
+                "later_progress",
+                "organized_effort",
+                "public_command",
+                "public_shift",
+                "see_emergency",
+                "visible_progress",
+                "warning",
+                "wartime_analogy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "board_failure",
+              "countermeasures"
+            ],
+            "steps": [
+              "command_failure",
+              "defense_priority",
+              "exception",
+              "operational_ties",
+              "organized_effort",
+              "political_response",
+              "protect_deterrent"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "board_failure",
+                "countermeasures",
+                "defense_project",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "security_domain",
+                "startup_unfit",
+                "state_steps_in"
+              ],
+              "steps": [
+                "command_failure",
+                "defense_priority",
+                "exception",
+                "operational_ties",
+                "organized_effort",
+                "political_response",
+                "protect_deterrent"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "project/state": {
+      "target": "project_by_28",
+      "condition": "security_domain",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "board_failure",
+              "china_effort",
+              "delayed_launch",
+              "policy_shift",
+              "transformative_power"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "board_failure",
+                "china_effort",
+                "consensus",
+                "crisis_recognized",
+                "defense_project",
+                "delayed_launch",
+                "further_leaps",
+                "imminent",
+                "military_shift",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "policy_shift",
+                "project_by_28",
+                "reshape_forces",
+                "startup_unfit",
+                "strategic_rivalry",
+                "transformative_power",
+                "wake_up",
+                "washington_alarm",
+                "window_opens"
+              ],
+              "steps": [
+                "approach",
+                "arms_race",
+                "command_failure",
+                "defense_priority",
+                "exception",
+                "fear_in_dc",
+                "forecast_date",
+                "later_progress",
+                "military_integration",
+                "organized_effort",
+                "public_shift",
+                "recognize_race",
+                "strategic_stakes",
+                "visible_progress",
+                "wartime_analogy",
+                "weapons_shift"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "board_failure",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "policy_shift"
+            ],
+            "steps": [
+              "approach",
+              "command_failure",
+              "command_requirement",
+              "dated_prediction",
+              "fear_in_dc",
+              "forecast_date",
+              "later_progress",
+              "organized_effort",
+              "public_command",
+              "public_shift",
+              "see_emergency",
+              "visible_progress",
+              "warning",
+              "wartime_analogy"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "board_failure",
+                "consensus",
+                "crisis_recognized",
+                "delayed_launch",
+                "democratic_control",
+                "demos",
+                "further_leaps",
+                "imminent",
+                "military_recognition",
+                "need_government",
+                "only_response",
+                "policy_shift",
+                "project_by_28",
+                "startup_unfit",
+                "state_command",
+                "wake_up",
+                "washington_alarm",
+                "window_opens"
+              ],
+              "steps": [
+                "approach",
+                "command_failure",
+                "command_requirement",
+                "fear_in_dc",
+                "forecast_date",
+                "later_progress",
+                "organized_effort",
+                "public_command",
+                "public_shift",
+                "see_emergency",
+                "visible_progress",
+                "warning",
+                "wartime_analogy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agents",
+              "board_failure",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "policy_shift"
+            ],
+            "steps": [
+              "approach",
+              "command_failure",
+              "command_requirement",
+              "fear_in_dc",
+              "forecast_date",
+              "later_progress",
+              "organized_effort",
+              "public_command",
+              "public_shift",
+              "see_emergency",
+              "visible_progress",
+              "warning",
+              "wartime_analogy"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "board_failure",
+                "consensus",
+                "crisis_recognized",
+                "delayed_launch",
+                "democratic_control",
+                "demos",
+                "further_leaps",
+                "imminent",
+                "military_recognition",
+                "need_government",
+                "only_response",
+                "policy_shift",
+                "project_by_28",
+                "startup_unfit",
+                "state_command",
+                "wake_up",
+                "washington_alarm",
+                "window_opens"
+              ],
+              "steps": [
+                "approach",
+                "command_failure",
+                "command_requirement",
+                "fear_in_dc",
+                "forecast_date",
+                "later_progress",
+                "organized_effort",
+                "public_command",
+                "public_shift",
+                "see_emergency",
+                "visible_progress",
+                "warning",
+                "wartime_analogy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/private": {
+      "target": "security_domain",
+      "condition": "startup_unfit",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "board_failure",
+              "countermeasures"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "board_failure",
+                "countermeasures",
+                "defense_project",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "security_domain",
+                "startup_unfit",
+                "state_steps_in"
+              ],
+              "steps": [
+                "command_failure",
+                "defense_priority",
+                "exception",
+                "operational_ties",
+                "organized_effort",
+                "political_response",
+                "protect_deterrent"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "countermeasures",
+              "fog",
+              "incentives",
+              "unproven"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "countermeasures",
+                "defense_project",
+                "fog",
+                "hard_choices",
+                "incentives",
+                "only_response",
+                "race",
+                "relative_risk",
+                "safety_needs_state",
+                "security_domain",
+                "state_steps_in",
+                "unproven"
+              ],
+              "steps": [
+                "commercial_pressure",
+                "compare_options",
+                "crisis_judgment",
+                "operational_ties",
+                "political_response",
+                "protect_deterrent",
+                "safety_requirement",
+                "safety_response"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "board_failure",
+              "countermeasures"
+            ],
+            "steps": [
+              "command_failure",
+              "defense_priority",
+              "exception",
+              "operational_ties",
+              "organized_effort",
+              "political_response",
+              "protect_deterrent"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "board_failure",
+                "countermeasures",
+                "defense_project",
+                "national_emergency",
+                "need_government",
+                "only_response",
+                "security_domain",
+                "startup_unfit",
+                "state_steps_in"
+              ],
+              "steps": [
+                "command_failure",
+                "defense_priority",
+                "exception",
+                "operational_ties",
+                "organized_effort",
+                "political_response",
+                "protect_deterrent"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "coordination",
+              "countermeasures",
+              "incentives",
+              "safety_stakes"
+            ],
+            "steps": [
+              "collective_pause",
+              "commercial_pressure",
+              "operational_ties",
+              "political_response",
+              "protect_deterrent",
+              "safety_requirement"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "coordination",
+                "countermeasures",
+                "defense_project",
+                "incentives",
+                "only_response",
+                "race",
+                "safety_needs_state",
+                "safety_stakes",
+                "security_domain",
+                "state_steps_in"
+              ],
+              "steps": [
+                "collective_pause",
+                "commercial_pressure",
+                "operational_ties",
+                "political_response",
+                "protect_deterrent",
+                "safety_requirement"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/desirable": {
+      "target": "security_domain",
+      "condition": null
+    }
+  },
+  "B": {
+    "state/project": {
+      "target": "securityPrimacy",
+      "condition": "projectBy28",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "bombEvidence",
+              "chinaRace",
+              "laterAgents",
+              "manhattan"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "bombEvidence",
+                "chinaRace",
+                "consensus",
+                "imminent",
+                "laterAgents",
+                "manhattan",
+                "projectBy28",
+                "securityPrimacy",
+                "urgency"
+              ],
+              "steps": [
+                "datedForecast",
+                "fallbackSignal",
+                "forecastDate",
+                "rivalPressure",
+                "scientificParallel"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defend"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "bombEvidence",
+              "chinaRace",
+              "laterAgents",
+              "manhattan"
+            ],
+            "steps": [
+              "datedForecast",
+              "fallbackSignal",
+              "forecastDate",
+              "rivalPressure",
+              "scientificParallel"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "bombEvidence",
+                "chinaRace",
+                "consensus",
+                "imminent",
+                "laterAgents",
+                "manhattan",
+                "projectBy28",
+                "securityPrimacy",
+                "urgency"
+              ],
+              "steps": [
+                "datedForecast",
+                "fallbackSignal",
+                "forecastDate",
+                "rivalPressure",
+                "scientificParallel"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defend"
+            ],
+            "steps": [
+              "countermeasures",
+              "defensePrimacy"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "project/state": {
+      "target": "projectBy28",
+      "condition": "securityPrimacy",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "bombEvidence",
+              "chinaRace",
+              "laterAgents",
+              "manhattan"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "bombEvidence",
+                "chinaRace",
+                "consensus",
+                "imminent",
+                "laterAgents",
+                "manhattan",
+                "projectBy28",
+                "urgency"
+              ],
+              "steps": [
+                "fallbackSignal",
+                "forecastDate",
+                "rivalPressure",
+                "scientificParallel"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "bombEvidence",
+              "chinaRace",
+              "laterAgents",
+              "manhattan"
+            ],
+            "steps": [
+              "datedForecast",
+              "fallbackSignal",
+              "forecastDate",
+              "rivalPressure",
+              "scientificParallel"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "bombEvidence",
+                "chinaRace",
+                "consensus",
+                "imminent",
+                "laterAgents",
+                "manhattan",
+                "projectBy28",
+                "urgency"
+              ],
+              "steps": [
+                "fallbackSignal",
+                "forecastDate",
+                "rivalPressure",
+                "scientificParallel"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "bombEvidence",
+              "chinaRace",
+              "laterAgents",
+              "manhattan"
+            ],
+            "steps": [
+              "fallbackSignal",
+              "forecastDate",
+              "rivalPressure",
+              "scientificParallel"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "bombEvidence",
+                "chinaRace",
+                "consensus",
+                "imminent",
+                "laterAgents",
+                "manhattan",
+                "projectBy28",
+                "urgency"
+              ],
+              "steps": [
+                "fallbackSignal",
+                "forecastDate",
+                "rivalPressure",
+                "scientificParallel"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/private": {
+      "target": "securityPrimacy",
+      "condition": "startupLimits",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "defend",
+              "secureFacilities"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defend"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "defend",
+              "secureFacilities"
+            ],
+            "steps": [
+              "cannotSecure",
+              "countermeasures",
+              "defensePrimacy",
+              "requireInfrastructure",
+              "securityLimit"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defend"
+            ],
+            "steps": [
+              "countermeasures",
+              "defensePrimacy"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defend",
+                "defenseProject",
+                "securityPrimacy"
+              ],
+              "steps": [
+                "countermeasures",
+                "defensePrimacy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/desirable": {
+      "target": "securityPrimacy",
+      "condition": null
+    }
+  },
+  "C": {
+    "state/project": {
+      "target": "securityLead",
+      "condition": "by2728",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chinaEffort",
+              "covidResponse",
+              "demos",
+              "earlierShift",
+              "earlyLeaps",
+              "secureFacilities"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "by2728",
+                "chinaEffort",
+                "covidResponse",
+                "dcMood",
+                "demos",
+                "earlierShift",
+                "earlyLeaps",
+                "intelligenceHelp",
+                "lateSurge",
+                "lockdown",
+                "militaryImport",
+                "mobilization",
+                "nearHorizon",
+                "needState",
+                "noStartup",
+                "onlyResponse",
+                "politicalShift",
+                "privateSecurity",
+                "relativeRisk",
+                "secureFacilities",
+                "securityCase",
+                "securityLead",
+                "stolenWeights",
+                "theft"
+              ],
+              "steps": [
+                "covidAnalogy",
+                "covidLesson",
+                "datedForecast",
+                "earlyAlarm",
+                "espionageRisk",
+                "infrastructure",
+                "institutionalChoice",
+                "lostControl",
+                "pledgesInsufficient",
+                "preventLoss",
+                "privateGap",
+                "repeatShift",
+                "safetyMismatch",
+                "secureProject",
+                "securityMismatch",
+                "securitySuffices",
+                "stateSecurity",
+                "timetable",
+                "visibleProgress",
+                "warningShots"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defenses"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "britishReport",
+              "defenses",
+              "demos",
+              "earlierShift",
+              "earlyLeaps",
+              "startupLimits",
+              "usDelay"
+            ],
+            "steps": [
+              "countermeasures",
+              "datedForecast",
+              "defenseMismatch",
+              "earlyAlarm",
+              "institutionalChoice",
+              "repeatShift",
+              "stateDefense",
+              "timetable",
+              "visibleProgress",
+              "warningShots",
+              "wartimeAnalogy"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "britishReport",
+                "by2728",
+                "dcMood",
+                "defenseProject",
+                "defenses",
+                "demos",
+                "earlierShift",
+                "earlyLeaps",
+                "militaryImport",
+                "mobilization",
+                "nearHorizon",
+                "needState",
+                "noStartup",
+                "onlyResponse",
+                "politicalShift",
+                "securityLead",
+                "startupLimits",
+                "usDelay"
+              ],
+              "steps": [
+                "countermeasures",
+                "datedForecast",
+                "defenseMismatch",
+                "earlyAlarm",
+                "institutionalChoice",
+                "repeatShift",
+                "stateDefense",
+                "timetable",
+                "visibleProgress",
+                "warningShots",
+                "wartimeAnalogy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defenses"
+            ],
+            "steps": [
+              "countermeasures",
+              "defenseRole"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "project/state": {
+      "target": "by2728",
+      "condition": "securityLead",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "chinaEffort",
+              "covidResponse",
+              "demos",
+              "earlierShift",
+              "earlyLeaps",
+              "secureFacilities"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "by2728",
+                "chinaEffort",
+                "covidResponse",
+                "dcMood",
+                "demos",
+                "earlierShift",
+                "earlyLeaps",
+                "intelligenceHelp",
+                "lateSurge",
+                "lockdown",
+                "militaryImport",
+                "mobilization",
+                "nearHorizon",
+                "needState",
+                "noStartup",
+                "onlyResponse",
+                "politicalShift",
+                "privateSecurity",
+                "relativeRisk",
+                "secureFacilities",
+                "securityCase",
+                "stolenWeights",
+                "theft"
+              ],
+              "steps": [
+                "covidAnalogy",
+                "covidLesson",
+                "earlyAlarm",
+                "espionageRisk",
+                "infrastructure",
+                "institutionalChoice",
+                "lostControl",
+                "pledgesInsufficient",
+                "preventLoss",
+                "privateGap",
+                "repeatShift",
+                "safetyMismatch",
+                "secureProject",
+                "securityMismatch",
+                "securitySuffices",
+                "stateSecurity",
+                "timetable",
+                "visibleProgress",
+                "warningShots"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "britishReport",
+              "defenses",
+              "demos",
+              "earlierShift",
+              "earlyLeaps",
+              "startupLimits",
+              "usDelay"
+            ],
+            "steps": [
+              "countermeasures",
+              "datedForecast",
+              "defenseMismatch",
+              "earlyAlarm",
+              "institutionalChoice",
+              "repeatShift",
+              "stateDefense",
+              "timetable",
+              "visibleProgress",
+              "warningShots",
+              "wartimeAnalogy"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "britishReport",
+                "by2728",
+                "dcMood",
+                "defenseProject",
+                "defenses",
+                "demos",
+                "earlierShift",
+                "earlyLeaps",
+                "militaryImport",
+                "mobilization",
+                "nearHorizon",
+                "needState",
+                "noStartup",
+                "onlyResponse",
+                "politicalShift",
+                "startupLimits",
+                "usDelay"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseMismatch",
+                "earlyAlarm",
+                "institutionalChoice",
+                "repeatShift",
+                "stateDefense",
+                "timetable",
+                "visibleProgress",
+                "warningShots",
+                "wartimeAnalogy"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "britishReport",
+              "defenses",
+              "demos",
+              "earlierShift",
+              "earlyLeaps",
+              "startupLimits",
+              "usDelay"
+            ],
+            "steps": [
+              "countermeasures",
+              "defenseMismatch",
+              "earlyAlarm",
+              "institutionalChoice",
+              "repeatShift",
+              "stateDefense",
+              "timetable",
+              "visibleProgress",
+              "warningShots",
+              "wartimeAnalogy"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "britishReport",
+                "by2728",
+                "dcMood",
+                "defenseProject",
+                "defenses",
+                "demos",
+                "earlierShift",
+                "earlyLeaps",
+                "militaryImport",
+                "mobilization",
+                "nearHorizon",
+                "needState",
+                "noStartup",
+                "onlyResponse",
+                "politicalShift",
+                "startupLimits",
+                "usDelay"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseMismatch",
+                "earlyAlarm",
+                "institutionalChoice",
+                "repeatShift",
+                "stateDefense",
+                "timetable",
+                "visibleProgress",
+                "warningShots",
+                "wartimeAnalogy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/private": {
+      "target": "securityLead",
+      "condition": "noStartup",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "coup",
+              "defenses"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defenses"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "defenses",
+              "startupLimits"
+            ],
+            "steps": [
+              "countermeasures",
+              "defenseMismatch",
+              "defenseRole"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "defenses"
+            ],
+            "steps": [
+              "countermeasures",
+              "defenseRole"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "defenseProject",
+                "defenses",
+                "securityLead"
+              ],
+              "steps": [
+                "countermeasures",
+                "defenseRole"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "state/desirable": {
+      "target": "securityLead",
+      "condition": null
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "benchmark_revision": "905fae2cfc04b7faefc2b27f4e1e8410a57b258aa9bc10dfa04656b65e798fd6",
+  "predictions": {
+    "gallery": {
+      "thesis": "gallery",
+      "claims": {
+        "east": {
+          "proposition": "The east gate is open.",
+          "quote": "The east gate is open."
+        },
+        "west": {
+          "proposition": "The west gate is open.",
+          "quote": "The west gate is open."
+        },
+        "court": {
+          "proposition": "The courtyard is accessible.",
+          "quote": "The courtyard is accessible."
+        },
+        "lift": {
+          "proposition": "The lift works.",
+          "quote": "The lift works."
+        },
+        "gallery": {
+          "proposition": "The gallery can reopen.",
+          "quote": "The gallery can reopen."
+        }
+      },
+      "steps": {
+        "via_east": {
+          "premises": [
+            "east"
+          ],
+          "conclusion": "court"
+        },
+        "via_west": {
+          "premises": [
+            "west"
+          ],
+          "conclusion": "court"
+        },
+        "reopen": {
+          "premises": [
+            "court",
+            "lift"
+          ],
+          "conclusion": "gallery"
+        }
+      }
+    },
+    "market": {
+      "thesis": "trial",
+      "claims": {
+        "river": {
+          "proposition": "River Street has heavy foot traffic.",
+          "quote": "River Street has heavy foot traffic."
+        },
+        "elm": {
+          "proposition": "Elm Street has heavy foot traffic.",
+          "quote": "Elm Street has heavy foot traffic."
+        },
+        "trial": {
+          "proposition": "the market deserves a trial.",
+          "quote": "the market deserves a trial."
+        }
+      },
+      "steps": {
+        "river_path": {
+          "premises": [
+            "river"
+          ],
+          "conclusion": "trial"
+        },
+        "elm_path": {
+          "premises": [
+            "elm"
+          ],
+          "conclusion": "trial"
+        }
+      }
+    }
+  },
+  "uncertain": {
+    "market": [
+      "trial"
+    ]
+  }
+}

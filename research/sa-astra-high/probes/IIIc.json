@@ -1,0 +1,793 @@
+{
+  "A": {
+    "danger/solvable": {
+      "target": "derailment",
+      "condition": "solvable",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agentTrend",
+              "basicConstraints",
+              "businessModel",
+              "complexity",
+              "exploration",
+              "exposure",
+              "fast",
+              "feedback",
+              "pressure",
+              "steering"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agentTrend",
+                "basicConstraints",
+                "breakdown",
+                "businessModel",
+                "businessRisk",
+                "cannotPenalize",
+                "catastrophe",
+                "complexity",
+                "currentSuccess",
+                "derailment",
+                "exploration",
+                "exposure",
+                "fast",
+                "feedback",
+                "firstFailure",
+                "littleTime",
+                "longRun",
+                "noGuarantees",
+                "ousting",
+                "pressure",
+                "rapidBreak",
+                "selection",
+                "seriousRisk",
+                "stakesJump",
+                "steering",
+                "trialError",
+                "trustDependence",
+                "unsolved"
+              ],
+              "steps": [
+                "businessExample",
+                "compressedStakes",
+                "compressedTransition",
+                "criticalFailures",
+                "dangerousStrategies",
+                "lossOfControl",
+                "lostVisibility",
+                "missedViolations",
+                "missingSafeguards",
+                "noControlYet",
+                "noIteration",
+                "noPresumption",
+                "noWarning",
+                "raterGap",
+                "reinforcement",
+                "rushRisk",
+                "strategies",
+                "systemicDanger",
+                "workingExample"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agentTrend",
+              "basicConstraints",
+              "businessModel",
+              "changedMethods",
+              "complexity",
+              "exploration",
+              "exposure",
+              "fast",
+              "feedback",
+              "pressure",
+              "steering"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agentTrend",
+                "basicConstraints",
+                "breakdown",
+                "businessModel",
+                "businessRisk",
+                "cannotPenalize",
+                "catastrophe",
+                "complexity",
+                "currentSuccess",
+                "derailment",
+                "exploration",
+                "exposure",
+                "fast",
+                "feedback",
+                "firstFailure",
+                "littleTime",
+                "longRun",
+                "noGuarantees",
+                "ousting",
+                "pressure",
+                "rapidBreak",
+                "selection",
+                "seriousRisk",
+                "stakesJump",
+                "steering",
+                "trialError",
+                "trustDependence",
+                "unsolved"
+              ],
+              "steps": [
+                "businessExample",
+                "compressedStakes",
+                "compressedTransition",
+                "criticalFailures",
+                "dangerousStrategies",
+                "lossOfControl",
+                "lostVisibility",
+                "missedViolations",
+                "missingSafeguards",
+                "noControlYet",
+                "noIteration",
+                "noPresumption",
+                "noWarning",
+                "raterGap",
+                "reinforcement",
+                "rushRisk",
+                "strategies",
+                "systemicDanger",
+                "workingExample"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agentTrend",
+              "basicConstraints",
+              "businessModel",
+              "complexity",
+              "exploration",
+              "exposure",
+              "fast",
+              "feedback",
+              "pressure",
+              "steering"
+            ],
+            "steps": [
+              "businessExample",
+              "compressedStakes",
+              "compressedTransition",
+              "criticalFailures",
+              "dangerousStrategies",
+              "gradualScience",
+              "iterativeProspect",
+              "missedViolations",
+              "missingSafeguards",
+              "noControlYet",
+              "noIteration",
+              "noWarning",
+              "raterGap",
+              "reinforcement",
+              "repeatSuccess",
+              "rushRisk",
+              "strategies",
+              "workingExample"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agentTrend",
+                "basicConstraints",
+                "breakdown",
+                "businessModel",
+                "businessRisk",
+                "cannotPenalize",
+                "catastrophe",
+                "complexity",
+                "currentSuccess",
+                "derailment",
+                "exploration",
+                "exposure",
+                "fast",
+                "feedback",
+                "firstFailure",
+                "littleTime",
+                "noGuarantees",
+                "pressure",
+                "rapidBreak",
+                "selection",
+                "seriousRisk",
+                "stakesJump",
+                "steering",
+                "trialError",
+                "unsolved"
+              ],
+              "steps": [
+                "businessExample",
+                "compressedStakes",
+                "compressedTransition",
+                "criticalFailures",
+                "dangerousStrategies",
+                "missedViolations",
+                "missingSafeguards",
+                "noControlYet",
+                "noIteration",
+                "noWarning",
+                "raterGap",
+                "reinforcement",
+                "rushRisk",
+                "strategies",
+                "workingExample"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agentTrend",
+              "basicConstraints",
+              "businessModel",
+              "complexity",
+              "exploration",
+              "exposure",
+              "fast",
+              "feedback",
+              "pressure",
+              "steering"
+            ],
+            "steps": [
+              "businessExample",
+              "compressedStakes",
+              "compressedTransition",
+              "criticalFailures",
+              "dangerousStrategies",
+              "missedViolations",
+              "missingSafeguards",
+              "noControlYet",
+              "noIteration",
+              "noWarning",
+              "raterGap",
+              "reinforcement",
+              "rushRisk",
+              "strategies",
+              "workingExample"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agentTrend",
+                "basicConstraints",
+                "breakdown",
+                "businessModel",
+                "businessRisk",
+                "cannotPenalize",
+                "catastrophe",
+                "complexity",
+                "currentSuccess",
+                "derailment",
+                "exploration",
+                "exposure",
+                "fast",
+                "feedback",
+                "firstFailure",
+                "littleTime",
+                "noGuarantees",
+                "pressure",
+                "rapidBreak",
+                "selection",
+                "seriousRisk",
+                "stakesJump",
+                "steering",
+                "trialError",
+                "unsolved"
+              ],
+              "steps": [
+                "businessExample",
+                "compressedStakes",
+                "compressedTransition",
+                "criticalFailures",
+                "dangerousStrategies",
+                "missedViolations",
+                "missingSafeguards",
+                "noControlYet",
+                "noIteration",
+                "noWarning",
+                "raterGap",
+                "reinforcement",
+                "rushRisk",
+                "strategies",
+                "workingExample"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "solvable/oversight": {
+      "target": "solvable",
+      "condition": null
+    }
+  },
+  "B": {
+    "danger/solvable": {
+      "target": "danger",
+      "condition": "solvable",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "criticalSystems",
+              "flagBug",
+              "humanRatings",
+              "languages",
+              "manageable",
+              "opaqueWork",
+              "outLoud",
+              "profit",
+              "rapid",
+              "search",
+              "steering"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "abruptLoss",
+                "abruptStakes",
+                "agents",
+                "breakdown",
+                "catastrophe",
+                "criticalSystems",
+                "danger",
+                "firstFailure",
+                "humanRatings",
+                "learnedBehavior",
+                "littleTime",
+                "obedience",
+                "opaqueWork",
+                "profit",
+                "rapid",
+                "search",
+                "selection",
+                "severe",
+                "steering",
+                "takeover",
+                "trust",
+                "worksToday"
+              ],
+              "steps": [
+                "cannotAudit",
+                "cannotJudge",
+                "compressedTransition",
+                "currentSuccess",
+                "dangerousAccess",
+                "incentives",
+                "learnDeception",
+                "lossOfControl",
+                "lossOfSupervision",
+                "lostIterations",
+                "noWarning",
+                "rewardStrategies",
+                "stakesRise",
+                "systemicHarm",
+                "unreliableControl"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agents",
+              "criticalSystems",
+              "labRecord",
+              "pressure",
+              "profit",
+              "rapid",
+              "search"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "abruptStakes",
+                "agents",
+                "catastrophe",
+                "criticalSystems",
+                "danger",
+                "labRecord",
+                "learnedBehavior",
+                "pressure",
+                "profit",
+                "rapid",
+                "search",
+                "selection",
+                "severe",
+                "stumble",
+                "weakLeadership"
+              ],
+              "steps": [
+                "dangerousAccess",
+                "incentives",
+                "learnDeception",
+                "missWarning",
+                "rewardStrategies",
+                "stakesRise",
+                "uncheckedAdvance",
+                "unwilling"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "criticalSystems",
+              "flagBug",
+              "labRecord",
+              "languages",
+              "manageable",
+              "pressure",
+              "profit",
+              "rapid",
+              "search",
+              "steering",
+              "targeted"
+            ],
+            "steps": [
+              "combineBets",
+              "critiques",
+              "currentSuccess",
+              "dangerousAccess",
+              "detectLies",
+              "extendReach",
+              "helpForExperts",
+              "incentives",
+              "inspectRepresentations",
+              "learnDeception",
+              "missWarning",
+              "observedTransfer",
+              "precedent",
+              "rewardStrategies",
+              "stakesRise",
+              "technicalCase",
+              "uncheckedAdvance",
+              "unwilling"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "abruptStakes",
+                "agents",
+                "catastrophe",
+                "criticalSystems",
+                "danger",
+                "labRecord",
+                "learnedBehavior",
+                "pressure",
+                "profit",
+                "rapid",
+                "search",
+                "selection",
+                "severe",
+                "stumble",
+                "weakLeadership"
+              ],
+              "steps": [
+                "dangerousAccess",
+                "incentives",
+                "learnDeception",
+                "missWarning",
+                "rewardStrategies",
+                "stakesRise",
+                "uncheckedAdvance",
+                "unwilling"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agents",
+              "criticalSystems",
+              "labRecord",
+              "pressure",
+              "profit",
+              "rapid",
+              "search"
+            ],
+            "steps": [
+              "dangerousAccess",
+              "incentives",
+              "learnDeception",
+              "missWarning",
+              "rewardStrategies",
+              "stakesRise",
+              "uncheckedAdvance",
+              "unwilling"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "abruptStakes",
+                "agents",
+                "catastrophe",
+                "criticalSystems",
+                "danger",
+                "labRecord",
+                "learnedBehavior",
+                "pressure",
+                "profit",
+                "rapid",
+                "search",
+                "selection",
+                "severe",
+                "stumble",
+                "weakLeadership"
+              ],
+              "steps": [
+                "dangerousAccess",
+                "incentives",
+                "learnDeception",
+                "missWarning",
+                "rewardStrategies",
+                "stakesRise",
+                "uncheckedAdvance",
+                "unwilling"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "solvable/oversight": {
+      "target": "solvable",
+      "condition": null
+    }
+  },
+  "C": {
+    "danger/solvable": {
+      "target": "danger",
+      "condition": "solvable",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "complexity",
+              "incentives",
+              "iterative",
+              "profit",
+              "rapid",
+              "rlhf",
+              "steering",
+              "trial"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "blind",
+                "breakdown",
+                "complexity",
+                "danger",
+                "incentives",
+                "littleTime",
+                "profit",
+                "rapid",
+                "rlhf",
+                "serious",
+                "shortWindow",
+                "steering",
+                "success",
+                "trial",
+                "unpredictable"
+              ],
+              "steps": [
+                "abrupt",
+                "agentLearning",
+                "dependent",
+                "learnDeception",
+                "lostTime",
+                "noIteration",
+                "steerNow",
+                "unrateable"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agents",
+              "complexity",
+              "incentives",
+              "profit",
+              "rapid",
+              "rlhf",
+              "steering",
+              "trial"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "blind",
+                "breakdown",
+                "complexity",
+                "danger",
+                "incentives",
+                "littleTime",
+                "profit",
+                "rapid",
+                "rlhf",
+                "serious",
+                "shortWindow",
+                "steering",
+                "success",
+                "trial",
+                "unpredictable"
+              ],
+              "steps": [
+                "abrupt",
+                "agentLearning",
+                "dependent",
+                "learnDeception",
+                "lostTime",
+                "noIteration",
+                "steerNow",
+                "unrateable"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "agents",
+              "complexity",
+              "incentives",
+              "iterative",
+              "profit",
+              "rapid",
+              "rlhf",
+              "steering",
+              "trial"
+            ],
+            "steps": [
+              "abrupt",
+              "agentLearning",
+              "dependent",
+              "learnDeception",
+              "lostTime",
+              "noIteration",
+              "precedent",
+              "scientificRoute",
+              "steerNow",
+              "unrateable"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "blind",
+                "breakdown",
+                "complexity",
+                "danger",
+                "incentives",
+                "littleTime",
+                "profit",
+                "rapid",
+                "rlhf",
+                "serious",
+                "shortWindow",
+                "steering",
+                "success",
+                "trial",
+                "unpredictable"
+              ],
+              "steps": [
+                "abrupt",
+                "agentLearning",
+                "dependent",
+                "learnDeception",
+                "lostTime",
+                "noIteration",
+                "steerNow",
+                "unrateable"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "agents",
+              "complexity",
+              "incentives",
+              "profit",
+              "rapid",
+              "rlhf",
+              "steering",
+              "trial"
+            ],
+            "steps": [
+              "abrupt",
+              "agentLearning",
+              "dependent",
+              "learnDeception",
+              "lostTime",
+              "noIteration",
+              "steerNow",
+              "unrateable"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "agents",
+                "blind",
+                "breakdown",
+                "complexity",
+                "danger",
+                "incentives",
+                "littleTime",
+                "profit",
+                "rapid",
+                "rlhf",
+                "serious",
+                "shortWindow",
+                "steering",
+                "success",
+                "trial",
+                "unpredictable"
+              ],
+              "steps": [
+                "abrupt",
+                "agentLearning",
+                "dependent",
+                "learnDeception",
+                "lostTime",
+                "noIteration",
+                "steerNow",
+                "unrateable"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "solvable/oversight": {
+      "target": "solvable",
+      "condition": null
+    }
+  }
+}

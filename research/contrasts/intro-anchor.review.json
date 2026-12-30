@@ -1,0 +1,58 @@
+{
+  "rows": {
+    "intro": {
+      "adjudicated": 1,
+      "agreed": 2,
+      "aligned": 21,
+      "available": 14,
+      "cases": {
+        "no_acceptance_difference": 5,
+        "no_joint_support": 3,
+        "single_withdrawal": 12
+      },
+      "comparison": "974d356085a1e6df9931d07357694fa34a8b4bf329256be2e305d80202037253",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "reading_1": [
+          "q_05ce3508ce3c2b7549be2dfb219b644af5d018069499adf29b0f21c02c630353"
+        ],
+        "reading_2": [
+          "q_05ce3508ce3c2b7549be2dfb219b644af5d018069499adf29b0f21c02c630353",
+          "q_65b661b7db91b693bebc29c100675fef57a47765bebefcbad6d0005344ff62c6"
+        ],
+        "reading_3": [
+          "q_05ce3508ce3c2b7549be2dfb219b644af5d018069499adf29b0f21c02c630353",
+          "q_65b661b7db91b693bebc29c100675fef57a47765bebefcbad6d0005344ff62c6"
+        ]
+      },
+      "prompt_sha256": "930821d5758b9abf7e876dd10c956b98ec8aca8ebf7460b8cf5ee9e9df474222",
+      "questions": 3,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 15
+    }
+  },
+  "statuses": {
+    "conflict": 1
+  },
+  "totals": {
+    "adjudicated": 1,
+    "agreed": 2,
+    "determinate": 2,
+    "direct": 0,
+    "questions": 3,
+    "unruled": 0
+  }
+}

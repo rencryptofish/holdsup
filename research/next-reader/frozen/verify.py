@@ -13,7 +13,7 @@ def verify():
         for line in (BASE / study / "method.sha256").read_text().splitlines():
             expected, name = line.split("  ", 1)
             original = ROOT / name
-            if original.name in ("passage_checks.py", "passage_suggestions.py"):
+            if original.name in ("passage_checks.py", "passage_suggestions.py", "grounding.py"):
                 original = FOLDER / (original.name + ".txt")
             if hashlib.sha256(original.read_bytes()).hexdigest() != expected:
                 raise ValueError(f"method fingerprint differs at {name}")

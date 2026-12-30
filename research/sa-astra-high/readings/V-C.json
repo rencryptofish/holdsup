@@ -1,0 +1,629 @@
+{
+  "source_sha256": "95199e2df4a6efb86717e406eab28f7a8bcbdd15447464d15afe2b0046a4f397",
+  "requests": {
+    "D": {
+      "prompt_sha256": "32c52668c07949cfb4c47b84355e79ae38c41cea5cbeac5643a799d13826b841",
+      "answer_sha256": "cbbb0ad826d32012c2ab2fdaa57b045ccf0ad551cf9c473e587706bf0cbd2906",
+      "answer": {
+        "interpretation": "Aschenbrenner calls the few people currently able to steer AGI to duty because builders see a credible path, liberty and human survival are at stake, and no rescue team is coming. He argues for AGI Realism both by contrasting it with the doomers and accelerationists and by spelling out the security, leadership and safety requirements, while uncertainty challenges a firm deadline even if the prospect still warrants preparation.",
+        "graph": {
+          "thesis": "duty",
+          "claims": {
+            "deadline": {
+              "quote": {
+                "$span": [
+                  811,
+                  874
+                ]
+              }
+            },
+            "wall": {
+              "quote": {
+                "$span": [
+                  1345,
+                  1406
+                ]
+              }
+            },
+            "boom": {
+              "quote": {
+                "$span": [
+                  1407,
+                  1464
+                ]
+              }
+            },
+            "poles": {
+              "quote": {
+                "$span": [
+                  1465,
+                  1593
+                ]
+              }
+            },
+            "doomerFaults": {
+              "quote": {
+                "$span": [
+                  1732,
+                  1932
+                ]
+              }
+            },
+            "rejectPause": {
+              "quote": {
+                "$span": [
+                  1933,
+                  2027
+                ]
+              }
+            },
+            "sham": {
+              "quote": {
+                "$span": [
+                  2126,
+                  2282
+                ]
+              }
+            },
+            "funding": {
+              "quote": {
+                "$span": [
+                  2283,
+                  2398
+                ]
+              }
+            },
+            "stagnation": {
+              "quote": {
+                "$span": [
+                  2399,
+                  2438
+                ]
+              }
+            },
+            "chatbots": {
+              "quote": {
+                "$span": [
+                  2439,
+                  2565
+                ]
+              }
+            },
+            "convergence": {
+              "quote": {
+                "$span": [
+                  2622,
+                  2755
+                ]
+              }
+            },
+            "security": {
+              "quote": {
+                "$span": [
+                  2784,
+                  2835
+                ]
+              }
+            },
+            "rapid": {
+              "quote": {
+                "$span": [
+                  2836,
+                  2902
+                ]
+              }
+            },
+            "exceptional": {
+              "quote": {
+                "$span": [
+                  2903,
+                  3067
+                ]
+              }
+            },
+            "weapon": {
+              "quote": {
+                "$span": [
+                  3068,
+                  3166
+                ]
+              }
+            },
+            "lead": {
+              "quote": {
+                "$span": [
+                  3241,
+                  3259
+                ]
+              }
+            },
+            "liberty": {
+              "quote": {
+                "$span": [
+                  3260,
+                  3319
+                ]
+              }
+            },
+            "safePath": {
+              "quote": {
+                "$span": [
+                  3320,
+                  3396
+                ]
+              }
+            },
+            "power": {
+              "quote": {
+                "$span": [
+                  3397,
+                  3526
+                ]
+              }
+            },
+            "control": {
+              "quote": {
+                "$span": [
+                  3527,
+                  3743
+                ]
+              }
+            },
+            "labs": {
+              "quote": {
+                "$span": [
+                  3744,
+                  3798
+                ]
+              }
+            },
+            "risks": {
+              "quote": {
+                "$span": [
+                  3904,
+                  4159
+                ]
+              }
+            },
+            "manageable": {
+              "quote": {
+                "$span": [
+                  4160,
+                  4210
+                ]
+              }
+            },
+            "seriousness": {
+              "quote": {
+                "$span": [
+                  4211,
+                  4335
+                ]
+              }
+            },
+            "builders": {
+              "quote": {
+                "$span": [
+                  4701,
+                  4983
+                ]
+              }
+            },
+            "errors": {
+              "quote": {
+                "$span": [
+                  4984,
+                  5136
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "range": {
+              "quote": {
+                "$span": [
+                  5137,
+                  5218
+                ]
+              }
+            },
+            "favorite": {
+              "quote": {
+                "$span": [
+                  5263,
+                  5407
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "visible": {
+              "quote": {
+                "$span": [
+                  5638,
+                  5670
+                ]
+              }
+            },
+            "specifics": {
+              "quote": {
+                "$span": [
+                  5671,
+                  6006
+                ]
+              }
+            },
+            "noRescue": {
+              "quote": {
+                "$span": [
+                  6189,
+                  6271
+                ]
+              }
+            },
+            "fewActors": {
+              "quote": {
+                "$span": [
+                  6485,
+                  6678
+                ]
+              }
+            },
+            "aware": {
+              "quote": {
+                "$span": [
+                  6679,
+                  6862
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "network": {
+              "quote": {
+                "$span": [
+                  6863,
+                  6978
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "peers": {
+              "quote": {
+                "$span": [
+                  6979,
+                  7115
+                ]
+              }
+            },
+            "fate": {
+              "quote": {
+                "$span": [
+                  7185,
+                  7288
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  7418,
+                  7441
+                ]
+              }
+            },
+            "live": {
+              "origin": "reconstructed",
+              "proposition": "The prospect of rapid progress to superintelligence this decade warrants serious consideration."
+            },
+            "realism": {
+              "origin": "reconstructed",
+              "proposition": "AGI Realism offers the right course for developing superintelligence."
+            },
+            "duty": {
+              "origin": "reconstructed",
+              "proposition": "The small circle able to shape AGI now should take up AGI Realism as a solemn duty."
+            }
+          },
+          "steps": {
+            "policyFailure": {
+              "premises": [
+                "doomerFaults"
+              ],
+              "conclusion": "rejectPause"
+            },
+            "denial": {
+              "premises": [
+                "chatbots"
+              ],
+              "conclusion": "stagnation"
+            },
+            "hypocrisy": {
+              "premises": [
+                "funding"
+              ],
+              "conclusion": "sham"
+            },
+            "emptyPromise": {
+              "premises": [
+                "stagnation"
+              ],
+              "conclusion": "sham"
+            },
+            "polarization": {
+              "premises": [
+                "rejectPause",
+                "sham"
+              ],
+              "conclusion": "poles"
+            },
+            "thirdWay": {
+              "premises": [
+                "poles",
+                "convergence"
+              ],
+              "conclusion": "realism"
+            },
+            "beyondBoom": {
+              "premises": [
+                "weapon"
+              ],
+              "conclusion": "exceptional"
+            },
+            "strategic": {
+              "premises": [
+                "weapon"
+              ],
+              "conclusion": "security"
+            },
+            "freedom": {
+              "premises": [
+                "liberty"
+              ],
+              "conclusion": "lead"
+            },
+            "safety": {
+              "premises": [
+                "safePath"
+              ],
+              "conclusion": "lead"
+            },
+            "domesticBuild": {
+              "premises": [
+                "lead"
+              ],
+              "conclusion": "power"
+            },
+            "protect": {
+              "premises": [
+                "lead"
+              ],
+              "conclusion": "control"
+            },
+            "priorities": {
+              "premises": [
+                "lead",
+                "security"
+              ],
+              "conclusion": "labs"
+            },
+            "preparation": {
+              "premises": [
+                "risks",
+                "manageable"
+              ],
+              "conclusion": "seriousness"
+            },
+            "program": {
+              "premises": [
+                "power",
+                "control",
+                "labs",
+                "seriousness"
+              ],
+              "conclusion": "realism"
+            },
+            "engineering": {
+              "premises": [
+                "specifics"
+              ],
+              "conclusion": "visible"
+            },
+            "insiderAssessment": {
+              "premises": [
+                "builders"
+              ],
+              "conclusion": "live"
+            },
+            "timetable": {
+              "premises": [
+                "favorite"
+              ],
+              "conclusion": "deadline"
+            },
+            "forecast": {
+              "premises": [
+                "deadline"
+              ],
+              "conclusion": "live"
+            },
+            "feasibility": {
+              "premises": [
+                "visible",
+                "rapid"
+              ],
+              "conclusion": "live"
+            },
+            "consequences": {
+              "premises": [
+                "liberty",
+                "risks"
+              ],
+              "conclusion": "stakes"
+            },
+            "experience": {
+              "premises": [
+                "fewActors"
+              ],
+              "conclusion": "noRescue"
+            },
+            "participants": {
+              "premises": [
+                "aware",
+                "network"
+              ],
+              "conclusion": "peers"
+            },
+            "smallCircle": {
+              "premises": [
+                "aware",
+                "network"
+              ],
+              "conclusion": "noRescue"
+            },
+            "responsibility": {
+              "premises": [
+                "live",
+                "stakes",
+                "noRescue",
+                "peers"
+              ],
+              "conclusion": "fate"
+            },
+            "call": {
+              "premises": [
+                "fate",
+                "realism"
+              ],
+              "conclusion": "duty"
+            }
+          },
+          "objections": {
+            "limits": {
+              "by": "wall",
+              "kind": "rebut",
+              "target": "rapid"
+            },
+            "answerWall": {
+              "by": "visible",
+              "kind": "rebut",
+              "target": "wall"
+            },
+            "dismissal": {
+              "by": "boom",
+              "kind": "rebut",
+              "target": "security"
+            },
+            "answerBoom": {
+              "by": "exceptional",
+              "kind": "rebut",
+              "target": "boom"
+            },
+            "uncertainty": {
+              "by": "errors",
+              "kind": "undercut",
+              "target": "timetable"
+            },
+            "alternatives": {
+              "by": "range",
+              "kind": "undercut",
+              "target": "timetable"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "network",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "boom",
+              "security"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "fate",
+              "safePath",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "noRescue"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "rapid",
+              "specifics",
+              "wall",
+              "noRescue"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

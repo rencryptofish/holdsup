@@ -1,0 +1,77 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "inputs": {
+    "request.txt": "4cb3352cbb2901fc9fa99e5f26c28676c1d3bcc9a695041f98c687a552ed808c",
+    "source.txt": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+    "questions.json": "516e870a1b21e707b9438af96199fe9e389075e799d1aae426280f105d408dfe",
+    "A.json": "c30f5cc31f7f5806f623d8210a347dfb880cbba1ac80c94fac375ed7f4330f8a",
+    "B.json": "997bfd2e08930c0c99194d14ff3f6ce4077d40eea183244df5d433e03ec25350",
+    "C.json": "9d10a66d94a25fd8612c2e8921453c508797e595b0724349c7e3df7691bd4955"
+  },
+  "response": {
+    "labels": {
+      "early": "San Francisco gets an early look at what’s coming",
+      "clusters": "Within a year, cluster proposals reached $10 billion, then $100 billion, then $1 trillion",
+      "budgets": "Companies multiply planned spending tenfold every six months",
+      "procurement": "Companies race to secure transformers and power contracts through decade’s end",
+      "mobilization": "US companies are preparing to spend trillions on industrial expansion",
+      "buildout": "Decade’s end brings tens of percent more US electricity, hundreds of millions of GPUs",
+      "race": "The race to develop general AI is underway",
+      "reasoning": "People are building machines capable of reasoning",
+      "graduates": "By 2025 or 2026, AI will outperform many college graduates",
+      "superintelligence": "AI will surpass human intelligence by decade’s end",
+      "project": "Security efforts will reach a 50-year high and the Project will start soon",
+      "conflict": "With luck, competition with the Chinese Communist Party stops short of all-out war",
+      "blind": "AI dominates conversation, yet few grasp the scale of change ahead",
+      "analysts": "Analysts following Nvidia think 2024 could be near the peak",
+      "pundits": "Mainstream commentators dismiss AI as mere word prediction",
+      "hype": "Commentators expect at most a change comparable to the internet",
+      "insiders": "Perhaps a few hundred people see what’s coming, mostly around San Francisco and labs",
+      "record": "Despite ridicule, insiders used trends to anticipate recent AI advances correctly",
+      "uncertainty": "Insiders could still be wrong about the next few years",
+      "builders": "The author’s brightest acquaintances are building AI themselves",
+      "stakes": "If insiders are roughly right, extraordinary upheaval lies ahead",
+      "warning": "Take insiders’ warning about this decade’s race for general AI seriously"
+    },
+    "topics": {
+      "race": {
+        "A": "race",
+        "B": "race",
+        "C": "race"
+      },
+      "recognition": {
+        "A": "blind",
+        "B": "blindSpot",
+        "C": "gap"
+      },
+      "stakes": {
+        "A": "warning",
+        "B": "warning",
+        "C": "attention"
+      }
+    },
+    "takeaway": "The scramble for electricity and rising spending plans suggest a race is underway, and some of the people building AI foresaw recent advances. Their warning deserves attention given how much could change, though their timetable assumes that more computing power will keep producing large gains in reasoning.",
+    "caveat": {
+      "ids": [
+        "uncertainTransfer",
+        "pastForesight",
+        "firsthandKnowledge"
+      ],
+      "text": "A limits the author’s doubts about the next few years to predictions based on past success. That leaves personal experience building AI as a separate reason to trust insiders’ foresight, even though the same doubts could apply there."
+    },
+    "difference": {
+      "other": "C",
+      "a_ids": [
+        "marketBlindness",
+        "publicBlindness"
+      ],
+      "other_ids": [
+        "analystMiss",
+        "capabilityMiss",
+        "securityMiss"
+      ],
+      "text": "A takes analysts’ and commentators’ modest expectations as evidence that few people grasp what is coming. C compares those expectations with forecasts for electricity, intelligence and national security, making the case that people are missing something depend on which forecasts one accepts."
+    }
+  }
+}

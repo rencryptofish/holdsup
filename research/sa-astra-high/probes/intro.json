@@ -1,0 +1,758 @@
+{
+  "A": {
+    "thesis/race": {
+      "target": "warning",
+      "condition": "race",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "insiders",
+              "procurement",
+              "reasoning"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "analysts",
+                "blind",
+                "budgets",
+                "builders",
+                "buildout",
+                "clusters",
+                "early",
+                "insiders",
+                "mobilization",
+                "procurement",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "firsthandKnowledge",
+                "industrialPlans",
+                "industrialStakes",
+                "marketBlindness",
+                "powerDemand",
+                "raceUnderway",
+                "takeSeriously"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "conflict",
+              "insiders",
+              "procurement",
+              "reasoning"
+            ],
+            "steps": [
+              "firsthandKnowledge",
+              "industrialPlans",
+              "internationalStakes",
+              "marketBlindness",
+              "raceUnderway",
+              "takeSeriously"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "analysts",
+                "blind",
+                "budgets",
+                "builders",
+                "clusters",
+                "conflict",
+                "early",
+                "insiders",
+                "mobilization",
+                "procurement",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "firsthandKnowledge",
+                "industrialPlans",
+                "internationalStakes",
+                "marketBlindness",
+                "raceUnderway",
+                "takeSeriously"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "thesis/recognition": {
+      "target": "warning",
+      "condition": "blind",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "insiders",
+              "procurement",
+              "reasoning"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "analysts",
+                "blind",
+                "budgets",
+                "builders",
+                "buildout",
+                "clusters",
+                "early",
+                "insiders",
+                "mobilization",
+                "procurement",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "firsthandKnowledge",
+                "industrialPlans",
+                "industrialStakes",
+                "marketBlindness",
+                "powerDemand",
+                "raceUnderway",
+                "takeSeriously"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "required",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "conflict",
+              "insiders",
+              "procurement",
+              "reasoning"
+            ],
+            "steps": [
+              "firsthandKnowledge",
+              "industrialPlans",
+              "internationalStakes",
+              "marketBlindness",
+              "raceUnderway",
+              "takeSeriously"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "analysts",
+                "blind",
+                "budgets",
+                "builders",
+                "clusters",
+                "conflict",
+                "early",
+                "insiders",
+                "mobilization",
+                "procurement",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "firsthandKnowledge",
+                "industrialPlans",
+                "internationalStakes",
+                "marketBlindness",
+                "raceUnderway",
+                "takeSeriously"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "B": {
+    "thesis/race": {
+      "target": "warning",
+      "condition": "race",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "clusters",
+              "power",
+              "reasoning"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "builders",
+                "clusters",
+                "first",
+                "grid",
+                "mobilization",
+                "power",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "competition",
+                "deployment",
+                "expertise",
+                "industrialStakes",
+                "localSigns",
+                "scale"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "circle",
+              "conflict",
+              "nextWord"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "blindSpot",
+                "builders",
+                "businessAsUsual",
+                "circle",
+                "conflict",
+                "first",
+                "nextWord",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "expertise",
+                "headStart",
+                "mediaExample",
+                "punditOutlook",
+                "strategicStakes"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "clusters",
+              "conflict",
+              "power",
+              "reasoning"
+            ],
+            "steps": [
+              "competition",
+              "expertise",
+              "localSigns",
+              "scale",
+              "strategicStakes"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "builders",
+                "clusters",
+                "conflict",
+                "first",
+                "mobilization",
+                "power",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "competition",
+                "expertise",
+                "localSigns",
+                "scale",
+                "strategicStakes"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "circle",
+              "conflict",
+              "peak"
+            ],
+            "steps": [
+              "expertise",
+              "headStart",
+              "marketExample",
+              "strategicStakes"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "blindSpot",
+                "builders",
+                "circle",
+                "conflict",
+                "first",
+                "peak",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "expertise",
+                "headStart",
+                "marketExample",
+                "strategicStakes"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "thesis/recognition": {
+      "target": "warning",
+      "condition": "blindSpot",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "circle",
+              "conflict",
+              "nextWord"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "blindSpot",
+                "builders",
+                "businessAsUsual",
+                "circle",
+                "conflict",
+                "first",
+                "nextWord",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "expertise",
+                "headStart",
+                "mediaExample",
+                "punditOutlook",
+                "strategicStakes"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "clusters",
+              "power",
+              "reasoning"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "builders",
+                "clusters",
+                "first",
+                "grid",
+                "mobilization",
+                "power",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "competition",
+                "deployment",
+                "expertise",
+                "industrialStakes",
+                "localSigns",
+                "scale"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "circle",
+              "conflict",
+              "peak"
+            ],
+            "steps": [
+              "expertise",
+              "headStart",
+              "marketExample",
+              "strategicStakes"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "blindSpot",
+                "builders",
+                "circle",
+                "conflict",
+                "first",
+                "peak",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "expertise",
+                "headStart",
+                "marketExample",
+                "strategicStakes"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "clusters",
+              "conflict",
+              "power",
+              "reasoning"
+            ],
+            "steps": [
+              "competition",
+              "expertise",
+              "localSigns",
+              "scale",
+              "strategicStakes"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "builders",
+                "clusters",
+                "conflict",
+                "first",
+                "mobilization",
+                "power",
+                "race",
+                "reasoning",
+                "stakes",
+                "warning"
+              ],
+              "steps": [
+                "competition",
+                "expertise",
+                "localSigns",
+                "scale",
+                "strategicStakes"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "C": {
+    "thesis/race": {
+      "target": "attention",
+      "condition": "race",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "clusters",
+              "graduates",
+              "plans",
+              "reasoning",
+              "superintelligence"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "graduates",
+                "stakes",
+                "superintelligence"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "rapidChange"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "graduates",
+              "superintelligence"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "graduates",
+                "stakes",
+                "superintelligence"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "rapidChange"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "clusters",
+              "plans",
+              "reasoning",
+              "rivalry",
+              "security"
+            ],
+            "steps": [
+              "competition",
+              "firsthandExpertise",
+              "geopolitics",
+              "scale"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "rivalry",
+                "security",
+                "stakes"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "geopolitics"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "rivalry",
+              "security"
+            ],
+            "steps": [
+              "firsthandExpertise",
+              "geopolitics"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "rivalry",
+                "security",
+                "stakes"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "geopolitics"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "thesis/recognition": {
+      "target": "attention",
+      "condition": "gap",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "graduates",
+              "nextword",
+              "superintelligence"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "graduates",
+                "stakes",
+                "superintelligence"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "rapidChange"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "graduates",
+              "superintelligence"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "graduates",
+                "stakes",
+                "superintelligence"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "rapidChange"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "builders",
+              "graduates",
+              "nextword",
+              "superintelligence"
+            ],
+            "steps": [
+              "capabilityMiss",
+              "firsthandExpertise",
+              "punditView",
+              "rapidChange"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "graduates",
+                "stakes",
+                "superintelligence"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "rapidChange"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "builders",
+              "rivalry",
+              "security"
+            ],
+            "steps": [
+              "firsthandExpertise",
+              "geopolitics"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "attention",
+                "builders",
+                "rivalry",
+                "security",
+                "stakes"
+              ],
+              "steps": [
+                "firsthandExpertise",
+                "geopolitics"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When the verdict is right · HoldsUp</title>
+<style>
+:root{color-scheme:light;--bg:#f9f9f7;--paper:#fcfcfb;--ink:#0b0b0b;--sub:#52514e;--line:#e1e0d9;--edge:#c3c2b7;--one:#2a78d6;--two:#eb6834;--wash:#eaf1fa;--focus:#184f95}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--bg:#0d0d0d;--paper:#1a1a19;--ink:white;--sub:#c3c2b7;--line:#383835;--edge:#52514e;--one:#3987e5;--two:#d95926;--wash:#1a2a40;--focus:#86b6ef}
+}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1150px;padding:0 clamp(16px,4vw,52px);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+nav,nav div,.row,.options,.line,.key,.flags{display:flex;align-items:center;flex-wrap:wrap}
+nav,.row,.line{justify-content:space-between;gap:12px}
+nav{padding:20px 0;border-bottom:1px solid var(--ink);font-size:.86rem}
+nav div{gap:20px}
+nav a{color:inherit;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav strong{font-size:1rem;letter-spacing:-.03em}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.043em;line-height:1.05;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.45rem,5.4vw,4.3rem);margin:12px 0 14px}
+h2{font-size:clamp(2.1rem,4vw,3rem);margin:8px 0 12px}
+h3{font-size:1.13rem;letter-spacing:-.02em}
+section{padding:40px 0 50px;border-bottom:1px solid var(--ink)}
+p{max-width:79ch}
+p+p{margin-top:.75em}
+.lead{font-size:1.05rem;color:var(--sub);max-width:76ch}
+small,.small,.eyebrow,footer,label,.key,.flags{font-size:.845rem;color:var(--sub)}
+.eyebrow{font-weight:650;text-transform:uppercase;letter-spacing:.11em;font-size:.72rem}
+#summary{display:grid;grid-template-columns:repeat(4,1fr);margin:27px 0 10px;padding:18px 0;border-block:1px solid var(--line);gap:16px}
+#summary b{display:block;letter-spacing:-.045em;font-size:clamp(1.65rem,4vw,2.42rem);font-weight:550;line-height:1.24}
+#summary small{display:block;margin-top:4px}
+.options{gap:12px;margin-top:24px;align-items:end}
+.options label{flex:1 1 190px;min-width:0;font-weight:500}
+.options label.wide{flex:1.6 1 255px}
+select,button,summary{font:inherit;color:var(--ink);cursor:pointer}
+select,button{font-size:.925rem;border:1px solid var(--edge);border-radius:7px;background:var(--paper);padding:10px 12px;min-height:43px}
+select{width:100%;margin-top:5px;text-overflow:ellipsis}
+button:hover,summary:hover{background:var(--wash)}
+button:disabled{cursor:default;opacity:.54}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.grid{display:grid;grid-template-columns:0.95fr 1.25fr;gap:30px;margin-top:24px}
+article,aside{min-width:0}
+#source{margin:13px 0 17px;font:1.08rem/1.59 Georgia,serif;white-space:pre-wrap}
+#thesis{margin:8px 0 14px}
+article{padding:20px 22px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.flags{gap:6px 16px;margin-top:9px;color:var(--ink);font-weight:500}
+.flags span{white-space:nowrap}
+#issue{margin-top:13px;border-left:3px solid var(--one);background:var(--wash);padding:11px 15px;font-size:.92rem}
+[hidden]{display:none!important}
+#change{margin:14px 0;font-size:.95rem}
+#change p{margin:.3rem 0}
+#change span{display:block;color:var(--sub);font-size:.82rem}
+.pair{display:flex;gap:6px}
+.pair button{padding:6px 13px;min-height:37px}
+#snapshot{margin-top:14px}
+#snapshot p{font-size:.87rem;overflow-wrap:anywhere}
+#snapshot h3{margin-bottom:4px}
+details{margin-top:15px;padding:10px 0;border-top:1px solid var(--line)}
+summary{font-size:.9rem;font-weight:600}
+dl{margin:12px 0}
+dt{font-weight:650}
+dd{margin:0 0 9px}
+dl,details p,li{font-size:.9rem}
+details p{margin-top:9px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:left;font-size:.875rem;line-height:1.4}
+caption{text-align:left;font-weight:550;margin:13px 0 5px}
+td,th{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}
+th{font-weight:600}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+td span,td small{display:block}
+code{font: .82rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.diff{table-layout:fixed}
+.diff td,.diff th{width:50%;overflow-wrap:anywhere}
+.diff code{display:block;margin:0 0 8px}
+.diff code:last-child{margin-bottom:0}
+.common code{margin-top:5px;display:block}
+.scroll{overflow-x:auto;margin-top:10px}
+.note{font-size:.9rem;color:var(--sub);margin-top:14px}
+#subhead,.chart{margin-top:20px}
+.chart{background:var(--paper);padding:21px;border:1px solid var(--line);border-radius:10px}
+.key{gap:15px;margin:10px 0}
+.key span{display:flex;gap:7px;align-items:center}
+.key i{width:12px;height:12px;border-radius:2px}
+.blue{background:var(--one)}
+.orange{background:var(--two)}
+.breakdown{display:grid;align-items:center;grid-template-columns:160px auto 130px;gap:12px;font-size:.88rem;position:relative;padding:6px 0;min-height:42px}
+.breakdown .bar{display:flex;width:100%;height:16px}
+.bar i{display:block;box-shadow:inset -2px 0 var(--paper);border-radius:0 4px 4px 0}
+.bar i+i{box-shadow:none}
+.breakdown b{text-align:right;font-variant-numeric:tabular-nums}
+.tip{position:absolute;left:25%;bottom:94%;background:var(--ink);color:var(--paper);padding:9px 12px;border-radius:6px;max-width:min(360px,72%);z-index:1;font-size:.86rem;display:none;pointer-events:none}
+.breakdown:hover .tip,.breakdown:focus .tip{display:block}
+.chart footer{padding:8px 0 0}
+footer{padding:22px 0 50px}
+#worklist button{padding:5px 8px;min-height:34px;font-size:.87rem}
+#worklist td{vertical-align:middle}
+#essays th{max-width:160px}
+#essays th:first-child{width:28%}
+@media(max-width:780px){
+ .grid{grid-template-columns:1fr;gap:14px}
+ #summary{grid-template-columns:repeat(2,1fr)}
+ nav div{gap:12px}
+ section{padding:26px 0 32px}
+ .options{gap:9px}
+ .options label.wide{flex-basis:100%}
+ .breakdown{grid-template-columns:1fr auto;gap:4px}
+ .breakdown .bar{grid-row:2;grid-column:1/3}
+ .breakdown b{grid-column:2}
+ .chart,article{padding:16px}
+ #source{font-size:1.02rem}
+ .scroll table{min-width:530px}
+}
+@media print{
+ :root{--ink:#000;--paper:#fff;--bg:#fff;--sub:#303030;--wash:#f1f1f1;color-scheme:light}
+ body{max-width:none;padding:0;font-size:11pt}
+ nav div,button,.tip{display:none}
+ section{break-before:page;border:none}
+ section:first-of-type{break-before:auto}
+ details,article,tr{break-inside:avoid}
+}
+@media print,(forced-colors:active){
+ .blue,.orange{border:1px solid currentColor}
+ .orange{background:repeating-linear-gradient(45deg,transparent 0 3px,currentColor 3px 4px)}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Report sections">
+ <strong>HoldsUp &nbsp; / &nbsp; Research</strong>
+ <div><a href="#paths">Paths</a><a href="#queue">Review queue</a><a href="#essays">Essays</a></div>
+</nav>
+<main>
+<section id="paths">
+ <div class="eyebrow">01 &nbsp; / &nbsp; 24 fictional passages · GPT-6.3 Astra high</div>
+ <h1>Same verdict, different reasons</h1>
+ <p class="lead" id="overview">The dependencies reader got both verdicts right on all 163 evidence changes. On 33, its explanation differed from the reference.</p>
+ <div id="summary" aria-live="polite"></div>
+ <p class="small" id="scope"></p>
+ <div class="options">
+  <label>Reading<select id="reader"><option value="anchor">Dependencies first</option><option value="prose">Shared quotes first</option></select></label>
+  <label class="wide">Passage<select id="passage"></select></label>
+  <label>Evidence change<select id="probe"></select></label>
+  <button type="button" id="next">Next mismatch →</button>
+ </div>
+ <div class="grid" id="example">
+  <aside>
+   <div class="row"><h3 id="name"></h3><span class="small" id="caseScore"></span></div>
+   <p id="source"></p>
+   <div class="eyebrow">Reference interpretation</div>
+   <p id="thesis"></p>
+   <details><summary>Claim names in the trace</summary><dl id="claims"></dl></details>
+   <details><summary>How to read the trace</summary>
+    <p>A <b>conditional</b> conclusion follows from the hypothetical grants. An <b>unsupported</b> one lacks a surviving route. Neither determines whether the grants are true.</p>
+    <p>Each line records a claim, step or attack. <code>in</code> means accepted and <code>out</code> means rejected in this state. A plus joins required inputs. An arrow points to their conclusion. <code>extra:</code> marks a reader item the scorer could not align to the reference.</p>
+    <p>An <b>undermine</b> attack challenges direct support for a claim. A <b>rebut</b> attack blocks every route to that claim. An <b>undercut</b> attack challenges a step.</p>
+   </details>
+  </aside>
+  <article aria-label="Explanation comparison">
+   <h3 id="result"></h3>
+   <div id="flags" class="flags"></div>
+   <div id="issue" hidden></div>
+   <div id="change"></div>
+   <div class="line">
+    <div class="pair" role="group" aria-label="Evidence state">
+     <button id="before" aria-pressed="false">Before</button>
+     <button id="after" aria-pressed="true">After</button>
+    </div>
+    <span id="state" class="small"></span>
+   </div>
+   <div id="snapshot" aria-live="polite"></div>
+  </article>
+ </div>
+ <details id="worklist">
+  <summary>Compare all 24 passages and jump to an example</summary>
+  <div class="scroll"><table><thead><tr><th>Passage</th><th>Genre</th><th>Dependencies</th><th>Quotes</th></tr></thead><tbody></tbody></table></div>
+ </details>
+ <p class="note">The same authored references are used for both runs. A full pass needs matching verdicts, reasons and meaning before and after a change. Fidelity averages each passage’s pass rate equally. The counts pool changes. These are repeat tests on previously studied passages.</p>
+</section>
+<section id="queue">
+ <div class="eyebrow">02 &nbsp; / &nbsp; 168 fictional passages · Three draws per passage</div>
+ <h2>What should a reviewer read first?</h2>
+ <p class="lead">On the broader study, switching to the only graph that passed blind review lowered full fidelity from 66.40% to 65.02%. A more useful signal was whether the solver found a question to ask. Compare the share of tests that would enter the queue with the share of errors it would capture.</p>
+ <div class="options">
+  <label>Collection<select id="group">
+   <option value="all">All 168 passages</option><option value="existing">Earlier 18</option>
+   <option value="natural">24 everyday passages</option><option value="transfer">First transfer · 42</option>
+   <option value="prospective">Second transfer · 42</option><option value="validation">Mixed validation · 42</option>
+   <option value="validation_separate">Separately interpreted · 21 of 42</option>
+  </select></label>
+  <label>Review policy<select id="policy">
+   <option value="by_draw">Only draws with a question</option>
+   <option value="by_passage">All draws if any raises a question</option>
+   <option value="source_queue">Also flag incomplete searches</option>
+  </select></label>
+ </div>
+ <div class="chart">
+  <h3 id="finding"></h3>
+  <div class="key"><span><i class="blue"></i>Flagged for review</span><span><i class="orange"></i>Outside queue</span></div>
+  <div id="bars"></div>
+  <footer id="denominator"></footer>
+ </div>
+ <p class="note" id="warning"></p>
+ <div class="scroll"><table id="risk">
+  <caption>Original checked readings in this collection</caption>
+  <thead><tr><th>Queue</th><th>Draws</th><th>Full fidelity</th><th>Failed tests</th><th>Right verdict,<br>wrong path</th><th>False accepts<br>on negatives</th></tr></thead>
+  <tbody></tbody>
+ </table></div>
+ <p class="note">Question selection uses only the candidate graphs. The diagnostic uses labels afterward to count failures. The queue measures where errors fall. It cannot tell us how many a human would fix. The 21 separately interpreted passages overlap the mixed collection. The 24 everyday passages reappear here with different archived readings.</p>
+</section>
+<section id="essays">
+ <div class="eyebrow">03 &nbsp; / &nbsp; Situational Awareness · No human answer key</div>
+ <h2>One essay had a surviving reading</h2>
+ <p class="lead">Two new reviewers agreed on 22 of 27 questions about the nine archived essay panels. A third reviewed the five disputes. For eight essays, every candidate contradicted at least one definite judgment. This compares interpretations of the author’s argument. It does not evaluate the forecasts.</p>
+ <div class="scroll"><table id="essaysTable">
+  <caption>Three questions per full essay</caption>
+  <thead><tr><th>Essay</th><th>One withdrawal<br>separates graphs</th><th>Initial<br>agreement</th><th>Definite<br>judgments</th><th>Surviving<br>graph</th></tr></thead>
+  <tbody></tbody>
+ </table></div>
+ <p class="note">The last two rows repeat the introduction using fresh extractions. They are excluded from the nine-essay totals. A comparison is one pair of graphs and one shared derived claim. A definite judgment answers support with yes or no and names no missing premise. Reasons can still be unassessed.</p>
+ <p class="note">In nine revision trials, edits raised agreement on disclosed questions from 11/16 to 16/16. Agreement stayed at 1/9 on questions about withheld targets. These are model judgments from separate GPT-6.3 Astra high contexts, with no human verification.</p>
+</section>
+</main>
+<footer>HoldsUp 0.7 · Offline research report · Frozen benchmark and model replays · No remote requests</footer>
+<noscript>This offline explorer needs JavaScript to display the saved traces.</noscript>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id);
+const el=(tag,text,css)=>{
+  const n=document.createElement(tag);
+  if(text!==undefined)n.textContent=text;
+  if(css)n.className=css;
+  return n;
+};
+const cell=(...values)=>{
+  const tr=el("tr");
+  values.forEach(v=>{const a=el("td");a.append(v);tr.append(a);});
+  return tr;
+};
+const items=Object.entries;
+const pct=(x,n=2)=>(100*x).toFixed(n)+"%";
+const pretty=s=>s.replaceAll("_"," ");
+const title=s=>s.slice(0,1).toUpperCase()+pretty(s.slice(1));
+const count=x=>x.toLocaleString("en-US");
+const ratio=(n,d)=>count(n)+" / "+count(d);
+const reading=()=>$("reader").value;
+const chosen=()=>data.cases[$("passage").value];
+const caseData=()=>chosen()[reading()];
+const trial=()=>caseData().trials[$("probe").value];
+const cases=items(data.cases);
+const notes={
+ a07:"The reference uses the fair rule only for admission. The reader also requires it to calculate the railway’s length and assembly time. Both calculations disappear when the rule is withdrawn.",
+ a04:"The reader requires the jump in signups to infer that a transfer could explain them. The reference derives that possibility from the other studio’s circumstances and the agreement. The scorer also detects a difference in certainty.",
+ b07:"The scorer cannot verify the wording of an implicit assumption about who is in contention. The two graphs also differ on whether the ledger entry rules out a claim completely or challenges its basis."
+};
+const objections="The reference treats a reply as a challenge to the opposing claim’s direct basis. The reader treats it as a rebuttal of the claim across all routes. Those distinctions can produce the same verdict here.";
+const showSummary=()=>{
+  const s=data.counts[reading()];
+  $("overview").textContent=reading()==="anchor"
+    ?"The dependencies reader got both verdicts right on all 163 evidence changes. On 33, its explanation differed from the reference."
+    :"Starting from a shared list of quotes, the reader got both verdicts right on 121 of 163 changes. On 70 of those 121, its explanation differed from the reference.";
+  const pairs=[[pct(s.macro),"Mean full fidelity"],[ratio(s.passed,s.total),"Changes fully correct"],[ratio(s.verdicts,s.total),"Both verdicts correct"],[s.wrong,"Right verdicts, wrong path"]];
+  $("summary").replaceChildren(...pairs.map(([value,label])=>{
+    const div=el("div");div.append(el("b",value),el("small",label));return div;
+  }));
+  $("scope").textContent=s.meaning+" more changes matched both verdicts and paths but failed the meaning checks. Blind review added no full passes to this run.";
+};
+const summaryBody=document.querySelector("#worklist tbody");
+for(const [k,c] of cases){
+  const link=el("button",k.toUpperCase()+" · "+c.title);
+  link.onclick=()=>{choose(k);$("passage").focus();$("summary").scrollIntoView({block:"start"});};
+  summaryBody.append(cell(link,title(c.genre),...[c.anchor,c.prose].map(r=>ratio(r.passed,Object.keys(r.trials).length))));
+}
+function choose(k,probe){
+  showSummary();
+  $("passage").replaceChildren(...cases.map(([id,c])=>new Option(id.toUpperCase()+" · "+c.title,id)));
+  $("passage").value=k;
+  const c=chosen(), r=caseData(), trials=items(r.trials);
+  $("probe").replaceChildren(...trials.map(([id,t])=>new Option((t.passed?"✓ ":"≠ ")+title(id),id)));
+  $("probe").value=probe??(trials.find(([,t])=>!t.passed)||trials[0])[0];
+  $("source").textContent=c.source;
+  $("thesis").textContent=c.rationale;
+  $("claims").replaceChildren(...items(c.claims).flatMap(([id,text])=>[el("dt",id+(id===c.thesis?" · thesis":"")),el("dd",text)]));
+  $("name").textContent=c.title;
+  $("caseScore").textContent=title(c.genre)+" · "+r.passed+" of "+trials.length+" pass";
+  change();
+}
+function change(){
+  const c=chosen(),t=trial(),key=$("passage").value;
+  $("result").textContent=t.passed?"Matches this reference":!t.verdicts?"Different verdicts":!t.paths?"Verdicts match, paths differ":"Verdicts and paths match";
+  $("flags").replaceChildren(...["verdicts","paths","meaning"].map(k=>el("span",(t[k]?"✓ ":"≠ ")+title(k)+(k==="meaning"&&t.unassessed?" · unassessed":""))));
+  const issue=$("issue");
+  issue.hidden=t.passed;
+  issue.textContent=reading()==="anchor"?(notes[key]||objections):
+    !t.meaning?"The scorer flagged "+t.meaning_issues.join(", ")+". See the claim names below the passage.":
+    "Follow the differing reasons below. Each evidence change tests both the starting state and the resulting one.";
+  const a=c.states[t.before], b=c.states[t.after];
+  const facts=t.changed_inputs.map(key=>{
+    const state=x=>x.grants.includes(key)?"granted":x.contradicts.includes(key)?"contradicted":"withheld";
+    const p=el("p");p.append(el("span",key+" · "+state(a)+" → "+state(b)),c.claims[key]);return p;
+  });
+  $("change").replaceChildren(el("div","Changed evidence","eyebrow"),...facts);
+  const differs=n=>c.expected[n].verdict!==caseData().observed[n].verdict||JSON.stringify(c.expected[n].reasons)!==JSON.stringify(caseData().observed[n].reasons);
+  state(!differs(t.after)&&differs(t.before)?"before":"after");
+}
+function state(which){
+  const c=chosen(), t=trial(), name=t[which], inputs=c.states[name], left=c.expected[name],right=caseData().observed[name];
+  for(const id of ["before","after"]) $(id).setAttribute("aria-pressed",String(id===which));
+  $("state").textContent=title(name);
+  const trace=$("snapshot");
+  trace.replaceChildren(el("p","Granted · "+(inputs.grants.join(", ")||"None"),"small"));
+  if(inputs.contradicts.length)trace.append(el("p","Contradicted · "+inputs.contradicts.join(", "),"small"));
+  const a=left.reasons.filter(x=>!right.reasons.includes(x)),b=right.reasons.filter(x=>!left.reasons.includes(x)),shared=left.reasons.filter(x=>right.reasons.includes(x));
+  const table=el("table",undefined,"diff"),head=el("thead"),tr=el("tr"),body=el("tbody");
+  for(const label of ["Reference","Reader"])tr.append(el("th",label));
+  head.append(tr);
+  body.append(cell(title(left.verdict),title(right.verdict)));
+  if(a.length||b.length){
+    const box=lines=>{
+      const d=el("div");
+      if(!lines.length)d.append(el("small","No unique lines"));
+      for(const x of lines)d.append(el("code",x.replaceAll("->","→")));
+      return d;
+    };
+    body.append(cell(box(a),box(b)));
+  }
+  table.append(head,body);
+  trace.append(table);
+  if(!a.length&&!b.length)trace.append(el("p","The traces agree in this state.","note"));
+  const details=el("details",undefined,"common");
+  details.append(el("summary","Matching trace lines ("+shared.length+")"),...shared.map(x=>el("code",x.replaceAll("->","→"))));
+  if(shared.length)trace.append(details);
+  if(!t.meaning)trace.append(el("p","Meaning checks · "+t.meaning_issues.join(", "),"note"));
+}
+$("passage").onchange=()=>choose($("passage").value);
+$("reader").onchange=()=>choose($("passage").value,$("probe").value);
+$("probe").onchange=change;
+for(const k of ["before","after"])$(k).onclick=()=>state(k);
+$("next").onclick=()=>{
+  const seq=cases.flatMap(([k,c])=>items(c[reading()].trials).map(([id,t])=>[k,id,t.passed]));
+  let pos=seq.findIndex(([k,id])=>k===$("passage").value&&id===$("probe").value);
+  for(let offset=1;offset<=seq.length;offset++){
+    const [k,id,passed]=seq[(pos+offset)%seq.length];
+    if(!passed){choose(k,id);return;}
+  }
+};
+choose("a07","conditions");
+function queue(){
+  const k=$("group").value,p=$("policy").value,table=data.triage[k],tot=table.baseline;
+  const [inside,outside]=p==="by_draw"?[table.by_draw.with_questions,table.by_draw.no_questions]:
+    p==="by_passage"?[table.by_passage.ever_questioned,table.by_passage.never_questioned]:
+    [table.source_queue.flagged,table.source_queue.unflagged];
+  const rates=data.outcomes[k];
+  $("finding").textContent=pct(inside.failure_share,1)+" of failures on "+pct(inside.probe_share,1)+" of tests";
+  const chart=$("bars");
+  chart.replaceChildren();
+  for(const [key,name] of [["total","All tests"],["failed","Failed tests"],["wrong_path","Wrong paths¹"],["false_accepts","False accepts"]]){
+    const x=inside[key],y=outside[key],n=tot[key],r=el("div",undefined,"breakdown");
+    const z=el("div",undefined,"bar"),a=el("i",undefined,"blue"),b=el("i",undefined,"orange");
+    if(n>0){
+      a.style.width=pct(x/n,5);
+      b.style.width=pct(y/n,5);
+      z.append(a,b);
+    }
+    const msg=n?"Flagged "+count(x)+" ("+pct(x/n)+") · Outside "+count(y)+" ("+pct(y/n)+")":"No cases in this collection";
+    r.tabIndex=0;
+    r.setAttribute("aria-label",name+" · "+msg);
+    r.append(el("span",name),z,el("b",n?ratio(x,n):"None"),el("span",msg,"tip"));
+    chart.append(r);
+  }
+  $("denominator").textContent="Each bar spans 100% of its own row. Counts show flagged / total. ¹ Both verdicts correct, exact path different.";
+  $("warning").textContent=(p==="source_queue"?"All draws enter the queue if any has a question or an incomplete search. ":"")+
+    (k==="validation_separate"?"In this subset, flagging scarcely changes the share of failures found for the share of tests reviewed. ":"")+
+   "Switching whole graphs after review took mean fidelity from "+pct(rates.checked.macro_passed)+" to "+pct(rates.review.macro_passed)+" across "+tot.passages+" passages. The queue leaves "+count(outside.failed)+" failed tests outside review.";
+  const rows=[["Flagged",inside],["Outside",outside],["Total",tot]];
+  document.querySelector("#risk tbody").replaceChildren(...rows.map(([label,r])=>cell(label,count(r.draws),pct(r.macro_passed),ratio(r.failed,r.total),count(r.wrong_path),ratio(r.false_accepts,r.negative_endpoints))));
+}
+$("group").onchange=$("policy").onchange=queue;
+queue();
+const essays={intro:"Introduction",I:"Counting the OOMs",II:"Superintelligence",IIIa:"Trillion-dollar cluster",IIIb:"Security",IIIc:"Superalignment",IIId:"Free World",IV:"The Project",V:"Parting Thoughts",fresh:"Intro · quotes first",anchor:"Intro · dependencies"};
+for(const row of data.essays){
+  document.querySelector("#essaysTable tbody").append(cell(essays[row.name],ratio(row.withdrawals,row.comparisons),ratio(row.agreed,row.questions),ratio(row.determinate,row.questions),row.selected?"Graph "+row.selected:"None"));
+}
+</script>
+</body>
+</html>

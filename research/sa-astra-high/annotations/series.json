@@ -1,0 +1,228 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "inputs": {
+    "request.txt": "4cb3352cbb2901fc9fa99e5f26c28676c1d3bcc9a695041f98c687a552ed808c",
+    "source.txt": "16d06e421ed92f45166090cfe54034e468c1670cd2578c250dd446dc20f8111c",
+    "questions.json": "02e5bcffa4623c394f6cc2208f449f5dbc19068e8a3eee8acef93dcbca0d5ed3",
+    "A.json": "c1fc9993e43846c6ec5196109835f069bffa71d7a8f2875540d750da724b5fe0",
+    "B.json": "f030758b4c4cedb28c4c56993c66a6414101a3bab529a960ae6456de2e1c6ea5",
+    "C.json": "96baa528250ec9aa6d44098d4b6a3adb8af32e0db4fad18572f35f67e17c2c4a"
+  },
+  "response": {
+    "labels": {
+      "returns": "Sales would cover GPT-4’s estimated $500M and, at $10B+ annually, 2024 upgrades",
+      "sales": "OpenAI’s reported annual sales pace rose from $1B (August 2023) to $2B (February 2024)",
+      "investment": "$100B annual revenues around 2026 could drive annual AI investment above $1T by 2027",
+      "gas": "A few percent of US natural gas could quickly power a 10GW cluster",
+      "chips": "AI chips likely account for under 10% of TSMC’s most advanced production",
+      "trend": "Computing power used to train leading models roughly tripled annually for 15 years",
+      "compute": "By late 2027, 100× more computing power looks very likely, 1,000× plausible",
+      "giant": "By decade’s end, $1T+ clusters will each need over 20% of US electricity output",
+      "pace": "Language model training efficiency roughly tripled annually from 2012 to 2023",
+      "efficiency": "Efficiency gains over GPT-4 likely reach 10–1,000× by late 2027, perhaps 100×",
+      "tools": "Training and tools raised GPT-4 task success from 5% to 20% to nearly 40%",
+      "headroom": "Small changes might let models spend more computing power solving problems",
+      "agents": "By 2027, models will work like colleagues",
+      "pastScale": "GPT-2 to GPT-4 brought roughly 32,000–1,000,000× more effective computing power and chat",
+      "pastJump": "Models advanced from preschool to strong high school skills in four years",
+      "newScale": "Four years should bring 1,000–1,000,000× more effective computing power, perhaps 100,000×, plus independent work",
+      "jump": "By late 2027, expect another four-year leap comparable to GPT-2 through GPT-4",
+      "scaling": "Every tenfold increase in effective computing power reliably improves models",
+      "scarcity": "Leading models already train on much of the internet",
+      "repetition": "After 16 passes through training data, further gains quickly vanish",
+      "plateau": "A data shortage threatens to stall progress before 2027",
+      "practice": "New training methods try to teach models through discussion and practice",
+      "research": "Labs will likely commit billions and top researchers to overcoming data shortages",
+      "breakthrough": "Labs could solve the data shortage and perhaps greatly improve models",
+      "virtual": "AI research can happen entirely online, though computing power still limits experiments",
+      "agi": "By 2027, models could do an AI researcher’s or engineer’s job",
+      "chatOnly": "Models might remain expert chatbots unable to work as colleagues",
+      "fleet": "Labs will likely have tens of millions of AI chips by 2027",
+      "price": "The cost per unit of text might stay roughly steady for leading models",
+      "copies": "Millions of automated researchers look likely, perhaps 100 million, soon at 10×+ human speed",
+      "decade": "Automated researchers could likely deliver a decade of algorithm improvements in under a year",
+      "wait": "Limited computing power might leave millions of automated researchers waiting for experiments",
+      "smallTests": "100,000× growth would allow 100,000 GPT-4 and tens of millions of GPT-3 experiments annually",
+      "selectivity": "Avoiding bugs and choosing experiments carefully could cut computing needs threefold to tenfold",
+      "economize": "Automated researchers could use computers at least 10× more efficiently and accelerate progress tenfold",
+      "harder": "Each successive tenfold gain requires more research",
+      "maintain": "Critics expect automation merely to sustain the current pace of progress",
+      "staff": "Leading labs’ effective research effort grew less than 100-fold in four years",
+      "surplus": "A roughly millionfold increase in research effort far exceeds what maintaining progress requires",
+      "gain": "Automated research alone could plausibly deliver roughly 100,000× more effective computing power",
+      "fast": "General AI could give way to superintelligence in under a year",
+      "lag": "The last 10% of AI research may prove especially hard to automate",
+      "finish": "Completing research automation will likely take only a few more years",
+      "gradual": "2026–27 tools could enable full automation, tenfold progress by 2028 and superintelligence this decade",
+      "super": "Humans will build superintelligence before this decade ends",
+      "planned": "Data centers planned today might train and run general AI and superintelligence",
+      "seizure": "Hosting abroad under dictators risks model theft, seizure and political pressure",
+      "domestic": "Build major computing facilities in America or allied democracies",
+      "weakLabs": "Thousands can access lab secrets with few security checks",
+      "spies": "China already conducts extensive industrial espionage",
+      "leak": "Without stronger security within 12–24 months, China could obtain key AI breakthroughs",
+      "secrets": "Roughly tripling efficiency annually suggests several secret tenfold gains before general AI arrives",
+      "theft": "Stealing an automated researcher would let China rapidly improve AI itself",
+      "leadTime": "If general AI could arrive in 3–4 years, start years of security work now",
+      "secure": "Labs must urgently tighten security to prevent leaks over the next 12–24 months",
+      "friction": "Critics say strict security would slow American labs too much",
+      "retention": "Keeping 90% of US progress as an advantage beats keeping 0% after theft",
+      "stateHelp": "Private labs probably cannot withstand China’s full espionage effort alone",
+      "exclusive": "Only government has the tools and expertise to protect national defense secrets",
+      "opaque": "Humans won’t understand a billion superintelligences’ work unless those systems explain it",
+      "feedback": "Human ratings teach models which behaviors to repeat or avoid",
+      "rlhf": "Human feedback will fail as a way to guide superintelligence",
+      "danger": "A misbehaving superintelligence could easily cause a catastrophe",
+      "trust": "How to reliably control AI far smarter than humans remains unsolved",
+      "littleTime": "Researchers will have very little time to find and fix safety failures",
+      "empirical": "Tests showed weaker models can guide stronger models on some tasks beyond them",
+      "early": "Current safety plans could mostly work for AI slightly smarter than humans",
+      "automate": "If trustworthy, early superhuman systems should research how to control their successors",
+      "defense": "Teaching AI to follow human goals should be just one of several safeguards",
+      "tradeoffs": "Safety may require a six-month delay or substantial computing resources",
+      "militaryTech": "Superintelligence could rapidly deliver decades of advances in military technology",
+      "gulf": "The Gulf War illustrates how a 20–30-year technological lead can decide a conflict",
+      "advantage": "A one-to-three-year lead in superintelligence could confer a decisive military advantage",
+      "lockIn": "Superintelligence could keep dictators in power permanently",
+      "outbuild": "China could surpass America in building the biggest AI training facilities",
+      "capacityChina": "In a decade China added roughly America’s entire electricity capacity while US capacity stagnated",
+      "china": "China remains a serious competitor in AI",
+      "tacit": "Skeptics say China would lack the practical skills to use stolen breakthroughs",
+      "experience": "China’s experience training large models suggests it will develop the necessary skills itself",
+      "liberty": "The AI race puts democracy’s survival over the next century and beyond at stake",
+      "lead": "America must lead the AI race",
+      "pressure": "A two-month lead would leave no time for safety precautions",
+      "margin": "A substantial lead lets developers spend extra time on safety",
+      "buffer": "Democracies need a substantial lead to leave room for errors as superintelligence emerges",
+      "breakout": "The prize of winning and fear of losing encourage rivals to break agreements",
+      "treaty": "A close race would make early arms control agreements highly unstable",
+      "peaceDeal": "Sharing peaceful benefits and promising noninterference could limit proliferation and promote stability",
+      "stability": "Responsible leadership by democracies with a strong US-led advantage is probably safest",
+      "command": "Government must provide clear lines of authority and safeguards for wielding superintelligence",
+      "institutions": "Democratic checks on government power have endured for centuries",
+      "boards": "AI labs’ special oversight arrangements failed their first test",
+      "competition": "Competition could drive labs to rush development and sacrifice safety",
+      "safetyGov": "Government must manage the safety risks of rapidly advancing superintelligence",
+      "alternative": "Regulation offers another way to manage safety risks",
+      "slowRules": "Regulation might work for slower progress but fail during a rapid surge",
+      "coalition": "Allies working together will gain resources, coordinate safety and check each other’s power",
+      "pool": "Western allies should pool scientists and chips and build trillion-dollar facilities in America",
+      "projectNeed": "Only a government AI project makes sense",
+      "consensus": "Scientists, executives and officials will come to agree that superintelligence is near",
+      "precedent": "Scientists’ agreement that an atomic bomb was near prompted the Manhattan Project",
+      "project": "The US government will launch a general AI project by 2027 or 2028",
+      "preparation": "Security, briefing officials and merging labs will take a couple of years",
+      "earlier": "If a government project is inevitable, starting sooner seems better",
+      "realism": "America and democratic allies should prepare now to lead a secure national superintelligence project"
+    },
+    "topics": {
+      "role": {
+        "A": "agi",
+        "B": "earlyAGI",
+        "C": "agi"
+      },
+      "expert": {
+        "A": null,
+        "B": null,
+        "C": null
+      },
+      "agent": {
+        "A": null,
+        "B": null,
+        "C": null
+      },
+      "autonomy": {
+        "A": null,
+        "B": null,
+        "C": null
+      },
+      "stages": {
+        "A": "gradual",
+        "B": "gradual",
+        "C": "later"
+      },
+      "fleet": {
+        "A": "copies",
+        "B": "copies",
+        "C": "copies"
+      },
+      "compress": {
+        "A": "decade",
+        "B": "compression",
+        "C": "decade"
+      },
+      "speed": {
+        "A": "fast",
+        "B": "fastTransition",
+        "C": "fastTakeoff"
+      },
+      "by2030": {
+        "A": "gradual",
+        "B": "gradual",
+        "C": "later"
+      },
+      "energy": {
+        "A": "giant",
+        "B": null,
+        "C": "cluster"
+      },
+      "secure": {
+        "A": "secure",
+        "B": "lockLabs",
+        "C": "secure"
+      },
+      "danger": {
+        "A": null,
+        "B": null,
+        "C": "control"
+      },
+      "lead": {
+        "A": "lead",
+        "B": "prevail",
+        "C": "win"
+      },
+      "state": {
+        "A": null,
+        "B": null,
+        "C": null
+      },
+      "project": {
+        "A": "project",
+        "B": "project",
+        "C": "project"
+      },
+      "duty": {
+        "A": "realism",
+        "B": "realism",
+        "C": "agiRealism"
+      }
+    },
+    "takeaway": "Past improvements in computing power and training methods give the author reason to expect more capable models. His call for democracies to prepare now rests on a further bet that models could take over AI research and make progress so fast that rivals and safety teams would have little time to react.",
+    "caveat": {
+      "ids": [
+        "agi",
+        "fast",
+        "fastRoute",
+        "gradualRoute",
+        "super"
+      ],
+      "text": "A treats two possible timelines as support for a firm prediction that superintelligence will arrive this decade. Both depend on rapid progress once AI takes over research, so a slowdown there could upset both timelines."
+    },
+    "difference": {
+      "other": "C",
+      "a_ids": [
+        "copies",
+        "multiplyEffort",
+        "decade"
+      ],
+      "other_ids": [
+        "copies",
+        "advantages",
+        "acceleration",
+        "decade"
+      ],
+      "text": "A draws the prospect of a decade of progress in under a year directly from the number of automated researchers. C also relies on their ability to learn from one another’s experiments, which helps explain how they could avoid duplicating work."
+    }
+  }
+}

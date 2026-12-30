@@ -4,7 +4,9 @@ HoldsUp checks how an argument fits together. Give it the claims and reasoning s
 
 It runs locally as a **Python library and CLI**. It needs no API keys, model server or database. You supply the extraction, sources and reviews. HoldsUp does not retrieve evidence or decide whether a passage is true.
 
-**New in 0.6** · [Combine readings and check a draft](docs/ensemble.md) · [Benchmark results](research/ensemble/README.md) · [Interactive comparison](research/ensemble/report.html)
+**New in 0.7** · [Test competing reasoning paths](docs/contrasts.md) · [Open a blind review form](examples/contrasts/review.html) · [Explore the results](research/contrasts/report.html)
+
+[Combine readings and check a draft](docs/ensemble.md) · [Benchmark results](research/ensemble/README.md) · [Interactive comparison](research/ensemble/report.html)
 
 [Read and review arguments](docs/reader.md) · [Counterfactual fidelity](docs/fidelity.md) · [Local model experiments](research/fidelity-next/RESULTS.md)
 
@@ -76,6 +78,14 @@ For the 2027 claim, `conditions` contains one guarantee across the eight request
 The numerical query asks how large the efficiency gain must be for a five-order increase if hardware contributes three. The minimum is two orders. Testing five against the original ranges alone gives `possible_either_way`. A counterexample would disprove a guarantee while leaving a possible outcome open.
 
 ## Connect your extractor
+
+To compare whole readings, try [contrast review](docs/contrasts.md). HoldsUp finds an evidence change or a final inference that separates two interpretations. Reviewers see the passage and the question. If all candidates fail, the result records the conflict. The [paired benchmark](docs/contrast-benchmark.md) can score the surviving reasons and, with reference graphs, the full route. Model votes alone measure consistency with those readings.
+
+```sh
+uv run holdsup extract-contrasts examples/contrasts/extraction.json --panel > /tmp/holdsup-panel.json
+uv run holdsup contrast /tmp/holdsup-panel.json --form > /tmp/holdsup-review.html
+uv run holdsup contrast-workflow examples/contrasts/workflow.json --argument
+```
 
 Use [the reader interface](docs/reader.md) to supply a model callable, request prompts or replay saved answers. It keeps the draft and each proposed revision separate. A model cannot grant evidence or approve its own reading through these interfaces. Use [`review-passages`](docs/reader.md#compare-complete-passage-readings) to compare competing graphs under the same withdrawals.
 
@@ -191,6 +201,8 @@ In a [GPT-6.3 Astra follow-up](research/next-reader/README.md), the dependencies
 Across [all 168 passages](research/next-reader/self-check/README.md), asking for an interpretation and hypothetical tests raised full fidelity from **53.02% to 66.40%** against roles. The first 126 passages had informed development. On the 42 fresh, more explicit passages, the checked reader scored **86.66%** versus **56.84%** for roles. On 21 freely written passages with separately supplied interpretations, it scored just **6.61%**. [Explore the errors by passage](research/next-reader/report.html). All these texts and references were authored by models.
 
 In a [review experiment](research/next-reader/triage/README.md), three checked readings disagreed on 58 of 168 passages. Those passages contained 71% of the failed trials. A recurring error was treating a local policy as an inference rule. Use [`review-passages --rule-roles`](docs/reader.md#compare-a-quoted-rule) to locate this disagreement in two readings.
+
+In the [contrast experiment](research/contrasts/README.md), switching to the one graph that survived model review when available reduced full fidelity from **66.40% to 65.02%**. We kept the reader defaults. The [review queue](docs/contrasts.md#prioritize-a-batch) flagged 76 of 168 passages with a solver question or incomplete comparison in any draw. They contained 906 of 1,068 failures and all 161 false acceptances on these known passages. The other 92 still had 162 failures. [Inspect individual paths and change the queue policy](research/contrasts/report.html).
 
 The [local reader experiments](research/fidelity-next/RESULTS.md) compare actual predictions on separate inputs. The [whole-passage audit](docs/reader.md#check-a-submission) also counts uncovered claims, mismatched objections and unanswered negative cases. It reports these diagnostics alongside the original v1 score. Use [`--breakdown`](docs/fidelity.md#locate-a-failure) to identify each trial's first failure or [`--wording`](docs/reader.md#export-unresolved-wording-for-review) to review unresolved paraphrases separately.
 

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "holdsup"
-version = "0.6.0"
+version = "0.7.0"
 description = "Check evidence, inferences and objections in structured natural-language arguments."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -40,6 +40,8 @@ include = [
     "/research/ensemble/*.py", "/research/ensemble/*.md", "/research/ensemble/*.json",
     "/research/ensemble/report.html",
     "/research/path-audit", "/research/next-reader",
+    "/research/contrasts/*.py", "/research/contrasts/*.md", "/research/contrasts/*.json",
+    "/research/contrasts/*.html",
     "/research/sa-2026-12-28/*.py", "/research/sa-2026-12-28/*.json",
     "/research/sa-2026-12-28/README.md",
     "/research/sa-2026-12-28/graphs/README.md", "/research/sa-2026-12-28/graphs/build.py",

@@ -1,0 +1,1552 @@
+{
+  "source_sha256": "e335eaa29f8f7d5b3eb2d0bfa11e819fd6129484c330f878892bdf1a387be519",
+  "requests": {
+    "D": {
+      "prompt_sha256": "c110bbe520968b8b6763f8db03c2c77c0a028963796f4f849d66cf15628712e9",
+      "answer_sha256": "1b70df7d3081d741a70629208623d0abfdda18c7407457ae06af79dd97ce02ee",
+      "answer": {
+        "interpretation": "Drawing on the Manhattan Project and the COVID response, the author predicts that recognition of AGI’s military stakes will trigger US mobilization, with defense, command, espionage, safety and international coordination making a government project the only plausible response. The author treats security alone as sufficient to require the project, while the regulation proposal challenges the safety argument and bureaucratic delay casts doubt on the 2027–28 timetable without settling whether the project will succeed.",
+        "graph": {
+          "thesis": "security_domain",
+          "claims": {
+            "security_domain": {
+              "quote": {
+                "$span": [
+                  23459,
+                  23651
+                ]
+              }
+            },
+            "project_by_28": {
+              "quote": {
+                "$span": [
+                  95,
+                  190
+                ]
+              }
+            },
+            "state_steps_in": {
+              "quote": {
+                "$span": [
+                  7870,
+                  7953
+                ]
+              }
+            },
+            "only_response": {
+              "quote": {
+                "$span": [
+                  7954,
+                  8025
+                ]
+              }
+            },
+            "wake_up": {
+              "quote": {
+                "$span": [
+                  1839,
+                  2026
+                ]
+              }
+            },
+            "early_alarm": {
+              "quote": {
+                "$span": [
+                  3870,
+                  4130
+                ]
+              }
+            },
+            "shutdown": {
+              "quote": {
+                "$span": [
+                  4295,
+                  4432
+                ]
+              }
+            },
+            "late_but_dramatic": {
+              "quote": {
+                "$span": [
+                  4594,
+                  4663
+                ]
+              }
+            },
+            "policy_shift": {
+              "quote": {
+                "$span": [
+                  4765,
+                  4900
+                ]
+              }
+            },
+            "window_opens": {
+              "quote": {
+                "$span": [
+                  4986,
+                  5062
+                ]
+              }
+            },
+            "further_leaps": {
+              "quote": {
+                "$span": [
+                  5063,
+                  5116
+                ]
+              }
+            },
+            "next_leap": {
+              "quote": {
+                "$span": [
+                  5117,
+                  5293
+                ]
+              }
+            },
+            "agents": {
+              "quote": {
+                "$span": [
+                  5429,
+                  5634
+                ]
+              }
+            },
+            "bomb_evidence": {
+              "quote": {
+                "$span": [
+                  6104,
+                  6227
+                ]
+              }
+            },
+            "manhattan": {
+              "quote": {
+                "$span": [
+                  6228,
+                  6417
+                ]
+              }
+            },
+            "consensus": {
+              "quote": {
+                "$span": [
+                  6418,
+                  6726
+                ]
+              }
+            },
+            "demos": {
+              "quote": {
+                "$span": [
+                  6727,
+                  6946
+                ]
+              }
+            },
+            "military_recognition": {
+              "quote": {
+                "$span": [
+                  6947,
+                  7049
+                ]
+              }
+            },
+            "china_effort": {
+              "quote": {
+                "$span": [
+                  7050,
+                  7192
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "infiltration_trigger": {
+              "quote": {
+                "$span": [
+                  18114,
+                  18365
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "washington_alarm": {
+              "quote": {
+                "$span": [
+                  7315,
+                  7387
+                ]
+              }
+            },
+            "crisis_recognized": {
+              "quote": {
+                "$span": [
+                  7640,
+                  7869
+                ]
+              }
+            },
+            "dysfunction": {
+              "quote": {
+                "$span": [
+                  8155,
+                  8186
+                ]
+              }
+            },
+            "slow_start": {
+              "quote": {
+                "$span": [
+                  8187,
+                  8287
+                ]
+              }
+            },
+            "delayed_launch": {
+              "quote": {
+                "$span": [
+                  8844,
+                  8996
+                ]
+              }
+            },
+            "timing_open": {
+              "quote": {
+                "$span": [
+                  24144,
+                  24191
+                ]
+              }
+            },
+            "joint_venture": {
+              "quote": {
+                "$span": [
+                  9366,
+                  9577
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "no_takeover_required": {
+              "quote": {
+                "$span": [
+                  9060,
+                  9213
+                ]
+              }
+            },
+            "transformative_power": {
+              "quote": {
+                "$span": [
+                  1031,
+                  1181
+                ]
+              }
+            },
+            "strategic_rivalry": {
+              "quote": {
+                "$span": [
+                  1182,
+                  1307
+                ]
+              }
+            },
+            "military_shift": {
+              "quote": {
+                "$span": [
+                  11068,
+                  11156
+                ]
+              }
+            },
+            "obsolete": {
+              "quote": {
+                "$span": [
+                  11157,
+                  11293
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "reshape_forces": {
+              "quote": {
+                "$span": [
+                  11720,
+                  11892
+                ]
+              }
+            },
+            "countermeasures": {
+              "quote": {
+                "$span": [
+                  11893,
+                  12377
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "defense_project": {
+              "quote": {
+                "$span": [
+                  12378,
+                  12565
+                ]
+              }
+            },
+            "national_emergency": {
+              "quote": {
+                "$span": [
+                  23202,
+                  23307
+                ]
+              }
+            },
+            "need_government": {
+              "quote": {
+                "$span": [
+                  3565,
+                  3624
+                ]
+              }
+            },
+            "startup_unfit": {
+              "quote": {
+                "$span": [
+                  2483,
+                  2648
+                ]
+              }
+            },
+            "government_limits": {
+              "quote": {
+                "$span": [
+                  10213,
+                  10275
+                ]
+              }
+            },
+            "lab_success": {
+              "quote": {
+                "$span": [
+                  10489,
+                  10646
+                ]
+              }
+            },
+            "civil_nuclear": {
+              "quote": {
+                "$span": [
+                  15200,
+                  15450
+                ]
+              }
+            },
+            "civil_aviation": {
+              "quote": {
+                "$span": [
+                  15451,
+                  15740
+                ]
+              }
+            },
+            "private_civilian": {
+              "quote": {
+                "$span": [
+                  16238,
+                  16436
+                ]
+              }
+            },
+            "civilian_scope": {
+              "quote": {
+                "$span": [
+                  15087,
+                  15199
+                ]
+              }
+            },
+            "private_case": {
+              "origin": "reconstructed",
+              "proposition": "Preserving the benefits of private enterprise favors keeping superintelligence under private lab control."
+            },
+            "lost_market": {
+              "origin": "reconstructed",
+              "proposition": "A government project would foreclose private civilian development."
+            },
+            "no_ceo": {
+              "quote": {
+                "$span": [
+                  12771,
+                  12858
+                ]
+              }
+            },
+            "coup": {
+              "quote": {
+                "$span": [
+                  12859,
+                  13017
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "democratic_control": {
+              "quote": {
+                "$span": [
+                  13168,
+                  13356
+                ]
+              }
+            },
+            "insiders": {
+              "quote": {
+                "$span": [
+                  13698,
+                  13777
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "state_command": {
+              "quote": {
+                "$span": [
+                  13778,
+                  13988
+                ]
+              }
+            },
+            "institutions": {
+              "quote": {
+                "$span": [
+                  13989,
+                  14313
+                ]
+              }
+            },
+            "board_failure": {
+              "quote": {
+                "$span": [
+                  14314,
+                  14405
+                ]
+              }
+            },
+            "military_checks": {
+              "quote": {
+                "$span": [
+                  14406,
+                  14660
+                ]
+              }
+            },
+            "proven_command": {
+              "quote": {
+                "$span": [
+                  14661,
+                  14758
+                ]
+              }
+            },
+            "dc_view": {
+              "quote": {
+                "$span": [
+                  14893,
+                  15047
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "theft": {
+              "quote": {
+                "$span": [
+                  16673,
+                  16884
+                ]
+              }
+            },
+            "proliferation": {
+              "quote": {
+                "$span": [
+                  16992,
+                  17100
+                ]
+              }
+            },
+            "lock_down": {
+              "quote": {
+                "$span": [
+                  17124,
+                  17214
+                ]
+              }
+            },
+            "neglect": {
+              "quote": {
+                "$span": [
+                  17215,
+                  17273
+                ]
+              }
+            },
+            "private_security": {
+              "quote": {
+                "$span": [
+                  17274,
+                  17489
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "intelligence_help": {
+              "quote": {
+                "$span": [
+                  17490,
+                  17604
+                ]
+              }
+            },
+            "secure_facilities": {
+              "quote": {
+                "$span": [
+                  17605,
+                  17938
+                ]
+              }
+            },
+            "security_alone": {
+              "quote": {
+                "$span": [
+                  17939,
+                  18113
+                ]
+              }
+            },
+            "open_all": {
+              "quote": {
+                "$span": [
+                  29607,
+                  29655
+                ]
+              }
+            },
+            "china_access": {
+              "quote": {
+                "$span": [
+                  29656,
+                  29933
+                ]
+              }
+            },
+            "weapons_spread": {
+              "quote": {
+                "$span": [
+                  29934,
+                  30055
+                ]
+              }
+            },
+            "open_harm": {
+              "quote": {
+                "$span": [
+                  30056,
+                  30085
+                ]
+              }
+            },
+            "open_overrated": {
+              "quote": {
+                "$span": [
+                  30199,
+                  30282
+                ]
+              }
+            },
+            "concentration": {
+              "quote": {
+                "$span": [
+                  30283,
+                  30550
+                ]
+              }
+            },
+            "safety_stakes": {
+              "quote": {
+                "$span": [
+                  18373,
+                  18677
+                ]
+              }
+            },
+            "pledges": {
+              "quote": {
+                "$span": [
+                  18678,
+                  18875
+                ]
+              }
+            },
+            "unproven": {
+              "quote": {
+                "$span": [
+                  18971,
+                  19137
+                ]
+              }
+            },
+            "incentives": {
+              "quote": {
+                "$span": [
+                  19138,
+                  19207
+                ]
+              }
+            },
+            "race": {
+              "quote": {
+                "$span": [
+                  19208,
+                  19385
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "coordination": {
+              "quote": {
+                "$span": [
+                  19386,
+                  19532
+                ]
+              }
+            },
+            "stolen_weights": {
+              "quote": {
+                "$span": [
+                  19533,
+                  19730
+                ]
+              }
+            },
+            "regulate": {
+              "quote": {
+                "$span": [
+                  19731,
+                  19756
+                ]
+              }
+            },
+            "regulation_limits": {
+              "quote": {
+                "$span": [
+                  19757,
+                  19932
+                ]
+              }
+            },
+            "fog": {
+              "quote": {
+                "$span": [
+                  20107,
+                  20905
+                ]
+              }
+            },
+            "relative_risk": {
+              "quote": {
+                "$span": [
+                  20906,
+                  21121
+                ]
+              }
+            },
+            "hard_choices": {
+              "quote": {
+                "$span": [
+                  21122,
+                  21247
+                ]
+              }
+            },
+            "safety_needs_state": {
+              "quote": {
+                "$span": [
+                  3023,
+                  3167
+                ]
+              }
+            },
+            "self_policing": {
+              "origin": "reconstructed",
+              "proposition": "Private labs can be relied on to take the necessary safety precautions themselves."
+            },
+            "volatility": {
+              "quote": {
+                "$span": [
+                  21288,
+                  21429
+                ]
+              }
+            },
+            "state_lead": {
+              "quote": {
+                "$span": [
+                  21612,
+                  21795
+                ]
+              }
+            },
+            "pool_resources": {
+              "quote": {
+                "$span": [
+                  21895,
+                  22083
+                ]
+              }
+            },
+            "protect_centers": {
+              "quote": {
+                "$span": [
+                  22084,
+                  22171
+                ]
+              }
+            },
+            "us_enforcement": {
+              "quote": {
+                "$span": [
+                  22172,
+                  22290
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "hostile_use": {
+              "quote": {
+                "$span": [
+                  22291,
+                  22478
+                ]
+              }
+            },
+            "harden_systems": {
+              "quote": {
+                "$span": [
+                  22479,
+                  22646
+                ]
+              }
+            },
+            "rogue_ai": {
+              "quote": {
+                "$span": [
+                  22759,
+                  22910
+                ]
+              }
+            },
+            "speed": {
+              "quote": {
+                "$span": [
+                  22911,
+                  23023
+                ]
+              }
+            },
+            "upheaval": {
+              "quote": {
+                "$span": [
+                  23024,
+                  23201
+                ]
+              }
+            },
+            "state_defense": {
+              "quote": {
+                "$span": [
+                  3168,
+                  3381
+                ]
+              }
+            },
+            "state_coalition": {
+              "quote": {
+                "$span": [
+                  3382,
+                  3564
+                ]
+              }
+            },
+            "allied_capacity": {
+              "quote": {
+                "$span": [
+                  25327,
+                  25577
+                ]
+              }
+            },
+            "imminent": {
+              "quote": {
+                "$span": [
+                  2027,
+                  2240
+                ]
+              }
+            },
+            "path_uncertain": {
+              "quote": {
+                "$span": [
+                  8026,
+                  8154
+                ]
+              }
+            },
+            "if_realized": {
+              "quote": {
+                "$span": [
+                  24055,
+                  24143
+                ]
+              }
+            },
+            "realization": {
+              "quote": {
+                "$span": [
+                  26663,
+                  26794
+                ]
+              }
+            }
+          },
+          "steps": {
+            "political_response": {
+              "premises": [
+                "state_steps_in",
+                "only_response"
+              ],
+              "conclusion": "security_domain"
+            },
+            "dated_prediction": {
+              "premises": [
+                "project_by_28"
+              ],
+              "conclusion": "security_domain"
+            },
+            "forecast_date": {
+              "premises": [
+                "washington_alarm",
+                "wake_up",
+                "only_response"
+              ],
+              "conclusion": "project_by_28"
+            },
+            "covid_reversal": {
+              "premises": [
+                "early_alarm",
+                "shutdown"
+              ],
+              "conclusion": "late_but_dramatic"
+            },
+            "covid_analogy": {
+              "premises": [
+                "late_but_dramatic"
+              ],
+              "conclusion": "wake_up"
+            },
+            "wartime_analogy": {
+              "premises": [
+                "delayed_launch"
+              ],
+              "conclusion": "wake_up"
+            },
+            "public_shift": {
+              "premises": [
+                "policy_shift",
+                "further_leaps"
+              ],
+              "conclusion": "window_opens"
+            },
+            "near_progress": {
+              "premises": [
+                "next_leap"
+              ],
+              "conclusion": "further_leaps"
+            },
+            "later_progress": {
+              "premises": [
+                "agents"
+              ],
+              "conclusion": "further_leaps"
+            },
+            "empirical_persuasion": {
+              "premises": [
+                "further_leaps",
+                "bomb_evidence"
+              ],
+              "conclusion": "consensus"
+            },
+            "visible_progress": {
+              "premises": [
+                "imminent"
+              ],
+              "conclusion": "consensus"
+            },
+            "warning": {
+              "premises": [
+                "demos"
+              ],
+              "conclusion": "military_recognition"
+            },
+            "see_emergency": {
+              "premises": [
+                "consensus",
+                "military_recognition"
+              ],
+              "conclusion": "crisis_recognized"
+            },
+            "recognize_race": {
+              "premises": [
+                "consensus",
+                "china_effort",
+                "strategic_rivalry"
+              ],
+              "conclusion": "crisis_recognized"
+            },
+            "fear_in_dc": {
+              "premises": [
+                "crisis_recognized",
+                "imminent"
+              ],
+              "conclusion": "washington_alarm"
+            },
+            "espionage_shock": {
+              "premises": [
+                "infiltration_trigger",
+                "imminent"
+              ],
+              "conclusion": "washington_alarm"
+            },
+            "bomb_precedent": {
+              "premises": [
+                "crisis_recognized",
+                "manhattan"
+              ],
+              "conclusion": "state_steps_in"
+            },
+            "emergency_response": {
+              "premises": [
+                "crisis_recognized",
+                "wake_up"
+              ],
+              "conclusion": "state_steps_in"
+            },
+            "expect_delay": {
+              "premises": [
+                "dysfunction"
+              ],
+              "conclusion": "slow_start"
+            },
+            "history_of_delay": {
+              "premises": [
+                "delayed_launch",
+                "late_but_dramatic"
+              ],
+              "conclusion": "slow_start"
+            },
+            "timing_uncertain": {
+              "premises": [
+                "slow_start"
+              ],
+              "conclusion": "timing_open"
+            },
+            "contracting": {
+              "premises": [
+                "joint_venture"
+              ],
+              "conclusion": "no_takeover_required"
+            },
+            "strategic_stakes": {
+              "premises": [
+                "transformative_power"
+              ],
+              "conclusion": "strategic_rivalry"
+            },
+            "weapons_shift": {
+              "premises": [
+                "transformative_power"
+              ],
+              "conclusion": "military_shift"
+            },
+            "outdated_forces": {
+              "premises": [
+                "obsolete"
+              ],
+              "conclusion": "military_shift"
+            },
+            "arms_race": {
+              "premises": [
+                "military_shift",
+                "strategic_rivalry"
+              ],
+              "conclusion": "reshape_forces"
+            },
+            "rapid_replacement": {
+              "premises": [
+                "obsolete"
+              ],
+              "conclusion": "reshape_forces"
+            },
+            "military_integration": {
+              "premises": [
+                "reshape_forces"
+              ],
+              "conclusion": "defense_project"
+            },
+            "protect_deterrent": {
+              "premises": [
+                "countermeasures"
+              ],
+              "conclusion": "defense_project"
+            },
+            "defense_priority": {
+              "premises": [
+                "defense_project"
+              ],
+              "conclusion": "national_emergency"
+            },
+            "exception": {
+              "premises": [
+                "national_emergency"
+              ],
+              "conclusion": "need_government",
+              "warrant_quote": {
+                "$span": [
+                  10831,
+                  10916
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "organized_effort": {
+              "premises": [
+                "need_government",
+                "startup_unfit"
+              ],
+              "conclusion": "only_response"
+            },
+            "commercial_advantage": {
+              "premises": [
+                "government_limits",
+                "lab_success"
+              ],
+              "conclusion": "private_case"
+            },
+            "power_industry": {
+              "premises": [
+                "civil_nuclear"
+              ],
+              "conclusion": "private_civilian"
+            },
+            "aircraft_industry": {
+              "premises": [
+                "civil_aviation"
+              ],
+              "conclusion": "private_civilian"
+            },
+            "separate_uses": {
+              "premises": [
+                "private_civilian"
+              ],
+              "conclusion": "civilian_scope"
+            },
+            "concentrated_power": {
+              "premises": [
+                "coup"
+              ],
+              "conclusion": "no_ceo"
+            },
+            "civil_authority": {
+              "premises": [
+                "democratic_control"
+              ],
+              "conclusion": "no_ceo"
+            },
+            "institutional_record": {
+              "premises": [
+                "institutions",
+                "board_failure"
+              ],
+              "conclusion": "proven_command"
+            },
+            "military_record": {
+              "premises": [
+                "military_checks",
+                "board_failure"
+              ],
+              "conclusion": "proven_command"
+            },
+            "responsible_control": {
+              "premises": [
+                "no_ceo",
+                "proven_command"
+              ],
+              "conclusion": "state_command"
+            },
+            "public_command": {
+              "premises": [
+                "democratic_control"
+              ],
+              "conclusion": "state_command"
+            },
+            "command_failure": {
+              "premises": [
+                "board_failure"
+              ],
+              "conclusion": "startup_unfit"
+            },
+            "insider_risk": {
+              "premises": [
+                "insiders"
+              ],
+              "conclusion": "startup_unfit"
+            },
+            "command_requirement": {
+              "premises": [
+                "state_command"
+              ],
+              "conclusion": "need_government"
+            },
+            "official_attitude": {
+              "premises": [
+                "state_command"
+              ],
+              "conclusion": "dc_view"
+            },
+            "political_control": {
+              "premises": [
+                "crisis_recognized",
+                "dc_view"
+              ],
+              "conclusion": "state_steps_in"
+            },
+            "exposure": {
+              "premises": [
+                "neglect",
+                "insiders"
+              ],
+              "conclusion": "theft"
+            },
+            "theft_stakes": {
+              "premises": [
+                "theft"
+              ],
+              "conclusion": "lock_down"
+            },
+            "proliferation_stakes": {
+              "premises": [
+                "proliferation"
+              ],
+              "conclusion": "lock_down"
+            },
+            "state_resources": {
+              "premises": [
+                "secure_facilities"
+              ],
+              "conclusion": "private_security"
+            },
+            "espionage_pressure": {
+              "premises": [
+                "private_security"
+              ],
+              "conclusion": "intelligence_help"
+            },
+            "security_requirement": {
+              "premises": [
+                "lock_down",
+                "intelligence_help"
+              ],
+              "conclusion": "security_alone"
+            },
+            "decisive_security": {
+              "premises": [
+                "security_alone"
+              ],
+              "conclusion": "only_response"
+            },
+            "security_gap": {
+              "premises": [
+                "private_security"
+              ],
+              "conclusion": "startup_unfit"
+            },
+            "trigger_basis": {
+              "premises": [
+                "theft",
+                "strategic_rivalry"
+              ],
+              "conclusion": "infiltration_trigger"
+            },
+            "foreign_advantage": {
+              "premises": [
+                "china_access"
+              ],
+              "conclusion": "open_harm"
+            },
+            "uncontrolled_weapons": {
+              "premises": [
+                "weapons_spread"
+              ],
+              "conclusion": "open_harm"
+            },
+            "limited_frontier": {
+              "premises": [
+                "concentration"
+              ],
+              "conclusion": "open_overrated"
+            },
+            "commercial_pressure": {
+              "premises": [
+                "incentives"
+              ],
+              "conclusion": "race"
+            },
+            "trusted_promises": {
+              "premises": [
+                "pledges"
+              ],
+              "conclusion": "self_policing"
+            },
+            "lost_control": {
+              "premises": [
+                "theft"
+              ],
+              "conclusion": "stolen_weights"
+            },
+            "fast_changes": {
+              "premises": [
+                "fog"
+              ],
+              "conclusion": "regulation_limits"
+            },
+            "crisis_judgment": {
+              "premises": [
+                "fog"
+              ],
+              "conclusion": "hard_choices"
+            },
+            "compare_options": {
+              "premises": [
+                "unproven",
+                "race"
+              ],
+              "conclusion": "relative_risk"
+            },
+            "safety_response": {
+              "premises": [
+                "hard_choices",
+                "relative_risk"
+              ],
+              "conclusion": "safety_needs_state"
+            },
+            "collective_pause": {
+              "premises": [
+                "safety_stakes",
+                "coordination",
+                "race"
+              ],
+              "conclusion": "safety_needs_state"
+            },
+            "safety_requirement": {
+              "premises": [
+                "safety_needs_state"
+              ],
+              "conclusion": "only_response"
+            },
+            "compression": {
+              "premises": [
+                "speed"
+              ],
+              "conclusion": "upheaval"
+            },
+            "instability": {
+              "premises": [
+                "upheaval"
+              ],
+              "conclusion": "volatility"
+            },
+            "urgent_danger": {
+              "premises": [
+                "volatility"
+              ],
+              "conclusion": "national_emergency"
+            },
+            "joint_capacity": {
+              "premises": [
+                "allied_capacity"
+              ],
+              "conclusion": "pool_resources"
+            },
+            "secure_advantage": {
+              "premises": [
+                "pool_resources",
+                "protect_centers",
+                "strategic_rivalry"
+              ],
+              "conclusion": "state_lead"
+            },
+            "prevent_rogues": {
+              "premises": [
+                "hostile_use"
+              ],
+              "conclusion": "us_enforcement"
+            },
+            "global_response": {
+              "premises": [
+                "state_lead",
+                "us_enforcement"
+              ],
+              "conclusion": "state_coalition"
+            },
+            "contain_threats": {
+              "premises": [
+                "volatility",
+                "harden_systems"
+              ],
+              "conclusion": "state_defense"
+            },
+            "coalition_requirement": {
+              "premises": [
+                "state_coalition"
+              ],
+              "conclusion": "need_government"
+            },
+            "national_defense": {
+              "premises": [
+                "state_defense"
+              ],
+              "conclusion": "need_government"
+            },
+            "approach": {
+              "premises": [
+                "window_opens",
+                "further_leaps"
+              ],
+              "conclusion": "imminent"
+            },
+            "contingent_signals": {
+              "premises": [
+                "path_uncertain"
+              ],
+              "conclusion": "timing_open"
+            },
+            "last_minute_entry": {
+              "premises": [
+                "if_realized",
+                "realization"
+              ],
+              "conclusion": "state_steps_in"
+            },
+            "market_loss": {
+              "premises": [
+                "lost_market"
+              ],
+              "conclusion": "private_case"
+            },
+            "safety_failings": {
+              "premises": [
+                "unproven",
+                "safety_stakes"
+              ],
+              "conclusion": "startup_unfit"
+            },
+            "incentive_problem": {
+              "premises": [
+                "race",
+                "coordination"
+              ],
+              "conclusion": "startup_unfit"
+            },
+            "rogue_crisis": {
+              "premises": [
+                "volatility",
+                "rogue_ai"
+              ],
+              "conclusion": "state_defense"
+            },
+            "operational_ties": {
+              "premises": [
+                "defense_project"
+              ],
+              "conclusion": "state_steps_in"
+            }
+          },
+          "objections": {
+            "forecast_uncertainty": {
+              "by": "timing_open",
+              "kind": "undercut",
+              "target": "forecast_date"
+            },
+            "prefer_industry": {
+              "by": "private_case",
+              "kind": "undercut",
+              "target": "organized_effort"
+            },
+            "different_task": {
+              "by": "defense_project",
+              "kind": "undercut",
+              "target": "commercial_advantage"
+            },
+            "retain_industry": {
+              "by": "no_takeover_required",
+              "kind": "undercut",
+              "target": "commercial_advantage"
+            },
+            "civilian_reply": {
+              "by": "civilian_scope",
+              "kind": "rebut",
+              "target": "lost_market"
+            },
+            "open_alternative": {
+              "by": "open_all",
+              "kind": "rebut",
+              "target": "only_response"
+            },
+            "open_consequences": {
+              "by": "open_harm",
+              "kind": "rebut",
+              "target": "open_all"
+            },
+            "open_feasibility": {
+              "by": "open_overrated",
+              "kind": "rebut",
+              "target": "open_all"
+            },
+            "voluntary_safety": {
+              "by": "self_policing",
+              "kind": "rebut",
+              "target": "safety_needs_state"
+            },
+            "insufficient_record": {
+              "by": "unproven",
+              "kind": "undercut",
+              "target": "trusted_promises"
+            },
+            "commercial_conflict": {
+              "by": "race",
+              "kind": "undercut",
+              "target": "trusted_promises"
+            },
+            "foreign_misuse": {
+              "by": "stolen_weights",
+              "kind": "undercut",
+              "target": "trusted_promises"
+            },
+            "rules_instead": {
+              "by": "regulate",
+              "kind": "undercut",
+              "target": "safety_requirement"
+            },
+            "rules_too_slow": {
+              "by": "regulation_limits",
+              "kind": "rebut",
+              "target": "regulate"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all",
+              "weapons_spread"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

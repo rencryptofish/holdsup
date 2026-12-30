@@ -1,0 +1,201 @@
+{
+  "panel": {
+    "readings": {
+      "reading_1": {
+        "source": {
+          "text": "The town should open the shelter tonight. A caretaker is on site. The river is rising. Temperatures will fall below freezing. With a caretaker present, either hazard alone is enough to justify opening."
+        },
+        "thesis": "open",
+        "claims": {
+          "open": {
+            "proposition": "The town should open the shelter tonight.",
+            "quote": "The town should open the shelter tonight."
+          },
+          "staff": {
+            "proposition": "A caretaker is on site.",
+            "quote": "A caretaker is on site."
+          },
+          "river": {
+            "proposition": "The river is rising.",
+            "quote": "The river is rising."
+          },
+          "frost": {
+            "proposition": "Temperatures will fall below freezing.",
+            "quote": "Temperatures will fall below freezing."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "staff",
+              "river",
+              "frost"
+            ],
+            "conclusion": "open",
+            "warrant": "With a caretaker present, either hazard alone is enough to justify opening.",
+            "warrant_origin": "stated",
+            "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+          }
+        }
+      },
+      "reading_2": {
+        "source": {
+          "text": "The town should open the shelter tonight. A caretaker is on site. The river is rising. Temperatures will fall below freezing. With a caretaker present, either hazard alone is enough to justify opening."
+        },
+        "thesis": "open",
+        "claims": {
+          "open": {
+            "proposition": "The town should open the shelter tonight.",
+            "quote": "The town should open the shelter tonight."
+          },
+          "staff": {
+            "proposition": "A caretaker is on site.",
+            "quote": "A caretaker is on site."
+          },
+          "river": {
+            "proposition": "The river is rising.",
+            "quote": "The river is rising."
+          },
+          "frost": {
+            "proposition": "Temperatures will fall below freezing.",
+            "quote": "Temperatures will fall below freezing."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "staff",
+              "river"
+            ],
+            "conclusion": "open",
+            "warrant": "With a caretaker present, either hazard alone is enough to justify opening.",
+            "warrant_origin": "stated",
+            "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+          },
+          "s2": {
+            "premises": [
+              "staff",
+              "frost"
+            ],
+            "conclusion": "open",
+            "warrant": "With a caretaker present, either hazard alone is enough to justify opening.",
+            "warrant_origin": "stated",
+            "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+          }
+        }
+      },
+      "reading_3": {
+        "source": {
+          "text": "The town should open the shelter tonight. A caretaker is on site. The river is rising. Temperatures will fall below freezing. With a caretaker present, either hazard alone is enough to justify opening."
+        },
+        "thesis": "open",
+        "claims": {
+          "open": {
+            "proposition": "The town should open the shelter tonight.",
+            "quote": "The town should open the shelter tonight."
+          },
+          "staff": {
+            "proposition": "A caretaker is on site.",
+            "quote": "A caretaker is on site."
+          },
+          "river": {
+            "proposition": "The river is rising.",
+            "quote": "The river is rising."
+          },
+          "frost": {
+            "proposition": "Temperatures will fall below freezing.",
+            "quote": "Temperatures will fall below freezing."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "frost",
+              "staff"
+            ],
+            "conclusion": "open",
+            "warrant": "With a caretaker present, either hazard alone is enough to justify opening.",
+            "warrant_origin": "stated",
+            "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+          },
+          "s2": {
+            "premises": [
+              "frost",
+              "river"
+            ],
+            "conclusion": "open",
+            "warrant": "With a caretaker present, either hazard alone is enough to justify opening.",
+            "warrant_origin": "stated",
+            "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+          }
+        }
+      }
+    }
+  },
+  "responses": {
+    "r1.review_1": {
+      "revision": "86442283e175f839fb2e118808c265b495450e93f6270b8d4f258adff3243aad",
+      "reviewer": "fixture_1",
+      "kind": "model",
+      "answers": {
+        "q_1b6dda7a06afaf7195e91a1e9c8c4d0c2991657d83b14e80fecfed5ed9c5caee": {
+          "after": {
+            "support": "yes",
+            "reasons": [
+              [
+                "f1",
+                "f3"
+              ]
+            ]
+          },
+          "rationale": "The stated rule needs a caretaker and either hazard.",
+          "before": {
+            "support": "yes",
+            "reasons": [
+              [
+                "f1",
+                "f2"
+              ],
+              [
+                "f1",
+                "f3"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "r1.review_2": {
+      "revision": "86442283e175f839fb2e118808c265b495450e93f6270b8d4f258adff3243aad",
+      "reviewer": "fixture_2",
+      "kind": "model",
+      "answers": {
+        "q_1b6dda7a06afaf7195e91a1e9c8c4d0c2991657d83b14e80fecfed5ed9c5caee": {
+          "after": {
+            "support": "yes",
+            "reasons": [
+              [
+                "f1",
+                "f3"
+              ]
+            ]
+          },
+          "rationale": "The stated rule needs a caretaker and either hazard.",
+          "before": {
+            "support": "yes",
+            "reasons": [
+              [
+                "f1",
+                "f2"
+              ],
+              [
+                "f1",
+                "f3"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

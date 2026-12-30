@@ -143,25 +143,40 @@ class Selector(Model):
     suffix: Text | None = None
 
 
+class _QuoteIndex:
+    """Normalize a source once per validation pass, without retaining any document."""
+
+    def __init__(self, text: str):
+        self.text = re.sub(r"\s+", " ", text)
+        # Replacing individual whitespace characters never shifts an offset.
+        self.offsets = (
+            [m.start() for m in re.finditer(r"\s+|\S", text)] + [len(text)]
+            if len(self.text) != len(text)
+            else None
+        )
+
+    def locate(self, quote: str, selector: Selector | None = None) -> list[tuple[int, int]]:
+        prefix = re.sub(r"\s+", " ", selector.prefix) if selector and selector.prefix else ""
+        suffix = re.sub(r"\s+", " ", selector.suffix) if selector and selector.suffix else ""
+        exact = re.sub(r"\s+", " ", quote)
+        full = prefix + exact + suffix
+        spans = []
+        at = self.text.find(full)
+        while at != -1:
+            start = at + len(prefix)
+            end = start + len(exact)
+            spans.append(
+                (start, end)
+                if self.offsets is None
+                else (self.offsets[start], self.offsets[end])
+            )
+            at = self.text.find(full, at + 1)
+        return spans
+
+
 def locate(text: str, quote: str, selector: Selector | None = None) -> list[tuple[int, int]]:
     """Find spans in the original text. Only whitespace runs may be re-anchored."""
-
-    def normalize(value: str) -> str:
-        return re.sub(r"\s+", " ", value)
-
-    prefix = normalize(selector.prefix) if selector and selector.prefix else ""
-    suffix = normalize(selector.suffix) if selector and selector.suffix else ""
-    exact = normalize(quote)
-    full = prefix + exact + suffix
-    haystack = normalize(text)
-    offsets = [match.start() for match in re.finditer(r"\s+|\S", text)] + [len(text)]
-    spans = []
-    at = haystack.find(full)
-    while at != -1:
-        start = at + len(prefix)
-        spans.append((offsets[start], offsets[start + len(exact)]))
-        at = haystack.find(full, at + 1)
-    return spans
+    return _QuoteIndex(text).locate(quote, selector)
 
 
 class Scoped(Model):
@@ -273,14 +288,16 @@ class Argument(Model):
         if self.thesis not in self.claims:
             raise ValueError(f"unknown thesis {self.thesis!r}")
 
+        index = _QuoteIndex(self.source.text) if self.source else None
+
         def check_quote(
             name: str, origin: Origin, quote: str | None, selector: Selector | None
         ) -> None:
             if origin == "reconstructed":
                 if quote is not None or selector is not None:
                     raise ValueError(f"{name} is reconstructed but has a quote")
-            elif self.source is not None:
-                spans = locate(self.source.text, quote, selector) if quote else []
+            elif self.source is not None and index is not None:
+                spans = index.locate(quote, selector) if quote else []
                 if not spans:
                     raise ValueError(f"{name} needs a matching quote from source.text")
                 if len(spans) > 1 and (selector or not quote or quote not in self.source.text):

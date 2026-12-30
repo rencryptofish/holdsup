@@ -1,0 +1,575 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "inputs": "series-A selected graph",
+  "draft_sha256": "8acc0aa7f8954563cd3ee9c6d2b349224829f54c2fcdfa6e8085c01e7cff0c40",
+  "prompt_sha256": "7c7123dcc6031467ab48493be214e31572bc0ec7ad740178b062bed709542388",
+  "answer_sha256": "8f9cfb2b3e545baa7347bdcb371aa5bb05e884f410ac8a85f8aabcc92ab63e8c",
+  "answer": {
+    "assumptions": {
+      "a1": {
+        "proposition": "OpenAI’s early sales growth is a useful guide to how quickly major software vendors could win paying customers for pre-AGI products at mass-market scale.",
+        "steps": [
+          "expandSpending"
+        ],
+        "cue": {
+          "$span": [
+            122119,
+            122190
+          ]
+        }
+      },
+      "a2": {
+        "proposition": "At much larger sales volumes, the revenue attributable to better models could still cover the increasing costs of training and serving them.",
+        "steps": [
+          "expandSpending"
+        ],
+        "cue": {
+          "$span": [
+            122284,
+            122342
+          ]
+        }
+      },
+      "a3": {
+        "proposition": "Suppliers could expand memory and advanced packaging in time to turn a much larger share of leading-edge wafer output into working AI accelerators by 2027.",
+        "steps": [
+          "capacity",
+          "buildFleet"
+        ],
+        "cue": {
+          "$span": [
+            141559,
+            141572
+          ]
+        }
+      },
+      "a4": {
+        "proposition": "Growing research investment can roughly offset the increasing difficulty of finding training efficiencies at the post-GPT-4 frontier through 2027.",
+        "steps": [
+          "continueEfficiency"
+        ],
+        "cue": {
+          "$span": [
+            21308,
+            21380
+          ]
+        }
+      },
+      "a5": {
+        "proposition": "The skills responsible for gains on METR’s tasks could also keep errors from accumulating over much longer, less structured assignments.",
+        "steps": [
+          "agency"
+        ],
+        "cue": {
+          "$span": [
+            35184,
+            35255
+          ]
+        }
+      },
+      "a6": {
+        "proposition": "Algorithms that reduce the compute needed to reach a fixed performance level would retain roughly their full proportional benefit on vastly larger training runs.",
+        "steps": [
+          "addGains"
+        ],
+        "cue": {
+          "$span": [
+            45471,
+            45513
+          ]
+        }
+      },
+      "a7": {
+        "proposition": "On the existing training approach, projected compute growth would exhaust the useful repetitions of available high-quality text before 2027.",
+        "steps": [
+          "runOut"
+        ],
+        "cue": {
+          "$span": [
+            24812,
+            24827
+          ]
+        }
+      },
+      "a8": {
+        "proposition": "Across enough language tasks, models could get reliable feedback on their own attempts to learn more than repeated exposure to the original text would teach them.",
+        "steps": [
+          "sampleEfficiency"
+        ],
+        "cue": {
+          "$span": [
+            27243,
+            27281
+          ]
+        }
+      },
+      "a9": {
+        "proposition": "The gap from GPT-4 to expert judgment in choosing research questions and interpreting novel experiments is roughly within the span of the earlier leap from GPT-2 to GPT-4.",
+        "steps": [
+          "researcher",
+          "staged"
+        ],
+        "cue": {
+          "$span": [
+            16020,
+            16053
+          ]
+        }
+      },
+      "a10": {
+        "proposition": "A model generating about as many tokens as a researcher’s inner monologue would accomplish a comparable amount of research in that time.",
+        "steps": [
+          "inference"
+        ],
+        "cue": {
+          "$span": [
+            67534,
+            67563
+          ]
+        }
+      },
+      "a11": {
+        "proposition": "Copies of the same trained model could pursue sufficiently different ideas for their combined useful research effort to grow many times over.",
+        "steps": [
+          "multiplyEffort",
+          "effortGap"
+        ],
+        "cue": {
+          "$span": [
+            67503,
+            67524
+          ]
+        }
+      },
+      "a12": {
+        "proposition": "Results at GPT-4 scale would reliably identify promising changes for much larger models, saving enough frontier trials to free up substantial compute.",
+        "steps": [
+          "saveCompute"
+        ],
+        "cue": {
+          "$span": [
+            83529,
+            83560
+          ]
+        }
+      },
+      "a13": {
+        "proposition": "Staff growth at a leading lab is a reasonable measure of the growth in total research effort behind the field’s observed efficiency gains.",
+        "steps": [
+          "effortGap"
+        ],
+        "cue": {
+          "$span": [
+            99600,
+            99670
+          ]
+        }
+      },
+      "a14": {
+        "proposition": "A further decade of human research at the AGI frontier would yield roughly as much training efficiency per year as language model research did in 2012–23.",
+        "steps": [
+          "algorithmScale"
+        ],
+        "cue": {
+          "$span": [
+            68322,
+            68360
+          ]
+        }
+      },
+      "a15": {
+        "proposition": "Efficiency gains discovered during a short research surge could be combined and incorporated into working successors within that same year.",
+        "steps": [
+          "takeoff"
+        ],
+        "cue": {
+          "$span": [
+            102213,
+            102273
+          ]
+        }
+      },
+      "a16": {
+        "proposition": "Even if full research automation slips past 2027, delays long enough to leave little time for accelerated research before 2030 are unlikely.",
+        "steps": [
+          "fastRoute",
+          "gradualRoute"
+        ],
+        "cue": {
+          "$span": [
+            144650,
+            144674
+          ]
+        }
+      },
+      "a17": {
+        "proposition": "A substantial fraction of future efficiency gains would depend on techniques that rival labs could not readily infer from released models or rediscover independently.",
+        "steps": [
+          "algorithmValue"
+        ],
+        "cue": {
+          "$span": [
+            165371,
+            165413
+          ]
+        }
+      },
+      "a18": {
+        "proposition": "For important safety properties, people who cannot follow the system’s work would also lack reliable independent tests of its results.",
+        "steps": [
+          "supervision"
+        ],
+        "cue": {
+          "$span": [
+            187360,
+            187399
+          ]
+        }
+      },
+      "a19": {
+        "proposition": "The mechanisms that let a stronger model generalize from a weaker model’s labels could also help it follow human safety judgments on complex tasks beyond human expertise.",
+        "steps": [
+          "partialAlignment"
+        ],
+        "cue": {
+          "$span": [
+            206629,
+            206647
+          ]
+        }
+      },
+      "a20": {
+        "proposition": "If the first automated AI researchers prove trustworthy, their research skills would transfer to alignment problems where success is much harder to measure.",
+        "steps": [
+          "alignSuccessors"
+        ],
+        "cue": {
+          "$span": [
+            199177,
+            199204
+          ]
+        }
+      },
+      "a21": {
+        "proposition": "The first country with superintelligence could field enough of its military inventions to change the balance of forces before rivals caught up.",
+        "steps": [
+          "militaryEdge"
+        ],
+        "cue": {
+          "$span": [
+            232976,
+            233008
+          ]
+        }
+      },
+      "a22": {
+        "proposition": "China’s advantage in expanding national electricity supply could carry over to delivering continuous power at the scale of individual giant datacenters.",
+        "steps": [
+          "buildRace"
+        ],
+        "cue": {
+          "$span": [
+            239796,
+            239820
+          ]
+        }
+      },
+      "a23": {
+        "proposition": "A US-led coalition would be appreciably less likely than an authoritarian rival to use a decisive AI advantage to extinguish political pluralism.",
+        "steps": [
+          "freedom"
+        ],
+        "cue": {
+          "$span": [
+            245102,
+            245143
+          ]
+        }
+      },
+      "a24": {
+        "proposition": "Adversaries would have reason to trust US assurances of noninterference even after giving up their own route to military parity.",
+        "steps": [
+          "stableOrder"
+        ],
+        "cue": {
+          "$span": [
+            253178,
+            253223
+          ]
+        }
+      },
+      "a25": {
+        "proposition": "Democratic checks on military power could still meaningfully restrain officials wielding AI systems that overseers barely understand.",
+        "steps": [
+          "legitimacy"
+        ],
+        "cue": {
+          "$span": [
+            275184,
+            275228
+          ]
+        }
+      },
+      "a26": {
+        "proposition": "Critical safety decisions would depend on developments too unpredictable for advance rules and too rapid for regulators to address as they arise.",
+        "steps": [
+          "bureaucracy"
+        ],
+        "cue": {
+          "$span": [
+            196376,
+            196397
+          ]
+        }
+      },
+      "a27": {
+        "proposition": "Government security services provided to independent labs would leave critical gaps unless the state also had authority over how development was organized.",
+        "steps": [
+          "securityAlone"
+        ],
+        "cue": {
+          "$span": [
+            278344,
+            278404
+          ]
+        }
+      },
+      "a28": {
+        "proposition": "Whoever controls a frontier training run could exercise the resulting system’s military power before any separate authority over deployment could intervene.",
+        "steps": [
+          "accountability"
+        ],
+        "cue": {
+          "$span": [
+            222347,
+            222370
+          ]
+        }
+      },
+      "a29": {
+        "proposition": "To make timely safety decisions, public authorities would need direct control over training schedules and compute allocation across frontier labs.",
+        "steps": [
+          "governSafety"
+        ],
+        "cue": {
+          "$span": [
+            264031,
+            264082
+          ]
+        }
+      },
+      "a30": {
+        "proposition": "A perceived AI threat could trigger wartime levels of federal mobilization within a few years even in the absence of a major war and with development already led by private firms.",
+        "steps": [
+          "stateResponse"
+        ],
+        "cue": {
+          "$span": [
+            267298,
+            267332
+          ]
+        }
+      }
+    }
+  },
+  "additional": [
+    "a1",
+    "a10",
+    "a11",
+    "a12",
+    "a13",
+    "a14",
+    "a15",
+    "a16",
+    "a17",
+    "a18",
+    "a19",
+    "a2",
+    "a20",
+    "a21",
+    "a22",
+    "a23",
+    "a24",
+    "a25",
+    "a26",
+    "a27",
+    "a28",
+    "a29",
+    "a3",
+    "a30",
+    "a4",
+    "a5",
+    "a6",
+    "a7",
+    "a8",
+    "a9"
+  ],
+  "targets": {
+    "agi": {
+      "minimum": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a9",
+        "chips",
+        "gas",
+        "headroom",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "required_extra": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a9"
+      ],
+      "coverage_without_extra": "no",
+      "coverage": "some"
+    },
+    "decade": {
+      "minimum": [
+        "a1",
+        "a10",
+        "a11",
+        "a2",
+        "a3",
+        "chips",
+        "price",
+        "returns",
+        "sales"
+      ],
+      "required_extra": [
+        "a1",
+        "a10",
+        "a11",
+        "a2",
+        "a3"
+      ],
+      "coverage_without_extra": "no",
+      "coverage": "some"
+    },
+    "super": {
+      "minimum": [
+        "a1",
+        "a10",
+        "a11",
+        "a14",
+        "a15",
+        "a16",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a9",
+        "chips",
+        "gas",
+        "headroom",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "required_extra": [
+        "a1",
+        "a10",
+        "a11",
+        "a14",
+        "a15",
+        "a16",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a9"
+      ],
+      "coverage_without_extra": "no",
+      "coverage": "some"
+    },
+    "realism": {
+      "minimum": [
+        "a1",
+        "a10",
+        "a11",
+        "a14",
+        "a15",
+        "a16",
+        "a18",
+        "a2",
+        "a21",
+        "a24",
+        "a3",
+        "a30",
+        "a4",
+        "a5",
+        "a6",
+        "a9",
+        "breakout",
+        "chips",
+        "coalition",
+        "danger",
+        "feedback",
+        "gas",
+        "gulf",
+        "headroom",
+        "militaryTech",
+        "opaque",
+        "pace",
+        "pastJump",
+        "pastScale",
+        "peaceDeal",
+        "planned",
+        "precedent",
+        "preparation",
+        "price",
+        "returns",
+        "sales",
+        "scaling",
+        "seizure",
+        "tools",
+        "trend",
+        "virtual"
+      ],
+      "required_extra": [
+        "a1",
+        "a10",
+        "a11",
+        "a14",
+        "a15",
+        "a16",
+        "a18",
+        "a2",
+        "a21",
+        "a3",
+        "a30",
+        "a4",
+        "a5",
+        "a6",
+        "a9"
+      ],
+      "coverage_without_extra": "no",
+      "coverage": "some"
+    }
+  }
+}

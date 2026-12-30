@@ -1,0 +1,114 @@
+{
+  "automation": {
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+    "title": "Anthropic on changing AI research",
+    "date": "2026-12-21",
+    "family": "Anthropic",
+    "where": "Automation Index, Figure 7 and the discussion of work traces",
+    "finding": "In a 542-workstream index, 51% of work was at least AI-led with humans managing. Fully autonomous work was routine in zero whole workstreams, although it occurred on individual tasks. Policies and how work is grouped affect the result. In a different sample of work traces, the median AI R&D workstream saw about 9 times as many completed and used work units per person in October as in January 2026. Visibility and the mix of tasks may have changed."
+  },
+  "pace": {
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=14",
+    "title": "Anthropic AI R&D Risk Update",
+    "date": "2026-12-10",
+    "family": "Anthropic",
+    "where": "Section 2.3, tables A and B and the following discussion",
+    "finding": "Anthropic estimates a 2.17× acceleration in the rate of change of its capability index relative to historical progress, with a 95% interval of 1.74 to 2.67. The company separately considers a twofold or larger speedup attributable to AI very plausible with substantial uncertainty. A 12× informal survey figure is described as very unreliable and likely inflated."
+  },
+  "metr_pace": {
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+    "title": "METR assessment of AI research acceleration at Anthropic",
+    "date": "2026-11-05",
+    "family": "Anthropic",
+    "where": "Main findings and attribution discussion",
+    "finding": "METR estimates 1.9× faster progress on Anthropic’s capability index since October 2025, with a 95% interval of 1.5 to 2.8 and uncertain attribution. The underlying lab and index overlap with Anthropic’s report."
+  },
+  "judgment": {
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "title": "METR capability update",
+    "date": "2026-11-20",
+    "family": "METR_tasks",
+    "where": "Sections 3.A and 3.B",
+    "finding": "Models do well against human baselines on clearly defined coding and optimization tasks. They show weaker expert judgment on tested tasks without clear empirical feedback. The evaluation samples tasks, with a limited number of direct human comparisons."
+  },
+  "experiments": {
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "title": "OpenAI research acceleration update",
+    "date": "2026-12-23",
+    "family": "OpenAI",
+    "where": "December interim update to the November report",
+    "finding": "Logged experiments per active experimenter in late November averaged 2.83 times the 2025 baseline. This is a count, with no conversion into validated algorithmic discoveries."
+  },
+  "infrastructure": {
+    "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/",
+    "title": "OpenAI on the Stargate buildout",
+    "date": "2026-04-29",
+    "family": "OpenAI",
+    "where": "Opening discussion of the 10 GW commitment",
+    "finding": "OpenAI reports securing more than 10 GW of US infrastructure across its project. Secured capacity across sites differs from one operating training cluster, or a year of metered consumption."
+  },
+  "oregon": {
+    "url": "https://www.energy.gov/sites/prod/files/2016/09/f33/OR_Energy%20Sector%20Risk%20Profile.pdf",
+    "title": "US Department of Energy, Oregon energy profile",
+    "date": "2016-09-30",
+    "family": "DOE",
+    "where": "Page 1, annual energy consumption, electric power",
+    "finding": "The historical Oregon reference linked in the essay gives 46.7 TWh of annual electricity consumption. This is the cited profile, not a current demand estimate."
+  },
+  "washington": {
+    "url": "https://www.energy.gov/sites/prod/files/2016/09/f33/WA_Energy%20Sector%20Risk%20Profile.pdf",
+    "title": "US Department of Energy, Washington energy profile",
+    "date": "2016-09-30",
+    "family": "DOE",
+    "where": "Page 1, annual energy consumption, electric power",
+    "finding": "The historical Washington reference linked in the essay gives 92.3 TWh of annual electricity consumption."
+  },
+  "power": {
+    "url": "https://situational-awareness.ai/racing-to-the-trillion-dollar-cluster/#training",
+    "title": "Recalculation of the essay’s hypothetical load",
+    "date": "2024-06-30",
+    "family": "arithmetic",
+    "where": "Power reference classes",
+    "finding": "At a constant 10 GW, 365 days times 24 hours times 10 GW gives 87,600 GWh, or 87.6 TWh. This assumes continuous use for a non-leap year."
+  },
+  "revenue": {
+    "url": "https://techcrunch.com/2025/06/09/openai-claims-to-have-hit-10b-in-annual-revenue/",
+    "title": "TechCrunch on OpenAI’s revenue disclosure",
+    "date": "2025-06-09",
+    "family": "OpenAI",
+    "where": "Opening paragraphs",
+    "finding": "OpenAI reported recently reaching a $10 billion annual recurring revenue figure in June 2025, after roughly $5.5 billion the previous year. A public reporting date alone does not pin down the exact crossing date or guarantee equivalent definitions."
+  },
+  "security": {
+    "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+    "title": "RAND on protecting frontier model weights",
+    "date": "2024-05-30",
+    "family": "RAND",
+    "where": "Overview and key findings",
+    "finding": "The report treats theft of highly capable model weights as a serious risk and distinguishes threat levels. That is a risk assessment, with no conclusion that a specific theft occurred or that just one institution could prevent it."
+  },
+  "control": {
+    "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+    "title": "International AI Safety Report 2026",
+    "date": "2026-02-28",
+    "family": "IAISR",
+    "where": "Section 3.3 on technical safeguards and monitoring",
+    "finding": "Safeguards have improved but still fail in some settings. The report describes a case for multiple layers of protection and limitations in the evidence across real-world uses."
+  },
+  "genesis": {
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/11/launching-the-genesis-mission/",
+    "title": "Executive order establishing the Genesis Mission",
+    "date": "2025-11-24",
+    "family": "US_government",
+    "where": "Sections 1 to 3",
+    "finding": "The US established a coordinated effort involving AI, scientific research and federal resources. Its stated purpose is scientific discovery."
+  },
+  "memorandum": {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/06/national-security-presidential-memorandum-nspm-11/",
+    "title": "National Security Presidential Memorandum 11",
+    "date": "2026-06-05",
+    "family": "US_government",
+    "where": "Sections 2 to 4",
+    "finding": "The memorandum directs government coordination, partnerships and AI adoption for national security, including work via Genesis. These directives do not specify a government-led project to develop AGI by 2027 or 2028."
+  }
+}

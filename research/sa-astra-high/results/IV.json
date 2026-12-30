@@ -1,0 +1,3249 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c110bbe520968b8b6763f8db03c2c77c0a028963796f4f849d66cf15628712e9",
+          "answer_sha256": "1b70df7d3081d741a70629208623d0abfdda18c7407457ae06af79dd97ce02ee"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all",
+              "weapons_spread"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "hard_choices",
+              "relative_risk",
+              "state_steps_in"
+            ]
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "hard_choices",
+              "relative_risk",
+              "state_steps_in"
+            ]
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "relative_risk",
+              "state_steps_in"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Drawing on the Manhattan Project and the COVID response, the author predicts that recognition of AGI’s military stakes will trigger US mobilization, with defense, command, espionage, safety and international coordination making a government project the only plausible response. The author treats security alone as sufficient to require the project, while the regulation proposal challenges the safety argument and bureaucratic delay casts doubt on the 2027–28 timetable without settling whether the project will succeed.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "consensus": "unsupported",
+              "demos": "unsupported",
+              "manhattan": "unsupported",
+              "secure_facilities": "unsupported",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "consensus": "unsupported",
+              "demos": "unsupported",
+              "manhattan": "unsupported",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "consensus": "unsupported",
+              "demos": "unsupported",
+              "manhattan": "unsupported",
+              "open_all": "conditional",
+              "secure_facilities": "unsupported",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "consensus",
+              "demos",
+              "manhattan",
+              "theft",
+              "secure_facilities",
+              "open_all",
+              "weapons_spread"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "consensus",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "consensus": "unsupported",
+              "demos": "unsupported",
+              "manhattan": "unsupported",
+              "open_all": "conditional",
+              "secure_facilities": "unsupported",
+              "theft": "unsupported",
+              "weapons_spread": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "hard_choices",
+              "relative_risk",
+              "state_steps_in"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "hard_choices": "unsupported",
+              "regulate": "conditional",
+              "relative_risk": "unsupported",
+              "state_steps_in": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "hard_choices",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "hard_choices",
+              "relative_risk",
+              "state_steps_in"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "fog": "unsupported",
+              "hard_choices": "conditional",
+              "regulate": "conditional",
+              "relative_risk": "unsupported",
+              "state_steps_in": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "state_steps_in",
+              "relative_risk",
+              "regulate",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "relative_risk",
+              "state_steps_in"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "fog": "unsupported",
+              "regulate": "conditional",
+              "relative_risk": "unsupported",
+              "state_steps_in": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "security_domain",
+      "counts": {
+        "claims": 101,
+        "steps": 86,
+        "objections": 14,
+        "stated": 98,
+        "explicit_rules": 1,
+        "modality": 11
+      },
+      "location": {
+        "unique": 98,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "military_recognition": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "lab_success": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "democratic_control": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "insiders": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "state_command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "neglect": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "safety_stakes": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "regulate": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "security_domain",
+        "unreviewed": "unsupported",
+        "roots": [
+          "agents",
+          "allied_capacity",
+          "board_failure",
+          "bomb_evidence",
+          "china_access",
+          "china_effort",
+          "civil_aviation",
+          "civil_nuclear",
+          "concentration",
+          "coordination",
+          "countermeasures",
+          "coup",
+          "delayed_launch",
+          "democratic_control",
+          "demos",
+          "dysfunction",
+          "early_alarm",
+          "fog",
+          "government_limits",
+          "harden_systems",
+          "hostile_use",
+          "if_realized",
+          "incentives",
+          "insiders",
+          "institutions",
+          "joint_venture",
+          "lab_success",
+          "lost_market",
+          "manhattan",
+          "military_checks",
+          "neglect",
+          "next_leap",
+          "obsolete",
+          "open_all",
+          "path_uncertain",
+          "pledges",
+          "policy_shift",
+          "proliferation",
+          "protect_centers",
+          "realization",
+          "regulate",
+          "rogue_ai",
+          "safety_stakes",
+          "secure_facilities",
+          "shutdown",
+          "speed",
+          "transformative_power",
+          "unproven",
+          "weapons_spread"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "agents",
+          "allied_capacity",
+          "board_failure",
+          "bomb_evidence",
+          "china_effort",
+          "consensus",
+          "coordination",
+          "countermeasures",
+          "coup",
+          "crisis_recognized",
+          "dc_view",
+          "defense_project",
+          "delayed_launch",
+          "democratic_control",
+          "demos",
+          "early_alarm",
+          "fog",
+          "further_leaps",
+          "hard_choices",
+          "harden_systems",
+          "hostile_use",
+          "if_realized",
+          "imminent",
+          "incentives",
+          "infiltration_trigger",
+          "insiders",
+          "institutions",
+          "intelligence_help",
+          "late_but_dramatic",
+          "lock_down",
+          "manhattan",
+          "military_checks",
+          "military_recognition",
+          "military_shift",
+          "national_emergency",
+          "need_government",
+          "neglect",
+          "next_leap",
+          "no_ceo",
+          "obsolete",
+          "only_response",
+          "policy_shift",
+          "pool_resources",
+          "private_security",
+          "project_by_28",
+          "proliferation",
+          "protect_centers",
+          "proven_command",
+          "race",
+          "realization",
+          "relative_risk",
+          "reshape_forces",
+          "rogue_ai",
+          "safety_needs_state",
+          "safety_stakes",
+          "secure_facilities",
+          "security_alone",
+          "security_domain",
+          "shutdown",
+          "speed",
+          "startup_unfit",
+          "state_coalition",
+          "state_command",
+          "state_defense",
+          "state_lead",
+          "state_steps_in",
+          "strategic_rivalry",
+          "theft",
+          "transformative_power",
+          "unproven",
+          "upheaval",
+          "us_enforcement",
+          "volatility",
+          "wake_up",
+          "washington_alarm",
+          "window_opens"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "agents",
+              "allied_capacity",
+              "board_failure",
+              "bomb_evidence",
+              "china_effort",
+              "coordination",
+              "countermeasures",
+              "coup",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "early_alarm",
+              "fog",
+              "harden_systems",
+              "hostile_use",
+              "if_realized",
+              "incentives",
+              "insiders",
+              "institutions",
+              "manhattan",
+              "military_checks",
+              "neglect",
+              "next_leap",
+              "obsolete",
+              "policy_shift",
+              "proliferation",
+              "protect_centers",
+              "realization",
+              "rogue_ai",
+              "safety_stakes",
+              "secure_facilities",
+              "shutdown",
+              "speed",
+              "transformative_power",
+              "unproven"
+            ],
+            "status": "conditional",
+            "objections": [
+              "forecast_uncertainty",
+              "different_task",
+              "insufficient_record",
+              "commercial_conflict",
+              "foreign_misuse",
+              "rules_too_slow"
+            ]
+          },
+          "all": {
+            "grants": [
+              "agents",
+              "allied_capacity",
+              "board_failure",
+              "bomb_evidence",
+              "china_access",
+              "china_effort",
+              "civil_aviation",
+              "civil_nuclear",
+              "concentration",
+              "coordination",
+              "countermeasures",
+              "coup",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "dysfunction",
+              "early_alarm",
+              "fog",
+              "government_limits",
+              "harden_systems",
+              "hostile_use",
+              "if_realized",
+              "incentives",
+              "insiders",
+              "institutions",
+              "joint_venture",
+              "lab_success",
+              "lost_market",
+              "manhattan",
+              "military_checks",
+              "neglect",
+              "next_leap",
+              "obsolete",
+              "open_all",
+              "path_uncertain",
+              "pledges",
+              "policy_shift",
+              "proliferation",
+              "protect_centers",
+              "realization",
+              "regulate",
+              "rogue_ai",
+              "safety_stakes",
+              "secure_facilities",
+              "shutdown",
+              "speed",
+              "transformative_power",
+              "unproven",
+              "weapons_spread"
+            ],
+            "status": "conditional",
+            "objections": [
+              "forecast_uncertainty",
+              "different_task",
+              "retain_industry",
+              "civilian_reply",
+              "open_consequences",
+              "open_feasibility",
+              "insufficient_record",
+              "commercial_conflict",
+              "foreign_misuse",
+              "rules_too_slow"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "agents",
+              "allied_capacity",
+              "board_failure",
+              "bomb_evidence",
+              "china_access",
+              "china_effort",
+              "civil_aviation",
+              "civil_nuclear",
+              "concentration",
+              "coordination",
+              "countermeasures",
+              "coup",
+              "delayed_launch",
+              "democratic_control",
+              "demos",
+              "dysfunction",
+              "early_alarm",
+              "fog",
+              "government_limits",
+              "harden_systems",
+              "hostile_use",
+              "if_realized",
+              "incentives",
+              "insiders",
+              "institutions",
+              "joint_venture",
+              "lab_success",
+              "manhattan",
+              "military_checks",
+              "neglect",
+              "next_leap",
+              "obsolete",
+              "open_all",
+              "path_uncertain",
+              "pledges",
+              "policy_shift",
+              "proliferation",
+              "protect_centers",
+              "realization",
+              "regulate",
+              "rogue_ai",
+              "safety_stakes",
+              "secure_facilities",
+              "shutdown",
+              "speed",
+              "transformative_power",
+              "unproven",
+              "weapons_spread"
+            ],
+            "status": "conditional",
+            "objections": [
+              "forecast_uncertainty",
+              "different_task",
+              "retain_industry",
+              "civilian_reply",
+              "open_consequences",
+              "open_feasibility",
+              "insufficient_record",
+              "commercial_conflict",
+              "foreign_misuse",
+              "rules_too_slow"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "board_failure",
+          "countermeasures"
+        ],
+        "path": {
+          "claims": [
+            "board_failure",
+            "countermeasures",
+            "defense_project",
+            "national_emergency",
+            "need_government",
+            "only_response",
+            "security_domain",
+            "startup_unfit",
+            "state_steps_in"
+          ],
+          "steps": [
+            "command_failure",
+            "defense_priority",
+            "exception",
+            "operational_ties",
+            "organized_effort",
+            "political_response",
+            "protect_deterrent"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "command_failure",
+          "defense_priority",
+          "exception",
+          "operational_ties",
+          "organized_effort",
+          "political_response",
+          "protect_deterrent"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c110bbe520968b8b6763f8db03c2c77c0a028963796f4f849d66cf15628712e9",
+          "answer_sha256": "ac849d922f54d25e1a381f50e635d1eb92fdc67fde60649df1d450cc910ed960"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities",
+              "openAll"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities",
+              "openAll",
+              "openSpread"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "theft",
+              "secureFacilities",
+              "openAll"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "intervention",
+              "controlRisks",
+              "incentives",
+              "mustCoordinate",
+              "regulation",
+              "fastDecisions"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "intervention"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author predicts US national security control of superintelligence because Washington will recognize its military significance and mobilize as in past emergencies, while independent labs face problems of command, espionage, safety and international coordination. The author treats security alone as grounds for needing a government project, regulation as a rival answer to the safety problem and uncertainty about warning signs as a challenge to the 2027–28 timetable specifically.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported",
+              "timingDepends": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported",
+              "secureFacilities": "unsupported",
+              "theft": "unsupported",
+              "timingDepends": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities",
+              "openAll"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported",
+              "openAll": "conditional",
+              "secureFacilities": "unsupported",
+              "theft": "unsupported",
+              "timingDepends": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "timingDepends",
+              "theft",
+              "secureFacilities",
+              "openAll",
+              "openSpread"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported",
+              "openAll": "conditional",
+              "openSpread": "unsupported",
+              "secureFacilities": "unsupported",
+              "theft": "unsupported",
+              "timingDepends": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "laterAgents",
+              "bombEvidence",
+              "chinaRace",
+              "manhattan",
+              "theft",
+              "secureFacilities",
+              "openAll"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "bombEvidence": "unsupported",
+              "chinaRace": "unsupported",
+              "laterAgents": "unsupported",
+              "manhattan": "unsupported",
+              "openAll": "conditional",
+              "secureFacilities": "conditional",
+              "theft": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "intervention",
+              "controlRisks",
+              "incentives",
+              "mustCoordinate",
+              "regulation",
+              "fastDecisions"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "intervention"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "controlRisks": "unsupported",
+              "fastDecisions": "unsupported",
+              "incentives": "unsupported",
+              "intervention": "unsupported",
+              "mustCoordinate": "conditional",
+              "regulation": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "securityPrimacy",
+      "counts": {
+        "claims": 93,
+        "steps": 68,
+        "objections": 21,
+        "stated": 89,
+        "explicit_rules": 1,
+        "modality": 11
+      },
+      "location": {
+        "unique": 89,
+        "reconstructed": 4
+      },
+      "flagged": {
+        "militaryStakes": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "democraticControl": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "libertarian": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "controlRisks": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "regulation": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "commercialSuccess": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "securityPrimacy",
+        "unreviewed": "unsupported",
+        "roots": [
+          "allianceBenefits",
+          "arrival",
+          "atomicEnergy",
+          "aviation",
+          "bombEvidence",
+          "chinaRace",
+          "commercialSuccess",
+          "controlRisks",
+          "coup",
+          "covidDelay",
+          "covidDismissal",
+          "covidMobilization",
+          "dcView",
+          "defend",
+          "democraticControl",
+          "demonstrations",
+          "dualPrecedent",
+          "dysfunction",
+          "earlyLeap",
+          "failedBoards",
+          "fastDecisions",
+          "firstShift",
+          "govLimits",
+          "ignoredReport",
+          "incentives",
+          "infiltrationShock",
+          "jointVenture",
+          "lastMinute",
+          "laterAgents",
+          "libertarian",
+          "manhattan",
+          "mustCoordinate",
+          "obsolescence",
+          "openAll",
+          "openRace",
+          "openSpread",
+          "pledges",
+          "power",
+          "privateCounter",
+          "protectCenters",
+          "publicChecks",
+          "rapidAction",
+          "regulation",
+          "roguePowers",
+          "secureFacilities",
+          "spread",
+          "theft",
+          "timingDepends",
+          "unproven"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "allianceBenefits",
+          "arrival",
+          "bombEvidence",
+          "chinaRace",
+          "closeThreat",
+          "coalition",
+          "command",
+          "consensus",
+          "contest",
+          "controlRisks",
+          "coup",
+          "covidDismissal",
+          "covidMobilization",
+          "dcView",
+          "defend",
+          "defenseProject",
+          "democraticControl",
+          "demonstrations",
+          "earlyLeap",
+          "enforcement",
+          "exceptionalThreat",
+          "failedBoards",
+          "fastDecisions",
+          "firstShift",
+          "furtherShift",
+          "ignoredReport",
+          "imminent",
+          "incentives",
+          "infiltrationShock",
+          "intelligenceHelp",
+          "intervention",
+          "lastMinute",
+          "laterAgents",
+          "lockdown",
+          "manhattan",
+          "militaryShift",
+          "militaryStakes",
+          "mustCoordinate",
+          "needUS",
+          "noCEO",
+          "nuclearClass",
+          "obsolescence",
+          "onlyResponse",
+          "pool",
+          "power",
+          "privateSecurity",
+          "projectBy28",
+          "protectCenters",
+          "publicChecks",
+          "race",
+          "rapidAction",
+          "rearm",
+          "relativeRisk",
+          "roguePowers",
+          "safety",
+          "secureFacilities",
+          "securityAlone",
+          "securityPrimacy",
+          "seriousCommand",
+          "spread",
+          "startupLimits",
+          "strategicLead",
+          "suddenResponse",
+          "testedCommand",
+          "theft",
+          "unproven",
+          "upheaval",
+          "urgency",
+          "volatility"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "allianceBenefits",
+              "arrival",
+              "bombEvidence",
+              "chinaRace",
+              "controlRisks",
+              "coup",
+              "covidDismissal",
+              "covidMobilization",
+              "dcView",
+              "defend",
+              "democraticControl",
+              "demonstrations",
+              "earlyLeap",
+              "failedBoards",
+              "fastDecisions",
+              "firstShift",
+              "ignoredReport",
+              "incentives",
+              "infiltrationShock",
+              "lastMinute",
+              "laterAgents",
+              "manhattan",
+              "mustCoordinate",
+              "obsolescence",
+              "power",
+              "protectCenters",
+              "publicChecks",
+              "rapidAction",
+              "roguePowers",
+              "secureFacilities",
+              "spread",
+              "theft",
+              "unproven"
+            ],
+            "status": "conditional",
+            "objections": [
+              "wartimeReply",
+              "recordReply",
+              "stolenReply",
+              "speedReply",
+              "comparativeReply",
+              "institutionalReply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "allianceBenefits",
+              "arrival",
+              "atomicEnergy",
+              "aviation",
+              "bombEvidence",
+              "chinaRace",
+              "commercialSuccess",
+              "controlRisks",
+              "coup",
+              "covidDelay",
+              "covidDismissal",
+              "covidMobilization",
+              "dcView",
+              "defend",
+              "democraticControl",
+              "demonstrations",
+              "dualPrecedent",
+              "dysfunction",
+              "earlyLeap",
+              "failedBoards",
+              "fastDecisions",
+              "firstShift",
+              "govLimits",
+              "ignoredReport",
+              "incentives",
+              "infiltrationShock",
+              "jointVenture",
+              "lastMinute",
+              "laterAgents",
+              "libertarian",
+              "manhattan",
+              "mustCoordinate",
+              "obsolescence",
+              "openAll",
+              "openRace",
+              "openSpread",
+              "pledges",
+              "power",
+              "privateCounter",
+              "protectCenters",
+              "publicChecks",
+              "rapidAction",
+              "regulation",
+              "roguePowers",
+              "secureFacilities",
+              "spread",
+              "theft",
+              "timingDepends",
+              "unproven"
+            ],
+            "status": "conditional",
+            "objections": [
+              "dateCaveat",
+              "covidReply",
+              "wartimeReply",
+              "spinoffReply",
+              "nuclearReply",
+              "privateParticipation",
+              "privateCommand",
+              "adversaryAccess",
+              "proliferationReply",
+              "recordReply",
+              "stolenReply",
+              "speedReply",
+              "comparativeReply",
+              "institutionalReply"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "allianceBenefits",
+              "arrival",
+              "atomicEnergy",
+              "aviation",
+              "bombEvidence",
+              "chinaRace",
+              "commercialSuccess",
+              "controlRisks",
+              "coup",
+              "covidDelay",
+              "covidDismissal",
+              "covidMobilization",
+              "dcView",
+              "defend",
+              "democraticControl",
+              "demonstrations",
+              "dualPrecedent",
+              "dysfunction",
+              "earlyLeap",
+              "failedBoards",
+              "fastDecisions",
+              "firstShift",
+              "govLimits",
+              "ignoredReport",
+              "incentives",
+              "infiltrationShock",
+              "jointVenture",
+              "lastMinute",
+              "laterAgents",
+              "libertarian",
+              "manhattan",
+              "mustCoordinate",
+              "obsolescence",
+              "openAll",
+              "openRace",
+              "openSpread",
+              "pledges",
+              "power",
+              "protectCenters",
+              "publicChecks",
+              "rapidAction",
+              "regulation",
+              "roguePowers",
+              "secureFacilities",
+              "spread",
+              "theft",
+              "timingDepends",
+              "unproven"
+            ],
+            "status": "conditional",
+            "objections": [
+              "dateCaveat",
+              "covidReply",
+              "wartimeReply",
+              "spinoffReply",
+              "nuclearReply",
+              "privateParticipation",
+              "privateCommand",
+              "adversaryAccess",
+              "proliferationReply",
+              "recordReply",
+              "stolenReply",
+              "speedReply",
+              "comparativeReply",
+              "institutionalReply"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "defend"
+        ],
+        "path": {
+          "claims": [
+            "defend",
+            "defenseProject",
+            "securityPrimacy"
+          ],
+          "steps": [
+            "countermeasures",
+            "defensePrimacy"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "countermeasures",
+          "defensePrimacy"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c110bbe520968b8b6763f8db03c2c77c0a028963796f4f849d66cf15628712e9",
+          "answer_sha256": "6b9e65b6d4fdca109f7fcec83dd193ad11c4c3e7a997f0981fd6cc86d5abb7da"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "alarm",
+              "lockdown"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "freeAccess"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "rearm"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown",
+              "rearm"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "freeAccess",
+              "rearm"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown",
+              "rearm"
+            ]
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "relativeRisk",
+              "difficultCalls",
+              "regulation",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "difficultCalls",
+              "relativeRisk"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author predicts that Washington will recognize the military stakes of superintelligence and mobilize as it did in earlier crises, taking charge of tasks beyond startups’ capacities in defense, command, security, safety and international coordination. Espionage alone could make a government project necessary in the author’s view, while the speed of mobilization bears on the 2027–28 date and doubts about competence bear on how well the project will go.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "unsupported",
+              "bombLaunch": "unsupported",
+              "intelligenceHelp": "unsupported",
+              "lockdown": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "alarm",
+              "lockdown"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "unsupported",
+              "bombLaunch": "unsupported",
+              "lockdown": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "unsupported",
+              "bombLaunch": "unsupported",
+              "intelligenceHelp": "unsupported",
+              "lockdown": "unsupported",
+              "openAll": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "freeAccess"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "unsupported",
+              "bombLaunch": "unsupported",
+              "freeAccess": "unsupported",
+              "intelligenceHelp": "unsupported",
+              "lockdown": "unsupported",
+              "openAll": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "rearm"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown",
+              "rearm"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "conditional",
+              "bombLaunch": "conditional",
+              "intelligenceHelp": "conditional",
+              "lockdown": "conditional",
+              "openAll": "conditional",
+              "rearm": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "lockdown",
+              "intelligenceHelp",
+              "openAll",
+              "freeAccess",
+              "rearm"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "intelligenceHelp",
+              "lockdown",
+              "rearm"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "conditional",
+              "bombLaunch": "conditional",
+              "freeAccess": "conditional",
+              "intelligenceHelp": "conditional",
+              "lockdown": "conditional",
+              "openAll": "conditional",
+              "rearm": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "alarm",
+              "bombLaunch",
+              "relativeRisk",
+              "difficultCalls",
+              "regulation",
+              "fog"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "alarm",
+              "difficultCalls",
+              "relativeRisk"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "alarm": "unsupported",
+              "bombLaunch": "unsupported",
+              "difficultCalls": "conditional",
+              "fog": "unsupported",
+              "regulation": "conditional",
+              "relativeRisk": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "securityLead",
+      "counts": {
+        "claims": 103,
+        "steps": 85,
+        "objections": 18,
+        "stated": 98,
+        "explicit_rules": 1,
+        "modality": 12
+      },
+      "location": {
+        "unique": 98,
+        "reconstructed": 5
+      },
+      "flagged": {
+        "militaryImport": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "privateRecord": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "militaryControl": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "securityNeglect": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "risks": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "regulation": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "securityLead",
+        "unreviewed": "unsupported",
+        "roots": [
+          "alliedBenefits",
+          "automation",
+          "badIncentives",
+          "bombEvidence",
+          "bombLaunch",
+          "britishReport",
+          "chinaEffort",
+          "concentration",
+          "contract",
+          "coordination",
+          "coup",
+          "covidResponse",
+          "defenses",
+          "demos",
+          "discovery",
+          "dualMarket",
+          "dysfunction",
+          "earlierShift",
+          "earlyLeaps",
+          "fog",
+          "freeAccess",
+          "incentives",
+          "jetPrecedent",
+          "labCollapse",
+          "labMerger",
+          "leakage",
+          "militaryControl",
+          "monopoly",
+          "nationalization",
+          "nuclearPrecedent",
+          "obsolescence",
+          "openAll",
+          "openSpread",
+          "pledges",
+          "power",
+          "privateRecord",
+          "protectSites",
+          "publicChecks",
+          "regulation",
+          "risks",
+          "rogueThreat",
+          "secureFacilities",
+          "securityNeglect",
+          "speed",
+          "startupLimits",
+          "timingDepends",
+          "unproven",
+          "usDelay"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "alarm",
+          "alliedBenefits",
+          "allies",
+          "automation",
+          "bombEvidence",
+          "bombLaunch",
+          "britishReport",
+          "by2728",
+          "chinaEffort",
+          "coalition",
+          "command",
+          "consensus",
+          "coordination",
+          "coup",
+          "covidResponse",
+          "dcMood",
+          "dcView",
+          "defenseProject",
+          "defenses",
+          "demos",
+          "difficultCalls",
+          "discovery",
+          "doubt",
+          "earlierShift",
+          "earlyLeaps",
+          "emergency",
+          "fog",
+          "incentives",
+          "intelligenceHelp",
+          "intervention",
+          "labCollapse",
+          "lateSurge",
+          "lead",
+          "leakage",
+          "lockdown",
+          "militaryControl",
+          "militaryImport",
+          "mobilization",
+          "nearHorizon",
+          "needState",
+          "noCEO",
+          "noStartup",
+          "nonproliferation",
+          "obsolescence",
+          "onlyResponse",
+          "politicalShift",
+          "pool",
+          "power",
+          "privateSecurity",
+          "protectSites",
+          "provenCommand",
+          "publicChecks",
+          "racing",
+          "rearm",
+          "relativeRisk",
+          "risks",
+          "rivalry",
+          "rogueThreat",
+          "secureFacilities",
+          "securityCase",
+          "securityLead",
+          "securityNeglect",
+          "shocks",
+          "speed",
+          "spyTrigger",
+          "stabilize",
+          "startupLimits",
+          "stateSafety",
+          "stolenWeights",
+          "theft",
+          "unproven",
+          "upheaval",
+          "usDelay",
+          "volatility"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "alliedBenefits",
+              "automation",
+              "bombEvidence",
+              "bombLaunch",
+              "britishReport",
+              "chinaEffort",
+              "coordination",
+              "coup",
+              "covidResponse",
+              "defenses",
+              "demos",
+              "discovery",
+              "earlierShift",
+              "earlyLeaps",
+              "fog",
+              "incentives",
+              "labCollapse",
+              "leakage",
+              "militaryControl",
+              "obsolescence",
+              "power",
+              "protectSites",
+              "publicChecks",
+              "risks",
+              "rogueThreat",
+              "secureFacilities",
+              "securityNeglect",
+              "speed",
+              "startupLimits",
+              "unproven",
+              "usDelay"
+            ],
+            "status": "conditional",
+            "objections": [
+              "belatedAction",
+              "exception",
+              "distrust",
+              "theftBypass",
+              "regulatoryLag"
+            ]
+          },
+          "all": {
+            "grants": [
+              "alliedBenefits",
+              "automation",
+              "badIncentives",
+              "bombEvidence",
+              "bombLaunch",
+              "britishReport",
+              "chinaEffort",
+              "concentration",
+              "contract",
+              "coordination",
+              "coup",
+              "covidResponse",
+              "defenses",
+              "demos",
+              "discovery",
+              "dualMarket",
+              "dysfunction",
+              "earlierShift",
+              "earlyLeaps",
+              "fog",
+              "freeAccess",
+              "incentives",
+              "jetPrecedent",
+              "labCollapse",
+              "labMerger",
+              "leakage",
+              "militaryControl",
+              "monopoly",
+              "nationalization",
+              "nuclearPrecedent",
+              "obsolescence",
+              "openAll",
+              "openSpread",
+              "pledges",
+              "power",
+              "privateRecord",
+              "protectSites",
+              "publicChecks",
+              "regulation",
+              "risks",
+              "rogueThreat",
+              "secureFacilities",
+              "securityNeglect",
+              "speed",
+              "startupLimits",
+              "timingDepends",
+              "unproven",
+              "usDelay"
+            ],
+            "status": "conditional",
+            "objections": [
+              "timingCaveat",
+              "belatedAction",
+              "slowStart",
+              "exception",
+              "unsafeRelease",
+              "limitedFrontier",
+              "distrust",
+              "theftBypass",
+              "regulatoryLag",
+              "flexibleForm",
+              "laterCommerce"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "alliedBenefits",
+              "automation",
+              "badIncentives",
+              "bombEvidence",
+              "bombLaunch",
+              "britishReport",
+              "chinaEffort",
+              "concentration",
+              "contract",
+              "coordination",
+              "coup",
+              "covidResponse",
+              "defenses",
+              "demos",
+              "discovery",
+              "dualMarket",
+              "dysfunction",
+              "earlierShift",
+              "earlyLeaps",
+              "fog",
+              "freeAccess",
+              "incentives",
+              "jetPrecedent",
+              "labCollapse",
+              "labMerger",
+              "leakage",
+              "militaryControl",
+              "nuclearPrecedent",
+              "obsolescence",
+              "openAll",
+              "openSpread",
+              "pledges",
+              "power",
+              "privateRecord",
+              "protectSites",
+              "publicChecks",
+              "regulation",
+              "risks",
+              "rogueThreat",
+              "secureFacilities",
+              "securityNeglect",
+              "speed",
+              "startupLimits",
+              "timingDepends",
+              "unproven",
+              "usDelay"
+            ],
+            "status": "conditional",
+            "objections": [
+              "timingCaveat",
+              "belatedAction",
+              "slowStart",
+              "exception",
+              "unsafeRelease",
+              "limitedFrontier",
+              "distrust",
+              "theftBypass",
+              "regulatoryLag",
+              "flexibleForm",
+              "laterCommerce"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "defenses"
+        ],
+        "path": {
+          "claims": [
+            "defenseProject",
+            "defenses",
+            "securityLead"
+          ],
+          "steps": [
+            "countermeasures",
+            "defenseRole"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "countermeasures",
+          "defenseRole"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "282557da1b6a731b93edf3499bc0aeed25ef3b8e9bdadd6248dc2f83a5a9db66",
+          "answer_sha256": "e2cfd890a8d239745440e7a30a34f4b6088678b65dfa55cda1601f72e8843761"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "342f60ae68a1f2b2964b8f9aca7cde64eeb8ff310a6aef257edfac0b2d047a2c",
+          "answer_sha256": "2a0a99f6951019fff401c9dfcb3c854b4bc08b2a76eb887a430e5f3f5e2eed84"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "c2b",
+      "counts": {
+        "claims": 204,
+        "steps": 174,
+        "objections": 19,
+        "stated": 201,
+        "explicit_rules": 1,
+        "modality": 0
+      },
+      "location": {
+        "unique": 201,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "c8c": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c10h": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "c17d": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c18c": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c20d": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c25b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c34a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c35a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c36a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c37a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c43b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c47b": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c50a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c53a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "c57b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c60b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c62d": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c72a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c72f": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c79a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "anarchy",
+        "boeing",
+        "boeingDOD",
+        "budget",
+        "build",
+        "c10h",
+        "c13a",
+        "c13d",
+        "c20d",
+        "c21a",
+        "c21b",
+        "c21c",
+        "c21d",
+        "c21e",
+        "c21f",
+        "c21g",
+        "c22b",
+        "c29b",
+        "c39a",
+        "c3a",
+        "c40a",
+        "c41a",
+        "c41b",
+        "c42a",
+        "c43b",
+        "c43c",
+        "c44a",
+        "c57b",
+        "c5a",
+        "c5b",
+        "c62b",
+        "c62c",
+        "c62d",
+        "c62e",
+        "c63a",
+        "c63c",
+        "c63d",
+        "c63e",
+        "c64a",
+        "c65a",
+        "c65b",
+        "c66a",
+        "c66b",
+        "c66c",
+        "c66d",
+        "c67a",
+        "c67e",
+        "c67f",
+        "c71a",
+        "c71b",
+        "c72a",
+        "c72b",
+        "c72c",
+        "c72d",
+        "c72e",
+        "c72f",
+        "c75a",
+        "c76a",
+        "c76b",
+        "c77a",
+        "c77b",
+        "c79a",
+        "c81d",
+        "c81e",
+        "c82a",
+        "c82b",
+        "c83a",
+        "c84a",
+        "c84b",
+        "c8b",
+        "c8c",
+        "c9c",
+        "campus",
+        "capacity",
+        "capture",
+        "caution",
+        "chaos",
+        "coalition",
+        "comfort",
+        "compare",
+        "complexity",
+        "concentrate",
+        "contract",
+        "focus",
+        "form",
+        "leaders",
+        "main",
+        "merger",
+        "mixed",
+        "model",
+        "nucuse",
+        "offer",
+        "options",
+        "others",
+        "partners",
+        "preptime",
+        "privatejets",
+        "privateuse",
+        "reserve",
+        "rogues",
+        "sooner",
+        "stakes",
+        "strain",
+        "structure",
+        "study",
+        "surprise",
+        "timetable",
+        "tooLate",
+        "vetting"
+      ],
+      "stress": {
+        "target": "c2b",
+        "unreviewed": "unsupported",
+        "roots": [
+          "c10h",
+          "c13a",
+          "c13c",
+          "c13d",
+          "c14a",
+          "c15b",
+          "c15c",
+          "c16a",
+          "c16b",
+          "c16d",
+          "c17b",
+          "c17d",
+          "c17e",
+          "c17f",
+          "c18b",
+          "c20a",
+          "c20b",
+          "c20d",
+          "c20f",
+          "c20g",
+          "c20h",
+          "c20i",
+          "c21f",
+          "c24b",
+          "c25b",
+          "c25c",
+          "c28c",
+          "c29b",
+          "c34a",
+          "c35a",
+          "c36c",
+          "c36d",
+          "c37a",
+          "c3a",
+          "c40a",
+          "c41a",
+          "c41b",
+          "c42a",
+          "c46c",
+          "c47b",
+          "c47c",
+          "c47e",
+          "c48b",
+          "c50a",
+          "c51a",
+          "c51c",
+          "c52a",
+          "c52c",
+          "c53a",
+          "c54a",
+          "c57b",
+          "c59b",
+          "c59c",
+          "c59d",
+          "c59e",
+          "c59f",
+          "c5a",
+          "c60b",
+          "c62b",
+          "c62c",
+          "c62e",
+          "c62g",
+          "c65a",
+          "c65c",
+          "c66a",
+          "c66c",
+          "c66d",
+          "c67e",
+          "c69b",
+          "c72b",
+          "c72c",
+          "c72f",
+          "c75a",
+          "c76a",
+          "c77a",
+          "c78a",
+          "c79a",
+          "c7a",
+          "c80b",
+          "c81a",
+          "c81b",
+          "c81c",
+          "c81e",
+          "c82b",
+          "c83a",
+          "c84b",
+          "c8b",
+          "c8c",
+          "scope"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "c10a",
+          "c10b",
+          "c10d",
+          "c10e",
+          "c10f",
+          "c10g",
+          "c13b",
+          "c13c",
+          "c14a",
+          "c14b",
+          "c15b",
+          "c15c",
+          "c15d",
+          "c15e",
+          "c15x",
+          "c16a",
+          "c16b",
+          "c16c",
+          "c16d",
+          "c16e",
+          "c17b",
+          "c17c",
+          "c17d",
+          "c17e",
+          "c17f",
+          "c18a",
+          "c18b",
+          "c18c",
+          "c18d",
+          "c18e",
+          "c19a",
+          "c19b",
+          "c19d",
+          "c19e",
+          "c19f",
+          "c20i",
+          "c24b",
+          "c25c",
+          "c26a",
+          "c27a",
+          "c28b",
+          "c28c",
+          "c28d",
+          "c29a",
+          "c29d",
+          "c2b",
+          "c2c",
+          "c30a",
+          "c30b",
+          "c31a",
+          "c33a",
+          "c33b",
+          "c33c",
+          "c34a",
+          "c35a",
+          "c36a",
+          "c36b",
+          "c36c",
+          "c36d",
+          "c36e",
+          "c37b",
+          "c43a",
+          "c46b",
+          "c46c",
+          "c46d",
+          "c47a",
+          "c47b",
+          "c47c",
+          "c47d",
+          "c47e",
+          "c48a",
+          "c48b",
+          "c50a",
+          "c51c",
+          "c52a",
+          "c52b",
+          "c52c",
+          "c52d",
+          "c53b",
+          "c53c",
+          "c53d",
+          "c54a",
+          "c55a",
+          "c55b",
+          "c57a",
+          "c57d",
+          "c58a",
+          "c58b",
+          "c58c",
+          "c58d",
+          "c59a",
+          "c59b",
+          "c59c",
+          "c59d",
+          "c59e",
+          "c59f",
+          "c59g",
+          "c60a",
+          "c60b",
+          "c60c",
+          "c62a",
+          "c62f",
+          "c62g",
+          "c65c",
+          "c69b",
+          "c6a",
+          "c78a",
+          "c7a",
+          "c7b",
+          "c8a",
+          "c8d",
+          "c9a",
+          "c9b",
+          "scope",
+          "spies"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "c13c",
+              "c14a",
+              "c15b",
+              "c15c",
+              "c16a",
+              "c16b",
+              "c16d",
+              "c17b",
+              "c17d",
+              "c17e",
+              "c17f",
+              "c18b",
+              "c20i",
+              "c24b",
+              "c25c",
+              "c28c",
+              "c34a",
+              "c35a",
+              "c36c",
+              "c36d",
+              "c46c",
+              "c47b",
+              "c47c",
+              "c47e",
+              "c48b",
+              "c50a",
+              "c51c",
+              "c52a",
+              "c52c",
+              "c54a",
+              "c59b",
+              "c59c",
+              "c59d",
+              "c59e",
+              "c59f",
+              "c60b",
+              "c62g",
+              "c65c",
+              "c69b",
+              "c78a",
+              "c7a",
+              "scope"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o2",
+              "o5",
+              "o6",
+              "o8",
+              "o10",
+              "o12",
+              "o13",
+              "o14",
+              "o16"
+            ]
+          },
+          "all": {
+            "grants": [
+              "c10h",
+              "c13a",
+              "c13c",
+              "c13d",
+              "c14a",
+              "c15b",
+              "c15c",
+              "c16a",
+              "c16b",
+              "c16d",
+              "c17b",
+              "c17d",
+              "c17e",
+              "c17f",
+              "c18b",
+              "c20a",
+              "c20b",
+              "c20d",
+              "c20f",
+              "c20g",
+              "c20h",
+              "c20i",
+              "c21f",
+              "c24b",
+              "c25b",
+              "c25c",
+              "c28c",
+              "c29b",
+              "c34a",
+              "c35a",
+              "c36c",
+              "c36d",
+              "c37a",
+              "c3a",
+              "c40a",
+              "c41a",
+              "c41b",
+              "c42a",
+              "c46c",
+              "c47b",
+              "c47c",
+              "c47e",
+              "c48b",
+              "c50a",
+              "c51a",
+              "c51c",
+              "c52a",
+              "c52c",
+              "c53a",
+              "c54a",
+              "c57b",
+              "c59b",
+              "c59c",
+              "c59d",
+              "c59e",
+              "c59f",
+              "c5a",
+              "c60b",
+              "c62b",
+              "c62c",
+              "c62e",
+              "c62g",
+              "c65a",
+              "c65c",
+              "c66a",
+              "c66c",
+              "c66d",
+              "c67e",
+              "c69b",
+              "c72b",
+              "c72c",
+              "c72f",
+              "c75a",
+              "c76a",
+              "c77a",
+              "c78a",
+              "c79a",
+              "c7a",
+              "c80b",
+              "c81a",
+              "c81b",
+              "c81c",
+              "c81e",
+              "c82b",
+              "c83a",
+              "c84b",
+              "c8b",
+              "c8c",
+              "scope"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o1",
+              "o2",
+              "o3",
+              "o5",
+              "o6",
+              "o8",
+              "o9",
+              "o10",
+              "o12",
+              "o13",
+              "o14",
+              "o16",
+              "o18",
+              "o19"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "c10h",
+              "c13a",
+              "c13c",
+              "c13d",
+              "c14a",
+              "c15b",
+              "c15c",
+              "c16a",
+              "c16b",
+              "c16d",
+              "c17b",
+              "c17d",
+              "c17e",
+              "c17f",
+              "c18b",
+              "c20a",
+              "c20b",
+              "c20d",
+              "c20f",
+              "c20g",
+              "c20h",
+              "c20i",
+              "c21f",
+              "c24b",
+              "c25b",
+              "c25c",
+              "c28c",
+              "c29b",
+              "c34a",
+              "c35a",
+              "c36c",
+              "c36d",
+              "c37a",
+              "c3a",
+              "c40a",
+              "c41a",
+              "c41b",
+              "c42a",
+              "c46c",
+              "c47b",
+              "c47c",
+              "c47e",
+              "c48b",
+              "c50a",
+              "c51a",
+              "c51c",
+              "c52a",
+              "c52c",
+              "c53a",
+              "c54a",
+              "c57b",
+              "c59b",
+              "c59c",
+              "c59d",
+              "c59e",
+              "c59f",
+              "c5a",
+              "c60b",
+              "c62b",
+              "c62c",
+              "c62e",
+              "c62g",
+              "c65a",
+              "c65c",
+              "c66a",
+              "c66c",
+              "c66d",
+              "c67e",
+              "c69b",
+              "c72b",
+              "c72c",
+              "c72f",
+              "c75a",
+              "c76a",
+              "c77a",
+              "c78a",
+              "c79a",
+              "c7a",
+              "c80b",
+              "c81a",
+              "c81b",
+              "c81c",
+              "c81e",
+              "c82b",
+              "c83a",
+              "c84b",
+              "c8b",
+              "c8c"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o1",
+              "o2",
+              "o3",
+              "o5",
+              "o6",
+              "o8",
+              "o9",
+              "o10",
+              "o12",
+              "o13",
+              "o14",
+              "o16",
+              "o18",
+              "o19"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "c16b",
+          "c16d",
+          "c62g",
+          "c69b"
+        ],
+        "path": {
+          "claims": [
+            "c16b",
+            "c16c",
+            "c16d",
+            "c16e",
+            "c2b",
+            "c62f",
+            "c62g",
+            "c69b",
+            "c8d",
+            "c9b"
+          ],
+          "steps": [
+            "federal",
+            "forecast",
+            "mania",
+            "pace",
+            "valuation",
+            "visible",
+            "workers"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "c16b"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "federal",
+          "forecast",
+          "pace",
+          "visible"
+        ],
+        "critical_across_roots": []
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "e1f3638bbdc5d5c126cf152ca90635c195bffc4213fc0c8de54c8cb37ea27bf0",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 98,
+          "right": 89,
+          "common": 83,
+          "union": 104
+        },
+        "arcs": {
+          "left": 113,
+          "right": 85,
+          "common": 60,
+          "union": 138
+        },
+        "groups": {
+          "left": 83,
+          "right": 65,
+          "common": 36,
+          "union": 112
+        },
+        "shared_endpoints": {
+          "left": 87,
+          "right": 78,
+          "common": 60,
+          "union": 105
+        },
+        "same_thesis_span": true
+      },
+      "A/C": {
+        "spans": {
+          "left": 98,
+          "right": 98,
+          "common": 89,
+          "union": 107
+        },
+        "arcs": {
+          "left": 113,
+          "right": 110,
+          "common": 69,
+          "union": 154
+        },
+        "groups": {
+          "left": 83,
+          "right": 82,
+          "common": 43,
+          "union": 122
+        },
+        "shared_endpoints": {
+          "left": 98,
+          "right": 88,
+          "common": 69,
+          "union": 117
+        },
+        "same_thesis_span": true
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 98,
+          "right": 201,
+          "common": 97,
+          "union": 202
+        },
+        "arcs": {
+          "left": 113,
+          "right": 253,
+          "common": 63,
+          "union": 303
+        },
+        "groups": {
+          "left": 83,
+          "right": 167,
+          "common": 34,
+          "union": 216
+        },
+        "shared_endpoints": {
+          "left": 111,
+          "right": 98,
+          "common": 63,
+          "union": 146
+        },
+        "same_thesis_span": false
+      },
+      "B/C": {
+        "spans": {
+          "left": 89,
+          "right": 98,
+          "common": 81,
+          "union": 106
+        },
+        "arcs": {
+          "left": 85,
+          "right": 110,
+          "common": 56,
+          "union": 139
+        },
+        "groups": {
+          "left": 65,
+          "right": 82,
+          "common": 38,
+          "union": 109
+        },
+        "shared_endpoints": {
+          "left": 76,
+          "right": 75,
+          "common": 56,
+          "union": 95
+        },
+        "same_thesis_span": true
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 89,
+          "right": 201,
+          "common": 89,
+          "union": 201
+        },
+        "arcs": {
+          "left": 85,
+          "right": 253,
+          "common": 55,
+          "union": 283
+        },
+        "groups": {
+          "left": 65,
+          "right": 167,
+          "common": 29,
+          "union": 203
+        },
+        "shared_endpoints": {
+          "left": 85,
+          "right": 85,
+          "common": 55,
+          "union": 115
+        },
+        "same_thesis_span": false
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 98,
+          "right": 201,
+          "common": 98,
+          "union": 201
+        },
+        "arcs": {
+          "left": 110,
+          "right": 253,
+          "common": 68,
+          "union": 295
+        },
+        "groups": {
+          "left": 82,
+          "right": 167,
+          "common": 38,
+          "union": 211
+        },
+        "shared_endpoints": {
+          "left": 110,
+          "right": 102,
+          "common": 68,
+          "union": 144
+        },
+        "same_thesis_span": false
+      }
+    },
+    "rule_changes": []
+  }
+}

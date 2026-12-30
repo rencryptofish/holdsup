@@ -1,0 +1,1612 @@
+{
+  "A": {
+    "prevail/danger": {
+      "target": "prevail",
+      "condition": "lockIn",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "obedience",
+              "policing",
+              "restart",
+              "technical"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "restart",
+              "technical"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "obedience",
+              "policing",
+              "restart",
+              "technical"
+            ],
+            "steps": [
+              "alignmentMargin",
+              "catastrophe",
+              "control",
+              "controlRisk",
+              "fearOfOvertake",
+              "loseMargin",
+              "protection",
+              "safeControl",
+              "safetyCase",
+              "spendLead",
+              "stealWeights",
+              "timeForSafety"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "restart",
+              "technical"
+            ],
+            "steps": [
+              "alignmentMargin",
+              "catastrophe",
+              "controlRisk",
+              "fearOfOvertake",
+              "loseMargin",
+              "protection",
+              "safeControl",
+              "safetyCase",
+              "spendLead",
+              "stealWeights",
+              "timeForSafety"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prevail/race": {
+      "target": "prevail",
+      "condition": "raceDifficulty",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "restart",
+              "technical"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "assured",
+              "cheating",
+              "coldWar",
+              "crash",
+              "earlyEdge",
+              "incentives",
+              "nuclearModel",
+              "researchers",
+              "weaponsHistory"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "americanRole",
+                "assured",
+                "bargain",
+                "breakout",
+                "cheating",
+                "coldWar",
+                "crash",
+                "destruction",
+                "earlyEdge",
+                "exchange",
+                "incentives",
+                "leadership",
+                "massDeath",
+                "months",
+                "nuclearModel",
+                "prevail",
+                "researchers",
+                "safest",
+                "slim",
+                "trend",
+                "unstable",
+                "weaponsHistory"
+              ],
+              "steps": [
+                "accelerate",
+                "destructivePace",
+                "earlyAdvantage",
+                "enforce",
+                "historicalRisk",
+                "offer",
+                "preventDisaster",
+                "repeatHistory",
+                "safeRegime",
+                "safetyCase",
+                "secretSprint",
+                "settlement",
+                "treatyOdds",
+                "unstableRace"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "capabilityGap",
+              "insecure",
+              "lessCaution",
+              "restart",
+              "technical"
+            ],
+            "steps": [
+              "alignmentMargin",
+              "catastrophe",
+              "controlRisk",
+              "fearOfOvertake",
+              "loseMargin",
+              "protection",
+              "safeControl",
+              "safetyCase",
+              "spendLead",
+              "stealWeights",
+              "timeForSafety"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "capabilityGap",
+                "insecure",
+                "lessCaution",
+                "noMargin",
+                "prevail",
+                "pyrrhic",
+                "raceDifficulty",
+                "restart",
+                "retreat",
+                "rush",
+                "safest",
+                "safetyMargin",
+                "slowdown",
+                "technical",
+                "time",
+                "weights"
+              ],
+              "steps": [
+                "alignmentMargin",
+                "catastrophe",
+                "controlRisk",
+                "fearOfOvertake",
+                "loseMargin",
+                "protection",
+                "safeControl",
+                "safetyCase",
+                "spendLead",
+                "stealWeights",
+                "timeForSafety"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "assured",
+              "cheating",
+              "coldWar",
+              "crash",
+              "earlyEdge",
+              "incentives",
+              "nuclearModel",
+              "researchers",
+              "weaponsHistory"
+            ],
+            "steps": [
+              "accelerate",
+              "destructivePace",
+              "earlyAdvantage",
+              "enforce",
+              "historicalRisk",
+              "offer",
+              "preventDisaster",
+              "repeatHistory",
+              "safeRegime",
+              "safetyCase",
+              "secretSprint",
+              "settlement",
+              "treatyOdds",
+              "unstableRace"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "americanRole",
+                "assured",
+                "bargain",
+                "breakout",
+                "cheating",
+                "coldWar",
+                "crash",
+                "destruction",
+                "earlyEdge",
+                "exchange",
+                "incentives",
+                "leadership",
+                "massDeath",
+                "months",
+                "nuclearModel",
+                "prevail",
+                "researchers",
+                "safest",
+                "slim",
+                "trend",
+                "unstable",
+                "weaponsHistory"
+              ],
+              "steps": [
+                "accelerate",
+                "destructivePace",
+                "earlyAdvantage",
+                "enforce",
+                "historicalRisk",
+                "offer",
+                "preventDisaster",
+                "repeatHistory",
+                "safeRegime",
+                "safetyCase",
+                "secretSprint",
+                "settlement",
+                "treatyOdds",
+                "unstableRace"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "B": {
+    "prevail/danger": {
+      "target": "prevail",
+      "condition": "lockIn",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "controlRisk",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "obedience",
+              "scientists",
+              "surveillance"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "capabilityGap",
+                "competitive",
+                "controlRisk",
+                "copyWeights",
+                "headlong",
+                "labExposure",
+                "margin",
+                "militaryDecades",
+                "mobilize",
+                "monthsMatter",
+                "needLead",
+                "noRoom",
+                "notice",
+                "ownExplosion",
+                "planForEffort",
+                "prevail",
+                "recognizeStakes",
+                "rival",
+                "safest",
+                "scientists",
+                "slowDown"
+              ],
+              "steps": [
+                "allowPause",
+                "applyResearch",
+                "assumeEffort",
+                "awaken",
+                "buyTime",
+                "bypassTraining",
+                "compareMargins",
+                "expectEffort",
+                "favorStableLead",
+                "loseTime",
+                "protectSafety",
+                "restartResearch",
+                "rush",
+                "scaleResearch",
+                "sizeGap",
+                "takeSeriously",
+                "takeWeights"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "controlRisk",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "scientists"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "capabilityGap",
+                "competitive",
+                "controlRisk",
+                "copyWeights",
+                "headlong",
+                "labExposure",
+                "margin",
+                "militaryDecades",
+                "mobilize",
+                "monthsMatter",
+                "needLead",
+                "noRoom",
+                "notice",
+                "ownExplosion",
+                "planForEffort",
+                "prevail",
+                "recognizeStakes",
+                "rival",
+                "safest",
+                "scientists",
+                "slowDown"
+              ],
+              "steps": [
+                "allowPause",
+                "applyResearch",
+                "assumeEffort",
+                "awaken",
+                "buyTime",
+                "bypassTraining",
+                "compareMargins",
+                "expectEffort",
+                "favorStableLead",
+                "loseTime",
+                "protectSafety",
+                "restartResearch",
+                "rush",
+                "scaleResearch",
+                "sizeGap",
+                "takeSeriously",
+                "takeWeights"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "bargain",
+              "coldWar",
+              "destructionTrend",
+              "labExposure",
+              "obedience",
+              "precedent",
+              "scientists",
+              "surveillance"
+            ],
+            "steps": [
+              "anticipateSpread",
+              "entrenchRule",
+              "extrapolateHarm",
+              "inferExistentialRisk",
+              "inferLeverage",
+              "offerTerms",
+              "preventSpread",
+              "projectTrend",
+              "scaleResearch",
+              "secureRegime",
+              "waitForLeverage"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "bargain",
+                "coldWar",
+                "deal",
+                "destructionTrend",
+                "enforce",
+                "labExposure",
+                "massDeath",
+                "newDangers",
+                "precedent",
+                "prevail",
+                "scientists",
+                "spread",
+                "timing",
+                "trendContinues",
+                "usNecessary"
+              ],
+              "steps": [
+                "anticipateSpread",
+                "extrapolateHarm",
+                "inferExistentialRisk",
+                "inferLeverage",
+                "offerTerms",
+                "preventSpread",
+                "projectTrend",
+                "scaleResearch",
+                "secureRegime",
+                "waitForLeverage"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "bargain",
+              "coldWar",
+              "destructionTrend",
+              "labExposure",
+              "precedent",
+              "scientists"
+            ],
+            "steps": [
+              "anticipateSpread",
+              "extrapolateHarm",
+              "inferExistentialRisk",
+              "inferLeverage",
+              "offerTerms",
+              "preventSpread",
+              "projectTrend",
+              "scaleResearch",
+              "secureRegime",
+              "waitForLeverage"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "bargain",
+                "coldWar",
+                "deal",
+                "destructionTrend",
+                "enforce",
+                "labExposure",
+                "massDeath",
+                "newDangers",
+                "precedent",
+                "prevail",
+                "scientists",
+                "spread",
+                "timing",
+                "trendContinues",
+                "usNecessary"
+              ],
+              "steps": [
+                "anticipateSpread",
+                "extrapolateHarm",
+                "inferExistentialRisk",
+                "inferLeverage",
+                "offerTerms",
+                "preventSpread",
+                "projectTrend",
+                "scaleResearch",
+                "secureRegime",
+                "waitForLeverage"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prevail/race": {
+      "target": "prevail",
+      "condition": "headlong",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "controlRisk",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "scientists"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "capabilityGap",
+                "competitive",
+                "controlRisk",
+                "copyWeights",
+                "headlong",
+                "labExposure",
+                "margin",
+                "militaryDecades",
+                "mobilize",
+                "monthsMatter",
+                "needLead",
+                "noRoom",
+                "notice",
+                "ownExplosion",
+                "planForEffort",
+                "prevail",
+                "recognizeStakes",
+                "rival",
+                "safest",
+                "scientists",
+                "slowDown"
+              ],
+              "steps": [
+                "allowPause",
+                "applyResearch",
+                "assumeEffort",
+                "awaken",
+                "buyTime",
+                "bypassTraining",
+                "compareMargins",
+                "expectEffort",
+                "favorStableLead",
+                "loseTime",
+                "protectSafety",
+                "restartResearch",
+                "rush",
+                "scaleResearch",
+                "sizeGap",
+                "takeSeriously",
+                "takeWeights"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "bargain",
+              "coldWar",
+              "destructionTrend",
+              "labExposure",
+              "precedent",
+              "scientists"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "bargain",
+                "coldWar",
+                "deal",
+                "destructionTrend",
+                "enforce",
+                "labExposure",
+                "massDeath",
+                "newDangers",
+                "precedent",
+                "prevail",
+                "scientists",
+                "spread",
+                "timing",
+                "trendContinues",
+                "usNecessary"
+              ],
+              "steps": [
+                "anticipateSpread",
+                "extrapolateHarm",
+                "inferExistentialRisk",
+                "inferLeverage",
+                "offerTerms",
+                "preventSpread",
+                "projectTrend",
+                "scaleResearch",
+                "secureRegime",
+                "waitForLeverage"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "controlRisk",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "scientists"
+            ],
+            "steps": [
+              "allowPause",
+              "applyResearch",
+              "assumeEffort",
+              "awaken",
+              "buyTime",
+              "bypassTraining",
+              "compareMargins",
+              "expectEffort",
+              "favorStableLead",
+              "loseTime",
+              "protectSafety",
+              "restartResearch",
+              "rush",
+              "scaleResearch",
+              "sizeGap",
+              "takeSeriously",
+              "takeWeights"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "capabilityGap",
+                "competitive",
+                "controlRisk",
+                "copyWeights",
+                "headlong",
+                "labExposure",
+                "margin",
+                "militaryDecades",
+                "mobilize",
+                "monthsMatter",
+                "needLead",
+                "noRoom",
+                "notice",
+                "ownExplosion",
+                "planForEffort",
+                "prevail",
+                "recognizeStakes",
+                "rival",
+                "safest",
+                "scientists",
+                "slowDown"
+              ],
+              "steps": [
+                "allowPause",
+                "applyResearch",
+                "assumeEffort",
+                "awaken",
+                "buyTime",
+                "bypassTraining",
+                "compareMargins",
+                "expectEffort",
+                "favorStableLead",
+                "loseTime",
+                "protectSafety",
+                "restartResearch",
+                "rush",
+                "scaleResearch",
+                "sizeGap",
+                "takeSeriously",
+                "takeWeights"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "bargain",
+              "coldWar",
+              "destructionTrend",
+              "labExposure",
+              "precedent",
+              "scientists"
+            ],
+            "steps": [
+              "anticipateSpread",
+              "extrapolateHarm",
+              "inferExistentialRisk",
+              "inferLeverage",
+              "offerTerms",
+              "preventSpread",
+              "projectTrend",
+              "scaleResearch",
+              "secureRegime",
+              "waitForLeverage"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "acceleration",
+                "bargain",
+                "coldWar",
+                "deal",
+                "destructionTrend",
+                "enforce",
+                "labExposure",
+                "massDeath",
+                "newDangers",
+                "precedent",
+                "prevail",
+                "scientists",
+                "spread",
+                "timing",
+                "trendContinues",
+                "usNecessary"
+              ],
+              "steps": [
+                "anticipateSpread",
+                "extrapolateHarm",
+                "inferExistentialRisk",
+                "inferLeverage",
+                "offerTerms",
+                "preventSpread",
+                "projectTrend",
+                "scaleResearch",
+                "secureRegime",
+                "waitForLeverage"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "C": {
+    "prevail/danger": {
+      "target": "prevail",
+      "condition": "lockIn",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "obedience",
+              "ownExplosion",
+              "policing",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "authoritarianPower",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "lockIn",
+                "loss",
+                "materiel",
+                "nuclearEdge",
+                "obedience",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "policing",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "survival",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "freedomThreat",
+                "includeNukes",
+                "industrialEdge",
+                "internalAndExternal",
+                "massProduction",
+                "noticeStakes",
+                "permanentRule",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining",
+                "stakesOfLoss"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "ownExplosion",
+              "preeminence",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "loss",
+                "materiel",
+                "nationalSecurity",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "preeminence",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "includeNukes",
+                "industrialEdge",
+                "lossOfPreeminence",
+                "massProduction",
+                "nationalStakes",
+                "noticeStakes",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "obedience",
+              "ownExplosion",
+              "policing",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": [
+              "bothAdvantages",
+              "directTheft",
+              "expandOutput",
+              "fallibilism",
+              "freedomThreat",
+              "includeNukes",
+              "industrialEdge",
+              "internalAndExternal",
+              "massProduction",
+              "noticeStakes",
+              "permanentRule",
+              "planPrudently",
+              "preserveFreedom",
+              "removeDeterrent",
+              "seriousThreat",
+              "skipTraining",
+              "stakesOfLoss"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "authoritarianPower",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "lockIn",
+                "loss",
+                "materiel",
+                "nuclearEdge",
+                "obedience",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "policing",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "survival",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "freedomThreat",
+                "includeNukes",
+                "industrialEdge",
+                "internalAndExternal",
+                "massProduction",
+                "noticeStakes",
+                "permanentRule",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining",
+                "stakesOfLoss"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "ownExplosion",
+              "preeminence",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": [
+              "bothAdvantages",
+              "directTheft",
+              "expandOutput",
+              "fallibilism",
+              "includeNukes",
+              "industrialEdge",
+              "lossOfPreeminence",
+              "massProduction",
+              "nationalStakes",
+              "noticeStakes",
+              "planPrudently",
+              "preserveFreedom",
+              "removeDeterrent",
+              "seriousThreat",
+              "skipTraining"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "loss",
+                "materiel",
+                "nationalSecurity",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "preeminence",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "includeNukes",
+                "industrialEdge",
+                "lossOfPreeminence",
+                "massProduction",
+                "nationalStakes",
+                "noticeStakes",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "prevail/race": {
+      "target": "prevail",
+      "condition": "sprint",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "automation",
+              "controlProblem",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "months",
+              "ownExplosion",
+              "sabotage",
+              "signals",
+              "twoYears"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "buyTime",
+                "controlProblem",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "margin",
+                "materiel",
+                "months",
+                "noMargin",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "prevail",
+                "rival",
+                "sabotage",
+                "safest",
+                "signals",
+                "slowdown",
+                "sprint",
+                "twoYears"
+              ],
+              "steps": [
+                "avoidCatastrophe",
+                "bothAdvantages",
+                "controlSafety",
+                "directTheft",
+                "expandOutput",
+                "includeNukes",
+                "industrialEdge",
+                "massProduction",
+                "needForTime",
+                "needMargin",
+                "noticeStakes",
+                "planPrudently",
+                "raceFear",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining",
+                "timeToSpare",
+                "tooClose"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "ownExplosion",
+              "preeminence",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "loss",
+                "materiel",
+                "nationalSecurity",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "preeminence",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "includeNukes",
+                "industrialEdge",
+                "lossOfPreeminence",
+                "massProduction",
+                "nationalStakes",
+                "noticeStakes",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "months",
+              "ownExplosion",
+              "preeminence",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": [
+              "bothAdvantages",
+              "directTheft",
+              "expandOutput",
+              "fallibilism",
+              "includeNukes",
+              "industrialEdge",
+              "lossOfPreeminence",
+              "massProduction",
+              "nationalStakes",
+              "noticeStakes",
+              "planPrudently",
+              "preserveFreedom",
+              "raceFear",
+              "removeDeterrent",
+              "seriousThreat",
+              "skipTraining"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "loss",
+                "materiel",
+                "nationalSecurity",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "preeminence",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "includeNukes",
+                "industrialEdge",
+                "lossOfPreeminence",
+                "massProduction",
+                "nationalStakes",
+                "noticeStakes",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "detection",
+              "effort",
+              "insecure",
+              "interception",
+              "ownExplosion",
+              "preeminence",
+              "sabotage",
+              "signals",
+              "uncertainValues"
+            ],
+            "steps": [
+              "bothAdvantages",
+              "directTheft",
+              "expandOutput",
+              "fallibilism",
+              "includeNukes",
+              "industrialEdge",
+              "lossOfPreeminence",
+              "massProduction",
+              "nationalStakes",
+              "noticeStakes",
+              "planPrudently",
+              "preserveFreedom",
+              "removeDeterrent",
+              "seriousThreat",
+              "skipTraining"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "advantage",
+                "automation",
+                "awakening",
+                "changingBeliefs",
+                "copyWeights",
+                "detection",
+                "dominance",
+                "effort",
+                "growth",
+                "insecure",
+                "interception",
+                "loss",
+                "materiel",
+                "nationalSecurity",
+                "nuclearEdge",
+                "outclassed",
+                "ownExplosion",
+                "path",
+                "planForRace",
+                "pluralism",
+                "preeminence",
+                "prevail",
+                "rival",
+                "sabotage",
+                "signals",
+                "uncertainValues"
+              ],
+              "steps": [
+                "bothAdvantages",
+                "directTheft",
+                "expandOutput",
+                "fallibilism",
+                "includeNukes",
+                "industrialEdge",
+                "lossOfPreeminence",
+                "massProduction",
+                "nationalStakes",
+                "noticeStakes",
+                "planPrudently",
+                "preserveFreedom",
+                "removeDeterrent",
+                "seriousThreat",
+                "skipTraining"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

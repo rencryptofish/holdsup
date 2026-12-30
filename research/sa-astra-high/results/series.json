@@ -1,0 +1,3568 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "8c5da5ae4ea070d970caae158943262929d085eeb2138dd2fb9352c952302106",
+          "answer_sha256": "945ccfb19ab8dbc55097d437b1dc6051d50c8bc3a094974268600f5e354e83a7"
+        },
+        {
+          "task": "R",
+          "error": null,
+          "prompt_sha256": "04dbd05cd6893e899bb4eeac0e2af3648bbd386b2b6e6dc14e39803cbdddd71c",
+          "answer_sha256": "d346aa6fa3f9f12a4c34a3a7f80ba54778b7a7cd541055c194c1d4454722d272"
+        }
+      ],
+      "selected": "R",
+      "consistent": true,
+      "draft": {
+        "issues": [
+          "Test 3 could not run. cannot grant 'research': only unresolved claims and open defeasible steps are eligible"
+        ],
+        "checks": [
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ]
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "scarcity",
+              "repetition"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ]
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "scarcity",
+              "repetition",
+              "practice",
+              "research"
+            ],
+            "expected": "conditional",
+            "observed": null,
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ]
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "lag",
+              "finish"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ]
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ]
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction",
+              "retention"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ]
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction",
+              "command"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "command",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Leopold Aschenbrenner’s case for AGI Realism joins his forecast of superintelligence this decade to the risks of authoritarian dominance and loss of control, arguing for early, US-led preparation with democratic allies. A delay in fully automating AI research challenges the 2027 date while leaving a second route to the decade forecast, and his prediction that Washington will intervene is distinct from his reasons for wanting it involved early.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "agents": "unsupported",
+              "command": "unsupported",
+              "defense": "unsupported",
+              "earlier": "unsupported",
+              "fast": "unsupported",
+              "lead": "unsupported",
+              "newScale": "unsupported",
+              "pastJump": "unsupported",
+              "pastScale": "unsupported",
+              "scaling": "unsupported",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "scarcity",
+              "repetition"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "agents": "unsupported",
+              "command": "unsupported",
+              "defense": "unsupported",
+              "earlier": "unsupported",
+              "fast": "unsupported",
+              "lead": "unsupported",
+              "newScale": "unsupported",
+              "pastJump": "unsupported",
+              "pastScale": "unsupported",
+              "repetition": "conditional",
+              "scaling": "unsupported",
+              "scarcity": "conditional",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "scarcity",
+              "repetition",
+              "breakthrough"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "agents",
+              "breakthrough",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "agents": "unsupported",
+              "breakthrough": "unsupported",
+              "command": "unsupported",
+              "defense": "unsupported",
+              "earlier": "unsupported",
+              "fast": "unsupported",
+              "lead": "unsupported",
+              "newScale": "unsupported",
+              "pastJump": "unsupported",
+              "pastScale": "unsupported",
+              "repetition": "conditional",
+              "scaling": "unsupported",
+              "scarcity": "conditional",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pastScale",
+              "pastJump",
+              "newScale",
+              "scaling",
+              "agents",
+              "virtual",
+              "fast",
+              "lead",
+              "command",
+              "earlier",
+              "defense",
+              "lag",
+              "finish"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "agents",
+              "command",
+              "defense",
+              "earlier",
+              "fast",
+              "lead",
+              "newScale"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "agents": "unsupported",
+              "command": "unsupported",
+              "defense": "unsupported",
+              "earlier": "unsupported",
+              "fast": "unsupported",
+              "finish": "unsupported",
+              "lag": "conditional",
+              "lead": "unsupported",
+              "newScale": "unsupported",
+              "pastJump": "unsupported",
+              "pastScale": "unsupported",
+              "scaling": "unsupported",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "danger": "unsupported",
+              "earlier": "unsupported",
+              "friction": "conditional",
+              "leak": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "stateHelp": "unsupported",
+              "super": "unsupported",
+              "trust": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction",
+              "retention"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "danger": "unsupported",
+              "earlier": "unsupported",
+              "friction": "conditional",
+              "leak": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "retention": "unsupported",
+              "stateHelp": "unsupported",
+              "super": "unsupported",
+              "trust": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "super",
+              "earlier",
+              "danger",
+              "trust",
+              "advantage",
+              "lockIn",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "friction",
+              "command"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "command",
+              "earlier",
+              "leak",
+              "outbuild",
+              "stateHelp",
+              "super",
+              "trust"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "command": "unsupported",
+              "danger": "unsupported",
+              "earlier": "unsupported",
+              "friction": "conditional",
+              "leak": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "stateHelp": "conditional",
+              "super": "unsupported",
+              "trust": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "realism",
+      "counts": {
+        "claims": 104,
+        "steps": 56,
+        "objections": 14,
+        "stated": 102,
+        "explicit_rules": 3,
+        "modality": 39
+      },
+      "location": {
+        "unique": 102,
+        "reconstructed": 2
+      },
+      "flagged": {
+        "research": [
+          {
+            "field": "modality",
+            "severity": "conflict",
+            "reason": "The reading strengthens a qualified statement."
+          }
+        ],
+        "copies": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "super": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "domestic": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "spies": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "friction": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "stability": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "alternative": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ]
+      },
+      "withheld": [
+        "research"
+      ],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "realism",
+        "unreviewed": "unsupported",
+        "roots": [
+          "alternative",
+          "boards",
+          "breakout",
+          "capacityChina",
+          "chatOnly",
+          "chips",
+          "coalition",
+          "competition",
+          "danger",
+          "empirical",
+          "exclusive",
+          "experience",
+          "feedback",
+          "finish",
+          "friction",
+          "gas",
+          "giant",
+          "gulf",
+          "harder",
+          "headroom",
+          "institutions",
+          "lag",
+          "leadTime",
+          "lockIn",
+          "margin",
+          "militaryTech",
+          "opaque",
+          "pace",
+          "pastJump",
+          "pastScale",
+          "peaceDeal",
+          "planned",
+          "practice",
+          "precedent",
+          "preparation",
+          "pressure",
+          "price",
+          "repetition",
+          "retention",
+          "returns",
+          "sales",
+          "scaling",
+          "scarcity",
+          "seizure",
+          "selectivity",
+          "smallTests",
+          "spies",
+          "staff",
+          "tacit",
+          "theft",
+          "tools",
+          "trend",
+          "virtual",
+          "wait",
+          "weakLabs"
+        ],
+        "withheld_roots": [
+          "research"
+        ],
+        "withheld_steps": [],
+        "possible_support": [
+          "advantage",
+          "agents",
+          "agi",
+          "automate",
+          "boards",
+          "breakout",
+          "buffer",
+          "capacityChina",
+          "china",
+          "chips",
+          "coalition",
+          "command",
+          "competition",
+          "compute",
+          "consensus",
+          "copies",
+          "danger",
+          "decade",
+          "defense",
+          "domestic",
+          "earlier",
+          "early",
+          "efficiency",
+          "empirical",
+          "exclusive",
+          "fast",
+          "feedback",
+          "finish",
+          "fleet",
+          "gain",
+          "gas",
+          "giant",
+          "gradual",
+          "gulf",
+          "headroom",
+          "institutions",
+          "investment",
+          "jump",
+          "lag",
+          "lead",
+          "leadTime",
+          "leak",
+          "liberty",
+          "littleTime",
+          "lockIn",
+          "margin",
+          "militaryTech",
+          "newScale",
+          "opaque",
+          "outbuild",
+          "pace",
+          "pastJump",
+          "pastScale",
+          "peaceDeal",
+          "planned",
+          "pool",
+          "precedent",
+          "preparation",
+          "pressure",
+          "price",
+          "project",
+          "projectNeed",
+          "realism",
+          "returns",
+          "rlhf",
+          "safetyGov",
+          "sales",
+          "scaling",
+          "secrets",
+          "secure",
+          "seizure",
+          "spies",
+          "stability",
+          "stateHelp",
+          "super",
+          "theft",
+          "tools",
+          "tradeoffs",
+          "treaty",
+          "trend",
+          "trust",
+          "virtual",
+          "weakLabs"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "boards",
+              "breakout",
+              "capacityChina",
+              "chips",
+              "coalition",
+              "competition",
+              "danger",
+              "empirical",
+              "exclusive",
+              "feedback",
+              "finish",
+              "gas",
+              "giant",
+              "gulf",
+              "headroom",
+              "institutions",
+              "lag",
+              "leadTime",
+              "lockIn",
+              "margin",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "planned",
+              "precedent",
+              "preparation",
+              "pressure",
+              "price",
+              "returns",
+              "sales",
+              "scaling",
+              "seizure",
+              "spies",
+              "theft",
+              "tools",
+              "trend",
+              "virtual",
+              "weakLabs"
+            ],
+            "status": "conditional",
+            "objections": [
+              "lastMile",
+              "tooFast"
+            ]
+          },
+          "all": {
+            "grants": [
+              "alternative",
+              "boards",
+              "breakout",
+              "capacityChina",
+              "chatOnly",
+              "chips",
+              "coalition",
+              "competition",
+              "danger",
+              "empirical",
+              "exclusive",
+              "experience",
+              "feedback",
+              "finish",
+              "friction",
+              "gas",
+              "giant",
+              "gulf",
+              "harder",
+              "headroom",
+              "institutions",
+              "lag",
+              "leadTime",
+              "lockIn",
+              "margin",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "planned",
+              "practice",
+              "precedent",
+              "preparation",
+              "pressure",
+              "price",
+              "repetition",
+              "retention",
+              "returns",
+              "sales",
+              "scaling",
+              "scarcity",
+              "seizure",
+              "selectivity",
+              "smallTests",
+              "spies",
+              "staff",
+              "tacit",
+              "theft",
+              "tools",
+              "trend",
+              "virtual",
+              "wait",
+              "weakLabs"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "dataWall",
+              "limitedAgency",
+              "betterUse",
+              "beyondMaintenance",
+              "lastMile",
+              "nationalReturn",
+              "localExpertise",
+              "tooFast"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "alternative",
+              "boards",
+              "breakout",
+              "capacityChina",
+              "chatOnly",
+              "chips",
+              "coalition",
+              "competition",
+              "danger",
+              "empirical",
+              "exclusive",
+              "experience",
+              "feedback",
+              "finish",
+              "friction",
+              "gas",
+              "giant",
+              "gulf",
+              "harder",
+              "headroom",
+              "institutions",
+              "lag",
+              "leadTime",
+              "lockIn",
+              "margin",
+              "militaryTech",
+              "opaque",
+              "pace",
+              "pastJump",
+              "pastScale",
+              "peaceDeal",
+              "planned",
+              "practice",
+              "precedent",
+              "preparation",
+              "pressure",
+              "price",
+              "repetition",
+              "retention",
+              "returns",
+              "sales",
+              "scaling",
+              "scarcity",
+              "seizure",
+              "selectivity",
+              "smallTests",
+              "spies",
+              "staff",
+              "tacit",
+              "theft",
+              "tools",
+              "trend",
+              "virtual",
+              "wait",
+              "weakLabs"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "dataWall",
+              "limitedAgency",
+              "betterUse",
+              "beyondMaintenance",
+              "lastMile",
+              "nationalReturn",
+              "localExpertise",
+              "tooFast"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "boards",
+          "breakout",
+          "chips",
+          "danger",
+          "feedback",
+          "gas",
+          "gulf",
+          "headroom",
+          "institutions",
+          "militaryTech",
+          "opaque",
+          "pace",
+          "pastJump",
+          "pastScale",
+          "peaceDeal",
+          "precedent",
+          "preparation",
+          "price",
+          "returns",
+          "sales",
+          "scaling",
+          "tools",
+          "trend",
+          "virtual"
+        ],
+        "path": {
+          "claims": [
+            "advantage",
+            "agents",
+            "agi",
+            "boards",
+            "breakout",
+            "chips",
+            "command",
+            "compute",
+            "consensus",
+            "copies",
+            "danger",
+            "decade",
+            "defense",
+            "earlier",
+            "efficiency",
+            "fast",
+            "feedback",
+            "fleet",
+            "gain",
+            "gas",
+            "gulf",
+            "headroom",
+            "institutions",
+            "investment",
+            "jump",
+            "lead",
+            "militaryTech",
+            "newScale",
+            "opaque",
+            "pace",
+            "pastJump",
+            "pastScale",
+            "peaceDeal",
+            "precedent",
+            "preparation",
+            "price",
+            "project",
+            "projectNeed",
+            "realism",
+            "returns",
+            "rlhf",
+            "sales",
+            "scaling",
+            "stability",
+            "super",
+            "tools",
+            "treaty",
+            "trend",
+            "trust",
+            "virtual"
+          ],
+          "steps": [
+            "accountability",
+            "addGains",
+            "agency",
+            "algorithmScale",
+            "buildFleet",
+            "capacity",
+            "cheat",
+            "compare",
+            "continueEfficiency",
+            "controlGap",
+            "expandSpending",
+            "fastRoute",
+            "inference",
+            "layers",
+            "legitimacy",
+            "militaryEdge",
+            "multiplyEffort",
+            "prepareNow",
+            "recognition",
+            "researcher",
+            "safety",
+            "stableOrder",
+            "stateResponse",
+            "supervision",
+            "takeoff",
+            "timing"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "chips",
+            "danger",
+            "feedback",
+            "gas",
+            "gulf",
+            "headroom",
+            "militaryTech",
+            "opaque",
+            "pace",
+            "pastJump",
+            "pastScale",
+            "precedent",
+            "preparation",
+            "price",
+            "returns",
+            "sales",
+            "scaling",
+            "tools",
+            "trend",
+            "virtual"
+          ],
+          "off": [
+            "chatOnly"
+          ]
+        },
+        "critical_in_minimum": [
+          "accountability",
+          "addGains",
+          "agency",
+          "algorithmScale",
+          "buildFleet",
+          "capacity",
+          "cheat",
+          "compare",
+          "continueEfficiency",
+          "controlGap",
+          "expandSpending",
+          "fastRoute",
+          "inference",
+          "layers",
+          "legitimacy",
+          "militaryEdge",
+          "multiplyEffort",
+          "prepareNow",
+          "recognition",
+          "researcher",
+          "safety",
+          "stableOrder",
+          "stateResponse",
+          "supervision",
+          "takeoff",
+          "timing"
+        ],
+        "critical_across_roots": [
+          "addGains",
+          "agency",
+          "algorithmScale",
+          "buildFleet",
+          "capacity",
+          "compare",
+          "continueEfficiency",
+          "controlGap",
+          "expandSpending",
+          "inference",
+          "layers",
+          "militaryEdge",
+          "multiplyEffort",
+          "prepareNow",
+          "recognition",
+          "stateResponse",
+          "supervision",
+          "takeoff",
+          "timing"
+        ]
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "8c5da5ae4ea070d970caae158943262929d085eeb2138dd2fb9352c952302106",
+          "answer_sha256": "2528ea40ba9573e1c6187f4efd71b2f5d690241124a02cef0577638de21d21e4"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ]
+          },
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety",
+              "partial"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ]
+          },
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety",
+              "partial",
+              "lastMile"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ]
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "stateHelp",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "stateHelp",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety",
+              "slowdown"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ]
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety",
+              "slowdown",
+              "sharedCost"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Leopold Aschenbrenner argues that scaling and more autonomous models could enable automated AI research and a rapid transition to superintelligence this decade, making democratic leadership, security and alignment urgent national priorities. I take his three closing tenets together, treating a gradual move to full automation as a challenge to the 2027 date that leaves a later route open, and distinguishing his prediction of government intervention from his reasons for wanting it to come early.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "command": "unsupported",
+              "computeForSafety": "unsupported",
+              "earlier": "unsupported",
+              "fastTransition": "unsupported",
+              "home": "unsupported",
+              "lockLabs": "unsupported",
+              "nextJump": "unsupported",
+              "project": "unsupported",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety",
+              "partial"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "command": "unsupported",
+              "computeForSafety": "unsupported",
+              "earlier": "unsupported",
+              "fastTransition": "unsupported",
+              "home": "unsupported",
+              "lockLabs": "unsupported",
+              "nextJump": "unsupported",
+              "partial": "conditional",
+              "project": "unsupported",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "nextJump",
+              "virtual",
+              "fastTransition",
+              "project",
+              "earlier",
+              "command",
+              "lockLabs",
+              "home",
+              "computeForSafety",
+              "partial",
+              "lastMile"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "command",
+              "computeForSafety",
+              "earlier",
+              "fastTransition",
+              "home",
+              "lockLabs",
+              "nextJump",
+              "project"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "command": "unsupported",
+              "computeForSafety": "unsupported",
+              "earlier": "unsupported",
+              "fastTransition": "unsupported",
+              "home": "unsupported",
+              "lastMile": "unsupported",
+              "lockLabs": "unsupported",
+              "nextJump": "unsupported",
+              "partial": "conditional",
+              "project": "unsupported",
+              "virtual": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "stateHelp",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "stateHelp",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "byDecade": "unsupported",
+              "computeForSafety": "unsupported",
+              "home": "unsupported",
+              "manage": "conditional",
+              "preparation": "unsupported",
+              "prevail": "unsupported",
+              "project": "unsupported",
+              "protect": "unsupported",
+              "stateHelp": "conditional",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "byDecade": "unsupported",
+              "computeForSafety": "unsupported",
+              "home": "unsupported",
+              "manage": "unsupported",
+              "preparation": "unsupported",
+              "prevail": "unsupported",
+              "project": "unsupported",
+              "protect": "unsupported",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety",
+              "slowdown"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "byDecade": "unsupported",
+              "computeForSafety": "unsupported",
+              "home": "unsupported",
+              "manage": "unsupported",
+              "preparation": "unsupported",
+              "prevail": "unsupported",
+              "project": "unsupported",
+              "protect": "unsupported",
+              "slowdown": "conditional",
+              "theft": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "byDecade",
+              "project",
+              "preparation",
+              "manage",
+              "protect",
+              "theft",
+              "prevail",
+              "home",
+              "computeForSafety",
+              "slowdown",
+              "sharedCost"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "byDecade",
+              "computeForSafety",
+              "home",
+              "manage",
+              "prevail",
+              "project",
+              "protect",
+              "theft"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "byDecade": "unsupported",
+              "computeForSafety": "unsupported",
+              "home": "unsupported",
+              "manage": "unsupported",
+              "preparation": "unsupported",
+              "prevail": "unsupported",
+              "project": "unsupported",
+              "protect": "unsupported",
+              "sharedCost": "unsupported",
+              "slowdown": "conditional",
+              "theft": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "realism",
+      "counts": {
+        "claims": 108,
+        "steps": 63,
+        "objections": 10,
+        "stated": 105,
+        "explicit_rules": 2,
+        "modality": 32
+      },
+      "location": {
+        "unique": 105,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "takeSeriously": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "copies": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "byDecade": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "broadScience": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "espionage": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "safest": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "secretsNow": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "slowdown": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "realism",
+        "unreviewed": "unsupported",
+        "roots": [
+          "breakout",
+          "buffer",
+          "chatbots",
+          "chipAccess",
+          "chips",
+          "codingCurve",
+          "debugging",
+          "efficiencyTrend",
+          "espionage",
+          "experimentBudget",
+          "exposed",
+          "gas",
+          "generalization",
+          "gulf",
+          "harder",
+          "hardwareTrend",
+          "internet",
+          "investment",
+          "labGaps",
+          "labGrowth",
+          "lastMile",
+          "leverage",
+          "lockIn",
+          "manhattan",
+          "offshore",
+          "oldJump",
+          "oldScale",
+          "opaque",
+          "partial",
+          "powerRecord",
+          "practice",
+          "preparation",
+          "privateCommand",
+          "privateRisk",
+          "reasoning",
+          "repeats",
+          "returns",
+          "rulesSlow",
+          "scarcity",
+          "secretsNow",
+          "sharedCost",
+          "slowLater",
+          "slowdown",
+          "smallRuns",
+          "stakes",
+          "stateCapacity",
+          "stolenCopy",
+          "tokenCost",
+          "toolGains",
+          "unevenOdds",
+          "virtual",
+          "weightTime"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "advantage",
+          "agents",
+          "anotherJump",
+          "automateSafety",
+          "breakout",
+          "broadScience",
+          "buffer",
+          "byDecade",
+          "capital",
+          "chipAccess",
+          "chips",
+          "codingCurve",
+          "command",
+          "compression",
+          "computeForSafety",
+          "consensus",
+          "contender",
+          "copies",
+          "deal",
+          "domestic",
+          "earlier",
+          "earlyAGI",
+          "efficiency",
+          "efficiencyTrend",
+          "espionage",
+          "exposed",
+          "fastTransition",
+          "feasible",
+          "firstStage",
+          "fleets",
+          "gas",
+          "generalization",
+          "gradual",
+          "gulf",
+          "hardware",
+          "hardwareTrend",
+          "home",
+          "labGaps",
+          "lastMile",
+          "leverage",
+          "liberty",
+          "littleTime",
+          "lockIn",
+          "lockLabs",
+          "longWait",
+          "manage",
+          "manhattan",
+          "militaryProgress",
+          "mobilize",
+          "modalDate",
+          "necessary",
+          "neckAndNeck",
+          "needSlack",
+          "newScale",
+          "nextJump",
+          "offshore",
+          "oldJump",
+          "oldScale",
+          "opaque",
+          "outbuild",
+          "oversightFails",
+          "partial",
+          "powerRecord",
+          "preparation",
+          "prevail",
+          "privateCommand",
+          "privateRisk",
+          "project",
+          "protect",
+          "realism",
+          "reasoning",
+          "returns",
+          "rulesSlow",
+          "safest",
+          "scarcity",
+          "secretsNow",
+          "shortLead",
+          "slowLater",
+          "stakes",
+          "stateCapacity",
+          "stateHelp",
+          "stolenCopy",
+          "takeSeriously",
+          "theft",
+          "tokenCost",
+          "toolGains",
+          "unevenOdds",
+          "unstable",
+          "virtual",
+          "weightTime"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "breakout",
+              "buffer",
+              "chipAccess",
+              "chips",
+              "codingCurve",
+              "efficiencyTrend",
+              "espionage",
+              "exposed",
+              "gas",
+              "generalization",
+              "gulf",
+              "hardwareTrend",
+              "labGaps",
+              "lastMile",
+              "leverage",
+              "lockIn",
+              "manhattan",
+              "offshore",
+              "oldJump",
+              "oldScale",
+              "opaque",
+              "partial",
+              "powerRecord",
+              "preparation",
+              "privateCommand",
+              "privateRisk",
+              "reasoning",
+              "returns",
+              "rulesSlow",
+              "scarcity",
+              "secretsNow",
+              "slowLater",
+              "stakes",
+              "stateCapacity",
+              "stolenCopy",
+              "tokenCost",
+              "toolGains",
+              "unevenOdds",
+              "virtual",
+              "weightTime"
+            ],
+            "status": "conditional",
+            "objections": [
+              "humanBottleneck"
+            ]
+          },
+          "all": {
+            "grants": [
+              "breakout",
+              "buffer",
+              "chatbots",
+              "chipAccess",
+              "chips",
+              "codingCurve",
+              "debugging",
+              "efficiencyTrend",
+              "espionage",
+              "experimentBudget",
+              "exposed",
+              "gas",
+              "generalization",
+              "gulf",
+              "harder",
+              "hardwareTrend",
+              "internet",
+              "investment",
+              "labGaps",
+              "labGrowth",
+              "lastMile",
+              "leverage",
+              "lockIn",
+              "manhattan",
+              "offshore",
+              "oldJump",
+              "oldScale",
+              "opaque",
+              "partial",
+              "powerRecord",
+              "practice",
+              "preparation",
+              "privateCommand",
+              "privateRisk",
+              "reasoning",
+              "repeats",
+              "returns",
+              "rulesSlow",
+              "scarcity",
+              "secretsNow",
+              "sharedCost",
+              "slowLater",
+              "slowdown",
+              "smallRuns",
+              "stakes",
+              "stateCapacity",
+              "stolenCopy",
+              "tokenCost",
+              "toolGains",
+              "unevenOdds",
+              "virtual",
+              "weightTime"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "newMethods",
+              "agencyGap",
+              "betterExperiments",
+              "enoughEffort",
+              "humanBottleneck",
+              "netBenefit"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "breakout",
+              "buffer",
+              "chatbots",
+              "chipAccess",
+              "chips",
+              "codingCurve",
+              "debugging",
+              "efficiencyTrend",
+              "espionage",
+              "experimentBudget",
+              "exposed",
+              "gas",
+              "generalization",
+              "gulf",
+              "harder",
+              "hardwareTrend",
+              "internet",
+              "investment",
+              "labGaps",
+              "labGrowth",
+              "lastMile",
+              "leverage",
+              "lockIn",
+              "manhattan",
+              "offshore",
+              "oldJump",
+              "oldScale",
+              "opaque",
+              "partial",
+              "powerRecord",
+              "practice",
+              "preparation",
+              "privateCommand",
+              "privateRisk",
+              "reasoning",
+              "repeats",
+              "returns",
+              "rulesSlow",
+              "scarcity",
+              "secretsNow",
+              "sharedCost",
+              "slowLater",
+              "slowdown",
+              "smallRuns",
+              "stakes",
+              "stateCapacity",
+              "stolenCopy",
+              "tokenCost",
+              "toolGains",
+              "unevenOdds",
+              "virtual",
+              "weightTime"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "newMethods",
+              "agencyGap",
+              "betterExperiments",
+              "enoughEffort",
+              "humanBottleneck",
+              "netBenefit"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "buffer",
+          "chipAccess",
+          "chips",
+          "codingCurve",
+          "efficiencyTrend",
+          "espionage",
+          "exposed",
+          "gas",
+          "generalization",
+          "gulf",
+          "hardwareTrend",
+          "labGaps",
+          "manhattan",
+          "offshore",
+          "oldJump",
+          "oldScale",
+          "opaque",
+          "preparation",
+          "privateCommand",
+          "reasoning",
+          "returns",
+          "secretsNow",
+          "stakes",
+          "stolenCopy",
+          "tokenCost",
+          "toolGains",
+          "virtual",
+          "weightTime"
+        ],
+        "path": {
+          "claims": [
+            "advantage",
+            "agents",
+            "anotherJump",
+            "automateSafety",
+            "broadScience",
+            "buffer",
+            "byDecade",
+            "capital",
+            "chipAccess",
+            "chips",
+            "codingCurve",
+            "command",
+            "compression",
+            "computeForSafety",
+            "consensus",
+            "contender",
+            "copies",
+            "domestic",
+            "earlier",
+            "earlyAGI",
+            "efficiency",
+            "efficiencyTrend",
+            "espionage",
+            "exposed",
+            "fastTransition",
+            "feasible",
+            "firstStage",
+            "fleets",
+            "gas",
+            "generalization",
+            "gulf",
+            "hardware",
+            "hardwareTrend",
+            "home",
+            "labGaps",
+            "littleTime",
+            "lockLabs",
+            "manhattan",
+            "militaryProgress",
+            "mobilize",
+            "necessary",
+            "neckAndNeck",
+            "needSlack",
+            "newScale",
+            "nextJump",
+            "offshore",
+            "oldJump",
+            "oldScale",
+            "opaque",
+            "oversightFails",
+            "preparation",
+            "prevail",
+            "privateCommand",
+            "project",
+            "protect",
+            "realism",
+            "reasoning",
+            "returns",
+            "safest",
+            "secretsNow",
+            "shortLead",
+            "stakes",
+            "stolenCopy",
+            "takeSeriously",
+            "theft",
+            "tokenCost",
+            "toolGains",
+            "virtual",
+            "weightTime"
+          ],
+          "steps": [
+            "accelerate",
+            "alignmentPlan",
+            "applyBeyondAI",
+            "capacity",
+            "copyRoute",
+            "decadeGain",
+            "decisiveMonths",
+            "delayPossible",
+            "effectiveScale",
+            "empiricalBets",
+            "expertWorkers",
+            "extendEfficiency",
+            "extendHardware",
+            "extrapolate",
+            "gasAlternative",
+            "gpuVolume",
+            "humanLimit",
+            "intelligenceExplosion",
+            "leadForSafety",
+            "leakage",
+            "militaryAuthority",
+            "militaryUses",
+            "mobilization",
+            "nearPossibility",
+            "overmatch",
+            "prepare",
+            "promptTakeoff",
+            "protectBoth",
+            "publicControl",
+            "racePressure",
+            "recognition",
+            "reinvestment",
+            "replication",
+            "reserveCapacity",
+            "safeLocation",
+            "safetyMargin",
+            "secureLead",
+            "startNow",
+            "timePressure",
+            "unhobbling",
+            "valueOfTime"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "chipAccess",
+            "chips",
+            "codingCurve",
+            "efficiencyTrend",
+            "espionage",
+            "gas",
+            "generalization",
+            "gulf",
+            "hardwareTrend",
+            "labGaps",
+            "manhattan",
+            "offshore",
+            "oldJump",
+            "oldScale",
+            "opaque",
+            "preparation",
+            "reasoning",
+            "returns",
+            "secretsNow",
+            "stakes",
+            "tokenCost",
+            "toolGains",
+            "virtual",
+            "weightTime"
+          ],
+          "off": [
+            "chatbots"
+          ]
+        },
+        "critical_in_minimum": [
+          "accelerate",
+          "alignmentPlan",
+          "applyBeyondAI",
+          "capacity",
+          "copyRoute",
+          "decadeGain",
+          "decisiveMonths",
+          "delayPossible",
+          "effectiveScale",
+          "empiricalBets",
+          "expertWorkers",
+          "extendEfficiency",
+          "extendHardware",
+          "extrapolate",
+          "gasAlternative",
+          "gpuVolume",
+          "humanLimit",
+          "intelligenceExplosion",
+          "leadForSafety",
+          "leakage",
+          "militaryAuthority",
+          "militaryUses",
+          "mobilization",
+          "nearPossibility",
+          "overmatch",
+          "prepare",
+          "promptTakeoff",
+          "protectBoth",
+          "publicControl",
+          "racePressure",
+          "recognition",
+          "reinvestment",
+          "replication",
+          "reserveCapacity",
+          "safeLocation",
+          "safetyMargin",
+          "secureLead",
+          "startNow",
+          "timePressure",
+          "unhobbling",
+          "valueOfTime"
+        ],
+        "critical_across_roots": [
+          "accelerate",
+          "alignmentPlan",
+          "applyBeyondAI",
+          "capacity",
+          "decadeGain",
+          "effectiveScale",
+          "empiricalBets",
+          "extendEfficiency",
+          "extendHardware",
+          "extrapolate",
+          "gasAlternative",
+          "gpuVolume",
+          "humanLimit",
+          "intelligenceExplosion",
+          "leakage",
+          "militaryUses",
+          "mobilization",
+          "overmatch",
+          "prepare",
+          "protectBoth",
+          "recognition",
+          "reinvestment",
+          "replication",
+          "reserveCapacity",
+          "safeLocation",
+          "secureLead",
+          "startNow",
+          "timePressure",
+          "unhobbling",
+          "valueOfTime"
+        ]
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "8c5da5ae4ea070d970caae158943262929d085eeb2138dd2fb9352c952302106",
+          "answer_sha256": "86d382bbe49febcbc991cb065c2e334389e637c95d072deda6187a3e6c69e7e3"
+        },
+        {
+          "task": "R",
+          "error": null,
+          "prompt_sha256": "2f232c1e5c51c01d0e04376b71bf76ccc99152c48443e3c9d11aee22e54347f2",
+          "answer_sha256": "a02ce933b3b0ff64b0a9346706f09c84d6bd98fcffe4ad353776e8107ef5d79e"
+        }
+      ],
+      "selected": "R",
+      "consistent": true,
+      "draft": {
+        "issues": [
+          "Test 4 could not run. cannot grant 'tail': only unresolved claims and open defeasible steps are eligible"
+        ],
+        "checks": [
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded"
+            ]
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "scarcity"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded"
+            ]
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "scarcity",
+              "solution"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded",
+              "solution"
+            ]
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "tail",
+              "catchUp"
+            ],
+            "expected": "conditional",
+            "observed": null,
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded"
+            ]
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "win"
+            ]
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity",
+              "tacit"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "win"
+            ]
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity",
+              "tacit",
+              "theftRisk",
+              "stolenCopy"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "theftRisk",
+              "win"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Leopold Aschenbrenner argues that scaling and automated AI research could bring superintelligence this decade, making a secure US-led effort urgent both to protect democratic rule and to leave time for safety work. A delay in fully automating research shifts the timetable without necessarily displacing that forecast, and his prediction that Washington will intervene is distinct from his reasons for wanting it involved early.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "americanLead": "unsupported",
+              "early": "unsupported",
+              "fastTakeoff": "unsupported",
+              "nextScale": "unsupported",
+              "pastGain": "unsupported",
+              "pastScale": "unsupported",
+              "projectNeeded": "unsupported",
+              "scaling": "unsupported",
+              "virtualWork": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "scarcity"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "americanLead": "unsupported",
+              "early": "unsupported",
+              "fastTakeoff": "unsupported",
+              "nextScale": "unsupported",
+              "pastGain": "unsupported",
+              "pastScale": "unsupported",
+              "projectNeeded": "unsupported",
+              "scaling": "unsupported",
+              "scarcity": "conditional",
+              "virtualWork": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "scarcity",
+              "solution"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "nextScale",
+              "projectNeeded",
+              "solution"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "americanLead": "unsupported",
+              "early": "unsupported",
+              "fastTakeoff": "unsupported",
+              "nextScale": "unsupported",
+              "pastGain": "unsupported",
+              "pastScale": "unsupported",
+              "projectNeeded": "unsupported",
+              "scaling": "unsupported",
+              "scarcity": "conditional",
+              "solution": "unsupported",
+              "virtualWork": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "americanLead",
+              "projectNeeded",
+              "early",
+              "fastTakeoff",
+              "virtualWork",
+              "pastGain",
+              "pastScale",
+              "nextScale",
+              "scaling",
+              "scarcity",
+              "later"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "americanLead",
+              "early",
+              "fastTakeoff",
+              "later",
+              "nextScale",
+              "projectNeeded"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "americanLead": "unsupported",
+              "early": "unsupported",
+              "fastTakeoff": "conditional",
+              "later": "unsupported",
+              "nextScale": "conditional",
+              "pastGain": "conditional",
+              "pastScale": "conditional",
+              "projectNeeded": "unsupported",
+              "scaling": "conditional",
+              "scarcity": "conditional",
+              "virtualWork": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "win"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "early": "unsupported",
+              "outbuild": "unsupported",
+              "stateCapacity": "unsupported",
+              "stealRecipe": "unsupported",
+              "superintelligence": "unsupported",
+              "win": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity",
+              "tacit"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "win"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "early": "unsupported",
+              "outbuild": "unsupported",
+              "stateCapacity": "unsupported",
+              "stealRecipe": "unsupported",
+              "superintelligence": "unsupported",
+              "tacit": "conditional",
+              "win": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "superintelligence",
+              "early",
+              "win",
+              "outbuild",
+              "stealRecipe",
+              "stateCapacity",
+              "tacit",
+              "theftRisk",
+              "stolenCopy"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "early",
+              "outbuild",
+              "stealRecipe",
+              "superintelligence",
+              "theftRisk",
+              "win"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "early": "unsupported",
+              "outbuild": "conditional",
+              "stateCapacity": "unsupported",
+              "stealRecipe": "conditional",
+              "stolenCopy": "unsupported",
+              "superintelligence": "unsupported",
+              "tacit": "conditional",
+              "theftRisk": "unsupported",
+              "win": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "agiRealism",
+      "counts": {
+        "claims": 110,
+        "steps": 66,
+        "objections": 16,
+        "stated": 108,
+        "explicit_rules": 2,
+        "modality": 32
+      },
+      "location": {
+        "unique": 108,
+        "reconstructed": 2
+      },
+      "flagged": {
+        "stall": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "copies": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "tail": [
+          {
+            "field": "modality",
+            "severity": "conflict",
+            "reason": "The reading strengthens a qualified statement."
+          }
+        ],
+        "superintelligence": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "tech": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "espionage": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "lead": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "solvable": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "home": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "friction": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "command": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "publicControl": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ]
+      },
+      "withheld": [
+        "tail"
+      ],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "agiRealism",
+        "unreviewed": "unsupported",
+        "roots": [
+          "advantages",
+          "automation",
+          "benchmark",
+          "catchUp",
+          "chatOnly",
+          "chinaChips",
+          "chinaPower",
+          "chips",
+          "closeRace",
+          "commercial",
+          "computeTrend",
+          "deal",
+          "defenses",
+          "efficiencyTrend",
+          "espionage",
+          "experience",
+          "experimentLimit",
+          "fewerRuns",
+          "friction",
+          "generalization",
+          "gulf",
+          "harderIdeas",
+          "headcount",
+          "homeRisk",
+          "inferenceCost",
+          "laborMarket",
+          "limits",
+          "longPower",
+          "misbehavior",
+          "netEdge",
+          "newPower",
+          "pastGain",
+          "pastScale",
+          "police",
+          "pooling",
+          "powerLimit",
+          "practice",
+          "precedent",
+          "preparation",
+          "publicControl",
+          "reasoning",
+          "revenue",
+          "robotLag",
+          "robotics",
+          "scaling",
+          "scarcity",
+          "stateCapacity",
+          "stolenCopy",
+          "tacit",
+          "virtualWork",
+          "weights"
+        ],
+        "withheld_roots": [
+          "tail"
+        ],
+        "withheld_steps": [],
+        "possible_support": [
+          "advantages",
+          "agents",
+          "agi",
+          "agiRealism",
+          "algorithms",
+          "alignPlan",
+          "americanLead",
+          "automation",
+          "benchmark",
+          "buffer",
+          "catastrophe",
+          "catchUp",
+          "chinaChips",
+          "chinaPower",
+          "chips",
+          "closeRace",
+          "cluster",
+          "coalition",
+          "command",
+          "commercial",
+          "comparison",
+          "compute",
+          "computeTrend",
+          "consensus",
+          "control",
+          "copies",
+          "costly",
+          "deal",
+          "decade",
+          "defenses",
+          "dominance",
+          "early",
+          "earlyTrust",
+          "edge",
+          "efficiencyTrend",
+          "espionage",
+          "fastTakeoff",
+          "fleet",
+          "generalization",
+          "gulf",
+          "home",
+          "homeRisk",
+          "industry",
+          "inferenceCost",
+          "instability",
+          "investment",
+          "jump",
+          "laborMarket",
+          "later",
+          "lead",
+          "limits",
+          "longPower",
+          "misbehavior",
+          "nextScale",
+          "outbuild",
+          "pastGain",
+          "pastScale",
+          "payoff",
+          "police",
+          "pooling",
+          "powerLimit",
+          "precedent",
+          "preparation",
+          "project",
+          "projectNeeded",
+          "proliferation",
+          "publicControl",
+          "reasoning",
+          "revenue",
+          "rival",
+          "safetyRole",
+          "scaling",
+          "scientists",
+          "secrets",
+          "secure",
+          "solvable",
+          "stateCapacity",
+          "stateSecurity",
+          "stealRecipe",
+          "stolenCopy",
+          "superintelligence",
+          "tail",
+          "tech",
+          "theftRisk",
+          "tyranny",
+          "verification",
+          "virtualWork",
+          "weapons",
+          "weights",
+          "win"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "advantages",
+              "automation",
+              "benchmark",
+              "catchUp",
+              "chinaChips",
+              "chinaPower",
+              "chips",
+              "closeRace",
+              "commercial",
+              "computeTrend",
+              "deal",
+              "defenses",
+              "efficiencyTrend",
+              "espionage",
+              "generalization",
+              "gulf",
+              "homeRisk",
+              "inferenceCost",
+              "laborMarket",
+              "limits",
+              "longPower",
+              "misbehavior",
+              "pastGain",
+              "pastScale",
+              "police",
+              "pooling",
+              "powerLimit",
+              "precedent",
+              "preparation",
+              "publicControl",
+              "reasoning",
+              "revenue",
+              "scaling",
+              "stateCapacity",
+              "stolenCopy",
+              "virtualWork",
+              "weights"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "powerDelay"
+            ]
+          },
+          "all": {
+            "grants": [
+              "advantages",
+              "automation",
+              "benchmark",
+              "catchUp",
+              "chatOnly",
+              "chinaChips",
+              "chinaPower",
+              "chips",
+              "closeRace",
+              "commercial",
+              "computeTrend",
+              "deal",
+              "defenses",
+              "efficiencyTrend",
+              "espionage",
+              "experience",
+              "experimentLimit",
+              "fewerRuns",
+              "friction",
+              "generalization",
+              "gulf",
+              "harderIdeas",
+              "headcount",
+              "homeRisk",
+              "inferenceCost",
+              "laborMarket",
+              "limits",
+              "longPower",
+              "misbehavior",
+              "netEdge",
+              "newPower",
+              "pastGain",
+              "pastScale",
+              "police",
+              "pooling",
+              "powerLimit",
+              "practice",
+              "precedent",
+              "preparation",
+              "publicControl",
+              "reasoning",
+              "revenue",
+              "robotLag",
+              "robotics",
+              "scaling",
+              "scarcity",
+              "stateCapacity",
+              "stolenCopy",
+              "tacit",
+              "virtualWork",
+              "weights"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "powerAnswer",
+              "noCoworker",
+              "dataReply",
+              "computeReply",
+              "effortReply",
+              "robotReply",
+              "trainingReply",
+              "nationalInterest"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "advantages",
+              "automation",
+              "benchmark",
+              "catchUp",
+              "chatOnly",
+              "chinaChips",
+              "chinaPower",
+              "chips",
+              "closeRace",
+              "commercial",
+              "computeTrend",
+              "deal",
+              "defenses",
+              "efficiencyTrend",
+              "espionage",
+              "experience",
+              "experimentLimit",
+              "fewerRuns",
+              "friction",
+              "generalization",
+              "gulf",
+              "harderIdeas",
+              "headcount",
+              "homeRisk",
+              "inferenceCost",
+              "laborMarket",
+              "limits",
+              "longPower",
+              "misbehavior",
+              "netEdge",
+              "newPower",
+              "pastGain",
+              "pastScale",
+              "police",
+              "pooling",
+              "powerLimit",
+              "practice",
+              "precedent",
+              "preparation",
+              "publicControl",
+              "reasoning",
+              "revenue",
+              "robotLag",
+              "robotics",
+              "scaling",
+              "scarcity",
+              "stateCapacity",
+              "stolenCopy",
+              "tacit",
+              "virtualWork",
+              "weights"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "powerAnswer",
+              "noCoworker",
+              "dataReply",
+              "computeReply",
+              "effortReply",
+              "robotReply",
+              "trainingReply",
+              "nationalInterest"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "advantages",
+          "automation",
+          "benchmark",
+          "chips",
+          "computeTrend",
+          "deal",
+          "efficiencyTrend",
+          "espionage",
+          "gulf",
+          "inferenceCost",
+          "laborMarket",
+          "longPower",
+          "pastGain",
+          "pastScale",
+          "precedent",
+          "preparation",
+          "publicControl",
+          "reasoning",
+          "revenue",
+          "scaling",
+          "stolenCopy",
+          "virtualWork",
+          "weights"
+        ],
+        "path": {
+          "claims": [
+            "advantages",
+            "agents",
+            "agi",
+            "agiRealism",
+            "algorithms",
+            "americanLead",
+            "automation",
+            "benchmark",
+            "chips",
+            "cluster",
+            "command",
+            "comparison",
+            "compute",
+            "computeTrend",
+            "consensus",
+            "copies",
+            "deal",
+            "decade",
+            "dominance",
+            "early",
+            "edge",
+            "efficiencyTrend",
+            "espionage",
+            "fastTakeoff",
+            "fleet",
+            "gulf",
+            "industry",
+            "inferenceCost",
+            "instability",
+            "investment",
+            "jump",
+            "laborMarket",
+            "lead",
+            "longPower",
+            "nextScale",
+            "pastGain",
+            "pastScale",
+            "payoff",
+            "precedent",
+            "preparation",
+            "project",
+            "projectNeeded",
+            "proliferation",
+            "publicControl",
+            "reasoning",
+            "revenue",
+            "rival",
+            "scaling",
+            "scientists",
+            "stolenCopy",
+            "superintelligence",
+            "tech",
+            "theftRisk",
+            "virtualWork",
+            "weapons",
+            "weights"
+          ],
+          "steps": [
+            "acceleration",
+            "analogy",
+            "automateLabor",
+            "breakout",
+            "calibrate",
+            "capacity",
+            "combine",
+            "commandCase",
+            "copyRoute",
+            "destructiveSpread",
+            "efficiency",
+            "extrapolate",
+            "fasterClock",
+            "inferenceFleet",
+            "institutions",
+            "intervention",
+            "lateScale",
+            "military",
+            "nonproliferation",
+            "overmatch",
+            "realism",
+            "recognition",
+            "replicate",
+            "researcher",
+            "returns",
+            "safety",
+            "scaleResearch",
+            "science",
+            "spending",
+            "startEarly",
+            "takeoff",
+            "unhobble",
+            "weightRisk"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "advantages",
+            "automation",
+            "benchmark",
+            "chips",
+            "computeTrend",
+            "efficiencyTrend",
+            "espionage",
+            "gulf",
+            "inferenceCost",
+            "laborMarket",
+            "longPower",
+            "pastGain",
+            "pastScale",
+            "precedent",
+            "preparation",
+            "reasoning",
+            "revenue",
+            "scaling",
+            "virtualWork"
+          ],
+          "off": [
+            "chatOnly"
+          ]
+        },
+        "critical_in_minimum": [
+          "acceleration",
+          "analogy",
+          "automateLabor",
+          "breakout",
+          "calibrate",
+          "capacity",
+          "combine",
+          "commandCase",
+          "copyRoute",
+          "destructiveSpread",
+          "efficiency",
+          "extrapolate",
+          "fasterClock",
+          "inferenceFleet",
+          "institutions",
+          "intervention",
+          "lateScale",
+          "military",
+          "nonproliferation",
+          "overmatch",
+          "realism",
+          "recognition",
+          "replicate",
+          "researcher",
+          "returns",
+          "safety",
+          "scaleResearch",
+          "science",
+          "spending",
+          "startEarly",
+          "takeoff",
+          "unhobble",
+          "weightRisk"
+        ],
+        "critical_across_roots": [
+          "acceleration",
+          "analogy",
+          "automateLabor",
+          "calibrate",
+          "capacity",
+          "combine",
+          "efficiency",
+          "extrapolate",
+          "fasterClock",
+          "inferenceFleet",
+          "intervention",
+          "lateScale",
+          "military",
+          "overmatch",
+          "realism",
+          "recognition",
+          "replicate",
+          "researcher",
+          "returns",
+          "scaleResearch",
+          "science",
+          "spending",
+          "startEarly",
+          "takeoff",
+          "unhobble"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "da1d778fb0ccafc4da0c8e858e524ea64df7f3269279a9e9636e815bd84e024d",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 102,
+          "right": 105,
+          "common": 70,
+          "union": 137
+        },
+        "arcs": {
+          "left": 117,
+          "right": 125,
+          "common": 49,
+          "union": 193
+        },
+        "groups": {
+          "left": 54,
+          "right": 60,
+          "common": 9,
+          "union": 105
+        },
+        "shared_endpoints": {
+          "left": 63,
+          "right": 56,
+          "common": 49,
+          "union": 70
+        },
+        "same_thesis_span": false
+      },
+      "A/C": {
+        "spans": {
+          "left": 102,
+          "right": 108,
+          "common": 75,
+          "union": 135
+        },
+        "arcs": {
+          "left": 117,
+          "right": 128,
+          "common": 52,
+          "union": 193
+        },
+        "groups": {
+          "left": 54,
+          "right": 64,
+          "common": 13,
+          "union": 105
+        },
+        "shared_endpoints": {
+          "left": 70,
+          "right": 65,
+          "common": 52,
+          "union": 83
+        },
+        "same_thesis_span": false
+      },
+      "B/C": {
+        "spans": {
+          "left": 105,
+          "right": 108,
+          "common": 68,
+          "union": 145
+        },
+        "arcs": {
+          "left": 125,
+          "right": 128,
+          "common": 46,
+          "union": 207
+        },
+        "groups": {
+          "left": 60,
+          "right": 64,
+          "common": 11,
+          "union": 113
+        },
+        "shared_endpoints": {
+          "left": 52,
+          "right": 54,
+          "common": 46,
+          "union": 60
+        },
+        "same_thesis_span": false
+      }
+    },
+    "rule_changes": []
+  }
+}

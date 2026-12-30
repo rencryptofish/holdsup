@@ -1,0 +1,1616 @@
+{
+  "source_sha256": "cf41dd7066d9bfb2a5193d870c4fa1dd0c7af1f2f0b4fc7d076c8a67c6710f4c",
+  "requests": {
+    "D": {
+      "prompt_sha256": "28e6c34f5bb8bd87ed617a4b2187574c3fadb77cff0d63c681dc9192ad431d70",
+      "answer_sha256": "2a7f8d79ff1cbf1009fcb0406ec15471b02c5c4d1b5b7fe8dcb8b6f9f088ce93",
+      "answer": {
+        "interpretation": "The author argues that American AI labs should act now because Chinese intelligence could obtain key breakthroughs within 12–24 months and protecting future AGI weights takes years of preparation. These deadlines and the prospect of intensified espionage jointly support immediate private safeguards followed by stronger defenses with government help, while the objections about slower research and winning despite leaks challenge the policy itself.",
+        "graph": {
+          "thesis": "secureLabs",
+          "claims": {
+            "secureLabs": {
+              "quote": {
+                "$span": [
+                  20020,
+                  20366
+                ]
+              }
+            },
+            "bothAssets": {
+              "quote": {
+                "$span": [
+                  6628,
+                  6829
+                ]
+              }
+            },
+            "offTrack": {
+              "quote": {
+                "$span": [
+                  200,
+                  318
+                ]
+              }
+            },
+            "fullForce": {
+              "quote": {
+                "$span": [
+                  2270,
+                  2461
+                ]
+              }
+            },
+            "stateHelp": {
+              "quote": {
+                "$span": [
+                  17190,
+                  17248
+                ]
+              }
+            },
+            "afterthought": {
+              "quote": {
+                "$span": [
+                  43,
+                  106
+                ]
+              }
+            },
+            "startupBenchmark": {
+              "quote": {
+                "$span": [
+                  2165,
+                  2269
+                ]
+              }
+            },
+            "commercialChoices": {
+              "quote": {
+                "$span": [
+                  25554,
+                  25700
+                ]
+              }
+            },
+            "stateCapabilities": {
+              "quote": {
+                "$span": [
+                  4405,
+                  4489
+                ]
+              }
+            },
+            "industrialSpying": {
+              "quote": {
+                "$span": [
+                  5922,
+                  6080
+                ]
+              }
+            },
+            "googleCase": {
+              "quote": {
+                "$span": [
+                  6081,
+                  6307
+                ]
+              }
+            },
+            "exportCost": {
+              "quote": {
+                "$span": [
+                  11706,
+                  11947
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "scaleComparison": {
+              "quote": {
+                "$span": [
+                  3318,
+                  3533
+                ]
+              }
+            },
+            "topPriority": {
+              "quote": {
+                "$span": [
+                  6422,
+                  6495
+                ]
+              }
+            },
+            "extraordinaryMeans": {
+              "quote": {
+                "$span": [
+                  6496,
+                  6610
+                ]
+              }
+            },
+            "weapon": {
+              "quote": {
+                "$span": [
+                  26582,
+                  26649
+                ]
+              }
+            },
+            "labTimetable": {
+              "quote": {
+                "$span": [
+                  25123,
+                  25181
+                ]
+              }
+            },
+            "chipPlans": {
+              "quote": {
+                "$span": [
+                  25272,
+                  25369
+                ]
+              }
+            },
+            "algorithmTiming": {
+              "quote": {
+                "$span": [
+                  3217,
+                  3317
+                ]
+              }
+            },
+            "weightPlanning": {
+              "quote": {
+                "$span": [
+                  19537,
+                  19639
+                ]
+              }
+            },
+            "lead": {
+              "quote": {
+                "$span": [
+                  4080,
+                  4131
+                ]
+              }
+            },
+            "loseLead": {
+              "quote": {
+                "$span": [
+                  4132,
+                  4211
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  3899,
+                  4079
+                ]
+              }
+            },
+            "urgent": {
+              "quote": {
+                "$span": [
+                  27211,
+                  27321
+                ]
+              }
+            },
+            "leakWindow": {
+              "quote": {
+                "$span": [
+                  12734,
+                  12859
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "competitiveLeak": {
+              "quote": {
+                "$span": [
+                  13883,
+                  14033
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "weakSecrets": {
+              "quote": {
+                "$span": [
+                  14063,
+                  14136
+                ]
+              }
+            },
+            "broadAccess": {
+              "quote": {
+                "$span": [
+                  14137,
+                  14310
+                ]
+              }
+            },
+            "weakStorage": {
+              "quote": {
+                "$span": [
+                  14311,
+                  14362
+                ]
+              }
+            },
+            "casualTalk": {
+              "quote": {
+                "$span": [
+                  14363,
+                  14394
+                ]
+              }
+            },
+            "visibleWork": {
+              "quote": {
+                "$span": [
+                  14507,
+                  14550
+                ]
+              }
+            },
+            "easyTheft": {
+              "quote": {
+                "$span": [
+                  3534,
+                  3682
+                ]
+              }
+            },
+            "efficiencyTrend": {
+              "quote": {
+                "$span": [
+                  11371,
+                  11572
+                ]
+              }
+            },
+            "computeEdge": {
+              "quote": {
+                "$span": [
+                  11573,
+                  11705
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "publicationShift": {
+              "quote": {
+                "$span": [
+                  13410,
+                  13583
+                ]
+              }
+            },
+            "divergence": {
+              "quote": {
+                "$span": [
+                  13584,
+                  13721
+                ]
+              }
+            },
+            "dataWall": {
+              "quote": {
+                "$span": [
+                  12048,
+                  12137
+                ]
+              }
+            },
+            "newMethods": {
+              "quote": {
+                "$span": [
+                  12211,
+                  12300
+                ]
+              }
+            },
+            "breakthrough": {
+              "quote": {
+                "$span": [
+                  12301,
+                  12421
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "pivotalWork": {
+              "quote": {
+                "$span": [
+                  11948,
+                  12047
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "denyBreakthrough": {
+              "quote": {
+                "$span": [
+                  12606,
+                  12733
+                ]
+              }
+            },
+            "graphiteResult": {
+              "quote": {
+                "$span": [
+                  23856,
+                  23998
+                ]
+              }
+            },
+            "withheld": {
+              "quote": {
+                "$span": [
+                  24155,
+                  24277
+                ]
+              }
+            },
+            "moderators": {
+              "quote": {
+                "$span": [
+                  24278,
+                  24395
+                ]
+              }
+            },
+            "wrongMeasurement": {
+              "quote": {
+                "$span": [
+                  24396,
+                  24601
+                ]
+              }
+            },
+            "noCorrection": {
+              "quote": {
+                "$span": [
+                  24602,
+                  24731
+                ]
+              }
+            },
+            "wrongPath": {
+              "quote": {
+                "$span": [
+                  24732,
+                  24885
+                ]
+              }
+            },
+            "historicalRisk": {
+              "quote": {
+                "$span": [
+                  24886,
+                  25053
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "protectionGap": {
+              "quote": {
+                "$span": [
+                  14690,
+                  14755
+                ]
+              }
+            },
+            "modelFile": {
+              "quote": {
+                "$span": [
+                  6844,
+                  6900
+                ]
+              }
+            },
+            "portable": {
+              "quote": {
+                "$span": [
+                  6901,
+                  6920
+                ]
+              }
+            },
+            "matchInvestment": {
+              "quote": {
+                "$span": [
+                  6921,
+                  7053
+                ]
+              }
+            },
+            "giveAway": {
+              "quote": {
+                "$span": [
+                  7148,
+                  7296
+                ]
+              }
+            },
+            "catastrophe": {
+              "quote": {
+                "$span": [
+                  7297,
+                  7406
+                ]
+              }
+            },
+            "bypass": {
+              "quote": {
+                "$span": [
+                  7407,
+                  7611
+                ]
+              }
+            },
+            "containment": {
+              "quote": {
+                "$span": [
+                  7716,
+                  7962
+                ]
+              }
+            },
+            "littleNow": {
+              "quote": {
+                "$span": [
+                  7963,
+                  8100
+                ]
+              }
+            },
+            "highValueLater": {
+              "quote": {
+                "$span": [
+                  8101,
+                  8208
+                ]
+              }
+            },
+            "researchTheft": {
+              "quote": {
+                "$span": [
+                  8209,
+                  8401
+                ]
+              }
+            },
+            "automate": {
+              "quote": {
+                "$span": [
+                  8402,
+                  8561
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "eraseLead": {
+              "quote": {
+                "$span": [
+                  8640,
+                  8673
+                ]
+              }
+            },
+            "chinaRush": {
+              "quote": {
+                "$span": [
+                  8805,
+                  9070
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "usRush": {
+              "quote": {
+                "$span": [
+                  9071,
+                  9165
+                ]
+              }
+            },
+            "unsafeRace": {
+              "quote": {
+                "$span": [
+                  8674,
+                  8804
+                ]
+              }
+            },
+            "weightGap": {
+              "quote": {
+                "$span": [
+                  9305,
+                  9371
+                ]
+              }
+            },
+            "deepMind": {
+              "quote": {
+                "$span": [
+                  9372,
+                  9513
+                ]
+              }
+            },
+            "thresholds": {
+              "quote": {
+                "$span": [
+                  9514,
+                  9879
+                ]
+              }
+            },
+            "currentLevel": {
+              "quote": {
+                "$span": [
+                  9880,
+                  9952
+                ]
+              }
+            },
+            "leadTime": {
+              "quote": {
+                "$span": [
+                  10077,
+                  10322
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "redesign": {
+              "quote": {
+                "$span": [
+                  10323,
+                  10505
+                ]
+              }
+            },
+            "shortfall": {
+              "quote": {
+                "$span": [
+                  10565,
+                  10653
+                ]
+              }
+            },
+            "badChoice": {
+              "quote": {
+                "$span": [
+                  10654,
+                  10891
+                ]
+              }
+            },
+            "fleetSize": {
+              "quote": {
+                "$span": [
+                  29264,
+                  29554
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "fleetExposure": {
+              "quote": {
+                "$span": [
+                  29555,
+                  29643
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "inferenceDefense": {
+              "quote": {
+                "$span": [
+                  18747,
+                  18832
+                ]
+              }
+            },
+            "defensible": {
+              "quote": {
+                "$span": [
+                  15342,
+                  15403
+                ]
+              }
+            },
+            "fewInsiders": {
+              "quote": {
+                "$span": [
+                  15404,
+                  15717
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "regularDefense": {
+              "quote": {
+                "$span": [
+                  15811,
+                  16012
+                ]
+              }
+            },
+            "tradingFirms": {
+              "quote": {
+                "$span": [
+                  16194,
+                  16516
+                ]
+              }
+            },
+            "withinReach": {
+              "quote": {
+                "$span": [
+                  16517,
+                  16790
+                ]
+              }
+            },
+            "microsoft": {
+              "quote": {
+                "$span": [
+                  17249,
+                  17423
+                ]
+              }
+            },
+            "expert": {
+              "quote": {
+                "$span": [
+                  17424,
+                  17731
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "publicCapacity": {
+              "quote": {
+                "$span": [
+                  17732,
+                  17934
+                ]
+              }
+            },
+            "stateTools": {
+              "quote": {
+                "$span": [
+                  17935,
+                  18251
+                ]
+              }
+            },
+            "noFatalism": {
+              "quote": {
+                "$span": [
+                  19710,
+                  19764
+                ]
+              }
+            },
+            "window": {
+              "quote": {
+                "$span": [
+                  19765,
+                  19900
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "pace": {
+              "quote": {
+                "$span": [
+                  19901,
+                  20019
+                ]
+              }
+            },
+            "wait": {
+              "quote": {
+                "$span": [
+                  2719,
+                  2902
+                ]
+              }
+            },
+            "friction": {
+              "quote": {
+                "$span": [
+                  20367,
+                  20509
+                ]
+              }
+            },
+            "privateCost": {
+              "quote": {
+                "$span": [
+                  20581,
+                  20717
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "nationalGain": {
+              "quote": {
+                "$span": [
+                  20718,
+                  21079
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "lowerCost": {
+              "quote": {
+                "$span": [
+                  21080,
+                  21191
+                ]
+              }
+            },
+            "crackdown": {
+              "quote": {
+                "$span": [
+                  21192,
+                  21379
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "lateDisruption": {
+              "quote": {
+                "$span": [
+                  21380,
+                  21561
+                ]
+              }
+            },
+            "stillWin": {
+              "quote": {
+                "$span": [
+                  21562,
+                  21744
+                ]
+              }
+            },
+            "outbuild": {
+              "quote": {
+                "$span": [
+                  21808,
+                  21946
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "lessCaution": {
+              "quote": {
+                "$span": [
+                  21947,
+                  22078
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "parityRisk": {
+              "quote": {
+                "$span": [
+                  22079,
+                  22237
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "marginMatters": {
+              "quote": {
+                "$span": [
+                  22238,
+                  22412
+                ]
+              }
+            },
+            "longLead": {
+              "quote": {
+                "$span": [
+                  22413,
+                  22592
+                ]
+              }
+            },
+            "shortLead": {
+              "quote": {
+                "$span": [
+                  22593,
+                  22763
+                ]
+              }
+            },
+            "otherCapabilities": {
+              "quote": {
+                "$span": [
+                  22921,
+                  22962
+                ]
+              }
+            },
+            "proliferation": {
+              "quote": {
+                "$span": [
+                  23040,
+                  23202
+                ]
+              }
+            },
+            "nuclearAnalogy": {
+              "quote": {
+                "$span": [
+                  30302,
+                  30504
+                ]
+              }
+            },
+            "otherActors": {
+              "quote": {
+                "$span": [
+                  22864,
+                  22920
+                ]
+              }
+            },
+            "nearAGI": {
+              "origin": "reconstructed",
+              "proposition": "AGI within roughly three or four years is a serious possibility for planning purposes."
+            },
+            "futile": {
+              "origin": "reconstructed",
+              "proposition": "The labs cannot get ahead of state espionage in time, so attempting the proposed upgrades would be futile."
+            }
+          },
+          "steps": {
+            "stageResponse": {
+              "premises": [
+                "bothAssets",
+                "offTrack",
+                "regularDefense",
+                "fullForce",
+                "stateHelp"
+              ],
+              "conclusion": "secureLabs"
+            },
+            "parallelDeadlines": {
+              "premises": [
+                "algorithmTiming",
+                "weightPlanning"
+              ],
+              "conclusion": "bothAssets"
+            },
+            "projectMismatch": {
+              "premises": [
+                "afterthought",
+                "fullForce",
+                "redesign"
+              ],
+              "conclusion": "offTrack"
+            },
+            "bothExposed": {
+              "premises": [
+                "weakSecrets",
+                "weightGap",
+                "redesign"
+              ],
+              "conclusion": "offTrack"
+            },
+            "benchmark": {
+              "premises": [
+                "startupBenchmark"
+              ],
+              "conclusion": "afterthought"
+            },
+            "priorities": {
+              "premises": [
+                "commercialChoices"
+              ],
+              "conclusion": "afterthought"
+            },
+            "startupPractice": {
+              "premises": [
+                "protectionGap"
+              ],
+              "conclusion": "afterthought"
+            },
+            "actualControls": {
+              "premises": [
+                "weakSecrets",
+                "weightGap"
+              ],
+              "conclusion": "protectionGap"
+            },
+            "strategicPrize": {
+              "premises": [
+                "weapon"
+              ],
+              "conclusion": "topPriority"
+            },
+            "raiseStakes": {
+              "premises": [
+                "topPriority"
+              ],
+              "conclusion": "extraordinaryMeans"
+            },
+            "mobilization": {
+              "premises": [
+                "extraordinaryMeans",
+                "stateCapabilities"
+              ],
+              "conclusion": "fullForce"
+            },
+            "existingReach": {
+              "premises": [
+                "industrialSpying"
+              ],
+              "conclusion": "stateCapabilities"
+            },
+            "breachRecord": {
+              "premises": [
+                "microsoft"
+              ],
+              "conclusion": "stateCapabilities"
+            },
+            "takeTimelineSeriously": {
+              "premises": [
+                "labTimetable",
+                "chipPlans"
+              ],
+              "conclusion": "nearAGI"
+            },
+            "leadAtRisk": {
+              "premises": [
+                "lead",
+                "leakWindow",
+                "competitiveLeak"
+              ],
+              "conclusion": "loseLead"
+            },
+            "strategicUrgency": {
+              "premises": [
+                "loseLead",
+                "stakes"
+              ],
+              "conclusion": "urgent"
+            },
+            "protectEarlier": {
+              "premises": [
+                "urgent",
+                "leakWindow",
+                "littleNow"
+              ],
+              "conclusion": "algorithmTiming"
+            },
+            "earlyLoss": {
+              "premises": [
+                "leakWindow",
+                "scaleComparison",
+                "highValueLater"
+              ],
+              "conclusion": "algorithmTiming"
+            },
+            "researchExposure": {
+              "premises": [
+                "weakSecrets",
+                "industrialSpying",
+                "pivotalWork"
+              ],
+              "conclusion": "leakWindow"
+            },
+            "codePrecedent": {
+              "premises": [
+                "googleCase",
+                "weakSecrets",
+                "pivotalWork"
+              ],
+              "conclusion": "leakWindow"
+            },
+            "insiderProblem": {
+              "premises": [
+                "broadAccess"
+              ],
+              "conclusion": "weakSecrets"
+            },
+            "storageProblem": {
+              "premises": [
+                "weakStorage"
+              ],
+              "conclusion": "weakSecrets"
+            },
+            "casualDisclosure": {
+              "premises": [
+                "casualTalk"
+              ],
+              "conclusion": "easyTheft"
+            },
+            "officeExposure": {
+              "premises": [
+                "visibleWork"
+              ],
+              "conclusion": "easyTheft"
+            },
+            "trivialAccess": {
+              "premises": [
+                "easyTheft"
+              ],
+              "conclusion": "weakSecrets"
+            },
+            "endOfOpenness": {
+              "premises": [
+                "publicationShift"
+              ],
+              "conclusion": "divergence"
+            },
+            "efficiencyCompounds": {
+              "premises": [
+                "efficiencyTrend",
+                "divergence",
+                "lead"
+              ],
+              "conclusion": "computeEdge"
+            },
+            "chipComparison": {
+              "premises": [
+                "computeEdge",
+                "exportCost"
+              ],
+              "conclusion": "scaleComparison"
+            },
+            "computeSubstitute": {
+              "premises": [
+                "computeEdge"
+              ],
+              "conclusion": "competitiveLeak"
+            },
+            "escapeBottleneck": {
+              "premises": [
+                "denyBreakthrough"
+              ],
+              "conclusion": "competitiveLeak"
+            },
+            "newParadigm": {
+              "premises": [
+                "breakthrough",
+                "newMethods"
+              ],
+              "conclusion": "pivotalWork"
+            },
+            "blockedRival": {
+              "premises": [
+                "dataWall",
+                "pivotalWork",
+                "publicationShift"
+              ],
+              "conclusion": "denyBreakthrough"
+            },
+            "raceAnalogy": {
+              "premises": [
+                "dataWall",
+                "pivotalWork",
+                "historicalRisk"
+              ],
+              "conclusion": "denyBreakthrough"
+            },
+            "missingCheck": {
+              "premises": [
+                "graphiteResult",
+                "withheld",
+                "wrongMeasurement"
+              ],
+              "conclusion": "noCorrection"
+            },
+            "eliminateGraphite": {
+              "premises": [
+                "moderators",
+                "noCorrection"
+              ],
+              "conclusion": "wrongPath"
+            },
+            "counterfactual": {
+              "premises": [
+                "wrongPath"
+              ],
+              "conclusion": "historicalRisk"
+            },
+            "copyable": {
+              "premises": [
+                "modelFile"
+              ],
+              "conclusion": "portable"
+            },
+            "duplicateModel": {
+              "premises": [
+                "modelFile",
+                "portable"
+              ],
+              "conclusion": "matchInvestment"
+            },
+            "adversaryGains": {
+              "premises": [
+                "matchInvestment",
+                "stateCapabilities"
+              ],
+              "conclusion": "giveAway"
+            },
+            "modelCompetition": {
+              "premises": [
+                "giveAway",
+                "nearAGI"
+              ],
+              "conclusion": "highValueLater"
+            },
+            "safetyNeed": {
+              "premises": [
+                "catastrophe",
+                "nearAGI"
+              ],
+              "conclusion": "highValueLater"
+            },
+            "evadeSafety": {
+              "premises": [
+                "bypass"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "rogueSystem": {
+              "premises": [
+                "containment"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "automatedResearch": {
+              "premises": [
+                "researchTheft",
+                "matchInvestment"
+              ],
+              "conclusion": "automate"
+            },
+            "instantCatchUp": {
+              "premises": [
+                "automate"
+              ],
+              "conclusion": "eraseLead"
+            },
+            "competitivePressure": {
+              "premises": [
+                "chinaRush",
+                "eraseLead"
+              ],
+              "conclusion": "usRush"
+            },
+            "forcedRace": {
+              "premises": [
+                "usRush",
+                "shortLead"
+              ],
+              "conclusion": "unsafeRace"
+            },
+            "raceDanger": {
+              "premises": [
+                "unsafeRace"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "lostBuffer": {
+              "premises": [
+                "marginMatters",
+                "weapon"
+              ],
+              "conclusion": "stakes"
+            },
+            "compareMargins": {
+              "premises": [
+                "longLead",
+                "shortLead"
+              ],
+              "conclusion": "marginMatters"
+            },
+            "benchmarkGap": {
+              "premises": [
+                "thresholds",
+                "currentLevel"
+              ],
+              "conclusion": "deepMind"
+            },
+            "strongestLab": {
+              "premises": [
+                "deepMind"
+              ],
+              "conclusion": "weightGap"
+            },
+            "engineeringTime": {
+              "premises": [
+                "redesign"
+              ],
+              "conclusion": "leadTime"
+            },
+            "biggerFleet": {
+              "premises": [
+                "fleetSize"
+              ],
+              "conclusion": "fleetExposure"
+            },
+            "moreSites": {
+              "premises": [
+                "fleetExposure",
+                "highValueLater"
+              ],
+              "conclusion": "inferenceDefense"
+            },
+            "widerBuild": {
+              "premises": [
+                "inferenceDefense",
+                "weightGap"
+              ],
+              "conclusion": "leadTime"
+            },
+            "timeToBuild": {
+              "premises": [
+                "highValueLater",
+                "leadTime",
+                "weightGap"
+              ],
+              "conclusion": "weightPlanning"
+            },
+            "delayLeavesGap": {
+              "premises": [
+                "nearAGI",
+                "weightGap",
+                "leadTime"
+              ],
+              "conclusion": "shortfall"
+            },
+            "dilemma": {
+              "premises": [
+                "shortfall",
+                "giveAway",
+                "unsafeRace"
+              ],
+              "conclusion": "badChoice"
+            },
+            "avoidDilemma": {
+              "premises": [
+                "badChoice"
+              ],
+              "conclusion": "weightPlanning"
+            },
+            "narrowAccess": {
+              "premises": [
+                "fewInsiders"
+              ],
+              "conclusion": "defensible"
+            },
+            "commercialPrecedent": {
+              "premises": [
+                "tradingFirms"
+              ],
+              "conclusion": "regularDefense"
+            },
+            "manageableSecrets": {
+              "premises": [
+                "defensible"
+              ],
+              "conclusion": "regularDefense"
+            },
+            "privateLimits": {
+              "premises": [
+                "microsoft",
+                "fullForce"
+              ],
+              "conclusion": "stateHelp"
+            },
+            "specialAuthority": {
+              "premises": [
+                "stateTools"
+              ],
+              "conclusion": "publicCapacity"
+            },
+            "uniqueCompetence": {
+              "premises": [
+                "publicCapacity"
+              ],
+              "conclusion": "stateHelp"
+            },
+            "expertAssessment": {
+              "premises": [
+                "expert"
+              ],
+              "conclusion": "stateHelp"
+            },
+            "overwhelmingOdds": {
+              "premises": [
+                "offTrack",
+                "stateCapabilities"
+              ],
+              "conclusion": "futile"
+            },
+            "catchUp": {
+              "premises": [
+                "window",
+                "pace",
+                "regularDefense",
+                "withinReach"
+              ],
+              "conclusion": "noFatalism"
+            },
+            "postpone": {
+              "premises": [
+                "littleNow",
+                "nearAGI"
+              ],
+              "conclusion": "wait"
+            },
+            "costToLab": {
+              "premises": [
+                "privateCost"
+              ],
+              "conclusion": "friction"
+            },
+            "keepProgress": {
+              "premises": [
+                "lead",
+                "loseLead"
+              ],
+              "conclusion": "nationalGain"
+            },
+            "gradualTransition": {
+              "premises": [
+                "crackdown",
+                "lateDisruption"
+              ],
+              "conclusion": "lowerCost"
+            },
+            "infrastructureRace": {
+              "premises": [
+                "outbuild"
+              ],
+              "conclusion": "parityRisk"
+            },
+            "cautionGap": {
+              "premises": [
+                "lessCaution"
+              ],
+              "conclusion": "parityRisk"
+            },
+            "manyRivals": {
+              "premises": [
+                "otherCapabilities",
+                "weightGap",
+                "weapon"
+              ],
+              "conclusion": "proliferation"
+            },
+            "widerStakes": {
+              "premises": [
+                "proliferation"
+              ],
+              "conclusion": "otherActors"
+            },
+            "precedent": {
+              "premises": [
+                "nuclearAnalogy",
+                "otherCapabilities"
+              ],
+              "conclusion": "otherActors"
+            }
+          },
+          "objections": {
+            "impossibility": {
+              "by": "futile",
+              "kind": "undercut",
+              "target": "stageResponse"
+            },
+            "timeToImprove": {
+              "by": "noFatalism",
+              "kind": "rebut",
+              "target": "futile"
+            },
+            "delaySecurity": {
+              "by": "wait",
+              "kind": "rebut",
+              "target": "bothAssets"
+            },
+            "algorithmsAlreadyMatter": {
+              "by": "algorithmTiming",
+              "kind": "rebut",
+              "target": "wait"
+            },
+            "buildingTakesTime": {
+              "by": "leadTime",
+              "kind": "rebut",
+              "target": "wait"
+            },
+            "tooSlow": {
+              "by": "friction",
+              "kind": "rebut",
+              "target": "secureLabs"
+            },
+            "nationalInterest": {
+              "by": "nationalGain",
+              "kind": "rebut",
+              "target": "friction"
+            },
+            "delayingCostsMore": {
+              "by": "lowerCost",
+              "kind": "rebut",
+              "target": "friction"
+            },
+            "otherAdvantages": {
+              "by": "stillWin",
+              "kind": "rebut",
+              "target": "secureLabs"
+            },
+            "chinaCouldWin": {
+              "by": "parityRisk",
+              "kind": "rebut",
+              "target": "stillWin"
+            },
+            "thinMarginUnsafe": {
+              "by": "marginMatters",
+              "kind": "rebut",
+              "target": "stillWin"
+            },
+            "beyondChina": {
+              "by": "otherActors",
+              "kind": "rebut",
+              "target": "stillWin"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "algorithmTiming",
+              "weightPlanning"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "algorithmTiming"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "algorithmTiming",
+              "leadTime",
+              "weightGap",
+              "nearAGI",
+              "bypass"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "algorithmTiming",
+              "leadTime",
+              "weightGap",
+              "nearAGI",
+              "containment"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "bothAssets",
+              "privateCost",
+              "stillWin"
+            ],
+            "expected": "defeated"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "bothAssets",
+              "privateCost",
+              "crackdown",
+              "lateDisruption",
+              "stillWin"
+            ],
+            "expected": "defeated"
+          },
+          {
+            "grants": [
+              "offTrack",
+              "regularDefense",
+              "fullForce",
+              "stateHelp",
+              "bothAssets",
+              "privateCost",
+              "crackdown",
+              "lateDisruption",
+              "stillWin",
+              "longLead",
+              "shortLead"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

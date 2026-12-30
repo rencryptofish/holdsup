@@ -1,0 +1,87 @@
+{
+  "source": {
+    "text": "The town should open the shelter tonight. A caretaker is on site. The river is rising. Temperatures will fall below freezing. With a caretaker present, either hazard alone is enough to justify opening."
+  },
+  "responses": {
+    "inventory": {
+      "claims": {
+        "open": {
+          "quote": "The town should open the shelter tonight."
+        },
+        "staff": {
+          "quote": "A caretaker is on site."
+        },
+        "river": {
+          "quote": "The river is rising."
+        },
+        "frost": {
+          "quote": "Temperatures will fall below freezing."
+        }
+      }
+    },
+    "reading_1": {
+      "revision": "120ef9940e30f6170f2a6ec5d3e01c300a99c5afcd4e506bc09db98139f49a7b",
+      "thesis": "open",
+      "steps": {
+        "s1": {
+          "premises": [
+            "staff",
+            "river",
+            "frost"
+          ],
+          "conclusion": "open",
+          "warrant_origin": "stated",
+          "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+        }
+      }
+    },
+    "reading_2": {
+      "revision": "120ef9940e30f6170f2a6ec5d3e01c300a99c5afcd4e506bc09db98139f49a7b",
+      "thesis": "open",
+      "steps": {
+        "s1": {
+          "premises": [
+            "staff",
+            "river"
+          ],
+          "conclusion": "open",
+          "warrant_origin": "stated",
+          "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+        },
+        "s2": {
+          "premises": [
+            "staff",
+            "frost"
+          ],
+          "conclusion": "open",
+          "warrant_origin": "stated",
+          "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+        }
+      }
+    },
+    "reading_3": {
+      "revision": "120ef9940e30f6170f2a6ec5d3e01c300a99c5afcd4e506bc09db98139f49a7b",
+      "thesis": "open",
+      "steps": {
+        "s1": {
+          "premises": [
+            "frost",
+            "staff"
+          ],
+          "conclusion": "open",
+          "warrant_origin": "stated",
+          "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+        },
+        "s2": {
+          "premises": [
+            "frost",
+            "river"
+          ],
+          "conclusion": "open",
+          "warrant_origin": "stated",
+          "warrant_quote": "With a caretaker present, either hazard alone is enough to justify opening."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "rows": {
+    "p01": {
+      "aligned": 8,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "7a1a17ef4c76e69c2807be5b140b345c4dead24a33db59717dad08a2d84bd1cd",
+      "complete": true,
+      "prompt_sha256": "8cc5e7e4e4375e6d997f44d5ab01e528290d1a1296aa6d34ac1762608fe94245",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p02": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 3
+      },
+      "comparison": "58d343b2098a7e7e1c2958bdd7e358bd710978b3c1d2cb946697b9a03a830c38",
+      "complete": true,
+      "prompt_sha256": "b34598727f37db0ae78bf2eb5b53e32fdc15c852a8d3dfd3199ff532f01394e5",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p03": {
+      "aligned": 8,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "8c5dce68ff291ab738b181e509b0651dba0b12f1a6c636dd3b123c1a514201e5",
+      "complete": true,
+      "prompt_sha256": "88a05e459afd500e9ae65fa08cbaf62e9dd615fe292db3711e294f7c16e9b2bf",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p04": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 3
+      },
+      "comparison": "a2848fd91621fce7e2ab40f972fc5cb540c893a514746caf150d175a9005c747",
+      "complete": true,
+      "prompt_sha256": "584294a5c4f5da6362b75460850e0cfe2173997d054d0238b64afe961bef988d",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p05": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "af8e2ecb248560a73f405d7a4ecb920e9042a58385b7c183406d027e9002c6c3",
+      "complete": true,
+      "prompt_sha256": "42a9b9f1a31e8bc622f0f12dd694f83ff531fc945664459181f7016e890e07e5",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p06": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "91b15e6c0ab743d459bd63c0720b307a1e8d1f6c585e28698e0ec6f373040c8e",
+      "complete": true,
+      "prompt_sha256": "0b5debfb30720652ac9482173609bd58358db759372490c4b2c5357703a54387",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p07": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 8,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 5,
+        "single_withdrawal": 4
+      },
+      "comparison": "7d5f0925f220d66574d6daf33d121e3d2d988774ffdd8c3aecd5d88e0e662ada",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "reading_2": [
+          "q_154c8ca1243d3ed1e018544d2c9f6dd1527d3b716e29c87047d16a01de87e1ba"
+        ],
+        "reading_3": [
+          "q_154c8ca1243d3ed1e018544d2c9f6dd1527d3b716e29c87047d16a01de87e1ba",
+          "q_bccb9341a216c7c55b84dc66a11ab0e883c1f1a2d3481aa2f472d9c952592e04"
+        ]
+      },
+      "prompt_sha256": "bb69b0abb49273b8ee52e8022b8119f173e7705e20e5a81a4084a6551a3dc0b0",
+      "questions": 2,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [
+        "reading_1"
+      ],
+      "remaining_without_direct": [
+        "reading_1"
+      ],
+      "selected": "reading_1",
+      "selected_without_direct": "reading_1",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 4
+    },
+    "p08": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "666945c01ac4a66d91eba7ba0f494adf38c63795d67b9170541aeb4c123d5130",
+      "complete": true,
+      "prompt_sha256": "64385fdac77a2935d4c7bc22fb6ab2188488f8a2bd8c654b41a5724cc508d474",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p09": {
+      "aligned": 9,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 12
+      },
+      "comparison": "87b91eb8e3103e88d51872e8dc69ffb694f9f60be8b54a1e7e3bc0e2ad84451d",
+      "complete": true,
+      "prompt_sha256": "1d68bade94b5fcaf0d022a36c9c467112319ad2177c4b15035ba1e06a3daf169",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p10": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "719833e8523016ee34ad66de4a58ba923b82da021b5c8c75249ed9d1ef81e25e",
+      "complete": true,
+      "prompt_sha256": "f61c31a6eb12b6b37b49155ff641dacb26f58e00088792b654a694da2f2dd686",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p11": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "ad5ccb6160f8087c15b4ef649006038d316a295076301cd73e7cf2e3226492ba",
+      "complete": true,
+      "prompt_sha256": "8ec6e40e3f935d81aa0b335c7fb61e883e4375dc834608d5a5835f1ad6ca0203",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p12": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "8458803f9c25519ed72acdf24c7cce030032846de7f1b835f4a674ddbb4801c9",
+      "complete": true,
+      "prompt_sha256": "a18f4721334460393aef132710478a95ea7c4221e31719a407422d1b5438a9b9",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p13": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "81e567cf83d583a2be8c17326921432159b53f5f3b931332a81945327b6e7c59",
+      "complete": true,
+      "prompt_sha256": "2c15ded1487be3528a45709c857d7ef9b4f80d54376193787b833e5b8c3873ca",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p14": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "4705a298b8193d5053c3fdaf840dd4e55812c0170d601f0ffe805ee1a11ec052",
+      "complete": true,
+      "prompt_sha256": "84c5d120e1e73b24086796d0a4b9e86ae7ae48fd14a4a3172627a1e133cb159a",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p15": {
+      "adjudicated": 1,
+      "agreed": 0,
+      "aligned": 8,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "no_joint_support": 3,
+        "single_withdrawal": 2
+      },
+      "comparison": "a340932a632597564c2538c734c8e8e16a4b372147fc81ebee7fa92cfb25b58f",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "reading_1": [
+          "q_c68056287c478eb7919baf440bf84a22f21c0cfe39f7c7c54b5914f9a000b254"
+        ]
+      },
+      "prompt_sha256": "3c66aaf8628a23143dd28fa937901643bb2a9ec7cc952177b5b7cd41d4729273",
+      "questions": 1,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining_without_direct": [
+        "reading_2",
+        "reading_3"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "ambiguous",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "p16": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 6,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 4,
+        "single_withdrawal": 2
+      },
+      "comparison": "97321870f97b59711a42f3f50a3745eac432661747cc1ab6c2323155ed796259",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "reading_2": [
+          "q_bdbeb004bf21aa9554e10168434f47129f3a48759f2f53cd85d6f9411223ad1f"
+        ]
+      },
+      "prompt_sha256": "bb00a65f93dc9e615035ee34c2a5dba44f85b3fe92b5601b8b1533ff3e17afc9",
+      "questions": 1,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [
+        "reading_1",
+        "reading_3"
+      ],
+      "remaining_without_direct": [
+        "reading_1",
+        "reading_3"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "ambiguous",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "p17": {
+      "adjudicated": 2,
+      "agreed": 0,
+      "aligned": 7,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 2,
+        "no_joint_support": 4
+      },
+      "comparison": "63b4c3b4a37bbf7d122bf85794d7ad5c8a33dd8f45b51413e786bcaabe3740f4",
+      "complete": true,
+      "determinate": 0,
+      "direct": 0,
+      "excluded": {},
+      "prompt_sha256": "7499f57c491ea79a3a6baf8f9faab14f8297bceb6a5569cb5d5f29bd64a01987",
+      "questions": 2,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining_without_direct": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "ambiguous",
+      "unruled": 0,
+      "with_witnesses": 4
+    },
+    "p18": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "7ccfefb79d67d86f7b4562e441d88ec4639d4239506e59e0c856609de38c36cc",
+      "complete": true,
+      "prompt_sha256": "c66426390249be4cb275358036d19faf4a3bbdffc60b49c5f389e01e70303322",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p19": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "e299c31e937dba2c8357fa003bb041ffc04a47e005cf09ea9e623fdca1d55a1b",
+      "complete": true,
+      "prompt_sha256": "d4743681c4fc2b7925be6c44ccc2df3781da6e0989bacec3064ba5545c7e5f16",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p20": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "da1454cb4c69d2493e0f29983e59372524fcac2b42cd1d83e8f8026fdebebef3",
+      "complete": true,
+      "prompt_sha256": "c22641b88aecb56f54087c0315b348da4e411ad6c4c0f67bf9a68b11ea0dd2d7",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p21": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "647c7396522b4aabcfa13b0993317dd8535884c2b26b2601390b0074a48414b1",
+      "complete": true,
+      "prompt_sha256": "d27ffa2acd98063a28e6ed4686c4bab04445b6201fcced4434127661ebf73f10",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p22": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 9
+      },
+      "comparison": "c58616c4733644b55e728ea09312c190f08e933476639c3e367fb91d96641a1c",
+      "complete": true,
+      "prompt_sha256": "a406ece581620797911173d7fd14d2f215d4e95792b73096d3a2e824fe5499de",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p23": {
+      "aligned": 8,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "comparison": "f83f863f02fb67e70655b272d95ec5892dec30fe31d57dad092fde59822ba3a0",
+      "complete": true,
+      "prompt_sha256": "1f3f1c4ed5be4bd53239bcceb752ca04ce2c3ebfbb453aa319e6d0929931f225",
+      "questions": 0,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "p24": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 8,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 7,
+        "single_withdrawal": 2
+      },
+      "comparison": "d1f6e7d616601fefab5cb30d07832add23b6f90efeb981804d73b1994a2f083c",
+      "complete": true,
+      "determinate": 2,
+      "direct": 1,
+      "excluded": {
+        "reading_1": [
+          "q_1b4735241ce1ba531cfc468fb2a9bd7a35e698c8a4d8cc6c52226d4a0a5e080d"
+        ],
+        "reading_2": [
+          "q_1b4735241ce1ba531cfc468fb2a9bd7a35e698c8a4d8cc6c52226d4a0a5e080d"
+        ],
+        "reading_3": [
+          "q_e3150ffb673a041afc7aa2680376bfd09223ec22addd330a801d446f071c1c7a"
+        ]
+      },
+      "prompt_sha256": "81d223085c8ed6c402b744c602b2ee60e7be1b158397c051ae54541ef1176245",
+      "questions": 2,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [
+        "reading_3"
+      ],
+      "selected": null,
+      "selected_without_direct": "reading_3",
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 4
+    }
+  },
+  "statuses": {
+    "ambiguous": 3,
+    "conflict": 1,
+    "no_questions": 19,
+    "selected": 1
+  },
+  "totals": {
+    "adjudicated": 3,
+    "agreed": 5,
+    "determinate": 6,
+    "direct": 1,
+    "questions": 8,
+    "unruled": 0
+  }
+}

@@ -1,0 +1,1620 @@
+{
+  "pages": {
+    "series": {
+      "title": "Whole series",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 104,
+            "steps": 56,
+            "objections": 14,
+            "stated": 102,
+            "explicit_rules": 3,
+            "modality": 39
+          },
+          "thesis": "realism",
+          "minimum": 24,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 108,
+            "steps": 63,
+            "objections": 10,
+            "stated": 105,
+            "explicit_rules": 2,
+            "modality": 32
+          },
+          "thesis": "realism",
+          "minimum": 28,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 110,
+            "steps": 66,
+            "objections": 16,
+            "stated": 108,
+            "explicit_rules": 2,
+            "modality": 32
+          },
+          "thesis": "agiRealism",
+          "minimum": 23,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 102,
+            "right": 105,
+            "common": 70,
+            "union": 137
+          },
+          "arcs": {
+            "left": 117,
+            "right": 125,
+            "common": 49,
+            "union": 193
+          },
+          "groups": {
+            "left": 54,
+            "right": 60,
+            "common": 9,
+            "union": 105
+          },
+          "shared_endpoints": {
+            "left": 63,
+            "right": 56,
+            "common": 49,
+            "union": 70
+          },
+          "same_thesis_span": false
+        },
+        "A/C": {
+          "spans": {
+            "left": 102,
+            "right": 108,
+            "common": 75,
+            "union": 135
+          },
+          "arcs": {
+            "left": 117,
+            "right": 128,
+            "common": 52,
+            "union": 193
+          },
+          "groups": {
+            "left": 54,
+            "right": 64,
+            "common": 13,
+            "union": 105
+          },
+          "shared_endpoints": {
+            "left": 70,
+            "right": 65,
+            "common": 52,
+            "union": 83
+          },
+          "same_thesis_span": false
+        },
+        "B/C": {
+          "spans": {
+            "left": 105,
+            "right": 108,
+            "common": 68,
+            "union": 145
+          },
+          "arcs": {
+            "left": 125,
+            "right": 128,
+            "common": 46,
+            "union": 207
+          },
+          "groups": {
+            "left": 60,
+            "right": 64,
+            "common": 11,
+            "union": 113
+          },
+          "shared_endpoints": {
+            "left": 52,
+            "right": 54,
+            "common": 46,
+            "union": 60
+          },
+          "same_thesis_span": false
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "intro": {
+      "title": "Introduction",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 22,
+            "steps": 15,
+            "objections": 1,
+            "stated": 21,
+            "explicit_rules": 0,
+            "modality": 2
+          },
+          "thesis": "warning",
+          "minimum": 7,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 22,
+            "steps": 16,
+            "objections": 1,
+            "stated": 21,
+            "explicit_rules": 0,
+            "modality": 2
+          },
+          "thesis": "warning",
+          "minimum": 4,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 21,
+            "steps": 15,
+            "objections": 0,
+            "stated": 20,
+            "explicit_rules": 0,
+            "modality": 2
+          },
+          "thesis": "attention",
+          "minimum": 3,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 25,
+            "steps": 22,
+            "objections": 5,
+            "stated": 24,
+            "explicit_rules": 0,
+            "modality": 0
+          },
+          "thesis": "race",
+          "minimum": 2,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 21,
+            "right": 21,
+            "common": 21,
+            "union": 21
+          },
+          "arcs": {
+            "left": 22,
+            "right": 19,
+            "common": 17,
+            "union": 24
+          },
+          "groups": {
+            "left": 14,
+            "right": 14,
+            "common": 9,
+            "union": 19
+          },
+          "shared_endpoints": {
+            "left": 22,
+            "right": 19,
+            "common": 17,
+            "union": 24
+          },
+          "same_thesis_span": false
+        },
+        "A/C": {
+          "spans": {
+            "left": 21,
+            "right": 20,
+            "common": 20,
+            "union": 21
+          },
+          "arcs": {
+            "left": 22,
+            "right": 20,
+            "common": 14,
+            "union": 28
+          },
+          "groups": {
+            "left": 14,
+            "right": 12,
+            "common": 3,
+            "union": 23
+          },
+          "shared_endpoints": {
+            "left": 22,
+            "right": 20,
+            "common": 14,
+            "union": 28
+          },
+          "same_thesis_span": false
+        },
+        "B/C": {
+          "spans": {
+            "left": 21,
+            "right": 20,
+            "common": 20,
+            "union": 21
+          },
+          "arcs": {
+            "left": 19,
+            "right": 20,
+            "common": 16,
+            "union": 23
+          },
+          "groups": {
+            "left": 14,
+            "right": 12,
+            "common": 4,
+            "union": 22
+          },
+          "shared_endpoints": {
+            "left": 19,
+            "right": 20,
+            "common": 16,
+            "union": 23
+          },
+          "same_thesis_span": false
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "I": {
+      "title": "The 2027 researcher",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 110,
+            "steps": 59,
+            "objections": 13,
+            "stated": 109,
+            "explicit_rules": 3,
+            "modality": 26
+          },
+          "thesis": "research",
+          "minimum": 22,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 133,
+            "steps": 80,
+            "objections": 20,
+            "stated": 129,
+            "explicit_rules": 5,
+            "modality": 26
+          },
+          "thesis": "research2027",
+          "minimum": 20,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 112,
+            "steps": 52,
+            "objections": 14,
+            "stated": 110,
+            "explicit_rules": 3,
+            "modality": 23
+          },
+          "thesis": "researcher",
+          "minimum": 23,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 349,
+            "steps": 237,
+            "objections": 26,
+            "stated": 346,
+            "explicit_rules": 1,
+            "modality": 0
+          },
+          "thesis": "c2a",
+          "minimum": 29,
+          "blocked": 1,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 109,
+            "right": 129,
+            "common": 101,
+            "union": 137
+          },
+          "arcs": {
+            "left": 117,
+            "right": 131,
+            "common": 71,
+            "union": 177
+          },
+          "groups": {
+            "left": 58,
+            "right": 79,
+            "common": 25,
+            "union": 112
+          },
+          "shared_endpoints": {
+            "left": 95,
+            "right": 82,
+            "common": 71,
+            "union": 106
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 109,
+            "right": 110,
+            "common": 91,
+            "union": 128
+          },
+          "arcs": {
+            "left": 117,
+            "right": 108,
+            "common": 62,
+            "union": 163
+          },
+          "groups": {
+            "left": 58,
+            "right": 51,
+            "common": 20,
+            "union": 89
+          },
+          "shared_endpoints": {
+            "left": 79,
+            "right": 81,
+            "common": 62,
+            "union": 98
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 129,
+            "right": 110,
+            "common": 102,
+            "union": 137
+          },
+          "arcs": {
+            "left": 131,
+            "right": 108,
+            "common": 67,
+            "union": 172
+          },
+          "groups": {
+            "left": 79,
+            "right": 51,
+            "common": 19,
+            "union": 111
+          },
+          "shared_endpoints": {
+            "left": 78,
+            "right": 86,
+            "common": 67,
+            "union": 97
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "II": {
+      "title": "The research feedback loop",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 145,
+            "steps": 106,
+            "objections": 24,
+            "stated": 141,
+            "explicit_rules": 3,
+            "modality": 42
+          },
+          "thesis": "confront",
+          "minimum": 2,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 159,
+            "steps": 122,
+            "objections": 27,
+            "stated": 152,
+            "explicit_rules": 1,
+            "modality": 45
+          },
+          "thesis": "confront",
+          "minimum": 2,
+          "blocked": 1,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 167,
+            "steps": 117,
+            "objections": 29,
+            "stated": 160,
+            "explicit_rules": 2,
+            "modality": 42
+          },
+          "thesis": "confront",
+          "minimum": 3,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 306,
+            "steps": 249,
+            "objections": 37,
+            "stated": 305,
+            "explicit_rules": 2,
+            "modality": 2
+          },
+          "thesis": "c109d",
+          "minimum": 6,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 140,
+            "right": 151,
+            "common": 126,
+            "union": 165
+          },
+          "arcs": {
+            "left": 163,
+            "right": 183,
+            "common": 94,
+            "union": 252
+          },
+          "groups": {
+            "left": 99,
+            "right": 108,
+            "common": 41,
+            "union": 166
+          },
+          "shared_endpoints": {
+            "left": 121,
+            "right": 121,
+            "common": 94,
+            "union": 148
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 140,
+            "right": 159,
+            "common": 130,
+            "union": 169
+          },
+          "arcs": {
+            "left": 163,
+            "right": 178,
+            "common": 107,
+            "union": 234
+          },
+          "groups": {
+            "left": 99,
+            "right": 107,
+            "common": 44,
+            "union": 162
+          },
+          "shared_endpoints": {
+            "left": 138,
+            "right": 126,
+            "common": 107,
+            "union": 157
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 151,
+            "right": 159,
+            "common": 131,
+            "union": 179
+          },
+          "arcs": {
+            "left": 183,
+            "right": 178,
+            "common": 101,
+            "union": 260
+          },
+          "groups": {
+            "left": 108,
+            "right": 107,
+            "common": 40,
+            "union": 175
+          },
+          "shared_endpoints": {
+            "left": 132,
+            "right": 125,
+            "common": 101,
+            "union": 156
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "A: ambiguous occurrence for noCeiling",
+        "B: ambiguous occurrence for noStop",
+        "C: ambiguous occurrence for noCeilingAtMan"
+      ]
+    },
+    "IIIa": {
+      "title": "Infrastructure",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 180,
+            "steps": 127,
+            "objections": 16,
+            "stated": 161,
+            "explicit_rules": 3,
+            "modality": 23
+          },
+          "thesis": "mobilize",
+          "minimum": 12,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 151,
+            "steps": 97,
+            "objections": 15,
+            "stated": 138,
+            "explicit_rules": 1,
+            "modality": 20
+          },
+          "thesis": "buildHere",
+          "minimum": 29,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 158,
+            "steps": 102,
+            "objections": 20,
+            "stated": 148,
+            "explicit_rules": 1,
+            "modality": 20
+          },
+          "thesis": "mobilize",
+          "minimum": 22,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 243,
+            "steps": 197,
+            "objections": 29,
+            "stated": 238,
+            "explicit_rules": 7,
+            "modality": 1
+          },
+          "thesis": "c2b",
+          "minimum": 18,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 161,
+            "right": 138,
+            "common": 137,
+            "union": 162
+          },
+          "arcs": {
+            "left": 169,
+            "right": 135,
+            "common": 104,
+            "union": 200
+          },
+          "groups": {
+            "left": 85,
+            "right": 70,
+            "common": 45,
+            "union": 110
+          },
+          "shared_endpoints": {
+            "left": 133,
+            "right": 135,
+            "common": 104,
+            "union": 164
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 161,
+            "right": 148,
+            "common": 142,
+            "union": 167
+          },
+          "arcs": {
+            "left": 169,
+            "right": 167,
+            "common": 116,
+            "union": 220
+          },
+          "groups": {
+            "left": 85,
+            "right": 79,
+            "common": 44,
+            "union": 120
+          },
+          "shared_endpoints": {
+            "left": 141,
+            "right": 155,
+            "common": 116,
+            "union": 180
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 138,
+            "right": 148,
+            "common": 130,
+            "union": 156
+          },
+          "arcs": {
+            "left": 135,
+            "right": 167,
+            "common": 91,
+            "union": 211
+          },
+          "groups": {
+            "left": 70,
+            "right": 79,
+            "common": 35,
+            "union": 114
+          },
+          "shared_endpoints": {
+            "left": 121,
+            "right": 133,
+            "common": 91,
+            "union": 163
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "IIIb": {
+      "title": "Lab security",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 107,
+            "steps": 78,
+            "objections": 12,
+            "stated": 105,
+            "explicit_rules": 0,
+            "modality": 21
+          },
+          "thesis": "secureLabs",
+          "minimum": 20,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 130,
+            "steps": 99,
+            "objections": 15,
+            "stated": 128,
+            "explicit_rules": 3,
+            "modality": 23
+          },
+          "thesis": "upgrade",
+          "minimum": 13,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 93,
+            "steps": 63,
+            "objections": 12,
+            "stated": 92,
+            "explicit_rules": 1,
+            "modality": 16
+          },
+          "thesis": "phaseSecurity",
+          "minimum": 13,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 195,
+            "steps": 162,
+            "objections": 14,
+            "stated": 190,
+            "explicit_rules": 1,
+            "modality": 3
+          },
+          "thesis": "now",
+          "minimum": 11,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 105,
+            "right": 128,
+            "common": 97,
+            "union": 136
+          },
+          "arcs": {
+            "left": 127,
+            "right": 161,
+            "common": 78,
+            "union": 210
+          },
+          "groups": {
+            "left": 72,
+            "right": 95,
+            "common": 34,
+            "union": 133
+          },
+          "shared_endpoints": {
+            "left": 108,
+            "right": 96,
+            "common": 78,
+            "union": 126
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 105,
+            "right": 92,
+            "common": 87,
+            "union": 110
+          },
+          "arcs": {
+            "left": 127,
+            "right": 100,
+            "common": 72,
+            "union": 155
+          },
+          "groups": {
+            "left": 72,
+            "right": 62,
+            "common": 34,
+            "union": 100
+          },
+          "shared_endpoints": {
+            "left": 92,
+            "right": 86,
+            "common": 72,
+            "union": 106
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 128,
+            "right": 92,
+            "common": 91,
+            "union": 129
+          },
+          "arcs": {
+            "left": 161,
+            "right": 100,
+            "common": 76,
+            "union": 185
+          },
+          "groups": {
+            "left": 95,
+            "right": 62,
+            "common": 38,
+            "union": 119
+          },
+          "shared_endpoints": {
+            "left": 92,
+            "right": 94,
+            "common": 76,
+            "union": 110
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "IIIc": {
+      "title": "Alignment",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 126,
+            "steps": 101,
+            "objections": 11,
+            "stated": 122,
+            "explicit_rules": 1,
+            "modality": 26
+          },
+          "thesis": "outlook",
+          "minimum": 10,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 105,
+            "steps": 76,
+            "objections": 6,
+            "stated": 99,
+            "explicit_rules": 3,
+            "modality": 19
+          },
+          "thesis": "superalignment",
+          "minimum": 12,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 124,
+            "steps": 105,
+            "objections": 12,
+            "stated": 119,
+            "explicit_rules": 2,
+            "modality": 29
+          },
+          "thesis": "outlook",
+          "minimum": 9,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 240,
+            "steps": 214,
+            "objections": 24,
+            "stated": 237,
+            "explicit_rules": 0,
+            "modality": 3
+          },
+          "thesis": "thesis",
+          "minimum": 3,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 122,
+            "right": 99,
+            "common": 93,
+            "union": 128
+          },
+          "arcs": {
+            "left": 161,
+            "right": 117,
+            "common": 77,
+            "union": 201
+          },
+          "groups": {
+            "left": 95,
+            "right": 65,
+            "common": 30,
+            "union": 130
+          },
+          "shared_endpoints": {
+            "left": 100,
+            "right": 109,
+            "common": 77,
+            "union": 132
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 122,
+            "right": 119,
+            "common": 112,
+            "union": 129
+          },
+          "arcs": {
+            "left": 161,
+            "right": 156,
+            "common": 102,
+            "union": 215
+          },
+          "groups": {
+            "left": 95,
+            "right": 96,
+            "common": 39,
+            "union": 152
+          },
+          "shared_endpoints": {
+            "left": 135,
+            "right": 139,
+            "common": 102,
+            "union": 172
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 99,
+            "right": 119,
+            "common": 92,
+            "union": 126
+          },
+          "arcs": {
+            "left": 117,
+            "right": 156,
+            "common": 70,
+            "union": 203
+          },
+          "groups": {
+            "left": 65,
+            "right": 96,
+            "common": 26,
+            "union": 135
+          },
+          "shared_endpoints": {
+            "left": 108,
+            "right": 98,
+            "common": 70,
+            "union": 136
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "IIId": {
+      "title": "Geopolitics",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 141,
+            "steps": 97,
+            "objections": 17,
+            "stated": 138,
+            "explicit_rules": 1,
+            "modality": 36
+          },
+          "thesis": "prevail",
+          "minimum": 5,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 133,
+            "steps": 89,
+            "objections": 23,
+            "stated": 126,
+            "explicit_rules": 1,
+            "modality": 34
+          },
+          "thesis": "prevail",
+          "minimum": 5,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 121,
+            "steps": 75,
+            "objections": 16,
+            "stated": 116,
+            "explicit_rules": 1,
+            "modality": 37
+          },
+          "thesis": "prevail",
+          "minimum": 11,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 219,
+            "steps": 186,
+            "objections": 21,
+            "stated": 216,
+            "explicit_rules": 0,
+            "modality": 1
+          },
+          "thesis": "c55a",
+          "minimum": 3,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 138,
+            "right": 126,
+            "common": 119,
+            "union": 145
+          },
+          "arcs": {
+            "left": 155,
+            "right": 138,
+            "common": 91,
+            "union": 202
+          },
+          "groups": {
+            "left": 94,
+            "right": 84,
+            "common": 38,
+            "union": 140
+          },
+          "shared_endpoints": {
+            "left": 117,
+            "right": 129,
+            "common": 91,
+            "union": 155
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 138,
+            "right": 116,
+            "common": 113,
+            "union": 141
+          },
+          "arcs": {
+            "left": 155,
+            "right": 123,
+            "common": 89,
+            "union": 189
+          },
+          "groups": {
+            "left": 94,
+            "right": 70,
+            "common": 39,
+            "union": 125
+          },
+          "shared_endpoints": {
+            "left": 111,
+            "right": 117,
+            "common": 89,
+            "union": 139
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 126,
+            "right": 116,
+            "common": 107,
+            "union": 135
+          },
+          "arcs": {
+            "left": 138,
+            "right": 123,
+            "common": 84,
+            "union": 177
+          },
+          "groups": {
+            "left": 84,
+            "right": 70,
+            "common": 33,
+            "union": 121
+          },
+          "shared_endpoints": {
+            "left": 108,
+            "right": 105,
+            "common": 84,
+            "union": 129
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "IV": {
+      "title": "The government project",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 101,
+            "steps": 86,
+            "objections": 14,
+            "stated": 98,
+            "explicit_rules": 1,
+            "modality": 11
+          },
+          "thesis": "security_domain",
+          "minimum": 2,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 93,
+            "steps": 68,
+            "objections": 21,
+            "stated": 89,
+            "explicit_rules": 1,
+            "modality": 11
+          },
+          "thesis": "securityPrimacy",
+          "minimum": 1,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 103,
+            "steps": 85,
+            "objections": 18,
+            "stated": 98,
+            "explicit_rules": 1,
+            "modality": 12
+          },
+          "thesis": "securityLead",
+          "minimum": 1,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 204,
+            "steps": 174,
+            "objections": 19,
+            "stated": 201,
+            "explicit_rules": 1,
+            "modality": 0
+          },
+          "thesis": "c2b",
+          "minimum": 4,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 98,
+            "right": 89,
+            "common": 83,
+            "union": 104
+          },
+          "arcs": {
+            "left": 113,
+            "right": 85,
+            "common": 60,
+            "union": 138
+          },
+          "groups": {
+            "left": 83,
+            "right": 65,
+            "common": 36,
+            "union": 112
+          },
+          "shared_endpoints": {
+            "left": 87,
+            "right": 78,
+            "common": 60,
+            "union": 105
+          },
+          "same_thesis_span": true
+        },
+        "A/C": {
+          "spans": {
+            "left": 98,
+            "right": 98,
+            "common": 89,
+            "union": 107
+          },
+          "arcs": {
+            "left": 113,
+            "right": 110,
+            "common": 69,
+            "union": 154
+          },
+          "groups": {
+            "left": 83,
+            "right": 82,
+            "common": 43,
+            "union": 122
+          },
+          "shared_endpoints": {
+            "left": 98,
+            "right": 88,
+            "common": 69,
+            "union": 117
+          },
+          "same_thesis_span": true
+        },
+        "B/C": {
+          "spans": {
+            "left": 89,
+            "right": 98,
+            "common": 81,
+            "union": 106
+          },
+          "arcs": {
+            "left": 85,
+            "right": 110,
+            "common": 56,
+            "union": 139
+          },
+          "groups": {
+            "left": 65,
+            "right": 82,
+            "common": 38,
+            "union": 109
+          },
+          "shared_endpoints": {
+            "left": 76,
+            "right": 75,
+            "common": 56,
+            "union": 95
+          },
+          "same_thesis_span": true
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    },
+    "V": {
+      "title": "Closing argument",
+      "arms": {
+        "A": {
+          "counts": {
+            "claims": 43,
+            "steps": 32,
+            "objections": 6,
+            "stated": 39,
+            "explicit_rules": 1,
+            "modality": 5
+          },
+          "thesis": "duty",
+          "minimum": 7,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "B": {
+          "counts": {
+            "claims": 43,
+            "steps": 30,
+            "objections": 8,
+            "stated": 40,
+            "explicit_rules": 1,
+            "modality": 5
+          },
+          "thesis": "duty",
+          "minimum": 7,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "C": {
+          "counts": {
+            "claims": 40,
+            "steps": 26,
+            "objections": 6,
+            "stated": 37,
+            "explicit_rules": 0,
+            "modality": 4
+          },
+          "thesis": "duty",
+          "minimum": 7,
+          "blocked": 0,
+          "without_assumptions": "unsupported"
+        },
+        "dependencies": {
+          "counts": {
+            "claims": 66,
+            "steps": 53,
+            "objections": 13,
+            "stated": 64,
+            "explicit_rules": 1,
+            "modality": 0
+          },
+          "thesis": "duty",
+          "minimum": 1,
+          "blocked": 0,
+          "without_assumptions": "unsupported",
+          "effective": "D"
+        }
+      },
+      "pairs": {
+        "A/B": {
+          "spans": {
+            "left": 39,
+            "right": 40,
+            "common": 38,
+            "union": 41
+          },
+          "arcs": {
+            "left": 30,
+            "right": 32,
+            "common": 25,
+            "union": 37
+          },
+          "groups": {
+            "left": 21,
+            "right": 22,
+            "common": 13,
+            "union": 30
+          },
+          "shared_endpoints": {
+            "left": 30,
+            "right": 32,
+            "common": 25,
+            "union": 37
+          },
+          "same_thesis_span": false
+        },
+        "A/C": {
+          "spans": {
+            "left": 39,
+            "right": 37,
+            "common": 37,
+            "union": 39
+          },
+          "arcs": {
+            "left": 30,
+            "right": 28,
+            "common": 25,
+            "union": 33
+          },
+          "groups": {
+            "left": 21,
+            "right": 19,
+            "common": 15,
+            "union": 25
+          },
+          "shared_endpoints": {
+            "left": 28,
+            "right": 28,
+            "common": 25,
+            "union": 31
+          },
+          "same_thesis_span": false
+        },
+        "B/C": {
+          "spans": {
+            "left": 40,
+            "right": 37,
+            "common": 37,
+            "union": 40
+          },
+          "arcs": {
+            "left": 32,
+            "right": 28,
+            "common": 23,
+            "union": 37
+          },
+          "groups": {
+            "left": 22,
+            "right": 19,
+            "common": 14,
+            "union": 27
+          },
+          "shared_endpoints": {
+            "left": 31,
+            "right": 28,
+            "common": 23,
+            "union": 36
+          },
+          "same_thesis_span": false
+        }
+      },
+      "alignment": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ]
+    }
+  },
+  "per_reader": {
+    "A": {
+      "calls": 9,
+      "errors": 0,
+      "claims": 975,
+      "steps": 701,
+      "objections": 114,
+      "stated": 934,
+      "explicit_rules": 13,
+      "modality": 192,
+      "unique": 933,
+      "reconstructed": 41,
+      "blocked": 1,
+      "edits": 0,
+      "detached": 18,
+      "pages": 9,
+      "consistent": 9,
+      "initial_valid": 9,
+      "tests": 63,
+      "matches": 63,
+      "successful": 39,
+      "lost": 38,
+      "withdrawals": 450,
+      "changed": 252,
+      "ambiguous": 1
+    },
+    "B": {
+      "calls": 9,
+      "errors": 0,
+      "claims": 969,
+      "steps": 677,
+      "objections": 136,
+      "stated": 922,
+      "explicit_rules": 16,
+      "modality": 185,
+      "unique": 921,
+      "reconstructed": 47,
+      "blocked": 2,
+      "edits": 0,
+      "detached": 28,
+      "pages": 9,
+      "consistent": 9,
+      "initial_valid": 9,
+      "tests": 63,
+      "matches": 63,
+      "successful": 41,
+      "lost": 30,
+      "withdrawals": 446,
+      "changed": 281,
+      "ambiguous": 1
+    },
+    "C": {
+      "calls": 9,
+      "errors": 0,
+      "claims": 939,
+      "steps": 640,
+      "objections": 127,
+      "stated": 900,
+      "explicit_rules": 11,
+      "modality": 185,
+      "unique": 899,
+      "reconstructed": 39,
+      "blocked": 1,
+      "edits": 0,
+      "detached": 0,
+      "pages": 9,
+      "consistent": 9,
+      "initial_valid": 9,
+      "tests": 63,
+      "matches": 63,
+      "successful": 38,
+      "lost": 35,
+      "withdrawals": 425,
+      "changed": 237,
+      "ambiguous": 1
+    },
+    "dependencies": {
+      "calls": 18,
+      "errors": 9,
+      "claims": 1847,
+      "steps": 1494,
+      "objections": 188,
+      "stated": 1821,
+      "explicit_rules": 13,
+      "modality": 10,
+      "unique": 1820,
+      "reconstructed": 26,
+      "blocked": 1,
+      "edits": 7,
+      "detached": 878,
+      "pages": 9,
+      "changes": 0,
+      "applied": 0,
+      "fallbacks": 9,
+      "ambiguous": 1
+    }
+  },
+  "checked": {
+    "calls": 27,
+    "errors": 0,
+    "claims": 2883,
+    "steps": 2018,
+    "objections": 377,
+    "stated": 2756,
+    "explicit_rules": 40,
+    "modality": 562,
+    "unique": 2753,
+    "reconstructed": 127,
+    "blocked": 4,
+    "edits": 0,
+    "detached": 46,
+    "pages": 27,
+    "consistent": 27,
+    "initial_valid": 27,
+    "tests": 189,
+    "matches": 189,
+    "successful": 118,
+    "lost": 103,
+    "withdrawals": 1321,
+    "changed": 770,
+    "ambiguous": 3
+  },
+  "overlap": {
+    "spans": {
+      "common": 2427,
+      "union": 3079
+    },
+    "arcs": {
+      "common": 1857,
+      "union": 4239
+    },
+    "shared_endpoints": {
+      "common": 1857,
+      "union": 2970
+    },
+    "groups": {
+      "common": 799,
+      "union": 2803
+    }
+  }
+}

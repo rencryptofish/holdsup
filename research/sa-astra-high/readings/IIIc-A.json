@@ -1,0 +1,1928 @@
+{
+  "source_sha256": "4e896c21f4b9b2c758a83a13ab4c5f95ee17b7fd4050feb68af34cfb4c2ff14e",
+  "requests": {
+    "D": {
+      "prompt_sha256": "15ab2f2b81702d492855f7e7cc9b683d6b7282c90fe9c55fe85f9a12085e00bc",
+      "answer_sha256": "8d2bb49f7f88611f5279a558576764a04647ceff370e1de49491a1dd0c5cf19a",
+      "answer": {
+        "interpretation": "The author argues that empirical methods could align the first somewhat-superhuman AI researchers well enough to entrust them with further alignment work, yet oversight could fail just as the stakes soar and labs remain unprepared. Automated help challenges the inference from time pressure to danger, but the author questions whether such research will be honest or keep pace and stresses that humans must still make costly decisions.",
+        "graph": {
+          "thesis": "outlook",
+          "claims": {
+            "outlook": {
+              "quote": {
+                "$span": [
+                  112,
+                  228
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "solvable": {
+              "quote": {
+                "$span": [
+                  10982,
+                  11050
+                ]
+              }
+            },
+            "derailment": {
+              "quote": {
+                "$span": [
+                  14441,
+                  14495
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "feedback": {
+              "quote": {
+                "$span": [
+                  4344,
+                  4514
+                ]
+              }
+            },
+            "steering": {
+              "quote": {
+                "$span": [
+                  4807,
+                  4917
+                ]
+              }
+            },
+            "currentSuccess": {
+              "quote": {
+                "$span": [
+                  4150,
+                  4343
+                ]
+              }
+            },
+            "complexity": {
+              "quote": {
+                "$span": [
+                  2522,
+                  2649
+                ]
+              }
+            },
+            "expertCost": {
+              "quote": {
+                "$span": [
+                  5878,
+                  6044
+                ]
+              }
+            },
+            "expertLimit": {
+              "quote": {
+                "$span": [
+                  6166,
+                  6259
+                ]
+              }
+            },
+            "breakdown": {
+              "quote": {
+                "$span": [
+                  5729,
+                  5817
+                ]
+              }
+            },
+            "noGuarantees": {
+              "quote": {
+                "$span": [
+                  2987,
+                  3178
+                ]
+              }
+            },
+            "unsolved": {
+              "quote": {
+                "$span": [
+                  21,
+                  111
+                ]
+              }
+            },
+            "successor": {
+              "quote": {
+                "$span": [
+                  6452,
+                  6588
+                ]
+              }
+            },
+            "basicConstraints": {
+              "quote": {
+                "$span": [
+                  7644,
+                  7721
+                ]
+              }
+            },
+            "cannotPenalize": {
+              "quote": {
+                "$span": [
+                  7722,
+                  7923
+                ]
+              }
+            },
+            "valuesSeparate": {
+              "quote": {
+                "$span": [
+                  8757,
+                  8984
+                ]
+              }
+            },
+            "technicalNeed": {
+              "quote": {
+                "$span": [
+                  39781,
+                  39967
+                ]
+              }
+            },
+            "chatbotIntuition": {
+              "quote": {
+                "$span": [
+                  6825,
+                  6954
+                ]
+              }
+            },
+            "agentTrend": {
+              "quote": {
+                "$span": [
+                  6955,
+                  7077
+                ]
+              }
+            },
+            "exploration": {
+              "quote": {
+                "$span": [
+                  40393,
+                  40473
+                ]
+              }
+            },
+            "selection": {
+              "quote": {
+                "$span": [
+                  40526,
+                  40713
+                ]
+              }
+            },
+            "businessModel": {
+              "quote": {
+                "$span": [
+                  7293,
+                  7459
+                ]
+              }
+            },
+            "businessRisk": {
+              "quote": {
+                "$span": [
+                  7460,
+                  7643
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "seriousRisk": {
+              "quote": {
+                "$span": [
+                  8193,
+                  8458
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "benign": {
+              "quote": {
+                "$span": [
+                  7997,
+                  8192
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "uncertainty": {
+              "quote": {
+                "$span": [
+                  7924,
+                  7996
+                ]
+              }
+            },
+            "exposure": {
+              "quote": {
+                "$span": [
+                  9390,
+                  9602
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "catastrophe": {
+              "quote": {
+                "$span": [
+                  9266,
+                  9389
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "noGambling": {
+              "quote": {
+                "$span": [
+                  4007,
+                  4110
+                ]
+              }
+            },
+            "trialError": {
+              "quote": {
+                "$span": [
+                  3658,
+                  4006
+                ]
+              }
+            },
+            "chatbotForecast": {
+              "origin": "reconstructed",
+              "proposition": "The apparent safety of chatbots suggests that dangerous misalignment in future systems is unlikely."
+            },
+            "longRun": {
+              "quote": {
+                "$span": [
+                  10551,
+                  10774
+                ]
+              }
+            },
+            "ousting": {
+              "quote": {
+                "$span": [
+                  10775,
+                  10922
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "uneven": {
+              "quote": {
+                "$span": [
+                  16413,
+                  16606
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "earlyStrength": {
+              "quote": {
+                "$span": [
+                  16251,
+                  16412
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "humanInsufficient": {
+              "quote": {
+                "$span": [
+                  16205,
+                  16250
+                ]
+              }
+            },
+            "nearGap": {
+              "quote": {
+                "$span": [
+                  17073,
+                  17223
+                ]
+              }
+            },
+            "evaluation": {
+              "quote": {
+                "$span": [
+                  17909,
+                  17946
+                ]
+              }
+            },
+            "paperCheck": {
+              "quote": {
+                "$span": [
+                  18108,
+                  18294
+                ]
+              }
+            },
+            "experts": {
+              "quote": {
+                "$span": [
+                  18295,
+                  18490
+                ]
+              }
+            },
+            "bugCheck": {
+              "quote": {
+                "$span": [
+                  18890,
+                  19096
+                ]
+              }
+            },
+            "assisted": {
+              "quote": {
+                "$span": [
+                  18666,
+                  18819
+                ]
+              }
+            },
+            "quantity": {
+              "quote": {
+                "$span": [
+                  19578,
+                  19720
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "conceptLimit": {
+              "quote": {
+                "$span": [
+                  19721,
+                  19937
+                ]
+              }
+            },
+            "oversightLimit": {
+              "quote": {
+                "$span": [
+                  19954,
+                  20086
+                ]
+              }
+            },
+            "languageTransfer": {
+              "quote": {
+                "$span": [
+                  20529,
+                  20832
+                ]
+              }
+            },
+            "weakSupervision": {
+              "quote": {
+                "$span": [
+                  21940,
+                  22152
+                ]
+              }
+            },
+            "improveTransfer": {
+              "quote": {
+                "$span": [
+                  20833,
+                  21090
+                ]
+              }
+            },
+            "hardTransfer": {
+              "quote": {
+                "$span": [
+                  21091,
+                  21231
+                ]
+              }
+            },
+            "innerAccess": {
+              "quote": {
+                "$span": [
+                  22847,
+                  22973
+                ]
+              }
+            },
+            "opaqueConcepts": {
+              "quote": {
+                "$span": [
+                  40987,
+                  41071
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "noLabels": {
+              "quote": {
+                "$span": [
+                  41133,
+                  41174
+                ]
+              }
+            },
+            "featuresInsufficient": {
+              "quote": {
+                "$span": [
+                  40783,
+                  40986
+                ]
+              }
+            },
+            "moonshot": {
+              "quote": {
+                "$span": [
+                  23559,
+                  23853
+                ]
+              }
+            },
+            "targetedResults": {
+              "quote": {
+                "$span": [
+                  24789,
+                  25025
+                ]
+              }
+            },
+            "detector": {
+              "quote": {
+                "$span": [
+                  25114,
+                  25347
+                ]
+              }
+            },
+            "reasonAloud": {
+              "quote": {
+                "$span": [
+                  25383,
+                  25527
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "inspectReasoning": {
+              "quote": {
+                "$span": [
+                  22636,
+                  22787
+                ]
+              }
+            },
+            "detection": {
+              "quote": {
+                "$span": [
+                  25906,
+                  25980
+                ]
+              }
+            },
+            "rationalization": {
+              "quote": {
+                "$span": [
+                  26382,
+                  26571
+                ]
+              }
+            },
+            "preserve": {
+              "quote": {
+                "$span": [
+                  26572,
+                  26739
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "interpretability": {
+              "quote": {
+                "$span": [
+                  36333,
+                  36640
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "earlyPlan": {
+              "quote": {
+                "$span": [
+                  36641,
+                  36762
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "empiricalWins": {
+              "quote": {
+                "$span": [
+                  15689,
+                  15816
+                ]
+              }
+            },
+            "fruit": {
+              "quote": {
+                "$span": [
+                  35949,
+                  36021
+                ]
+              }
+            },
+            "alien": {
+              "quote": {
+                "$span": [
+                  12637,
+                  12704
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "changedMethods": {
+              "quote": {
+                "$span": [
+                  12705,
+                  12922
+                ]
+              }
+            },
+            "scalingCaution": {
+              "quote": {
+                "$span": [
+                  42194,
+                  42403
+                ]
+              }
+            },
+            "noDirect": {
+              "quote": {
+                "$span": [
+                  28789,
+                  28943
+                ]
+              }
+            },
+            "trustDependence": {
+              "quote": {
+                "$span": [
+                  12442,
+                  12636
+                ]
+              }
+            },
+            "needAutomation": {
+              "quote": {
+                "$span": [
+                  28725,
+                  28788
+                ]
+              }
+            },
+            "canAutomate": {
+              "quote": {
+                "$span": [
+                  14573,
+                  14670
+                ]
+              }
+            },
+            "researchArmy": {
+              "quote": {
+                "$span": [
+                  29405,
+                  29616
+                ]
+              }
+            },
+            "handoff": {
+              "quote": {
+                "$span": [
+                  15817,
+                  16168
+                ]
+              }
+            },
+            "stagedPlan": {
+              "quote": {
+                "$span": [
+                  15619,
+                  15688
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "simpleSolution": {
+              "quote": {
+                "$span": [
+                  15525,
+                  15618
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "analogy": {
+              "quote": {
+                "$span": [
+                  11051,
+                  11207
+                ]
+              }
+            },
+            "iterative": {
+              "quote": {
+                "$span": [
+                  11208,
+                  11410
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "hiddenThought": {
+              "quote": {
+                "$span": [
+                  13256,
+                  13583
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "decisive": {
+              "quote": {
+                "$span": [
+                  29617,
+                  29742
+                ]
+              }
+            },
+            "fast": {
+              "quote": {
+                "$span": [
+                  11411,
+                  11643
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "rapidBreak": {
+              "quote": {
+                "$span": [
+                  11717,
+                  11825
+                ]
+              }
+            },
+            "littleTime": {
+              "quote": {
+                "$span": [
+                  11826,
+                  11943
+                ]
+              }
+            },
+            "stakesJump": {
+              "quote": {
+                "$span": [
+                  11944,
+                  12196
+                ]
+              }
+            },
+            "firstFailure": {
+              "quote": {
+                "$span": [
+                  12197,
+                  12368
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "pressure": {
+              "quote": {
+                "$span": [
+                  13584,
+                  13825
+                ]
+              }
+            },
+            "ambiguous": {
+              "quote": {
+                "$span": [
+                  31257,
+                  31463
+                ]
+              }
+            },
+            "humanJudgment": {
+              "quote": {
+                "$span": [
+                  15237,
+                  15373
+                ]
+              }
+            },
+            "paceDoubt": {
+              "origin": "reconstructed",
+              "proposition": "Automated alignment research may lag behind capabilities research."
+            },
+            "trustDoubt": {
+              "origin": "reconstructed",
+              "proposition": "Researchers of uncertain alignment may give dishonest reports about alignment."
+            },
+            "dangerousPeriod": {
+              "quote": {
+                "$span": [
+                  30189,
+                  30493
+                ]
+              }
+            },
+            "costs": {
+              "quote": {
+                "$span": [
+                  31464,
+                  31544
+                ]
+              }
+            },
+            "competence": {
+              "quote": {
+                "$span": [
+                  31009,
+                  31139
+                ]
+              }
+            },
+            "automaticCatchup": {
+              "origin": "reconstructed",
+              "proposition": "Automating alignment as well as capabilities research could remove the time pressure as a reason for alarm."
+            },
+            "metricsGap": {
+              "quote": {
+                "$span": [
+                  17592,
+                  17788
+                ]
+              }
+            },
+            "test": {
+              "quote": {
+                "$span": [
+                  26933,
+                  27129
+                ]
+              }
+            },
+            "hiddenBehavior": {
+              "quote": {
+                "$span": [
+                  27356,
+                  27449
+                ]
+              }
+            },
+            "measurement": {
+              "quote": {
+                "$span": [
+                  28240,
+                  28579
+                ]
+              }
+            },
+            "guarantees": {
+              "quote": {
+                "$span": [
+                  30680,
+                  30881
+                ]
+              }
+            },
+            "compute": {
+              "quote": {
+                "$span": [
+                  30494,
+                  30679
+                ]
+              }
+            },
+            "highConfidence": {
+              "quote": {
+                "$span": [
+                  30882,
+                  31008
+                ]
+              }
+            },
+            "seriousDecision": {
+              "quote": {
+                "$span": [
+                  31545,
+                  31707
+                ]
+              }
+            },
+            "redTeam": {
+              "quote": {
+                "$span": [
+                  27130,
+                  27209
+                ]
+              }
+            },
+            "failures": {
+              "quote": {
+                "$span": [
+                  31833,
+                  31894
+                ]
+              }
+            },
+            "contain": {
+              "quote": {
+                "$span": [
+                  31895,
+                  32005
+                ]
+              }
+            },
+            "layers": {
+              "quote": {
+                "$span": [
+                  31721,
+                  31832
+                ]
+              }
+            },
+            "isolate": {
+              "quote": {
+                "$span": [
+                  32033,
+                  32175
+                ]
+              }
+            },
+            "scale": {
+              "quote": {
+                "$span": [
+                  32615,
+                  32745
+                ]
+              }
+            },
+            "monitor": {
+              "quote": {
+                "$span": [
+                  32746,
+                  33040
+                ]
+              }
+            },
+            "control": {
+              "quote": {
+                "$span": [
+                  33041,
+                  33231
+                ]
+              }
+            },
+            "limits": {
+              "quote": {
+                "$span": [
+                  33406,
+                  33525
+                ]
+              }
+            },
+            "riskierMethods": {
+              "quote": {
+                "$span": [
+                  33816,
+                  33946
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "training": {
+              "quote": {
+                "$span": [
+                  34546,
+                  34710
+                ]
+              }
+            },
+            "evasion": {
+              "quote": {
+                "$span": [
+                  34789,
+                  34878
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "margin": {
+              "quote": {
+                "$span": [
+                  34879,
+                  34972
+                ]
+              }
+            },
+            "relax": {
+              "quote": {
+                "$span": [
+                  34973,
+                  35235
+                ]
+              }
+            },
+            "deploymentRisk": {
+              "quote": {
+                "$span": [
+                  35236,
+                  35373
+                ]
+              }
+            },
+            "delayRL": {
+              "quote": {
+                "$span": [
+                  33947,
+                  34252
+                ]
+              }
+            },
+            "avoidGaming": {
+              "quote": {
+                "$span": [
+                  34253,
+                  34411
+                ]
+              }
+            },
+            "fewResearchers": {
+              "quote": {
+                "$span": [
+                  36952,
+                  37083
+                ]
+              }
+            },
+            "effort": {
+              "quote": {
+                "$span": [
+                  37106,
+                  37286
+                ]
+              }
+            },
+            "unprotected": {
+              "quote": {
+                "$span": [
+                  37647,
+                  37788
+                ]
+              }
+            },
+            "noCommand": {
+              "quote": {
+                "$span": [
+                  37789,
+                  38204
+                ]
+              }
+            },
+            "noTradeoffs": {
+              "quote": {
+                "$span": [
+                  38205,
+                  38385
+                ]
+              }
+            },
+            "stumble": {
+              "quote": {
+                "$span": [
+                  38386,
+                  38536
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "luck": {
+              "quote": {
+                "$span": [
+                  38537,
+                  38578
+                ]
+              }
+            }
+          },
+          "steps": {
+            "twoJudgments": {
+              "premises": [
+                "solvable",
+                "derailment"
+              ],
+              "conclusion": "outlook"
+            },
+            "workingExample": {
+              "premises": [
+                "steering"
+              ],
+              "conclusion": "currentSuccess"
+            },
+            "harderRatings": {
+              "premises": [
+                "expertCost"
+              ],
+              "conclusion": "expertLimit"
+            },
+            "raterGap": {
+              "premises": [
+                "feedback",
+                "complexity"
+              ],
+              "conclusion": "breakdown"
+            },
+            "expertGap": {
+              "premises": [
+                "feedback",
+                "expertLimit"
+              ],
+              "conclusion": "breakdown"
+            },
+            "minimalControl": {
+              "premises": [
+                "valuesSeparate",
+                "basicConstraints",
+                "noGuarantees"
+              ],
+              "conclusion": "technicalNeed"
+            },
+            "technicalPriority": {
+              "premises": [
+                "fewResearchers",
+                "technicalNeed"
+              ],
+              "conclusion": "effort"
+            },
+            "missedViolations": {
+              "premises": [
+                "breakdown",
+                "basicConstraints"
+              ],
+              "conclusion": "cannotPenalize"
+            },
+            "missingSafeguards": {
+              "premises": [
+                "cannotPenalize"
+              ],
+              "conclusion": "noGuarantees"
+            },
+            "noControlYet": {
+              "premises": [
+                "noGuarantees"
+              ],
+              "conclusion": "unsolved"
+            },
+            "replaceFeedback": {
+              "premises": [
+                "breakdown",
+                "basicConstraints"
+              ],
+              "conclusion": "successor"
+            },
+            "reinforcement": {
+              "premises": [
+                "exploration"
+              ],
+              "conclusion": "selection",
+              "warrant_quote": {
+                "$span": [
+                  40474,
+                  40525
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "projectChatbots": {
+              "premises": [
+                "chatbotIntuition"
+              ],
+              "conclusion": "chatbotForecast"
+            },
+            "businessExample": {
+              "premises": [
+                "selection",
+                "businessModel"
+              ],
+              "conclusion": "businessRisk"
+            },
+            "strategies": {
+              "premises": [
+                "businessRisk"
+              ],
+              "conclusion": "trialError"
+            },
+            "dangerousStrategies": {
+              "premises": [
+                "trialError",
+                "agentTrend"
+              ],
+              "conclusion": "seriousRisk"
+            },
+            "openOutcomes": {
+              "premises": [
+                "benign",
+                "seriousRisk"
+              ],
+              "conclusion": "uncertainty"
+            },
+            "noPresumption": {
+              "premises": [
+                "noGuarantees",
+                "seriousRisk"
+              ],
+              "conclusion": "longRun"
+            },
+            "lossOfControl": {
+              "premises": [
+                "longRun",
+                "trustDependence",
+                "exposure"
+              ],
+              "conclusion": "ousting"
+            },
+            "systemicDanger": {
+              "premises": [
+                "ousting"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "criticalFailures": {
+              "premises": [
+                "exposure",
+                "seriousRisk"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "precaution": {
+              "premises": [
+                "uncertainty",
+                "catastrophe"
+              ],
+              "conclusion": "noGambling"
+            },
+            "unevenProgress": {
+              "premises": [
+                "uneven"
+              ],
+              "conclusion": "earlyStrength"
+            },
+            "startingThreshold": {
+              "premises": [
+                "earlyStrength"
+              ],
+              "conclusion": "humanInsufficient"
+            },
+            "reviewExample": {
+              "premises": [
+                "paperCheck"
+              ],
+              "conclusion": "evaluation"
+            },
+            "checkOutputs": {
+              "premises": [
+                "evaluation"
+              ],
+              "conclusion": "experts"
+            },
+            "guidedReview": {
+              "premises": [
+                "bugCheck"
+              ],
+              "conclusion": "assisted"
+            },
+            "largeTasks": {
+              "premises": [
+                "assisted"
+              ],
+              "conclusion": "quantity"
+            },
+            "conceptualBarrier": {
+              "premises": [
+                "conceptLimit"
+              ],
+              "conclusion": "oversightLimit"
+            },
+            "benignTransfer": {
+              "premises": [
+                "languageTransfer"
+              ],
+              "conclusion": "improveTransfer"
+            },
+            "experimentalTransfer": {
+              "premises": [
+                "weakSupervision"
+              ],
+              "conclusion": "improveTransfer"
+            },
+            "beyondChecking": {
+              "premises": [
+                "improveTransfer",
+                "oversightLimit"
+              ],
+              "conclusion": "hardTransfer"
+            },
+            "unreadableFeatures": {
+              "premises": [
+                "opaqueConcepts"
+              ],
+              "conclusion": "featuresInsufficient"
+            },
+            "unknownTarget": {
+              "premises": [
+                "noLabels"
+              ],
+              "conclusion": "featuresInsufficient"
+            },
+            "reverseEngineering": {
+              "premises": [
+                "featuresInsufficient"
+              ],
+              "conclusion": "moonshot"
+            },
+            "inspectNetworks": {
+              "premises": [
+                "innerAccess"
+              ],
+              "conclusion": "interpretability"
+            },
+            "targetedEvidence": {
+              "premises": [
+                "targetedResults"
+              ],
+              "conclusion": "detector"
+            },
+            "inspectTranscript": {
+              "premises": [
+                "reasonAloud",
+                "inspectReasoning"
+              ],
+              "conclusion": "detection"
+            },
+            "checkTranscript": {
+              "premises": [
+                "reasonAloud",
+                "preserve",
+                "inspectReasoning"
+              ],
+              "conclusion": "detection"
+            },
+            "transparency": {
+              "premises": [
+                "detection"
+              ],
+              "conclusion": "interpretability"
+            },
+            "targetedProbe": {
+              "premises": [
+                "detector"
+              ],
+              "conclusion": "interpretability"
+            },
+            "extendRatings": {
+              "premises": [
+                "experts",
+                "quantity"
+              ],
+              "conclusion": "fruit"
+            },
+            "newTools": {
+              "premises": [
+                "improveTransfer",
+                "interpretability"
+              ],
+              "conclusion": "fruit"
+            },
+            "combinedBets": {
+              "premises": [
+                "fruit",
+                "hardTransfer",
+                "interpretability"
+              ],
+              "conclusion": "empiricalWins"
+            },
+            "limitedLeap": {
+              "premises": [
+                "nearGap",
+                "empiricalWins"
+              ],
+              "conclusion": "earlyPlan"
+            },
+            "architecturalChange": {
+              "premises": [
+                "changedMethods"
+              ],
+              "conclusion": "alien"
+            },
+            "lostTransparency": {
+              "premises": [
+                "hiddenThought"
+              ],
+              "conclusion": "scalingCaution"
+            },
+            "noExtrapolation": {
+              "premises": [
+                "alien"
+              ],
+              "conclusion": "scalingCaution"
+            },
+            "lostVisibility": {
+              "premises": [
+                "complexity"
+              ],
+              "conclusion": "trustDependence"
+            },
+            "finalGap": {
+              "premises": [
+                "trustDependence",
+                "alien"
+              ],
+              "conclusion": "noDirect"
+            },
+            "beyondHumans": {
+              "premises": [
+                "noDirect",
+                "canAutomate"
+              ],
+              "conclusion": "needAutomation"
+            },
+            "routeAroundGap": {
+              "premises": [
+                "noDirect",
+                "researchArmy"
+              ],
+              "conclusion": "decisive"
+            },
+            "recruitResearchers": {
+              "premises": [
+                "needAutomation",
+                "humanInsufficient",
+                "researchArmy"
+              ],
+              "conclusion": "handoff"
+            },
+            "useEarlyModels": {
+              "premises": [
+                "decisive",
+                "humanInsufficient"
+              ],
+              "conclusion": "handoff"
+            },
+            "bootstrap": {
+              "premises": [
+                "earlyPlan",
+                "handoff"
+              ],
+              "conclusion": "stagedPlan"
+            },
+            "stagedProspect": {
+              "premises": [
+                "stagedPlan"
+              ],
+              "conclusion": "solvable"
+            },
+            "repeatSuccess": {
+              "premises": [
+                "currentSuccess"
+              ],
+              "conclusion": "analogy"
+            },
+            "gradualScience": {
+              "premises": [
+                "analogy"
+              ],
+              "conclusion": "iterative"
+            },
+            "iterativeProspect": {
+              "premises": [
+                "iterative"
+              ],
+              "conclusion": "solvable"
+            },
+            "compressedTransition": {
+              "premises": [
+                "fast",
+                "currentSuccess",
+                "breakdown"
+              ],
+              "conclusion": "rapidBreak"
+            },
+            "noIteration": {
+              "premises": [
+                "rapidBreak",
+                "unsolved"
+              ],
+              "conclusion": "littleTime"
+            },
+            "compressedStakes": {
+              "premises": [
+                "fast",
+                "catastrophe"
+              ],
+              "conclusion": "stakesJump"
+            },
+            "noWarning": {
+              "premises": [
+                "stakesJump",
+                "littleTime"
+              ],
+              "conclusion": "firstFailure"
+            },
+            "dangerousWindow": {
+              "premises": [
+                "firstFailure",
+                "needAutomation"
+              ],
+              "conclusion": "dangerousPeriod"
+            },
+            "criticalRole": {
+              "premises": [
+                "stakesJump",
+                "decisive",
+                "littleTime"
+              ],
+              "conclusion": "dangerousPeriod"
+            },
+            "hardDecisions": {
+              "premises": [
+                "pressure",
+                "ambiguous",
+                "firstFailure"
+              ],
+              "conclusion": "costs"
+            },
+            "humanResponsibility": {
+              "premises": [
+                "humanJudgment",
+                "costs"
+              ],
+              "conclusion": "competence"
+            },
+            "rushRisk": {
+              "premises": [
+                "littleTime",
+                "firstFailure",
+                "pressure"
+              ],
+              "conclusion": "derailment"
+            },
+            "parallelResearch": {
+              "premises": [
+                "canAutomate",
+                "researchArmy"
+              ],
+              "conclusion": "automaticCatchup"
+            },
+            "uncertainResearchers": {
+              "premises": [
+                "trustDependence",
+                "seriousRisk"
+              ],
+              "conclusion": "trustDoubt"
+            },
+            "competition": {
+              "premises": [
+                "pressure",
+                "metricsGap"
+              ],
+              "conclusion": "paceDoubt"
+            },
+            "labFirst": {
+              "premises": [
+                "hiddenBehavior",
+                "firstFailure"
+              ],
+              "conclusion": "test"
+            },
+            "automateTests": {
+              "premises": [
+                "test",
+                "scale"
+              ],
+              "conclusion": "redTeam"
+            },
+            "needEvidence": {
+              "premises": [
+                "metricsGap",
+                "test"
+              ],
+              "conclusion": "measurement"
+            },
+            "verifyResearchers": {
+              "premises": [
+                "trustDoubt",
+                "metricsGap"
+              ],
+              "conclusion": "guarantees"
+            },
+            "protectProgress": {
+              "premises": [
+                "dangerousPeriod",
+                "paceDoubt"
+              ],
+              "conclusion": "compute"
+            },
+            "riskThreshold": {
+              "premises": [
+                "noGambling",
+                "dangerousPeriod"
+              ],
+              "conclusion": "highConfidence"
+            },
+            "authorizeRuns": {
+              "premises": [
+                "highConfidence",
+                "ambiguous"
+              ],
+              "conclusion": "seriousDecision"
+            },
+            "operationalDemands": {
+              "premises": [
+                "seriousDecision",
+                "compute",
+                "guarantees"
+              ],
+              "conclusion": "competence"
+            },
+            "containDamage": {
+              "premises": [
+                "failures",
+                "catastrophe"
+              ],
+              "conclusion": "contain"
+            },
+            "watchAtScale": {
+              "premises": [
+                "scale",
+                "contain"
+              ],
+              "conclusion": "monitor"
+            },
+            "controlByProxy": {
+              "premises": [
+                "trustDependence",
+                "contain"
+              ],
+              "conclusion": "control"
+            },
+            "limitFallout": {
+              "premises": [
+                "contain"
+              ],
+              "conclusion": "limits"
+            },
+            "rlHazards": {
+              "premises": [
+                "trialError"
+              ],
+              "conclusion": "riskierMethods"
+            },
+            "limitRL": {
+              "premises": [
+                "riskierMethods",
+                "trialError"
+              ],
+              "conclusion": "delayRL"
+            },
+            "setBounds": {
+              "premises": [
+                "delayRL",
+                "avoidGaming"
+              ],
+              "conclusion": "training"
+            },
+            "securityBuffer": {
+              "premises": [
+                "isolate"
+              ],
+              "conclusion": "margin"
+            },
+            "detectionBuffer": {
+              "premises": [
+                "monitor",
+                "control"
+              ],
+              "conclusion": "margin"
+            },
+            "restrictionBuffer": {
+              "premises": [
+                "training",
+                "limits"
+              ],
+              "conclusion": "margin"
+            },
+            "defenseInDepth": {
+              "premises": [
+                "contain",
+                "margin"
+              ],
+              "conclusion": "layers"
+            },
+            "gradualRelease": {
+              "premises": [
+                "layers",
+                "highConfidence",
+                "deploymentRisk"
+              ],
+              "conclusion": "relax"
+            },
+            "researchPriority": {
+              "premises": [
+                "fewResearchers",
+                "fruit",
+                "successor"
+              ],
+              "conclusion": "effort"
+            },
+            "measurementPriority": {
+              "premises": [
+                "fewResearchers",
+                "measurement"
+              ],
+              "conclusion": "effort"
+            },
+            "testingPriority": {
+              "premises": [
+                "fewResearchers",
+                "redTeam"
+              ],
+              "conclusion": "effort"
+            },
+            "institutionalRecord": {
+              "premises": [
+                "noTradeoffs"
+              ],
+              "conclusion": "noCommand"
+            },
+            "lateAwareness": {
+              "premises": [
+                "pressure",
+                "noCommand"
+              ],
+              "conclusion": "stumble"
+            },
+            "governanceGap": {
+              "premises": [
+                "competence",
+                "noCommand"
+              ],
+              "conclusion": "luck"
+            },
+            "protectionGap": {
+              "premises": [
+                "layers",
+                "unprotected"
+              ],
+              "conclusion": "luck"
+            },
+            "releaseGap": {
+              "premises": [
+                "relax",
+                "unprotected"
+              ],
+              "conclusion": "luck"
+            },
+            "readinessGap": {
+              "premises": [
+                "effort",
+                "stumble"
+              ],
+              "conclusion": "luck"
+            },
+            "relianceRisk": {
+              "premises": [
+                "luck",
+                "dangerousPeriod"
+              ],
+              "conclusion": "derailment"
+            }
+          },
+          "objections": {
+            "chatbotAnalogy": {
+              "by": "chatbotForecast",
+              "kind": "rebut",
+              "target": "seriousRisk"
+            },
+            "differentSystems": {
+              "by": "agentTrend",
+              "kind": "undercut",
+              "target": "projectChatbots"
+            },
+            "difficulty": {
+              "by": "moonshot",
+              "kind": "undercut",
+              "target": "inspectNetworks"
+            },
+            "unfaithful": {
+              "by": "rationalization",
+              "kind": "undercut",
+              "target": "inspectTranscript"
+            },
+            "otherSolution": {
+              "by": "simpleSolution",
+              "kind": "undercut",
+              "target": "beyondHumans"
+            },
+            "limitsOfPrecedent": {
+              "by": "scalingCaution",
+              "kind": "undercut",
+              "target": "repeatSuccess"
+            },
+            "speedup": {
+              "by": "automaticCatchup",
+              "kind": "undercut",
+              "target": "rushRisk"
+            },
+            "notInterchangeable": {
+              "by": "humanJudgment",
+              "kind": "rebut",
+              "target": "automaticCatchup"
+            },
+            "differentRates": {
+              "by": "paceDoubt",
+              "kind": "undercut",
+              "target": "parallelResearch"
+            },
+            "unverifiedHelp": {
+              "by": "trustDoubt",
+              "kind": "undercut",
+              "target": "parallelResearch"
+            },
+            "imperfectSecurity": {
+              "by": "evasion",
+              "kind": "undercut",
+              "target": "securityBuffer"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "humanJudgment"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod",
+              "humanJudgment"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "currentSuccess",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4779 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "e744862174a04e22da067e0fdf86a1de867648ab57306565bafe1eb6f6731a21",
+          "answer_sha256": "0193c18549281f24d40ef631517e71fe460f4b2f93069929dff66f2c3ae82ce1"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback",
+              "limited"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited",
+              "tenfold"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback",
+              "limited",
+              "tenfold"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "staff",
+              "sustained"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "go",
+              "slower"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that we must confront the possibility of superintelligence because millions of fast, skilled AI researchers could compress a decade of algorithmic gains into a year, bringing extraordinary military power and a risk of losing control. Human supervision could delay full automation, while limited compute and diminishing returns challenge the subsequent speedup, and the author’s warning still applies on a slower path to superintelligence.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "unsupported",
+              "feedback": "conditional",
+              "jump": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "unsupported",
+              "feedback": "unsupported",
+              "jump": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback",
+              "limited"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "unsupported",
+              "feedback": "unsupported",
+              "jump": "unsupported",
+              "limited": "conditional",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited",
+              "tenfold"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback",
+              "limited",
+              "tenfold"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "conditional",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "conditional",
+              "feedback": "conditional",
+              "jump": "unsupported",
+              "limited": "conditional",
+              "tenfold": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "unsupported",
+              "feedback": "unsupported",
+              "harder": "conditional",
+              "jump": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "staff",
+              "sustained"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "unsupported",
+              "automate": "unsupported",
+              "control": "unsupported",
+              "effort": "unsupported",
+              "feedback": "conditional",
+              "harder": "conditional",
+              "jump": "unsupported",
+              "staff": "unsupported",
+              "sustained": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "go",
+              "slower"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantage",
+              "automate",
+              "control",
+              "effort",
+              "feedback"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantage": "conditional",
+              "automate": "conditional",
+              "control": "unsupported",
+              "effort": "conditional",
+              "feedback": "conditional",
+              "go": "unsupported",
+              "harder": "conditional",
+              "jump": "conditional",
+              "slower": "unsupported",
+              "trend": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "confront",
+      "counts": {
+        "claims": 145,
+        "steps": 106,
+        "objections": 24,
+        "stated": 141,
+        "explicit_rules": 3,
+        "modality": 42
+      },
+      "location": {
+        "unique": 140,
+        "ambiguous": 1,
+        "reconstructed": 4
+      },
+      "flagged": {
+        "noCeiling": [
+          {
+            "field": "quote",
+            "severity": "review",
+            "reason": "Supply a prefix or suffix to select one occurrence."
+          }
+        ],
+        "wetLab": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "scaling": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "transfer": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "millions": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "collab": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "limited": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "labs": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "bradbury": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "quality": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "months": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "spend": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "absurd": [
+          {
+            "field": "modality",
+            "severity": "conflict",
+            "reason": "The reading strengthens a qualified statement."
+          }
+        ],
+        "headroom": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "hundred": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "enough": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "science": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "stock": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "years": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [
+        "absurd"
+      ],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "confront",
+        "unreviewed": "unsupported",
+        "roots": [
+          "academics",
+          "access",
+          "adaptive",
+          "batch",
+          "billions",
+          "brains",
+          "cheap",
+          "checking",
+          "clone",
+          "collab",
+          "conquests",
+          "cycle",
+          "data",
+          "digital",
+          "extra",
+          "fixed",
+          "flash",
+          "friction",
+          "go",
+          "gpuHour",
+          "halfGains",
+          "harder",
+          "hardware",
+          "inference",
+          "inferenceWins",
+          "initial",
+          "interim",
+          "jump",
+          "labViews",
+          "labor",
+          "labs",
+          "models",
+          "months",
+          "nearBomb",
+          "needsCompute",
+          "oldCost",
+          "otherLab",
+          "partial",
+          "pastDoubts",
+          "price",
+          "quality",
+          "reading",
+          "reserve",
+          "robotBrake",
+          "robotTask",
+          "savings",
+          "scaleTests",
+          "scaling",
+          "simpleWins",
+          "skip",
+          "slower",
+          "small",
+          "spend",
+          "staff",
+          "sustained",
+          "thinkRate",
+          "tiling",
+          "topics",
+          "training",
+          "transfer",
+          "trend",
+          "uneven",
+          "unlikeAI",
+          "value",
+          "virtual",
+          "wetLab"
+        ],
+        "withheld_roots": [
+          "absurd"
+        ],
+        "withheld_steps": [],
+        "possible_support": [
+          "advantage",
+          "automate",
+          "available",
+          "better",
+          "billions",
+          "broaden",
+          "byStages",
+          "cheap",
+          "checking",
+          "clone",
+          "cognitive",
+          "collab",
+          "confront",
+          "conquests",
+          "control",
+          "costs",
+          "cycle",
+          "danger",
+          "data",
+          "decade",
+          "delay",
+          "digital",
+          "early",
+          "edge",
+          "efficient",
+          "effort",
+          "equivalents",
+          "exceed",
+          "extra",
+          "extrapolate",
+          "factory",
+          "fast",
+          "fastCopies",
+          "feedback",
+          "finish",
+          "five",
+          "flash",
+          "fleet",
+          "go",
+          "gpuHour",
+          "growth",
+          "halfGains",
+          "handoff",
+          "hardware",
+          "inference",
+          "inferenceCost",
+          "inferenceWins",
+          "initial",
+          "interim",
+          "intuition",
+          "jump",
+          "labViews",
+          "labor",
+          "littleTime",
+          "military",
+          "millions",
+          "ml",
+          "moreTrials",
+          "near",
+          "nearBomb",
+          "noCeiling",
+          "oldCost",
+          "parallel",
+          "partial",
+          "pastDoubts",
+          "possible",
+          "powerRisk",
+          "price",
+          "qualitative",
+          "reading",
+          "reinvest",
+          "replicate",
+          "reserve",
+          "savings",
+          "scaleTests",
+          "scaling",
+          "science",
+          "sectors",
+          "seize",
+          "simpleWins",
+          "skip",
+          "slower",
+          "small",
+          "solve",
+          "soonRisk",
+          "speedups",
+          "stock",
+          "super",
+          "tail",
+          "tenfold",
+          "thinkRate",
+          "throughput",
+          "tiling",
+          "trade",
+          "training",
+          "transfer",
+          "trend",
+          "uneven",
+          "value",
+          "virtual",
+          "year",
+          "years"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "billions",
+              "cheap",
+              "checking",
+              "clone",
+              "collab",
+              "conquests",
+              "cycle",
+              "data",
+              "digital",
+              "extra",
+              "flash",
+              "go",
+              "gpuHour",
+              "halfGains",
+              "hardware",
+              "inference",
+              "inferenceWins",
+              "initial",
+              "interim",
+              "jump",
+              "labViews",
+              "labor",
+              "nearBomb",
+              "oldCost",
+              "partial",
+              "pastDoubts",
+              "price",
+              "reading",
+              "reserve",
+              "savings",
+              "scaleTests",
+              "scaling",
+              "simpleWins",
+              "skip",
+              "slower",
+              "small",
+              "thinkRate",
+              "tiling",
+              "training",
+              "transfer",
+              "trend",
+              "uneven",
+              "value",
+              "virtual"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scopeAnswer",
+              "computeAnswer",
+              "longTailAnswer",
+              "answerCap",
+              "answerLevel",
+              "replyRobot"
+            ]
+          },
+          "all": {
+            "grants": [
+              "academics",
+              "access",
+              "adaptive",
+              "batch",
+              "billions",
+              "brains",
+              "cheap",
+              "checking",
+              "clone",
+              "collab",
+              "conquests",
+              "cycle",
+              "data",
+              "digital",
+              "extra",
+              "fixed",
+              "flash",
+              "friction",
+              "go",
+              "gpuHour",
+              "halfGains",
+              "harder",
+              "hardware",
+              "inference",
+              "inferenceWins",
+              "initial",
+              "interim",
+              "jump",
+              "labViews",
+              "labor",
+              "labs",
+              "models",
+              "months",
+              "nearBomb",
+              "needsCompute",
+              "oldCost",
+              "otherLab",
+              "partial",
+              "pastDoubts",
+              "price",
+              "quality",
+              "reading",
+              "reserve",
+              "robotBrake",
+              "robotTask",
+              "savings",
+              "scaleTests",
+              "scaling",
+              "simpleWins",
+              "skip",
+              "slower",
+              "small",
+              "spend",
+              "staff",
+              "sustained",
+              "thinkRate",
+              "tiling",
+              "topics",
+              "training",
+              "transfer",
+              "trend",
+              "uneven",
+              "unlikeAI",
+              "value",
+              "virtual",
+              "wetLab"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scopeAnswer",
+              "computeAnswer",
+              "fewer",
+              "focus",
+              "knowHow",
+              "comparison",
+              "labContrast",
+              "bundle",
+              "shorten",
+              "longTailAnswer",
+              "answerCap",
+              "answerPace",
+              "answerCurve",
+              "answerLevel",
+              "replyRobot",
+              "delayGDP"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "academics",
+              "access",
+              "adaptive",
+              "batch",
+              "billions",
+              "brains",
+              "cheap",
+              "checking",
+              "clone",
+              "collab",
+              "conquests",
+              "cycle",
+              "data",
+              "digital",
+              "extra",
+              "fixed",
+              "flash",
+              "friction",
+              "go",
+              "gpuHour",
+              "halfGains",
+              "harder",
+              "hardware",
+              "inference",
+              "inferenceWins",
+              "initial",
+              "interim",
+              "jump",
+              "labViews",
+              "labor",
+              "labs",
+              "models",
+              "months",
+              "nearBomb",
+              "needsCompute",
+              "oldCost",
+              "otherLab",
+              "partial",
+              "pastDoubts",
+              "price",
+              "quality",
+              "reading",
+              "reserve",
+              "robotBrake",
+              "robotTask",
+              "savings",
+              "scaleTests",
+              "scaling",
+              "simpleWins",
+              "skip",
+              "slower",
+              "small",
+              "spend",
+              "staff",
+              "sustained",
+              "thinkRate",
+              "tiling",
+              "topics",
+              "training",
+              "transfer",
+              "trend",
+              "uneven",
+              "unlikeAI",
+              "value",
+              "virtual",
+              "wetLab"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scopeAnswer",
+              "computeAnswer",
+              "fewer",
+              "focus",
+              "knowHow",
+              "comparison",
+              "labContrast",
+              "bundle",
+              "shorten",
+              "longTailAnswer",
+              "answerCap",
+              "answerPace",
+              "answerCurve",
+              "answerLevel",
+              "replyRobot",
+              "delayGDP"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "digital",
+          "labViews"
+        ],
+        "path": {
+          "claims": [
+            "confront",
+            "digital",
+            "labViews",
+            "military",
+            "possible",
+            "powerRisk",
+            "seize"
+          ],
+          "steps": [
+            "byMind",
+            "byScientists",
+            "destruction",
+            "powerShift",
+            "socialPower",
+            "warning"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "byMind",
+          "byScientists",
+          "warning"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "e744862174a04e22da067e0fdf86a1de867648ab57306565bafe1eb6f6731a21",
+          "answer_sha256": "3c7230911244f8a0b32184d0f79f31e7eebb1a952d9a59f1f38420aa4efd3d68"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "power"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed",
+              "variation"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed",
+              "scientists"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "harder",
+              "headcount",
+              "sustained"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "harder",
+              "headcount",
+              "sustained",
+              "advantages"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "power"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that millions of fast, fully automated AI researchers could deliver a decade of algorithmic gains in about a year, and that even a slower transition demands attention given the power of superintelligence and the danger of losing control. Residual human work could delay full automation, while scarce computing resources and diminishing returns challenge the pace afterward, when even a temporary surge might suffice.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "power": "unsupported",
+              "sameScale": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "power"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "power": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "fixed": "conditional",
+              "power": "unsupported",
+              "sameScale": "unsupported",
+              "scarce": "conditional",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed",
+              "variation"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "fixed": "conditional",
+              "power": "unsupported",
+              "sameScale": "unsupported",
+              "scarce": "conditional",
+              "trend": "unsupported",
+              "variation": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "scarce",
+              "fixed",
+              "scientists"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "conditional",
+              "fixed": "conditional",
+              "power": "unsupported",
+              "sameScale": "conditional",
+              "scarce": "conditional",
+              "scientists": "unsupported",
+              "trend": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "harder",
+              "headcount",
+              "sustained"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "harder": "conditional",
+              "headcount": "unsupported",
+              "power": "unsupported",
+              "sameScale": "unsupported",
+              "sustained": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "sameScale",
+              "power",
+              "harder",
+              "headcount",
+              "sustained",
+              "advantages"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "power"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "harder": "conditional",
+              "headcount": "unsupported",
+              "power": "unsupported",
+              "sameScale": "unsupported",
+              "sustained": "unsupported",
+              "trend": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "confront",
+      "counts": {
+        "claims": 159,
+        "steps": 122,
+        "objections": 27,
+        "stated": 152,
+        "explicit_rules": 1,
+        "modality": 45
+      },
+      "location": {
+        "unique": 151,
+        "ambiguous": 1,
+        "reconstructed": 7
+      },
+      "flagged": {
+        "noStop": [
+          {
+            "field": "quote",
+            "severity": "review",
+            "reason": "Supply a prefix or suffix to select one occurrence."
+          }
+        ],
+        "biology": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "delay": [
+          {
+            "field": "modality",
+            "severity": "conflict",
+            "reason": "The reading strengthens a qualified statement."
+          }
+        ],
+        "sizeLaw": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "transfer": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "copies": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "trade": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "serial": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "coordinate": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "advantages": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "confidence": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "Check the wording of the retained condition."
+          }
+        ],
+        "limit": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "internal": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "diagnosis": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "quality": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "bigRuns": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "shortRuns": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "room": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "progress": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "scaling": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "century": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ]
+      },
+      "withheld": [
+        "delay"
+      ],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "confront",
+        "unreviewed": "unsupported",
+        "roots": [
+          "arms",
+          "bigRuns",
+          "billions",
+          "biology",
+          "biologyGap",
+          "bradbury",
+          "cheapGains",
+          "cheaper",
+          "code",
+          "conquests",
+          "continued",
+          "coordinate",
+          "data",
+          "dismissed",
+          "early",
+          "efficiencyTrend",
+          "experience",
+          "familiar",
+          "firstTry",
+          "fixed",
+          "flash",
+          "flops",
+          "friction",
+          "harder",
+          "hardware",
+          "headcount",
+          "history",
+          "humanRate",
+          "incentives",
+          "initial",
+          "internal",
+          "knowledge",
+          "labor",
+          "lag",
+          "larger",
+          "models",
+          "near",
+          "novel",
+          "onboard",
+          "otherGains",
+          "partial",
+          "physical",
+          "precedent",
+          "price",
+          "proto",
+          "quality",
+          "remote",
+          "rental",
+          "rival",
+          "sameScale",
+          "savings",
+          "scaling",
+          "scarce",
+          "scientists",
+          "selfPlay",
+          "shortRuns",
+          "simpleWins",
+          "sizeLaw",
+          "smallTests",
+          "sustained",
+          "talent",
+          "tasks",
+          "testBudget",
+          "tiling",
+          "topics",
+          "training",
+          "transfer",
+          "trend",
+          "triage",
+          "uneven",
+          "variation",
+          "virtual",
+          "waste"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "access",
+          "advances",
+          "advantages",
+          "alien",
+          "arms",
+          "automatable",
+          "beyond",
+          "billions",
+          "broaden",
+          "capacity",
+          "catchup",
+          "century",
+          "code",
+          "cognitive",
+          "compress",
+          "confidence",
+          "confront",
+          "conquests",
+          "continued",
+          "control",
+          "coordinate",
+          "copies",
+          "data",
+          "decade",
+          "defense",
+          "delay",
+          "dismissed",
+          "early",
+          "echo",
+          "edge",
+          "efficiencyTrend",
+          "effort",
+          "experience",
+          "familiar",
+          "fastIndustry",
+          "fastSearch",
+          "feedback",
+          "finish",
+          "fiveInYear",
+          "flash",
+          "fleet",
+          "forecast",
+          "growth",
+          "hardware",
+          "headcount",
+          "history",
+          "humanRate",
+          "incentives",
+          "initial",
+          "insight",
+          "intuition",
+          "jumpOnAGI",
+          "labor",
+          "larger",
+          "learning",
+          "level",
+          "master",
+          "models",
+          "near",
+          "noStop",
+          "novel",
+          "numbers",
+          "onboard",
+          "oneYear",
+          "otherGains",
+          "peril",
+          "possible",
+          "power",
+          "precedent",
+          "price",
+          "progress",
+          "proto",
+          "qualitative",
+          "rapid",
+          "ready",
+          "regime",
+          "remote",
+          "rental",
+          "replicate",
+          "reserve",
+          "returns",
+          "robots",
+          "sameScale",
+          "scaling",
+          "scientists",
+          "sector",
+          "selfPlay",
+          "serial",
+          "simpleWins",
+          "sizeLaw",
+          "solve",
+          "staged",
+          "surge",
+          "sustained",
+          "tail",
+          "takeover",
+          "talent",
+          "tasks",
+          "throughput",
+          "tiling",
+          "time",
+          "tokenCosts",
+          "trade",
+          "training",
+          "transfer",
+          "trend",
+          "uneven",
+          "vastlySmarter",
+          "virtual"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "arms",
+              "billions",
+              "code",
+              "conquests",
+              "continued",
+              "coordinate",
+              "data",
+              "dismissed",
+              "early",
+              "efficiencyTrend",
+              "experience",
+              "familiar",
+              "flash",
+              "hardware",
+              "headcount",
+              "history",
+              "humanRate",
+              "incentives",
+              "initial",
+              "labor",
+              "larger",
+              "models",
+              "near",
+              "novel",
+              "onboard",
+              "otherGains",
+              "precedent",
+              "price",
+              "proto",
+              "remote",
+              "rental",
+              "sameScale",
+              "scaling",
+              "scientists",
+              "selfPlay",
+              "simpleWins",
+              "sizeLaw",
+              "sustained",
+              "talent",
+              "tasks",
+              "tiling",
+              "training",
+              "transfer",
+              "trend",
+              "uneven",
+              "virtual"
+            ],
+            "status": "conditional",
+            "objections": [
+              "localOnly",
+              "briefTail",
+              "notHumans",
+              "roomLeft",
+              "outstrip",
+              "sustain",
+              "enough",
+              "shortLag"
+            ]
+          },
+          "all": {
+            "grants": [
+              "arms",
+              "bigRuns",
+              "billions",
+              "biology",
+              "biologyGap",
+              "bradbury",
+              "cheapGains",
+              "cheaper",
+              "code",
+              "conquests",
+              "continued",
+              "coordinate",
+              "data",
+              "dismissed",
+              "early",
+              "efficiencyTrend",
+              "experience",
+              "familiar",
+              "firstTry",
+              "fixed",
+              "flash",
+              "flops",
+              "friction",
+              "harder",
+              "hardware",
+              "headcount",
+              "history",
+              "humanRate",
+              "incentives",
+              "initial",
+              "internal",
+              "knowledge",
+              "labor",
+              "lag",
+              "larger",
+              "models",
+              "near",
+              "novel",
+              "onboard",
+              "otherGains",
+              "partial",
+              "physical",
+              "precedent",
+              "price",
+              "proto",
+              "quality",
+              "remote",
+              "rental",
+              "rival",
+              "sameScale",
+              "savings",
+              "scaling",
+              "scarce",
+              "scientists",
+              "selfPlay",
+              "shortRuns",
+              "simpleWins",
+              "sizeLaw",
+              "smallTests",
+              "sustained",
+              "talent",
+              "tasks",
+              "testBudget",
+              "tiling",
+              "topics",
+              "training",
+              "transfer",
+              "trend",
+              "triage",
+              "uneven",
+              "variation",
+              "virtual",
+              "waste"
+            ],
+            "status": "conditional",
+            "objections": [
+              "localOnly",
+              "briefTail",
+              "useBetter",
+              "qualityControl",
+              "wrongField",
+              "labContext",
+              "notHumans",
+              "compareLabs",
+              "bankWins",
+              "spendWins",
+              "roomLeft",
+              "outstrip",
+              "sustain",
+              "enough",
+              "shortLag",
+              "resistance"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "arms",
+              "bigRuns",
+              "billions",
+              "biology",
+              "biologyGap",
+              "bradbury",
+              "cheapGains",
+              "cheaper",
+              "code",
+              "conquests",
+              "continued",
+              "coordinate",
+              "data",
+              "dismissed",
+              "early",
+              "efficiencyTrend",
+              "experience",
+              "familiar",
+              "firstTry",
+              "fixed",
+              "flash",
+              "flops",
+              "friction",
+              "harder",
+              "hardware",
+              "headcount",
+              "history",
+              "humanRate",
+              "incentives",
+              "initial",
+              "internal",
+              "knowledge",
+              "labor",
+              "lag",
+              "larger",
+              "models",
+              "near",
+              "novel",
+              "onboard",
+              "otherGains",
+              "partial",
+              "physical",
+              "precedent",
+              "price",
+              "proto",
+              "quality",
+              "remote",
+              "rental",
+              "rival",
+              "sameScale",
+              "savings",
+              "scaling",
+              "scarce",
+              "scientists",
+              "selfPlay",
+              "shortRuns",
+              "simpleWins",
+              "sizeLaw",
+              "smallTests",
+              "sustained",
+              "talent",
+              "tasks",
+              "testBudget",
+              "tiling",
+              "topics",
+              "training",
+              "transfer",
+              "trend",
+              "triage",
+              "uneven",
+              "variation",
+              "virtual",
+              "waste"
+            ],
+            "status": "conditional",
+            "objections": [
+              "localOnly",
+              "briefTail",
+              "useBetter",
+              "qualityControl",
+              "wrongField",
+              "labContext",
+              "notHumans",
+              "compareLabs",
+              "bankWins",
+              "spendWins",
+              "roomLeft",
+              "outstrip",
+              "sustain",
+              "enough",
+              "shortLag",
+              "resistance"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "early",
+          "scientists"
+        ],
+        "path": {
+          "claims": [
+            "confront",
+            "early",
+            "possible",
+            "power",
+            "scientists"
+          ],
+          "steps": [
+            "cognitiveLead",
+            "expertCase",
+            "risk"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "cognitiveLead",
+          "expertCase",
+          "risk"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "e744862174a04e22da067e0fdf86a1de867648ab57306565bafe1eb6f6731a21",
+          "answer_sha256": "bb48027f22633bf2d6f3f22d0c31a799ab6c0857922c89fa3c37d5eab64ddc97"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "stakes"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "scaleAnalogy",
+              "stakes"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "stakes"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder",
+              "historicalEffort",
+              "sustained"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ]
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder",
+              "moreCycles"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "moreCycles",
+              "stakes",
+              "tenfold"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that we must confront the possibility of superintelligence because millions of automated researchers could compress a decade of algorithmic progress into a year, and the resulting systems could transform industry and warfare while leaving little time to retain control. A slower transition could also warrant concern, so I treat experimental limits, incomplete automation and diminishing returns as challenges to particular acceleration estimates and distinguish them from the robotics objection to rapid industrial change.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "trend",
+              "scaleAnalogy",
+              "stakes"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "effort",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "effort": "unsupported",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "limited": "conditional",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "limited": "conditional",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "tenfold": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "harder": "conditional",
+              "limited": "unsupported",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "tenfold": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder",
+              "historicalEffort",
+              "sustained"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "stakes",
+              "tenfold"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "unsupported",
+              "effort": "unsupported",
+              "harder": "conditional",
+              "historicalEffort": "unsupported",
+              "limited": "conditional",
+              "scaleAnalogy": "unsupported",
+              "stakes": "unsupported",
+              "sustained": "unsupported",
+              "tenfold": "unsupported",
+              "trend": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "effort",
+              "advantages",
+              "trend",
+              "scaleAnalogy",
+              "stakes",
+              "limited",
+              "tenfold",
+              "harder",
+              "moreCycles"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "advantages",
+              "effort",
+              "limited",
+              "moreCycles",
+              "stakes",
+              "tenfold"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "advantages": "conditional",
+              "effort": "conditional",
+              "harder": "conditional",
+              "limited": "conditional",
+              "moreCycles": "unsupported",
+              "scaleAnalogy": "conditional",
+              "stakes": "unsupported",
+              "tenfold": "conditional",
+              "trend": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "confront",
+      "counts": {
+        "claims": 167,
+        "steps": 117,
+        "objections": 29,
+        "stated": 160,
+        "explicit_rules": 2,
+        "modality": 42
+      },
+      "location": {
+        "unique": 159,
+        "ambiguous": 1,
+        "reconstructed": 7
+      },
+      "flagged": {
+        "noCeilingAtMan": [
+          {
+            "field": "quote",
+            "severity": "review",
+            "reason": "Supply a prefix or suffix to select one occurrence."
+          }
+        ],
+        "wetLabs": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "transfer": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "copies": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "tradeoff": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "collaborate": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "advantages": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "limited": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "labLead": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "bradbury": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "adjusted": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "cheapTests": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "trainingTime": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "shortenRuns": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "delay": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "room": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "historicalGain": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "feedback": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "boundedEnough": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "rd": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "speculative": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "ordinaryAGI": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "smallFraction": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "Check the wording of the retained condition."
+          }
+        ],
+        "pastLabor": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "cancelCost": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "confront",
+        "unreviewed": "unsupported",
+        "roots": [
+          "academicPuzzle",
+          "adaptive",
+          "adjusted",
+          "apiPrice",
+          "billions",
+          "bombScale",
+          "brain",
+          "catchUp",
+          "code",
+          "collaborate",
+          "colleagues",
+          "constrainedLabor",
+          "cunning",
+          "dismissed",
+          "earlyEdge",
+          "efficiencyTrend",
+          "feedbackCompute",
+          "fixedCompute",
+          "flash",
+          "friction",
+          "go",
+          "gpuPrice",
+          "harder",
+          "hardware",
+          "historicalEffort",
+          "humanRate",
+          "inferenceFleet",
+          "insideInfo",
+          "labComparison",
+          "labLead",
+          "memory",
+          "militaryTech",
+          "modelEvidence",
+          "nearBomb",
+          "needCompute",
+          "noData",
+          "novelty",
+          "ordinaryAGI",
+          "otherSavings",
+          "otherTopics",
+          "parallel",
+          "partial",
+          "pastLabor",
+          "pattern",
+          "peers",
+          "physicalBound",
+          "policyLag",
+          "priceHistory",
+          "priorSavings",
+          "radfords",
+          "remoteWorkers",
+          "replicate",
+          "researchLoop",
+          "robotBrake",
+          "robotDifficulty",
+          "scaleAnalogy",
+          "seniorView",
+          "shortRun",
+          "shortenRuns",
+          "simpleWins",
+          "skipValidation",
+          "smallTests",
+          "speculative",
+          "startingSpeed",
+          "steady",
+          "sustained",
+          "testBudget",
+          "tiling",
+          "trainingFleet",
+          "trainingTime",
+          "transfer",
+          "trend",
+          "uneven",
+          "unhobbling",
+          "virtual",
+          "wetLabs"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "advantages",
+          "analogy",
+          "apiPrice",
+          "automatable",
+          "beyond",
+          "billions",
+          "bombScale",
+          "breadth",
+          "briefDelay",
+          "catchUp",
+          "code",
+          "cognition",
+          "collaborate",
+          "compression",
+          "confront",
+          "constrainedLabor",
+          "control",
+          "copies",
+          "cunning",
+          "delay",
+          "earlyEdge",
+          "efficiencyTrend",
+          "effort",
+          "equivalents",
+          "factories",
+          "factoryGrowth",
+          "fastGDP",
+          "fasterFew",
+          "fasterMany",
+          "fasterModels",
+          "feedbackCompute",
+          "feedbackStart",
+          "fiveInYear",
+          "flash",
+          "fleet",
+          "go",
+          "gpuPrice",
+          "handoff",
+          "hardware",
+          "humanRate",
+          "immediate",
+          "industry",
+          "inferenceFleet",
+          "intuition",
+          "littleTime",
+          "memory",
+          "military",
+          "militaryTech",
+          "mlProblem",
+          "moreCycles",
+          "newScience",
+          "noCeilingAtMan",
+          "noData",
+          "novelty",
+          "offset",
+          "openSectors",
+          "ordinaryAGI",
+          "otherSavings",
+          "partial",
+          "pastLabor",
+          "pattern",
+          "phased",
+          "policyLag",
+          "possible",
+          "priceHistory",
+          "qualitative",
+          "radfords",
+          "rapid",
+          "rd",
+          "regime",
+          "reinvest",
+          "remoteWorkers",
+          "replicate",
+          "researchLoop",
+          "reserved",
+          "scaleAnalogy",
+          "science",
+          "seize",
+          "seniorView",
+          "simpleWins",
+          "smallFraction",
+          "solveRobots",
+          "spread",
+          "stablePrice",
+          "stakes",
+          "startingSpeed",
+          "steady",
+          "superBomb",
+          "tail",
+          "takeoff",
+          "tiling",
+          "tokens",
+          "tradeoff",
+          "trainingFleet",
+          "transfer",
+          "trend",
+          "uneven",
+          "urgent",
+          "virtual",
+          "volatility",
+          "withinReach"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "apiPrice",
+              "billions",
+              "bombScale",
+              "catchUp",
+              "code",
+              "collaborate",
+              "constrainedLabor",
+              "cunning",
+              "earlyEdge",
+              "efficiencyTrend",
+              "feedbackCompute",
+              "flash",
+              "go",
+              "gpuPrice",
+              "hardware",
+              "humanRate",
+              "inferenceFleet",
+              "memory",
+              "militaryTech",
+              "noData",
+              "novelty",
+              "ordinaryAGI",
+              "otherSavings",
+              "partial",
+              "pastLabor",
+              "pattern",
+              "policyLag",
+              "priceHistory",
+              "radfords",
+              "remoteWorkers",
+              "replicate",
+              "researchLoop",
+              "scaleAnalogy",
+              "seniorView",
+              "simpleWins",
+              "startingSpeed",
+              "steady",
+              "tiling",
+              "trainingFleet",
+              "transfer",
+              "trend",
+              "uneven",
+              "virtual"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scope",
+              "differentWorkers",
+              "supervised",
+              "headroom",
+              "finiteSurge",
+              "robotReply",
+              "expertReply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "academicPuzzle",
+              "adaptive",
+              "adjusted",
+              "apiPrice",
+              "billions",
+              "bombScale",
+              "brain",
+              "catchUp",
+              "code",
+              "collaborate",
+              "colleagues",
+              "constrainedLabor",
+              "cunning",
+              "dismissed",
+              "earlyEdge",
+              "efficiencyTrend",
+              "feedbackCompute",
+              "fixedCompute",
+              "flash",
+              "friction",
+              "go",
+              "gpuPrice",
+              "harder",
+              "hardware",
+              "historicalEffort",
+              "humanRate",
+              "inferenceFleet",
+              "insideInfo",
+              "labComparison",
+              "labLead",
+              "memory",
+              "militaryTech",
+              "modelEvidence",
+              "nearBomb",
+              "needCompute",
+              "noData",
+              "novelty",
+              "ordinaryAGI",
+              "otherSavings",
+              "otherTopics",
+              "parallel",
+              "partial",
+              "pastLabor",
+              "pattern",
+              "peers",
+              "physicalBound",
+              "policyLag",
+              "priceHistory",
+              "priorSavings",
+              "radfords",
+              "remoteWorkers",
+              "replicate",
+              "researchLoop",
+              "robotBrake",
+              "robotDifficulty",
+              "scaleAnalogy",
+              "seniorView",
+              "shortRun",
+              "shortenRuns",
+              "simpleWins",
+              "skipValidation",
+              "smallTests",
+              "speculative",
+              "startingSpeed",
+              "steady",
+              "sustained",
+              "testBudget",
+              "tiling",
+              "trainingFleet",
+              "trainingTime",
+              "transfer",
+              "trend",
+              "uneven",
+              "unhobbling",
+              "virtual",
+              "wetLabs"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scope",
+              "computeReply",
+              "sizeReply",
+              "topicReply",
+              "trainingReply",
+              "differentWorkers",
+              "otherLab",
+              "fewerRuns",
+              "shorter",
+              "supervised",
+              "headroom",
+              "sufficient",
+              "renewal",
+              "finiteSurge",
+              "robotReply",
+              "socialLimits",
+              "precedent",
+              "expertReply"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "academicPuzzle",
+              "adaptive",
+              "adjusted",
+              "apiPrice",
+              "billions",
+              "bombScale",
+              "brain",
+              "catchUp",
+              "code",
+              "collaborate",
+              "colleagues",
+              "constrainedLabor",
+              "cunning",
+              "dismissed",
+              "earlyEdge",
+              "efficiencyTrend",
+              "feedbackCompute",
+              "fixedCompute",
+              "flash",
+              "friction",
+              "go",
+              "gpuPrice",
+              "harder",
+              "hardware",
+              "historicalEffort",
+              "humanRate",
+              "inferenceFleet",
+              "insideInfo",
+              "labComparison",
+              "labLead",
+              "memory",
+              "militaryTech",
+              "modelEvidence",
+              "nearBomb",
+              "needCompute",
+              "noData",
+              "novelty",
+              "ordinaryAGI",
+              "otherSavings",
+              "otherTopics",
+              "parallel",
+              "partial",
+              "pastLabor",
+              "pattern",
+              "peers",
+              "physicalBound",
+              "policyLag",
+              "priceHistory",
+              "priorSavings",
+              "radfords",
+              "remoteWorkers",
+              "replicate",
+              "researchLoop",
+              "robotBrake",
+              "robotDifficulty",
+              "scaleAnalogy",
+              "seniorView",
+              "shortRun",
+              "shortenRuns",
+              "simpleWins",
+              "skipValidation",
+              "smallTests",
+              "speculative",
+              "startingSpeed",
+              "steady",
+              "sustained",
+              "testBudget",
+              "tiling",
+              "trainingFleet",
+              "trainingTime",
+              "transfer",
+              "trend",
+              "uneven",
+              "unhobbling",
+              "virtual",
+              "wetLabs"
+            ],
+            "status": "conditional",
+            "objections": [
+              "scope",
+              "computeReply",
+              "sizeReply",
+              "topicReply",
+              "trainingReply",
+              "differentWorkers",
+              "otherLab",
+              "fewerRuns",
+              "shorter",
+              "supervised",
+              "headroom",
+              "sufficient",
+              "renewal",
+              "finiteSurge",
+              "robotReply",
+              "socialLimits",
+              "precedent",
+              "expertReply"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "cunning",
+          "earlyEdge",
+          "seniorView"
+        ],
+        "path": {
+          "claims": [
+            "confront",
+            "cunning",
+            "earlyEdge",
+            "possible",
+            "seize",
+            "seniorView",
+            "stakes"
+          ],
+          "steps": [
+            "capture",
+            "cognitiveThreat",
+            "takeSeriously",
+            "testimony"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "capture",
+          "cognitiveThreat",
+          "takeSeriously",
+          "testimony"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "ae4dad6bcf766d2e9da213fc6d6474a2a7e8eca6cd2d7fce6d64299c6c732dd4",
+          "answer_sha256": "5c92ed7a2e92f04410c414419676a79e51e99666526ee457e611c1cbe4226edd"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "80b3f1b85e27457a6eb6fbe5468cc9637038ae8f5342a49740b7de3d165fdfbd",
+          "answer_sha256": "94d692413f113f8ac44a210c62cc9fb70b4d3491795512aaaadcfafb8316b2c1"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "c109d",
+      "counts": {
+        "claims": 306,
+        "steps": 249,
+        "objections": 37,
+        "stated": 305,
+        "explicit_rules": 2,
+        "modality": 2
+      },
+      "location": {
+        "ambiguous": 1,
+        "unique": 304,
+        "reconstructed": 1
+      },
+      "flagged": {
+        "c2a": [
+          {
+            "field": "quote",
+            "severity": "review",
+            "reason": "Supply a prefix or suffix to select one occurrence."
+          }
+        ],
+        "c6a": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c7b": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c19d": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c23a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c25a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c26a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c27a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c29d": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          }
+        ],
+        "c31b": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c35a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "c37d": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "Check the wording of the retained condition."
+          }
+        ],
+        "c51a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "c51e": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c58c": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c59a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c62c": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c64a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c72a": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c73a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c75a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "c77a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c78a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c80d": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c83a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c86a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c88c": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c89a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c90b": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c100a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c105c": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "c106a": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "c109b": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c122d": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c128a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          }
+        ],
+        "c135a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c140a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c143a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c144a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c148e": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c149b": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c152b": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c154b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c155a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c156a": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c158a": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "accept",
+        "account",
+        "again",
+        "alien",
+        "alignment",
+        "amplify",
+        "analogue",
+        "analogy",
+        "bio",
+        "bomb",
+        "broader",
+        "c109b",
+        "c10b",
+        "c111a",
+        "c112a",
+        "c113a",
+        "c113b",
+        "c113c",
+        "c114a",
+        "c114b",
+        "c114d",
+        "c114e",
+        "c114f",
+        "c114g",
+        "c115a",
+        "c116b",
+        "c117b",
+        "c117c",
+        "c118b",
+        "c119a",
+        "c119b",
+        "c11b",
+        "c120b",
+        "c121b",
+        "c121c",
+        "c121d",
+        "c122b",
+        "c122d",
+        "c122f",
+        "c122g",
+        "c123b",
+        "c123c",
+        "c123d",
+        "c123e",
+        "c123f",
+        "c123g",
+        "c128a",
+        "c12a",
+        "c12b",
+        "c133a",
+        "c133b",
+        "c134b",
+        "c134c",
+        "c134d",
+        "c134e",
+        "c135a",
+        "c135b",
+        "c135c",
+        "c135d",
+        "c135e",
+        "c135f",
+        "c137a",
+        "c138a",
+        "c138b",
+        "c139a",
+        "c139b",
+        "c139c",
+        "c13c",
+        "c140a",
+        "c140b",
+        "c141a",
+        "c143a",
+        "c144a",
+        "c144b",
+        "c144c",
+        "c145a",
+        "c145c",
+        "c145d",
+        "c145e",
+        "c145f",
+        "c145g",
+        "c146a",
+        "c147a",
+        "c148a",
+        "c148b",
+        "c148c",
+        "c148d",
+        "c148e",
+        "c148f",
+        "c148g",
+        "c148h",
+        "c148i",
+        "c149b",
+        "c149c",
+        "c149e",
+        "c150a",
+        "c152b",
+        "c152c",
+        "c152d",
+        "c156a",
+        "c156b",
+        "c158a",
+        "c158c",
+        "c163a",
+        "c164b",
+        "c164c",
+        "c17d",
+        "c19a",
+        "c19b",
+        "c19c",
+        "c19d",
+        "c20a",
+        "c21c",
+        "c24a",
+        "c24b",
+        "c26a",
+        "c29b",
+        "c29d",
+        "c2a",
+        "c2d",
+        "c31a",
+        "c3a",
+        "c3b",
+        "c3c",
+        "c50a",
+        "c6a",
+        "c6b",
+        "c6c",
+        "c74a",
+        "c78a",
+        "c78b",
+        "c78c",
+        "c7a",
+        "c7b",
+        "c7c",
+        "c80d",
+        "c88c",
+        "c8a",
+        "c8b",
+        "c93b",
+        "c97a",
+        "c97b",
+        "c98a",
+        "c99b",
+        "c9a",
+        "capital",
+        "century",
+        "change",
+        "chief",
+        "code",
+        "cognitive",
+        "complement",
+        "compressed",
+        "confront",
+        "conquest",
+        "consider",
+        "control",
+        "crisis",
+        "cyber",
+        "daily",
+        "danger",
+        "delay",
+        "delay2",
+        "design",
+        "desk",
+        "difficulty",
+        "discrete",
+        "economics",
+        "edge2",
+        "empire",
+        "experts",
+        "extend",
+        "factory",
+        "faster",
+        "feedback",
+        "fields",
+        "go",
+        "govern",
+        "haircut",
+        "handoff",
+        "hardware",
+        "historian",
+        "impact",
+        "importance",
+        "industry",
+        "initialbot",
+        "jumpy",
+        "labs",
+        "last",
+        "leap",
+        "many",
+        "master",
+        "math",
+        "military",
+        "narrow",
+        "novel",
+        "novel2",
+        "nuclear",
+        "obvious",
+        "only",
+        "physical",
+        "physics",
+        "possible",
+        "power",
+        "qual",
+        "quant",
+        "rapid",
+        "rates",
+        "record",
+        "recur",
+        "regime",
+        "revolution",
+        "risk",
+        "robot",
+        "robotml",
+        "robots",
+        "runup",
+        "scarce",
+        "science",
+        "secrecy",
+        "sector",
+        "seizure",
+        "shift",
+        "skeptic",
+        "solve",
+        "soon",
+        "soon2",
+        "speed",
+        "stakes",
+        "start",
+        "super",
+        "trade",
+        "trend",
+        "us",
+        "virtual",
+        "warning",
+        "warning2",
+        "weapons",
+        "web",
+        "weight"
+      ],
+      "stress": {
+        "target": "c109d",
+        "unreviewed": "unsupported",
+        "roots": [
+          "c101b",
+          "c103d",
+          "c105c",
+          "c106d",
+          "c108a",
+          "c108b",
+          "c10b",
+          "c113b",
+          "c114b",
+          "c115a",
+          "c116b",
+          "c117b",
+          "c118b",
+          "c122f",
+          "c123e",
+          "c123f",
+          "c128a",
+          "c12a",
+          "c135c",
+          "c135d",
+          "c138b",
+          "c139b",
+          "c139c",
+          "c140a",
+          "c143a",
+          "c144a",
+          "c148b",
+          "c148c",
+          "c148d",
+          "c148e",
+          "c148h",
+          "c148i",
+          "c149b",
+          "c149c",
+          "c150a",
+          "c151a",
+          "c151b",
+          "c152b",
+          "c153a",
+          "c153b",
+          "c154b",
+          "c154c",
+          "c155a",
+          "c155b",
+          "c156a",
+          "c157a",
+          "c157b",
+          "c158c",
+          "c159a",
+          "c159b",
+          "c160a",
+          "c160b",
+          "c161a",
+          "c163a",
+          "c164b",
+          "c19c",
+          "c19d",
+          "c20b",
+          "c21a",
+          "c22c",
+          "c22d",
+          "c23b",
+          "c23c",
+          "c24b",
+          "c27a",
+          "c29c",
+          "c31a",
+          "c32a",
+          "c33a",
+          "c34b",
+          "c34c",
+          "c35a",
+          "c38b",
+          "c3a",
+          "c43a",
+          "c43d",
+          "c51b",
+          "c51c",
+          "c51d",
+          "c52a",
+          "c53a",
+          "c54b",
+          "c54d",
+          "c54e",
+          "c54f",
+          "c55b",
+          "c55d",
+          "c57a",
+          "c58b",
+          "c58c",
+          "c62b",
+          "c64a",
+          "c65b",
+          "c67a",
+          "c69a",
+          "c6a",
+          "c71a",
+          "c71b",
+          "c73a",
+          "c74b",
+          "c75a",
+          "c77a",
+          "c78b",
+          "c78d",
+          "c7a",
+          "c7b",
+          "c7c",
+          "c80a",
+          "c88b",
+          "c88c",
+          "c90b",
+          "c90c",
+          "c90d",
+          "c90e",
+          "c91b",
+          "c91c",
+          "c91d",
+          "c93b",
+          "c93c",
+          "c97a",
+          "c97b",
+          "cscale"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "c100a",
+          "c101a",
+          "c101b",
+          "c102a",
+          "c103a",
+          "c103b",
+          "c103d",
+          "c105b",
+          "c105c",
+          "c106a",
+          "c106c",
+          "c106d",
+          "c107a",
+          "c108a",
+          "c108b",
+          "c109a",
+          "c109c",
+          "c109d",
+          "c13d",
+          "c151a",
+          "c151b",
+          "c153a",
+          "c153b",
+          "c154b",
+          "c154c",
+          "c154d",
+          "c155a",
+          "c155b",
+          "c155c",
+          "c157a",
+          "c157b",
+          "c157c",
+          "c157d",
+          "c157e",
+          "c157f",
+          "c159a",
+          "c159b",
+          "c159c",
+          "c15a",
+          "c15b",
+          "c160a",
+          "c160b",
+          "c161a",
+          "c20b",
+          "c20c",
+          "c20d",
+          "c21a",
+          "c21b",
+          "c22b",
+          "c22c",
+          "c22d",
+          "c23a",
+          "c23b",
+          "c23c",
+          "c25a",
+          "c27a",
+          "c27b",
+          "c27c",
+          "c28a",
+          "c28b",
+          "c28c",
+          "c29c",
+          "c2b",
+          "c30b",
+          "c31b",
+          "c32a",
+          "c32b",
+          "c33a",
+          "c33b",
+          "c34a",
+          "c34b",
+          "c34c",
+          "c35a",
+          "c36a",
+          "c37b",
+          "c37c",
+          "c37d",
+          "c38b",
+          "c39a",
+          "c41a",
+          "c43a",
+          "c43b",
+          "c43d",
+          "c44b",
+          "c44c",
+          "c45c",
+          "c49a",
+          "c49b",
+          "c50c",
+          "c51a",
+          "c51b",
+          "c51c",
+          "c51d",
+          "c51e",
+          "c52a",
+          "c53a",
+          "c53c",
+          "c54a",
+          "c54b",
+          "c54c",
+          "c54d",
+          "c54e",
+          "c54f",
+          "c55a",
+          "c55b",
+          "c55d",
+          "c57a",
+          "c57b",
+          "c57c",
+          "c58a",
+          "c58b",
+          "c58c",
+          "c59a",
+          "c59b",
+          "c62b",
+          "c62c",
+          "c68a",
+          "c70a",
+          "c71a",
+          "c71b",
+          "c71c",
+          "c72a",
+          "c72c",
+          "c73a",
+          "c77a",
+          "c78d",
+          "c79a",
+          "c80a",
+          "c80b",
+          "c80c",
+          "c81a",
+          "c82a",
+          "c83a",
+          "c83b",
+          "c84a",
+          "c84b",
+          "c84c",
+          "c85a",
+          "c86a",
+          "c89a",
+          "c90a",
+          "c90b",
+          "c90c",
+          "c90d",
+          "c90e",
+          "c91a",
+          "c91b",
+          "c91c",
+          "c91d",
+          "c93c",
+          "c93d",
+          "cscale"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "c101b",
+              "c103d",
+              "c105c",
+              "c106d",
+              "c108a",
+              "c108b",
+              "c151a",
+              "c151b",
+              "c153a",
+              "c153b",
+              "c154b",
+              "c154c",
+              "c155a",
+              "c155b",
+              "c157a",
+              "c157b",
+              "c159a",
+              "c159b",
+              "c160a",
+              "c160b",
+              "c161a",
+              "c20b",
+              "c21a",
+              "c22c",
+              "c22d",
+              "c23b",
+              "c23c",
+              "c27a",
+              "c29c",
+              "c32a",
+              "c33a",
+              "c34b",
+              "c34c",
+              "c35a",
+              "c38b",
+              "c43a",
+              "c43d",
+              "c51b",
+              "c51c",
+              "c51d",
+              "c52a",
+              "c53a",
+              "c54b",
+              "c54d",
+              "c54e",
+              "c54f",
+              "c55b",
+              "c55d",
+              "c57a",
+              "c58b",
+              "c58c",
+              "c62b",
+              "c71a",
+              "c71b",
+              "c73a",
+              "c77a",
+              "c78d",
+              "c80a",
+              "c90b",
+              "c90c",
+              "c90d",
+              "c90e",
+              "c91b",
+              "c91c",
+              "c91d",
+              "c93c",
+              "cscale"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o2",
+              "o9",
+              "o10",
+              "o12",
+              "o13",
+              "o16",
+              "o17",
+              "o18",
+              "o22",
+              "o23",
+              "o24",
+              "o25",
+              "o34"
+            ]
+          },
+          "all": {
+            "grants": [
+              "c101b",
+              "c103d",
+              "c105c",
+              "c106d",
+              "c108a",
+              "c108b",
+              "c10b",
+              "c113b",
+              "c114b",
+              "c115a",
+              "c116b",
+              "c117b",
+              "c118b",
+              "c122f",
+              "c123e",
+              "c123f",
+              "c128a",
+              "c12a",
+              "c135c",
+              "c135d",
+              "c138b",
+              "c139b",
+              "c139c",
+              "c140a",
+              "c143a",
+              "c144a",
+              "c148b",
+              "c148c",
+              "c148d",
+              "c148e",
+              "c148h",
+              "c148i",
+              "c149b",
+              "c149c",
+              "c150a",
+              "c151a",
+              "c151b",
+              "c152b",
+              "c153a",
+              "c153b",
+              "c154b",
+              "c154c",
+              "c155a",
+              "c155b",
+              "c156a",
+              "c157a",
+              "c157b",
+              "c158c",
+              "c159a",
+              "c159b",
+              "c160a",
+              "c160b",
+              "c161a",
+              "c163a",
+              "c164b",
+              "c19c",
+              "c19d",
+              "c20b",
+              "c21a",
+              "c22c",
+              "c22d",
+              "c23b",
+              "c23c",
+              "c24b",
+              "c27a",
+              "c29c",
+              "c31a",
+              "c32a",
+              "c33a",
+              "c34b",
+              "c34c",
+              "c35a",
+              "c38b",
+              "c3a",
+              "c43a",
+              "c43d",
+              "c51b",
+              "c51c",
+              "c51d",
+              "c52a",
+              "c53a",
+              "c54b",
+              "c54d",
+              "c54e",
+              "c54f",
+              "c55b",
+              "c55d",
+              "c57a",
+              "c58b",
+              "c58c",
+              "c62b",
+              "c64a",
+              "c65b",
+              "c67a",
+              "c69a",
+              "c6a",
+              "c71a",
+              "c71b",
+              "c73a",
+              "c74b",
+              "c75a",
+              "c77a",
+              "c78b",
+              "c78d",
+              "c7a",
+              "c7b",
+              "c7c",
+              "c80a",
+              "c88b",
+              "c88c",
+              "c90b",
+              "c90c",
+              "c90d",
+              "c90e",
+              "c91b",
+              "c91c",
+              "c91d",
+              "c93b",
+              "c93c",
+              "c97a",
+              "c97b",
+              "cscale"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o1",
+              "o2",
+              "o5",
+              "o6",
+              "o7",
+              "o8",
+              "o9",
+              "o10",
+              "o11",
+              "o12",
+              "o13",
+              "o14",
+              "o15",
+              "o16",
+              "o17",
+              "o18",
+              "o19",
+              "o22",
+              "o23",
+              "o24",
+              "o25",
+              "o26",
+              "o29",
+              "o30",
+              "o32",
+              "o33",
+              "o34",
+              "o36",
+              "o37"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "c101b",
+              "c103d",
+              "c105c",
+              "c106d",
+              "c108a",
+              "c108b",
+              "c10b",
+              "c113b",
+              "c114b",
+              "c115a",
+              "c116b",
+              "c117b",
+              "c118b",
+              "c122f",
+              "c123e",
+              "c123f",
+              "c128a",
+              "c12a",
+              "c135c",
+              "c135d",
+              "c138b",
+              "c139b",
+              "c139c",
+              "c140a",
+              "c143a",
+              "c144a",
+              "c148b",
+              "c148c",
+              "c148d",
+              "c148e",
+              "c148h",
+              "c148i",
+              "c149b",
+              "c149c",
+              "c150a",
+              "c151a",
+              "c151b",
+              "c152b",
+              "c153a",
+              "c153b",
+              "c154b",
+              "c154c",
+              "c155a",
+              "c155b",
+              "c156a",
+              "c157a",
+              "c157b",
+              "c158c",
+              "c159a",
+              "c159b",
+              "c160a",
+              "c160b",
+              "c161a",
+              "c163a",
+              "c164b",
+              "c19c",
+              "c19d",
+              "c20b",
+              "c21a",
+              "c22c",
+              "c22d",
+              "c23b",
+              "c23c",
+              "c24b",
+              "c27a",
+              "c29c",
+              "c31a",
+              "c32a",
+              "c33a",
+              "c34b",
+              "c34c",
+              "c35a",
+              "c38b",
+              "c3a",
+              "c43a",
+              "c43d",
+              "c51b",
+              "c51c",
+              "c51d",
+              "c52a",
+              "c53a",
+              "c54b",
+              "c54d",
+              "c54e",
+              "c54f",
+              "c55b",
+              "c55d",
+              "c57a",
+              "c58b",
+              "c58c",
+              "c62b",
+              "c64a",
+              "c65b",
+              "c67a",
+              "c69a",
+              "c6a",
+              "c71a",
+              "c71b",
+              "c73a",
+              "c74b",
+              "c75a",
+              "c77a",
+              "c78b",
+              "c78d",
+              "c7a",
+              "c7b",
+              "c7c",
+              "c80a",
+              "c88b",
+              "c88c",
+              "c90b",
+              "c90c",
+              "c90d",
+              "c90e",
+              "c91b",
+              "c91c",
+              "c91d",
+              "c93b",
+              "c93c",
+              "c97a",
+              "c97b"
+            ],
+            "status": "unsupported",
+            "objections": [
+              "o1",
+              "o2",
+              "o5",
+              "o6",
+              "o7",
+              "o8",
+              "o9",
+              "o10",
+              "o11",
+              "o12",
+              "o13",
+              "o14",
+              "o15",
+              "o16",
+              "o17",
+              "o18",
+              "o19",
+              "o22",
+              "o23",
+              "o24",
+              "o25",
+              "o26",
+              "o29",
+              "o30",
+              "o32",
+              "o33",
+              "o34",
+              "o36",
+              "o37"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "c108a",
+          "c38b",
+          "c43a",
+          "c43d",
+          "c78d",
+          "cscale"
+        ],
+        "path": {
+          "claims": [
+            "c107a",
+            "c108a",
+            "c109d",
+            "c38b",
+            "c43a",
+            "c43d",
+            "c49a",
+            "c50c",
+            "c59b",
+            "c78d",
+            "cscale"
+          ],
+          "steps": [
+            "factors",
+            "models",
+            "pace",
+            "variation",
+            "window"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "c38b",
+            "c43a",
+            "c78d",
+            "cscale"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "factors",
+          "models",
+          "pace",
+          "variation",
+          "window"
+        ],
+        "critical_across_roots": [
+          "factors",
+          "pace"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "ce4049f0c356891ff654af4458cbabe14a6f512adcf37a42ec6ac1d44d7e367c",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "A: ambiguous occurrence for noCeiling",
+        "B: ambiguous occurrence for noStop",
+        "C: ambiguous occurrence for noCeilingAtMan"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 140,
+          "right": 151,
+          "common": 126,
+          "union": 165
+        },
+        "arcs": {
+          "left": 163,
+          "right": 183,
+          "common": 94,
+          "union": 252
+        },
+        "groups": {
+          "left": 99,
+          "right": 108,
+          "common": 41,
+          "union": 166
+        },
+        "shared_endpoints": {
+          "left": 121,
+          "right": 121,
+          "common": 94,
+          "union": 148
+        },
+        "same_thesis_span": true
+      },
+      "A/C": {
+        "spans": {
+          "left": 140,
+          "right": 159,
+          "common": 130,
+          "union": 169
+        },
+        "arcs": {
+          "left": 163,
+          "right": 178,
+          "common": 107,
+          "union": 234
+        },
+        "groups": {
+          "left": 99,
+          "right": 107,
+          "common": 44,
+          "union": 162
+        },
+        "shared_endpoints": {
+          "left": 138,
+          "right": 126,
+          "common": 107,
+          "union": 157
+        },
+        "same_thesis_span": true
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 140,
+          "right": 304,
+          "common": 130,
+          "union": 314
+        },
+        "arcs": {
+          "left": 163,
+          "right": 422,
+          "common": 85,
+          "union": 500
+        },
+        "groups": {
+          "left": 99,
+          "right": 242,
+          "common": 28,
+          "union": 313
+        },
+        "shared_endpoints": {
+          "left": 136,
+          "right": 125,
+          "common": 85,
+          "union": 176
+        },
+        "same_thesis_span": false
+      },
+      "B/C": {
+        "spans": {
+          "left": 151,
+          "right": 159,
+          "common": 131,
+          "union": 179
+        },
+        "arcs": {
+          "left": 183,
+          "right": 178,
+          "common": 101,
+          "union": 260
+        },
+        "groups": {
+          "left": 108,
+          "right": 107,
+          "common": 40,
+          "union": 175
+        },
+        "shared_endpoints": {
+          "left": 132,
+          "right": 125,
+          "common": 101,
+          "union": 156
+        },
+        "same_thesis_span": true
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 151,
+          "right": 304,
+          "common": 140,
+          "union": 315
+        },
+        "arcs": {
+          "left": 183,
+          "right": 422,
+          "common": 88,
+          "union": 517
+        },
+        "groups": {
+          "left": 108,
+          "right": 242,
+          "common": 28,
+          "union": 322
+        },
+        "shared_endpoints": {
+          "left": 145,
+          "right": 145,
+          "common": 88,
+          "union": 202
+        },
+        "same_thesis_span": false
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 159,
+          "right": 304,
+          "common": 148,
+          "union": 315
+        },
+        "arcs": {
+          "left": 178,
+          "right": 422,
+          "common": 92,
+          "union": 508
+        },
+        "groups": {
+          "left": 107,
+          "right": 242,
+          "common": 31,
+          "union": 318
+        },
+        "shared_endpoints": {
+          "left": 149,
+          "right": 152,
+          "common": 92,
+          "union": 209
+        },
+        "same_thesis_span": false
+      }
+    },
+    "rule_changes": [
+      {
+        "warrant_in": "C",
+        "premise_in": "A",
+        "warrant_step": "cancelCost",
+        "premise_step": "costArithmetic",
+        "premise_claim": "scaling",
+        "start": 52444,
+        "end": 52611
+      },
+      {
+        "warrant_in": "C",
+        "premise_in": "dependencies",
+        "warrant_step": "cancelCost",
+        "premise_step": "offset",
+        "premise_claim": "c154b",
+        "start": 52444,
+        "end": 52611
+      }
+    ]
+  }
+}

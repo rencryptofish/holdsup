@@ -1,0 +1,469 @@
+{
+  "arguments": 24,
+  "contrasts": {
+    "previous_M_to_review": {
+      "arguments": 24,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 1789,
+      "clusters_by_genre": {
+        "article": 8,
+        "debate": 8,
+        "essay": 8
+      },
+      "gain_points": -16.17063492063492,
+      "losses": 10,
+      "paired_95_interval_points": [
+        -29.36507936507936,
+        -3.571428571428572
+      ],
+      "ties": 12,
+      "wins": 2
+    },
+    "reading_1_to_review": {
+      "arguments": 24,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 1789,
+      "clusters_by_genre": {
+        "article": 8,
+        "debate": 8,
+        "essay": 8
+      },
+      "gain_points": 0.0,
+      "losses": 0,
+      "paired_95_interval_points": [
+        0.0,
+        0.0
+      ],
+      "ties": 24,
+      "wins": 0
+    },
+    "reading_1_to_same_roots": {
+      "arguments": 24,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 1789,
+      "clusters_by_genre": {
+        "article": 8,
+        "debate": 8,
+        "essay": 8
+      },
+      "gain_points": 0.0,
+      "losses": 0,
+      "paired_95_interval_points": [
+        0.0,
+        0.0
+      ],
+      "ties": 24,
+      "wins": 0
+    },
+    "reading_1_to_shared_roots": {
+      "arguments": 24,
+      "bootstrap_draws": 10000,
+      "bootstrap_seed": 1789,
+      "clusters_by_genre": {
+        "article": 8,
+        "debate": 8,
+        "essay": 8
+      },
+      "gain_points": 0.0,
+      "losses": 0,
+      "paired_95_interval_points": [
+        0.0,
+        0.0
+      ],
+      "ties": 24,
+      "wins": 0
+    }
+  },
+  "decisive": 106,
+  "passes": {
+    "a01": {
+      "previous_M": 6,
+      "reading_1": 6,
+      "reading_2": 6,
+      "reading_3": 6,
+      "review": 6,
+      "same_roots": 6,
+      "shared_roots": 6,
+      "total": 6
+    },
+    "a02": {
+      "previous_M": 4,
+      "reading_1": 1,
+      "reading_2": 1,
+      "reading_3": 0,
+      "review": 1,
+      "same_roots": 1,
+      "shared_roots": 1,
+      "total": 6
+    },
+    "a03": {
+      "previous_M": 3,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 6
+    },
+    "a04": {
+      "previous_M": 1,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 6
+    },
+    "a05": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a06": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a07": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a08": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 6
+    },
+    "a09": {
+      "previous_M": 2,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a10": {
+      "previous_M": 7,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a11": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "a12": {
+      "previous_M": 3,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b01": {
+      "previous_M": 3,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b02": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b03": {
+      "previous_M": 0,
+      "reading_1": 2,
+      "reading_2": 2,
+      "reading_3": 2,
+      "review": 2,
+      "same_roots": 2,
+      "shared_roots": 2,
+      "total": 7
+    },
+    "b04": {
+      "previous_M": 7,
+      "reading_1": 7,
+      "reading_2": 7,
+      "reading_3": 7,
+      "review": 7,
+      "same_roots": 7,
+      "shared_roots": 7,
+      "total": 7
+    },
+    "b05": {
+      "previous_M": 1,
+      "reading_1": 1,
+      "reading_2": 1,
+      "reading_3": 1,
+      "review": 1,
+      "same_roots": 1,
+      "shared_roots": 1,
+      "total": 7
+    },
+    "b06": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b07": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b08": {
+      "previous_M": 0,
+      "reading_1": 5,
+      "reading_2": 5,
+      "reading_3": 5,
+      "review": 5,
+      "same_roots": 5,
+      "shared_roots": 5,
+      "total": 7
+    },
+    "b09": {
+      "previous_M": 2,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b10": {
+      "previous_M": 7,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b11": {
+      "previous_M": 0,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    },
+    "b12": {
+      "previous_M": 2,
+      "reading_1": 0,
+      "reading_2": 0,
+      "reading_3": 0,
+      "review": 0,
+      "same_roots": 0,
+      "shared_roots": 0,
+      "total": 7
+    }
+  },
+  "plan_sha256": "664a7051c93a1fb8749adf6513fd7d6af586e6b9c6a6cbcfd975a02c985510f1",
+  "probes": 163,
+  "readers": {
+    "oracle": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6251743626743627,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 70,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 22,
+      "prediction_revision": "16abd229cc0693993867b3e54ce13e6c4e974f51b9d1539977d63892e361711d",
+      "unassessed": 0.6993865030674846,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    },
+    "previous_M": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.8926722582972583,
+      "conservative_false_support": 0.0875,
+      "correct_verdict_wrong_path": 96,
+      "decisive_correct": 28,
+      "decisive_recall": 0.2641509433962264,
+      "false_acceptances": 14,
+      "false_support": 0.0875,
+      "macro_fidelity": 0.2996031746031746,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 48,
+      "prediction_revision": "60722171c1a6ab1027b7ce7d8a792304b6625369d622ebb7cc4a54544dd26d67",
+      "unassessed": 0.08588957055214724,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.9107142857142857
+    },
+    "reading_1": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6251743626743627,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 70,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 22,
+      "prediction_revision": "16abd229cc0693993867b3e54ce13e6c4e974f51b9d1539977d63892e361711d",
+      "unassessed": 0.6993865030674846,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    },
+    "reading_2": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6117484367484367,
+      "conservative_false_support": 0.11875,
+      "correct_verdict_wrong_path": 79,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 19,
+      "false_support": 0.11875,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 22,
+      "passed": 22,
+      "prediction_revision": "97b3a6d44c9f092f891958a20dd9aec27c3672963cd98e3e82c31a12cac6b388",
+      "unassessed": 0.7055214723926381,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7380952380952381
+    },
+    "reading_3": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6163780663780664,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 79,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.13095238095238096,
+      "negative_endpoints": 160,
+      "passages_with_additions": 22,
+      "passed": 21,
+      "prediction_revision": "af552f07f28f57196c43bb95d8a17b56244f868170906a231d9dacf5a462dbb7",
+      "unassessed": 0.7055214723926381,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    },
+    "review": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6251743626743627,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 70,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 22,
+      "prediction_revision": "b53fa27ac1302096af19847a8026f94cbde5208fdc9f3038de98384eb9c6d12f",
+      "unassessed": 0.6993865030674846,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    },
+    "same_roots": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6251743626743627,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 70,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 22,
+      "prediction_revision": "16abd229cc0693993867b3e54ce13e6c4e974f51b9d1539977d63892e361711d",
+      "unassessed": 0.6993865030674846,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    },
+    "shared_roots": {
+      "answered_negatives": 160,
+      "claim_and_objection_coverage": 0.6251743626743627,
+      "conservative_false_support": 0.1125,
+      "correct_verdict_wrong_path": 70,
+      "decisive_correct": 15,
+      "decisive_recall": 0.14150943396226415,
+      "false_acceptances": 18,
+      "false_support": 0.1125,
+      "macro_fidelity": 0.1378968253968254,
+      "negative_endpoints": 160,
+      "passages_with_additions": 21,
+      "passed": 22,
+      "prediction_revision": "16abd229cc0693993867b3e54ce13e6c4e974f51b9d1539977d63892e361711d",
+      "unassessed": 0.6993865030674846,
+      "valid_arguments": 24,
+      "verdict_agreement": 0.7440476190476191
+    }
+  },
+  "suite_revision": "fe5c7cbf2388e5c98b7ace871f38c4c0bedb5d2232cef74bacf208bc0653aa73"
+}

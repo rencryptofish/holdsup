@@ -1,0 +1,2237 @@
+{
+  "source_sha256": "3c4bcaa307a07ae68674963132390ccf22c153ecdda10e5685f5891424b207cf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "38dfc0990e3144add1f5862a79cc909ea88c4e3f376a9dacf3badc2f82d3beae",
+      "answer_sha256": "f78c68a07bbc844ada6b60ac67bca983c0cfaae0eb2d0a46b22830de3de1a4d8",
+      "answer": {
+        "interpretation": "The author argues that the US can and should mobilize to host the coming clusters, drawing on projected training costs, broader demand for inference, expected returns and the feasibility of expanding power and chip production. The forecast of worldwide spending leaves siting open, and the prospect of foreign control over systems trained on these clusters supplies the security case for acting at home even if fabrication relies on allies.",
+        "graph": {
+          "thesis": "mobilize",
+          "claims": {
+            "mobilize": {
+              "quote": {
+                "$span": [
+                  24904,
+                  25011
+                ]
+              }
+            },
+            "world_buildout": {
+              "quote": {
+                "$span": [
+                  23717,
+                  23810
+                ]
+              }
+            },
+            "frontier": {
+              "quote": {
+                "$span": [
+                  1615,
+                  1757
+                ]
+              }
+            },
+            "shipments": {
+              "quote": {
+                "$span": [
+                  1758,
+                  1845
+                ]
+              }
+            },
+            "mid_cluster": {
+              "quote": {
+                "$span": [
+                  1411,
+                  1614
+                ]
+              }
+            },
+            "trend": {
+              "quote": {
+                "$span": [
+                  2033,
+                  2112
+                ]
+              }
+            },
+            "date": {
+              "quote": {
+                "$span": [
+                  2770,
+                  2850
+                ]
+              }
+            },
+            "hardware": {
+              "quote": {
+                "$span": [
+                  2927,
+                  3049
+                ]
+              }
+            },
+            "rental": {
+              "quote": {
+                "$span": [
+                  3055,
+                  3251
+                ]
+              }
+            },
+            "build_cost": {
+              "quote": {
+                "$span": [
+                  3274,
+                  3348
+                ]
+              }
+            },
+            "no_rental": {
+              "quote": {
+                "$span": [
+                  3349,
+                  3439
+                ]
+              }
+            },
+            "extra_runs": {
+              "quote": {
+                "$span": [
+                  3440,
+                  3597
+                ]
+              }
+            },
+            "long_cost": {
+              "quote": {
+                "$span": [
+                  3708,
+                  3771
+                ]
+              }
+            },
+            "parts": {
+              "quote": {
+                "$span": [
+                  3772,
+                  4008
+                ]
+              }
+            },
+            "modest_gains": {
+              "quote": {
+                "$span": [
+                  4374,
+                  4445
+                ]
+              }
+            },
+            "blackwell": {
+              "quote": {
+                "$span": [
+                  4446,
+                  4588
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "hopper": {
+              "quote": {
+                "$span": [
+                  4711,
+                  4906
+                ]
+              }
+            },
+            "margin": {
+              "quote": {
+                "$span": [
+                  4907,
+                  5074
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "chip_limits": {
+              "quote": {
+                "$span": [
+                  5075,
+                  5467
+                ]
+              }
+            },
+            "decade": {
+              "quote": {
+                "$span": [
+                  5468,
+                  5655
+                ]
+              }
+            },
+            "cost_curve": {
+              "quote": {
+                "$span": [
+                  5656,
+                  5753
+                ]
+              }
+            },
+            "power_capex": {
+              "quote": {
+                "$span": [
+                  5754,
+                  5987
+                ]
+              }
+            },
+            "draw": {
+              "quote": {
+                "$span": [
+                  6193,
+                  6331
+                ]
+              }
+            },
+            "watt_limits": {
+              "quote": {
+                "$span": [
+                  6332,
+                  6601
+                ]
+              }
+            },
+            "redesign": {
+              "quote": {
+                "$span": [
+                  6602,
+                  6767
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "overhead": {
+              "quote": {
+                "$span": [
+                  6768,
+                  6927
+                ]
+              }
+            },
+            "unit_power": {
+              "quote": {
+                "$span": [
+                  6928,
+                  7075
+                ]
+              }
+            },
+            "more_compute": {
+              "quote": {
+                "$span": [
+                  7076,
+                  7203
+                ]
+              }
+            },
+            "ten_gw": {
+              "quote": {
+                "$span": [
+                  7228,
+                  7283
+                ]
+              }
+            },
+            "states": {
+              "quote": {
+                "$span": [
+                  7284,
+                  7401
+                ]
+              }
+            },
+            "us_output": {
+              "quote": {
+                "$span": [
+                  7402,
+                  7522
+                ]
+              }
+            },
+            "project": {
+              "quote": {
+                "$span": [
+                  7771,
+                  7928
+                ]
+              }
+            },
+            "trend_cluster": {
+              "quote": {
+                "$span": [
+                  8530,
+                  8675
+                ]
+              }
+            },
+            "load": {
+              "quote": {
+                "$span": [
+                  8676,
+                  8837
+                ]
+              }
+            },
+            "agi_cost": {
+              "quote": {
+                "$span": [
+                  8882,
+                  8971
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "later_use": {
+              "quote": {
+                "$span": [
+                  8972,
+                  9101
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "post_agi": {
+              "quote": {
+                "$span": [
+                  9102,
+                  9195
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "base": {
+              "origin": "reconstructed",
+              "proposition": "The GPT-4 cluster represented about $500M of capital."
+            },
+            "scale": {
+              "origin": "reconstructed",
+              "proposition": "Extending the trend from GPT-4 gives roughly 10 million H100 equivalents in 2028 and 100 million in 2030."
+            },
+            "cheap_compute": {
+              "origin": "reconstructed",
+              "proposition": "Faster gains in compute per dollar could substantially reduce the projected outlay."
+            },
+            "early_stop": {
+              "origin": "reconstructed",
+              "proposition": "Reaching AGI on a much cheaper cluster could remove the incentive to build the trillion-dollar one."
+            },
+            "rental_basis": {
+              "origin": "reconstructed",
+              "proposition": "Three months of GPU rent is an adequate basis for estimating the investment required."
+            },
+            "lower_power": {
+              "origin": "reconstructed",
+              "proposition": "Efficiency gains could substantially reduce the power the largest clusters will use."
+            },
+            "sales": {
+              "quote": {
+                "$span": [
+                  1846,
+                  1973
+                ]
+              }
+            },
+            "inference": {
+              "quote": {
+                "$span": [
+                  9280,
+                  9515
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "current": {
+              "quote": {
+                "$span": [
+                  9516,
+                  9597
+                ]
+              }
+            },
+            "nvidia": {
+              "quote": {
+                "$span": [
+                  9598,
+                  9710
+                ]
+              }
+            },
+            "other_costs": {
+              "quote": {
+                "$span": [
+                  9711,
+                  9897
+                ]
+              }
+            },
+            "big_tech": {
+              "quote": {
+                "$span": [
+                  9960,
+                  10102
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "ai_share": {
+              "quote": {
+                "$span": [
+                  10103,
+                  10307
+                ]
+              }
+            },
+            "others": {
+              "quote": {
+                "$span": [
+                  10308,
+                  10445
+                ]
+              }
+            },
+            "doubling": {
+              "quote": {
+                "$span": [
+                  10568,
+                  10697
+                ]
+              }
+            },
+            "amd": {
+              "quote": {
+                "$span": [
+                  11159,
+                  11333
+                ]
+              }
+            },
+            "fundraising": {
+              "quote": {
+                "$span": [
+                  11334,
+                  11543
+                ]
+              }
+            },
+            "both_sides": {
+              "quote": {
+                "$span": [
+                  11694,
+                  11789
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "openai": {
+              "quote": {
+                "$span": [
+                  12086,
+                  12199
+                ]
+              }
+            },
+            "pace": {
+              "quote": {
+                "$span": [
+                  12200,
+                  12241
+                ]
+              }
+            },
+            "ten_billion": {
+              "quote": {
+                "$span": [
+                  12242,
+                  12397
+                ]
+              }
+            },
+            "microsoft": {
+              "quote": {
+                "$span": [
+                  12398,
+                  12468
+                ]
+              }
+            },
+            "returns": {
+              "quote": {
+                "$span": [
+                  12469,
+                  12549
+                ]
+              }
+            },
+            "payback": {
+              "quote": {
+                "$span": [
+                  12587,
+                  12903
+                ]
+              }
+            },
+            "lead_time": {
+              "quote": {
+                "$span": [
+                  12904,
+                  13088
+                ]
+              }
+            },
+            "reinvest": {
+              "quote": {
+                "$span": [
+                  13089,
+                  13288
+                ]
+              }
+            },
+            "firm_size": {
+              "quote": {
+                "$span": [
+                  13469,
+                  13618
+                ]
+              }
+            },
+            "extrapolation": {
+              "quote": {
+                "$span": [
+                  13619,
+                  13771
+                ]
+              }
+            },
+            "milestone": {
+              "quote": {
+                "$span": [
+                  13772,
+                  13888
+                ]
+              }
+            },
+            "office": {
+              "quote": {
+                "$span": [
+                  13889,
+                  14048
+                ]
+              }
+            },
+            "savings": {
+              "quote": {
+                "$span": [
+                  14049,
+                  14218
+                ]
+              }
+            },
+            "growth_driver": {
+              "quote": {
+                "$span": [
+                  14271,
+                  14402
+                ]
+              }
+            },
+            "big_bets": {
+              "quote": {
+                "$span": [
+                  14557,
+                  14689
+                ]
+              }
+            },
+            "labor_returns": {
+              "quote": {
+                "$span": [
+                  14820,
+                  14886
+                ]
+              }
+            },
+            "wages": {
+              "quote": {
+                "$span": [
+                  14887,
+                  15146
+                ]
+              }
+            },
+            "state_funding": {
+              "quote": {
+                "$span": [
+                  15147,
+                  15299
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "gdp": {
+              "quote": {
+                "$span": [
+                  15597,
+                  15649
+                ]
+              }
+            },
+            "rail": {
+              "quote": {
+                "$span": [
+                  15766,
+                  15874
+                ]
+              }
+            },
+            "rail_value": {
+              "quote": {
+                "$span": [
+                  15875,
+                  15947
+                ]
+              }
+            },
+            "wartime": {
+              "quote": {
+                "$span": [
+                  16214,
+                  16374
+                ]
+              }
+            },
+            "war_loans": {
+              "quote": {
+                "$span": [
+                  16375,
+                  16616
+                ]
+              }
+            },
+            "precedent": {
+              "quote": {
+                "$span": [
+                  16617,
+                  16752
+                ]
+              }
+            },
+            "finance": {
+              "quote": {
+                "$span": [
+                  16753,
+                  16847
+                ]
+              }
+            },
+            "meta_use": {
+              "quote": {
+                "$span": [
+                  26772,
+                  26912
+                ]
+              }
+            },
+            "use_outlook": {
+              "quote": {
+                "$span": [
+                  26913,
+                  27108
+                ]
+              }
+            },
+            "consolidation": {
+              "quote": {
+                "$span": [
+                  27626,
+                  27874
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "lag": {
+              "quote": {
+                "$span": [
+                  28780,
+                  29038
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "agents": {
+              "quote": {
+                "$span": [
+                  29039,
+                  29223
+                ]
+              }
+            },
+            "onboard": {
+              "quote": {
+                "$span": [
+                  29224,
+                  29535
+                ]
+              }
+            },
+            "annual": {
+              "quote": {
+                "$span": [
+                  1126,
+                  1410
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "volume": {
+              "origin": "reconstructed",
+              "proposition": "A large share of accelerators will be needed to run AI products."
+            },
+            "total_trend": {
+              "origin": "reconstructed",
+              "proposition": "Doubling total spending from the 2024 base puts it near $1T a year in 2027 and at several trillion a year around 2030."
+            },
+            "bottleneck": {
+              "quote": {
+                "$span": [
+                  16854,
+                  16926
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "locked": {
+              "quote": {
+                "$span": [
+                  16927,
+                  17128
+                ]
+              }
+            },
+            "nuclear": {
+              "quote": {
+                "$span": [
+                  17129,
+                  17204
+                ]
+              }
+            },
+            "flat": {
+              "quote": {
+                "$span": [
+                  17470,
+                  17541
+                ]
+              }
+            },
+            "utility_plan": {
+              "quote": {
+                "$span": [
+                  17542,
+                  17661
+                ]
+              }
+            },
+            "underestimate": {
+              "quote": {
+                "$span": [
+                  17662,
+                  17706
+                ]
+              }
+            },
+            "aggregate_load": {
+              "quote": {
+                "$span": [
+                  17707,
+                  17888
+                ]
+              }
+            },
+            "incredulity": {
+              "quote": {
+                "$span": [
+                  17889,
+                  17940
+                ]
+              }
+            },
+            "offers": {
+              "quote": {
+                "$span": [
+                  17941,
+                  18104
+                ]
+              }
+            },
+            "gas": {
+              "quote": {
+                "$span": [
+                  18105,
+                  18193
+                ]
+              }
+            },
+            "near_power": {
+              "quote": {
+                "$span": [
+                  18194,
+                  18303
+                ]
+              }
+            },
+            "large_power": {
+              "quote": {
+                "$span": [
+                  18304,
+                  18350
+                ]
+              }
+            },
+            "shale": {
+              "quote": {
+                "$span": [
+                  18351,
+                  18635
+                ]
+              }
+            },
+            "wells": {
+              "quote": {
+                "$span": [
+                  18636,
+                  18694
+                ]
+              }
+            },
+            "rigs": {
+              "quote": {
+                "$span": [
+                  18695,
+                  18858
+                ]
+              }
+            },
+            "spare_rigs": {
+              "quote": {
+                "$span": [
+                  18858,
+                  18988
+                ]
+              }
+            },
+            "more_gas": {
+              "quote": {
+                "$span": [
+                  18989,
+                  19144
+                ]
+              }
+            },
+            "turbines": {
+              "quote": {
+                "$span": [
+                  19145,
+                  19317
+                ]
+              }
+            },
+            "speed": {
+              "quote": {
+                "$span": [
+                  19318,
+                  19429
+                ]
+              }
+            },
+            "rules": {
+              "quote": {
+                "$span": [
+                  19430,
+                  19528
+                ]
+              }
+            },
+            "climate": {
+              "quote": {
+                "$span": [
+                  19529,
+                  19726
+                ]
+              }
+            },
+            "clean_route": {
+              "quote": {
+                "$span": [
+                  19727,
+                  19868
+                ]
+              }
+            },
+            "delay": {
+              "quote": {
+                "$span": [
+                  19869,
+                  20034
+                ]
+              }
+            },
+            "deadline": {
+              "quote": {
+                "$span": [
+                  20035,
+                  20067
+                ]
+              }
+            },
+            "relocation": {
+              "quote": {
+                "$span": [
+                  20068,
+                  20177
+                ]
+              }
+            },
+            "well_yield": {
+              "quote": {
+                "$span": [
+                  30518,
+                  30560
+                ]
+              }
+            },
+            "distributed": {
+              "quote": {
+                "$span": [
+                  26594,
+                  26771
+                ]
+              }
+            },
+            "site_search": {
+              "quote": {
+                "$span": [
+                  8170,
+                  8319
+                ]
+              }
+            },
+            "site_delays": {
+              "quote": {
+                "$span": [
+                  8425,
+                  8529
+                ]
+              }
+            },
+            "site_needs": {
+              "quote": {
+                "$span": [
+                  8320,
+                  8424
+                ]
+              }
+            },
+            "plant_cost": {
+              "quote": {
+                "$span": [
+                  31140,
+                  31300
+                ]
+              }
+            },
+            "fuel": {
+              "origin": "reconstructed",
+              "proposition": "Enough new gas production for a 100GW cluster could be brought online quickly."
+            },
+            "relative": {
+              "quote": {
+                "$span": [
+                  20386,
+                  20523
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "small": {
+              "quote": {
+                "$span": [
+                  20524,
+                  20640
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "headroom": {
+              "quote": {
+                "$span": [
+                  20641,
+                  20721
+                ]
+              }
+            },
+            "chip_output": {
+              "quote": {
+                "$span": [
+                  20722,
+                  20891
+                ]
+              }
+            },
+            "logic": {
+              "quote": {
+                "$span": [
+                  20892,
+                  21057
+                ]
+              }
+            },
+            "allocation": {
+              "quote": {
+                "$span": [
+                  21058,
+                  21198
+                ]
+              }
+            },
+            "total_chips": {
+              "quote": {
+                "$span": [
+                  21199,
+                  21360
+                ]
+              }
+            },
+            "fab_pace": {
+              "quote": {
+                "$span": [
+                  21361,
+                  21495
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "more_fabs": {
+              "quote": {
+                "$span": [
+                  21496,
+                  21543
+                ]
+              }
+            },
+            "specialized": {
+              "quote": {
+                "$span": [
+                  21544,
+                  21920
+                ]
+              }
+            },
+            "memory_gap": {
+              "quote": {
+                "$span": [
+                  21921,
+                  22055
+                ]
+              }
+            },
+            "packaging": {
+              "quote": {
+                "$span": [
+                  22056,
+                  22351
+                ]
+              }
+            },
+            "gigafab": {
+              "quote": {
+                "$span": [
+                  22352,
+                  22462
+                ]
+              }
+            },
+            "dozens": {
+              "quote": {
+                "$span": [
+                  22463,
+                  22690
+                ]
+              }
+            },
+            "fab_cost": {
+              "quote": {
+                "$span": [
+                  22691,
+                  22728
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "chip_supply": {
+              "quote": {
+                "$span": [
+                  22729,
+                  22760
+                ]
+              }
+            },
+            "inaction": {
+              "quote": {
+                "$span": [
+                  22761,
+                  22883
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "low_forecast": {
+              "quote": {
+                "$span": [
+                  22884,
+                  22938
+                ]
+              }
+            },
+            "capacity": {
+              "quote": {
+                "$span": [
+                  28181,
+                  28373
+                ]
+              }
+            },
+            "yield_per_wafer": {
+              "quote": {
+                "$span": [
+                  28374,
+                  28435
+                ]
+              }
+            },
+            "wafer_use": {
+              "quote": {
+                "$span": [
+                  28436,
+                  28549
+                ]
+              }
+            },
+            "wafer_share": {
+              "quote": {
+                "$span": [
+                  28550,
+                  28687
+                ]
+              }
+            },
+            "utilization_gap": {
+              "quote": {
+                "$span": [
+                  31849,
+                  31983
+                ]
+              }
+            },
+            "phones": {
+              "quote": {
+                "$span": [
+                  31984,
+                  32212
+                ]
+              }
+            },
+            "chip_doubt": {
+              "origin": "reconstructed",
+              "proposition": "Shortages of packaging and high-bandwidth memory could make the projected chip expansion infeasible."
+            },
+            "priority": {
+              "quote": {
+                "$span": [
+                  23089,
+                  23245
+                ]
+              }
+            },
+            "analogy": {
+              "quote": {
+                "$span": [
+                  23246,
+                  23412
+                ]
+              }
+            },
+            "allied_fabs": {
+              "quote": {
+                "$span": [
+                  23413,
+                  23690
+                ]
+              }
+            },
+            "other_sites": {
+              "quote": {
+                "$span": [
+                  23871,
+                  23960
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  24089,
+                  24252
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "trusted": {
+              "quote": {
+                "$span": [
+                  24253,
+                  24344
+                ]
+              }
+            },
+            "risk": {
+              "quote": {
+                "$span": [
+                  24345,
+                  24728
+                ]
+              }
+            },
+            "dependence": {
+              "quote": {
+                "$span": [
+                  24729,
+                  24864
+                ]
+              }
+            },
+            "lesson": {
+              "quote": {
+                "$span": [
+                  24865,
+                  24903
+                ]
+              }
+            },
+            "security": {
+              "quote": {
+                "$span": [
+                  25012,
+                  25174
+                ]
+              }
+            },
+            "action": {
+              "quote": {
+                "$span": [
+                  25387,
+                  25677
+                ]
+              }
+            },
+            "access": {
+              "quote": {
+                "$span": [
+                  32464,
+                  32552
+                ]
+              }
+            }
+          },
+          "steps": {
+            "margin_saving": {
+              "premises": [
+                "margin"
+              ],
+              "conclusion": "cheap_compute"
+            },
+            "usual_measure": {
+              "premises": [
+                "rental"
+              ],
+              "conclusion": "rental_basis"
+            },
+            "efficiency_saving": {
+              "premises": [
+                "redesign"
+              ],
+              "conclusion": "lower_power"
+            },
+            "scarcity": {
+              "premises": [
+                "no_rental"
+              ],
+              "conclusion": "build_cost"
+            },
+            "utilization": {
+              "premises": [
+                "extra_runs"
+              ],
+              "conclusion": "build_cost"
+            },
+            "years": {
+              "premises": [
+                "hardware",
+                "long_cost"
+              ],
+              "conclusion": "base"
+            },
+            "components": {
+              "premises": [
+                "parts"
+              ],
+              "conclusion": "base"
+            },
+            "compound": {
+              "premises": [
+                "date",
+                "hardware",
+                "trend"
+              ],
+              "conclusion": "scale"
+            },
+            "chip_record": {
+              "premises": [
+                "hopper",
+                "blackwell"
+              ],
+              "conclusion": "modest_gains"
+            },
+            "long_record": {
+              "premises": [
+                "decade"
+              ],
+              "conclusion": "modest_gains"
+            },
+            "cost_projection": {
+              "premises": [
+                "scale",
+                "build_cost",
+                "base",
+                "cost_curve",
+                "modest_gains"
+              ],
+              "conclusion": "trend_cluster"
+            },
+            "power_basis": {
+              "premises": [
+                "draw",
+                "watt_limits"
+              ],
+              "conclusion": "unit_power"
+            },
+            "national_share": {
+              "premises": [
+                "scale",
+                "unit_power",
+                "us_output"
+              ],
+              "conclusion": "load"
+            },
+            "state_scale": {
+              "premises": [
+                "scale",
+                "build_cost",
+                "base",
+                "modest_gains",
+                "unit_power",
+                "ten_gw",
+                "states",
+                "project"
+              ],
+              "conclusion": "mid_cluster"
+            },
+            "early_success": {
+              "premises": [
+                "agi_cost"
+              ],
+              "conclusion": "early_stop"
+            },
+            "vendor_run": {
+              "premises": [
+                "sales"
+              ],
+              "conclusion": "nvidia"
+            },
+            "vendor_base": {
+              "premises": [
+                "nvidia",
+                "other_costs"
+              ],
+              "conclusion": "current"
+            },
+            "buyer_base": {
+              "premises": [
+                "big_tech",
+                "ai_share",
+                "others"
+              ],
+              "conclusion": "current"
+            },
+            "use_pattern": {
+              "premises": [
+                "meta_use"
+              ],
+              "conclusion": "volume"
+            },
+            "product_growth": {
+              "premises": [
+                "use_outlook"
+              ],
+              "conclusion": "volume"
+            },
+            "additional_demand": {
+              "premises": [
+                "volume"
+              ],
+              "conclusion": "inference"
+            },
+            "slower_total": {
+              "premises": [
+                "consolidation"
+              ],
+              "conclusion": "doubling"
+            },
+            "overall_projection": {
+              "premises": [
+                "current",
+                "doubling"
+              ],
+              "conclusion": "total_trend"
+            },
+            "orders": {
+              "premises": [
+                "total_trend",
+                "chip_output"
+              ],
+              "conclusion": "shipments"
+            },
+            "pace_calc": {
+              "premises": [
+                "openai"
+              ],
+              "conclusion": "pace"
+            },
+            "near_sales": {
+              "premises": [
+                "pace",
+                "openai"
+              ],
+              "conclusion": "ten_billion"
+            },
+            "cost_recovery": {
+              "premises": [
+                "base",
+                "openai",
+                "microsoft",
+                "ten_billion"
+              ],
+              "conclusion": "payback"
+            },
+            "record": {
+              "premises": [
+                "payback"
+              ],
+              "conclusion": "returns"
+            },
+            "capital_cycle": {
+              "premises": [
+                "returns",
+                "lead_time"
+              ],
+              "conclusion": "reinvest"
+            },
+            "growth_path": {
+              "premises": [
+                "pace",
+                "ten_billion"
+              ],
+              "conclusion": "extrapolation"
+            },
+            "extend_sales": {
+              "premises": [
+                "extrapolation"
+              ],
+              "conclusion": "milestone"
+            },
+            "subscription_path": {
+              "premises": [
+                "office",
+                "savings"
+              ],
+              "conclusion": "milestone"
+            },
+            "deployment": {
+              "premises": [
+                "onboard"
+              ],
+              "conclusion": "agents"
+            },
+            "revenue_weight": {
+              "premises": [
+                "firm_size",
+                "milestone"
+              ],
+              "conclusion": "growth_driver"
+            },
+            "commitment": {
+              "premises": [
+                "growth_driver"
+              ],
+              "conclusion": "big_bets",
+              "warrant_quote": {
+                "$span": [
+                  11994,
+                  12085
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "spending": {
+              "premises": [
+                "big_bets",
+                "reinvest",
+                "total_trend"
+              ],
+              "conclusion": "annual"
+            },
+            "industry_check": {
+              "premises": [
+                "amd",
+                "big_bets"
+              ],
+              "conclusion": "annual"
+            },
+            "labor_market": {
+              "premises": [
+                "wages"
+              ],
+              "conclusion": "labor_returns"
+            },
+            "rail_comparison": {
+              "premises": [
+                "rail"
+              ],
+              "conclusion": "rail_value"
+            },
+            "rail_precedent": {
+              "premises": [
+                "rail_value",
+                "gdp"
+              ],
+              "conclusion": "precedent"
+            },
+            "war_record": {
+              "premises": [
+                "war_loans"
+              ],
+              "conclusion": "wartime"
+            },
+            "security_precedent": {
+              "premises": [
+                "wartime",
+                "gdp"
+              ],
+              "conclusion": "precedent"
+            },
+            "private_finance": {
+              "premises": [
+                "labor_returns",
+                "precedent"
+              ],
+              "conclusion": "finance"
+            },
+            "public_finance": {
+              "premises": [
+                "state_funding",
+                "wartime"
+              ],
+              "conclusion": "finance"
+            },
+            "plans": {
+              "premises": [
+                "fundraising"
+              ],
+              "conclusion": "finance"
+            },
+            "end_scale": {
+              "premises": [
+                "trend_cluster",
+                "load",
+                "finance"
+              ],
+              "conclusion": "frontier"
+            },
+            "combined_load": {
+              "premises": [
+                "load",
+                "inference"
+              ],
+              "conclusion": "aggregate_load"
+            },
+            "missing_growth": {
+              "premises": [
+                "utility_plan",
+                "aggregate_load"
+              ],
+              "conclusion": "underestimate"
+            },
+            "scarce_power": {
+              "premises": [
+                "locked",
+                "nuclear"
+              ],
+              "conclusion": "bottleneck"
+            },
+            "site_limit": {
+              "premises": [
+                "site_search",
+                "site_needs",
+                "site_delays"
+              ],
+              "conclusion": "bottleneck"
+            },
+            "grid_gap": {
+              "premises": [
+                "flat",
+                "underestimate"
+              ],
+              "conclusion": "bottleneck"
+            },
+            "doubt": {
+              "premises": [
+                "flat",
+                "aggregate_load",
+                "locked"
+              ],
+              "conclusion": "incredulity"
+            },
+            "relative_cost": {
+              "premises": [
+                "shale"
+              ],
+              "conclusion": "near_power"
+            },
+            "drilling": {
+              "premises": [
+                "shale",
+                "well_yield"
+              ],
+              "conclusion": "wells"
+            },
+            "drill_rate": {
+              "premises": [
+                "wells"
+              ],
+              "conclusion": "rigs"
+            },
+            "new_supply": {
+              "premises": [
+                "rigs",
+                "spare_rigs"
+              ],
+              "conclusion": "fuel"
+            },
+            "trend_supply": {
+              "premises": [
+                "more_gas"
+              ],
+              "conclusion": "fuel"
+            },
+            "generation": {
+              "premises": [
+                "plant_cost",
+                "speed"
+              ],
+              "conclusion": "turbines"
+            },
+            "gas_build": {
+              "premises": [
+                "fuel",
+                "turbines"
+              ],
+              "conclusion": "large_power"
+            },
+            "domestic_power": {
+              "premises": [
+                "near_power",
+                "large_power"
+              ],
+              "conclusion": "gas"
+            },
+            "policy_barriers": {
+              "premises": [
+                "climate",
+                "delay",
+                "gas"
+              ],
+              "conclusion": "rules"
+            },
+            "urgent_timing": {
+              "premises": [
+                "mid_cluster",
+                "delay"
+              ],
+              "conclusion": "deadline"
+            },
+            "late_grid": {
+              "premises": [
+                "offers",
+                "deadline",
+                "delay"
+              ],
+              "conclusion": "relocation"
+            },
+            "blocked_gas": {
+              "premises": [
+                "offers",
+                "climate",
+                "gas"
+              ],
+              "conclusion": "relocation"
+            },
+            "wafer_count": {
+              "premises": [
+                "chip_output",
+                "yield_per_wafer"
+              ],
+              "conclusion": "wafer_use"
+            },
+            "wafer_ratio": {
+              "premises": [
+                "wafer_use",
+                "capacity"
+              ],
+              "conclusion": "wafer_share"
+            },
+            "low_share": {
+              "premises": [
+                "wafer_share"
+              ],
+              "conclusion": "small"
+            },
+            "diversion": {
+              "premises": [
+                "small"
+              ],
+              "conclusion": "headroom"
+            },
+            "logic_comparison": {
+              "premises": [
+                "yield_per_wafer",
+                "capacity",
+                "scale"
+              ],
+              "conclusion": "logic"
+            },
+            "aggregate_chips": {
+              "premises": [
+                "shipments",
+                "capacity",
+                "yield_per_wafer"
+              ],
+              "conclusion": "total_chips"
+            },
+            "required_rate": {
+              "premises": [
+                "total_chips"
+              ],
+              "conclusion": "fab_pace"
+            },
+            "expansion": {
+              "premises": [
+                "fab_pace"
+              ],
+              "conclusion": "more_fabs"
+            },
+            "insufficient_logic": {
+              "premises": [
+                "logic",
+                "allocation",
+                "inference"
+              ],
+              "conclusion": "more_fabs"
+            },
+            "packaging_constraint": {
+              "premises": [
+                "specialized"
+              ],
+              "conclusion": "memory_gap"
+            },
+            "obstacle": {
+              "premises": [
+                "memory_gap"
+              ],
+              "conclusion": "chip_doubt"
+            },
+            "fab_count": {
+              "premises": [
+                "more_fabs",
+                "gigafab",
+                "shipments"
+              ],
+              "conclusion": "dozens"
+            },
+            "cost_of_fabs": {
+              "premises": [
+                "dozens",
+                "gigafab"
+              ],
+              "conclusion": "fab_cost"
+            },
+            "fab_program": {
+              "premises": [
+                "fab_cost",
+                "precedent",
+                "headroom"
+              ],
+              "conclusion": "chip_supply"
+            },
+            "conservatism": {
+              "premises": [
+                "low_forecast"
+              ],
+              "conclusion": "inaction"
+            },
+            "load_difference": {
+              "premises": [
+                "phones"
+              ],
+              "conclusion": "utilization_gap"
+            },
+            "relative_pressure": {
+              "premises": [
+                "headroom",
+                "utilization_gap",
+                "locked"
+              ],
+              "conclusion": "relative"
+            },
+            "main_constraint": {
+              "premises": [
+                "relative"
+              ],
+              "conclusion": "bottleneck"
+            },
+            "supportable": {
+              "premises": [
+                "annual",
+                "labor_returns",
+                "precedent",
+                "large_power",
+                "chip_supply"
+              ],
+              "conclusion": "both_sides"
+            },
+            "supported_trend": {
+              "premises": [
+                "total_trend",
+                "both_sides"
+              ],
+              "conclusion": "world_buildout"
+            },
+            "cluster_route": {
+              "premises": [
+                "frontier",
+                "inference"
+              ],
+              "conclusion": "world_buildout"
+            },
+            "current_plans": {
+              "premises": [
+                "project",
+                "agi_cost"
+              ],
+              "conclusion": "stakes"
+            },
+            "future_systems": {
+              "premises": [
+                "frontier",
+                "later_use"
+              ],
+              "conclusion": "stakes"
+            },
+            "physical_risk": {
+              "premises": [
+                "access",
+                "stakes"
+              ],
+              "conclusion": "risk"
+            },
+            "strategic_funding": {
+              "premises": [
+                "project",
+                "agi_cost"
+              ],
+              "conclusion": "state_funding"
+            },
+            "location": {
+              "premises": [
+                "stakes",
+                "risk"
+              ],
+              "conclusion": "trusted"
+            },
+            "historical_warning": {
+              "premises": [
+                "dependence"
+              ],
+              "conclusion": "lesson"
+            },
+            "avoid_dependence": {
+              "premises": [
+                "stakes",
+                "lesson",
+                "offers"
+              ],
+              "conclusion": "trusted"
+            },
+            "locus": {
+              "premises": [
+                "analogy"
+              ],
+              "conclusion": "priority"
+            },
+            "physical_control": {
+              "premises": [
+                "risk"
+              ],
+              "conclusion": "priority"
+            },
+            "sourcing": {
+              "premises": [
+                "priority",
+                "more_fabs"
+              ],
+              "conclusion": "allied_fabs"
+            },
+            "foreign_pull": {
+              "premises": [
+                "other_sites",
+                "rules"
+              ],
+              "conclusion": "relocation"
+            },
+            "security_first": {
+              "premises": [
+                "trusted",
+                "relocation"
+              ],
+              "conclusion": "security"
+            },
+            "gas_policy": {
+              "premises": [
+                "security",
+                "bottleneck",
+                "rules"
+              ],
+              "conclusion": "action"
+            },
+            "clean_policy": {
+              "premises": [
+                "security",
+                "bottleneck",
+                "delay",
+                "clean_route"
+              ],
+              "conclusion": "action"
+            },
+            "us_effort": {
+              "premises": [
+                "world_buildout",
+                "gas",
+                "chip_supply",
+                "action"
+              ],
+              "conclusion": "mobilize"
+            },
+            "alternative_effort": {
+              "premises": [
+                "world_buildout",
+                "clean_route",
+                "chip_supply",
+                "action"
+              ],
+              "conclusion": "mobilize"
+            },
+            "domestic_priority": {
+              "premises": [
+                "world_buildout",
+                "gas",
+                "chip_supply",
+                "allied_fabs",
+                "trusted",
+                "relocation"
+              ],
+              "conclusion": "mobilize"
+            }
+          },
+          "objections": {
+            "short_basis": {
+              "by": "rental_basis",
+              "kind": "rebut",
+              "target": "build_cost"
+            },
+            "rental_impossible": {
+              "by": "no_rental",
+              "kind": "rebut",
+              "target": "rental_basis"
+            },
+            "shortfall": {
+              "by": "extra_runs",
+              "kind": "rebut",
+              "target": "rental_basis"
+            },
+            "price_uncertainty": {
+              "by": "cheap_compute",
+              "kind": "undercut",
+              "target": "cost_projection"
+            },
+            "technical_reply": {
+              "by": "chip_limits",
+              "kind": "rebut",
+              "target": "cheap_compute"
+            },
+            "offset": {
+              "by": "power_capex",
+              "kind": "rebut",
+              "target": "cheap_compute"
+            },
+            "lower_draw": {
+              "by": "lower_power",
+              "kind": "undercut",
+              "target": "national_share"
+            },
+            "fixed_load": {
+              "by": "overhead",
+              "kind": "rebut",
+              "target": "lower_power"
+            },
+            "reinvest_efficiency": {
+              "by": "more_compute",
+              "kind": "rebut",
+              "target": "lower_power"
+            },
+            "diffusion": {
+              "by": "lag",
+              "kind": "undercut",
+              "target": "growth_path"
+            },
+            "easier_adoption": {
+              "by": "agents",
+              "kind": "rebut",
+              "target": "lag"
+            },
+            "enough_compute": {
+              "by": "early_stop",
+              "kind": "undercut",
+              "target": "end_scale"
+            },
+            "next_system": {
+              "by": "later_use",
+              "kind": "rebut",
+              "target": "early_stop"
+            },
+            "continued_value": {
+              "by": "post_agi",
+              "kind": "rebut",
+              "target": "early_stop"
+            },
+            "multiple_sites": {
+              "by": "distributed",
+              "kind": "undercut",
+              "target": "site_limit"
+            },
+            "domestic_doubt": {
+              "by": "incredulity",
+              "kind": "rebut",
+              "target": "gas"
+            },
+            "large_solution": {
+              "by": "large_power",
+              "kind": "rebut",
+              "target": "incredulity"
+            },
+            "specialty_shortage": {
+              "by": "chip_doubt",
+              "kind": "rebut",
+              "target": "chip_supply"
+            },
+            "new_capacity": {
+              "by": "packaging",
+              "kind": "rebut",
+              "target": "chip_doubt"
+            },
+            "will_to_expand": {
+              "by": "inaction",
+              "kind": "undercut",
+              "target": "supported_trend"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "risk",
+              "relocation",
+              "bottleneck",
+              "rules"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "relocation",
+              "bottleneck",
+              "rules"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "risk",
+              "relocation",
+              "bottleneck",
+              "rules",
+              "inaction"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "risk",
+              "relocation",
+              "bottleneck",
+              "rules",
+              "inaction",
+              "frontier",
+              "inference"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "risk",
+              "relocation",
+              "bottleneck",
+              "rules",
+              "specialized"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "total_trend",
+              "both_sides",
+              "gas",
+              "chip_supply",
+              "stakes",
+              "risk",
+              "relocation",
+              "bottleneck",
+              "rules",
+              "specialized",
+              "packaging"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "frontier",
+              "inference",
+              "clean_route",
+              "chip_supply",
+              "trusted",
+              "relocation",
+              "bottleneck",
+              "delay",
+              "incredulity"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

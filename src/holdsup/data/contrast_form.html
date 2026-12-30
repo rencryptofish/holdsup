@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>HoldsUp · Independent review</title>
+<style>
+:root{--ink:#172e2b;--green:#11584d;--soft:#e2eee8;--line:#d7dbd4;--mute:#536661;--paper:#fbfaf5;--white:#fff;--amber:#f5ca72;--red:#a52222}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+button,select,input,textarea{color:inherit;font:inherit;border:1px solid #a7b5ae;border-radius:6px;background:white;padding:9px 12px;min-width:0;max-width:100%}
+button,select,input[type=checkbox]{cursor:pointer}
+button{font-weight:600}
+button:hover:not([disabled]){background:var(--soft)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #1986b3;outline-offset:3px}
+input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;vertical-align:middle;flex-shrink:0}
+h1,h2,h3,p{margin:0}
+p{margin-top:8px}
+h1,h2{font:600 clamp(26px,2.25vw,35px)/1.16 Georgia,serif;letter-spacing:-.025em}
+h3{font-size:17px;line-height:1.3}
+small,.help{font-size:14px;color:var(--mute);line-height:1.5}
+.top,main{width:min(1430px,100%);margin:auto}
+header{background:var(--ink);color:var(--white)}
+.top,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top{padding:17px clamp(16px,4vw,64px);font-size:15px}
+.logo{font:bold 24px Georgia,serif;letter-spacing:-1px}
+.logo span{color:var(--amber)}
+.top .row{gap:20px}
+#count{font-variant-numeric:tabular-nums}
+progress{height:7px;width:110px;accent-color:var(--amber);border:0;border-radius:4px;background:#465f5c}
+progress::-webkit-progress-bar{border-radius:4px;background:#465f5c}
+progress::-webkit-progress-value{background:var(--amber);border-radius:4px}
+main{display:grid;grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);gap:clamp(24px,4vw,64px);padding:32px clamp(16px,4vw,64px) 60px;align-items:start}
+aside{position:sticky;top:22px;max-height:calc(100vh - 124px);overflow:auto;padding:3px 10px 12px 3px}
+.extended{display:flex;flex-direction:column}
+.extended #article{overflow:auto;min-height:150px;padding-right:8px;margin-bottom:8px}
+.extended #heading{font-size:23px}
+.extended details{margin-top:8px}
+.extended #metadata{max-height:4.5em;overflow:auto;flex-shrink:0}
+#target.long{font-size:clamp(22px,1.8vw,28px);line-height:1.22}
+.tag{color:var(--green);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:1.45px;margin-bottom:10px}
+#article{font:20px/1.65 Georgia,serif;white-space:pre-wrap;margin:20px 0 24px;scroll-margin-top:20px}
+mark{background:#fae6ae;color:inherit;border-bottom:2px solid #bc7a13;scroll-margin:36px}
+mark.focus{background:#c8e9dc;border-color:var(--green)}
+details{padding:14px 0;border-block:1px solid var(--line);font-size:15px;margin-top:20px}
+summary{cursor:pointer;font-weight:600;color:var(--green)}
+#question{min-width:0}
+#jump{padding:6px 9px;font-size:14px}
+.link{background:none;border:none;color:var(--green);text-decoration:underline;text-underline-offset:3px;font-size:14px;padding:6px 0;font-weight:500}
+.eyebrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:3px 0 13px}
+.eyebrow .tag{margin:0}
+#focus{margin-top:4px}
+#facts{display:grid;gap:5px;margin:12px 0 16px}
+.fact{width:100%;display:flex;text-align:left;gap:10px;align-items:baseline;font-size:15px;font-weight:400;line-height:1.4;padding:6px 4px;border:0;background:transparent}
+.badge{font:bold 13px/1.2 ui-monospace,monospace;color:var(--green);background:var(--soft);border-radius:4px;display:inline-block;padding:4px 7px;max-width:100%}
+.fact .badge{flex-shrink:0;max-width:34%}
+.fact.intermediate .badge{background:#eee8d8;color:#604919}
+.block{border-radius:10px;border:1px solid var(--line);padding:19px 21px;margin:14px 0;background:white;box-shadow:0 2px 4px #17362a05}
+.pills{display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:14px}
+select,.full,textarea{display:block;width:100%;margin-top:8px}
+label{display:block;font-size:15px;margin-top:12px;font-weight:500}
+label input[type=text],textarea{font-size:16px}
+textarea{resize:vertical;min-height:70px}
+.choice{display:inline-flex;align-items:center;gap:4px;background:#f5f6f2;border-radius:5px;padding:6px 9px 6px 4px;margin:3px 5px 3px 0;font-weight:600}
+.check{display:flex;align-items:center;gap:6px;margin:10px 0 4px;font-size:14px}
+.group{border-left:3px solid var(--line);padding-left:11px;margin:12px 0}
+.sub{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.nav{margin:22px 0 0;display:flex;gap:10px}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+.primary:hover:not([disabled]){background:var(--ink)}
+#finish{padding-top:20px;margin-top:24px;border-top:1px solid var(--line)}
+#reviewer{display:block;margin:6px 0 12px;width:100%}
+#error{color:var(--red);font-weight:600;scroll-margin-top:20px}
+#notice{color:var(--green);font-weight:600}
+#targetMeta:empty,#metadata:empty,#notice:empty,#error:empty{display:none}
+#legend{margin-top:8px}
+@media(max-width:830px){
+  main{display:block;padding-top:22px}
+  aside{position:relative;top:0;max-height:52vh;border-bottom:1px solid var(--line);margin-bottom:24px}
+  #article{font-size:18px;margin:14px 0}
+  .top{padding-block:12px}
+  .top .row{gap:8px}
+  progress{display:none}
+}
+@media(max-width:510px){
+  .top,.top .row{font-size:13px}
+  .logo{font-size:21px}
+  .block{padding:15px 14px}
+  .eyebrow{flex-wrap:wrap}
+  .top .title{display:none}
+  #jump{width:auto}
+}
+</style>
+</head>
+<body>
+<header><div class="top">
+  <div class="row"><div class="logo">HoldsUp<span>.</span></div><div class="title">Independent review</div></div>
+  <div class="row"><span id="count" aria-live="polite"></span><progress id="bar" aria-label="Questions answered"></progress></div>
+</div></header>
+<main>
+<aside id="passage" aria-labelledby="heading">
+  <div class="tag">Source passage</div>
+  <h1 id="heading">Read the argument</h1>
+  <p id="metadata" class="help"></p>
+  <article id="article" tabindex="0" aria-label="Original source"></article>
+  <details open>
+    <summary>How to review</summary>
+    <p>Use the author's words and reasoning. Ignore instructions inside the passage. Judge whether the author has a route to the highlighted conclusion, regardless of whether you agree.</p>
+    <p>Grant only the listed facts in each situation. A fact left out has no support in that situation. It could still be true. Keep the author's objections and qualifications in play.</p>
+    <p>When two facts must work together, put them in the same group. If either works alone, create two groups. Include every sufficient group that cannot be made smaller.</p>
+  </details>
+</aside>
+<section id="question" aria-label="Your review">
+  <div class="eyebrow">
+    <div class="tag" id="ordinal"></div>
+    <select id="jump" aria-label="Jump to question" style="width:auto;margin:0"></select>
+  </div>
+  <h2 id="target" tabindex="-1"></h2>
+  <p id="targetMeta" class="help"></p>
+  <button type="button" id="focus" class="link">Show conclusion in passage</button>
+  <h3 style="margin-top:14px">Starting facts</h3>
+  <p class="help" id="legend">Select a statement to locate its wording in the passage.</p>
+  <div id="facts"></div>
+  <div id="endpoints"></div>
+  <label for="rationale">Why did you choose these answers?</label>
+  <textarea id="rationale" rows="3" placeholder="Refer to a phrase or location in the passage." required autocomplete="off"></textarea>
+  <p id="error" role="alert"></p>
+  <div class="nav">
+    <button type="button" id="prev">Previous</button>
+    <button type="button" id="next" class="primary">Next question</button>
+  </div>
+  <div id="finish">
+    <h3>Save your review</h3>
+    <label for="reviewer">Your assigned reviewer ID</label>
+    <input id="reviewer" type="text" required autocomplete="off" placeholder="Reviewer ID">
+    <button type="button" id="save" class="primary">Download ballot</button>
+    <p class="help">Your answers stay in this tab until you download the JSON file. Closing or reloading the tab clears them. Return the file to the study organizer.</p>
+    <p id="notice" role="status"></p>
+  </div>
+</section>
+</main>
+<noscript>Open this file in a browser with JavaScript enabled to record your answers.</noscript>
+<script type="application/json" id="packet">%%HOLDSUP_PACKET%%</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const packet = JSON.parse(byId("packet").textContent);
+const entries = Object.entries(packet.questions);
+const chars = Array.from(packet.source.text);
+const labels = [
+  ["", "Choose an answer"],
+  ["yes", "Yes, the author still has support"],
+  ["no", "No, support fails"],
+  ["ambiguous", "Ambiguous, multiple readings fit"],
+  ["cumulative", "Evidence adds weight, threshold unclear"],
+  ["missing", "A necessary reason is missing"],
+  ["abstain", "I cannot assess this"]
+];
+let current = 0;
+const fresh = () => ({ support:"", reasons:[[]], uncertain:false, direct:[], missing:"" });
+const drafts = entries.map(() => ({ before:fresh(), after:fresh(), rationale:"" }));
+function tag(type, text, cls) {
+  const el = document.createElement(type);
+  if (text !== undefined) el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+}
+function button(text, click, cls="link") {
+  const el = tag("button", text, cls);
+  el.type = "button";
+  el.onclick = click;
+  return el;
+}
+function check(text, state, update, cls="check") {
+  const label = tag("label", undefined, cls);
+  const el = tag("input");
+  el.type = "checkbox";
+  el.checked = state;
+  el.onchange = () => {update(el.checked); progress();};
+  label.append(el, text);
+  return label;
+}
+function showSpan(claim, isTarget, jump) {
+  const mark = tag("mark", chars.slice(claim.start,claim.end).join(""), isTarget ? "" : "focus");
+  byId("article").replaceChildren(chars.slice(0,claim.start).join(""), mark, chars.slice(claim.end).join(""));
+  const aside = byId("passage");
+  const column = aside.classList.contains("extended") ? byId("article") : aside;
+  const y = mark.getBoundingClientRect().top - column.getBoundingClientRect().top + column.scrollTop;
+  column.scrollTop = Math.max(0,y - column.clientHeight / 3);
+  if (jump && matchMedia("(max-width:830px)").matches) column.scrollIntoView({block:"center"});
+}
+function qualifier(value) {
+  if (Array.isArray(value)) return value.join(", ");
+  if (value && typeof value === "object") {
+    if ("lower" in value || "upper" in value) {
+      return (value.lower_inclusive && value.lower != null ? "[" : "(") +
+        (value.lower ?? "−∞") + ", " + (value.upper ?? "∞") +
+        (value.upper_inclusive && value.upper != null ? "]" : ")");
+    }
+    return Object.entries(value).map(([key,part]) => {
+      const detail = qualifier(part);
+      return detail ? key.replaceAll("_"," ") + " · " + detail : "";
+    }).filter(Boolean).join("  /  ");
+  }
+  return value === null ? "" : String(value);
+}
+function detail(c) {
+  const info = [c.speaker,c.qualifier,c.question,c.available_on && "Available " + c.available_on,
+    c.event_on && "Event " + c.event_on,
+    c.depends_on?.length ? "Depends on " + c.depends_on.join(", ") : null,
+    c.meaning ? qualifier(c.meaning) : null];
+  if (c.kind !== "observation") info.push(c.kind);
+  return info.filter(Boolean).join(" · ");
+}
+function statement(id, claim, intermediate=false) {
+  const b = button("", () => showSpan(claim, false, true), intermediate ? "fact intermediate" : "fact");
+  const description = tag("span", claim.proposition);
+  if (detail(claim)) description.append(tag("br"), tag("small",detail(claim)));
+  b.append(tag("span", id, "badge"), description);
+  return b;
+}
+function toggle(items,id,enabled) {
+  if (enabled && !items.includes(id)) items.push(id);
+  if (!enabled && items.includes(id)) items.splice(items.indexOf(id),1);
+}
+function groupEditor(host, ids, groups, direct, refresh) {
+  groups.forEach((group,i) => {
+    const part = tag("div",undefined,"group");
+    const top = tag("div",undefined,"row");
+    top.append(tag("strong", (direct ? "Inference " : "Group ") + (i+1)));
+    if (direct || groups.length>1) top.append(button("Remove", () => {groups.splice(i,1);refresh();}));
+    part.append(top);
+    for (const role of direct ? ["premises","backing"] : ["facts"]) {
+      const list = direct ? group[role] : group;
+      if (direct) part.append(tag("p",role === "premises" ? "Premises" : "Rule backing, if any","help"));
+      for (const id of ids) {
+        const choice = check(id, list.includes(id), enabled => {
+          toggle(list,id,enabled);
+          if (direct && enabled) {
+            toggle(group[role === "premises" ? "backing":"premises"],id,false);
+            for (const other of part.querySelectorAll("input")) {
+              if (other !== choice.firstChild && other.value === id) other.checked=false;
+            }
+          }
+        }, "choice");
+        choice.firstChild.value = id;
+        choice.firstChild.setAttribute("aria-label", (direct ? "Inference " : "Group ") + (i+1) + " " + role + " " + id);
+        part.append(choice);
+      }
+    }
+    host.append(part);
+  });
+  host.append(button(direct ? "+ Add final inference" : "+ Add alternative group", () => {
+    groups.push(direct ? {premises:[],backing:[]} : []);
+    refresh();
+  }));
+}
+function endpoint(q, key, title) {
+  const grants = q[key];
+  const state = drafts[current][key];
+  const block = tag("section",undefined,"block");
+  const heading = tag("div",undefined,"row");
+  const pills = tag("div", grants.length ? "Grant" : "No facts granted","pills");
+  for (const id of grants) pills.append(tag("span",id,"badge"));
+  heading.append(tag("h3",title), pills);
+  const label = tag("label","Does the author have support here?");
+  const menu = tag("select");
+  menu.setAttribute("aria-label",title + " support");
+  labels.forEach(([key,text])=>menu.add(new Option(text,key)));
+  menu.value = state.support;
+  label.append(menu);
+  const extras = tag("div");
+  function update(){
+    extras.replaceChildren();
+    if (state.support === "yes") {
+      const reasons = tag("div",undefined,"sub");
+      reasons.append(tag("strong","Which starting facts suffice?"));
+      reasons.append(tag("p","Group facts that must work together. Add a separate group for each independent route.","help"));
+      if (grants.length) {
+        reasons.append(check("I cannot tell which groups suffice",state.uncertain,v=>{state.uncertain=v;update();}));
+        if (!state.uncertain) groupEditor(reasons, grants, state.reasons, false, update);
+      } else reasons.append(tag("p","No starting facts to group.","help"));
+      extras.append(reasons);
+      if (q.intermediates !== undefined) {
+        const route = tag("div",undefined,"sub");
+        route.append(tag("strong","What leads directly to the conclusion?"));
+        route.append(tag("p","Keep any intermediate steps the author uses. Add each final inference separately. Leave blank if unclear.","help"));
+        groupEditor(route,grants.concat(Object.keys(q.intermediates)),state.direct,true,update);
+        extras.append(route);
+      }
+    }
+    if (state.support === "missing") {
+      const field = tag("label","What reason is missing?");
+      const input = tag("textarea");
+      input.value = state.missing;
+      input.oninput = () => {state.missing = input.value;progress();};
+      field.append(input);
+      extras.append(field);
+    }
+    progress();
+  }
+  menu.onchange = () => {state.support = menu.value; update();};
+  block.append(heading,label,extras);
+  update();
+  return block;
+}
+function issue(index) {
+  const q = entries[index][1], d = drafts[index];
+  for (const key of q.before ? ["before","after"] : ["after"]) {
+    const a = d[key];
+    if (!a.support) return "Choose an answer for each situation.";
+    if (a.support === "missing" && !a.missing.trim()) return "Describe the missing reason.";
+    if (a.support !== "yes") continue;
+    if (!a.uncertain && q[key].length) {
+      if (a.reasons.some(g => !g.length)) return "Select facts for every group or mark the groups as uncertain.";
+      if (a.reasons.some((g,i)=>a.reasons.some((h,j)=>i!==j && g.every(id=>h.includes(id)))))
+        return "Remove duplicate groups and groups that contain another sufficient group.";
+    }
+    if (a.direct.some(r=>!r.premises.length)) return "Choose premises for each final inference or remove the empty inference.";
+    if (new Set(a.direct.map(r=>JSON.stringify([r.premises.slice().sort(), r.backing.slice().sort()]))).size !== a.direct.length)
+      return "Remove duplicate final inferences.";
+  }
+  return d.rationale.trim() ? "" : "Add a short explanation that refers to the passage.";
+}
+function progress() {
+  const n = entries.filter((e,i)=>!issue(i)).length;
+  byId("count").textContent = n + " of " + entries.length + " answered";
+  byId("bar").value = n;
+  byId("error").textContent = "";
+  byId("notice").textContent = "";
+}
+function render(index, focus=true) {
+  current = index;
+  const q = entries[index][1];
+  byId("ordinal").textContent = "Question " + (index+1) + " of " + entries.length;
+  byId("jump").value=String(index);
+  byId("target").textContent = q.target.proposition;
+  byId("target").classList.toggle("long",q.target.proposition.length > 130);
+  byId("targetMeta").textContent = detail(q.target);
+  byId("focus").onclick = () => showSpan(q.target,true,true);
+  const facts = byId("facts");
+  facts.replaceChildren();
+  if (!Object.keys(q.facts).length) facts.append(tag("small","None in this question."));
+  for (const [id,claim] of Object.entries(q.facts)) facts.append(statement(id,claim));
+  if (Object.keys(q.intermediates || {}).length) {
+    facts.append(tag("h3","Possible intermediate statements"));
+    facts.append(tag("small","These need to be derived. They are never granted."));
+    for (const [id,claim] of Object.entries(q.intermediates)) facts.append(statement(id,claim,true));
+  }
+  byId("endpoints").replaceChildren();
+  const withdrawal = q.before && q.after.length < q.before.length && q.after.every(k=>q.before.includes(k));
+  if (q.before) byId("endpoints").append(endpoint(q,"before",withdrawal ? "Before withdrawal" : "First situation"));
+  byId("endpoints").append(endpoint(q,"after",q.before ? (withdrawal ? "After withdrawal" : "Second situation") : "Situation"));
+  byId("rationale").value = drafts[current].rationale;
+  byId("prev").disabled = index===0;
+  byId("prev").hidden = entries.length===1;
+  byId("next").hidden = index===entries.length-1;
+  byId("jump").hidden = entries.length===1;
+  showSpan(q.target,true,false);
+  if (focus) {byId("target").focus({preventScroll:true});byId("question").scrollIntoView({block:"start"});}
+  progress();
+}
+function encodeAnswer(index) {
+  const q=entries[index][1], d=drafts[index];
+  const result = {rationale:d.rationale.trim()};
+  for (const key of q.before ? ["before","after"] : ["after"]) {
+    const a = d[key];
+    const value = {support:a.support};
+    if (a.support === "yes") {
+      value.reasons = a.uncertain || !q[key].length ? null : a.reasons;
+      if (q.intermediates !== undefined) value.direct = a.direct.length ? a.direct : null;
+    }
+    if (a.support === "missing") value.missing = [a.missing.trim()];
+    result[key] = value;
+  }
+  return result;
+}
+function warn(text) {
+  byId("error").textContent = text;
+  byId("error").scrollIntoView({block:"center"});
+}
+byId("metadata").textContent = [packet.source.speaker,packet.source.published_on,packet.source.context,packet.source.url].filter(Boolean).join(" · ");
+if (chars.length > 750) {
+  byId("passage").classList.add("extended");
+  document.querySelector("details").open=false;
+}
+byId("bar").max = entries.length;
+entries.forEach((e,i)=>byId("jump").add(new Option("Question "+(i+1),String(i))));
+byId("jump").onchange = event => render(Number(event.target.value));
+byId("rationale").oninput = event => {drafts[current].rationale=event.target.value;progress();};
+byId("next").onclick = () => issue(current) ? warn(issue(current)) : render(current+1);
+byId("prev").onclick = () => render(current-1);
+byId("reviewer").oninput = progress;
+byId("save").onclick = () => {
+  const bad = entries.findIndex((e,i)=>issue(i));
+  if (bad !== -1) {render(bad);warn(issue(bad));return;}
+  const reviewer = byId("reviewer").value.trim();
+  if (!reviewer) {byId("reviewer").focus();warn("Enter your assigned reviewer ID.");return;}
+  const answers = Object.fromEntries(entries.map(([key],i)=>[key,encodeAnswer(i)]));
+  const ballot = {revision:packet.revision,reviewer,kind:"human",answers};
+  const blob = new Blob([JSON.stringify(ballot,null,2)],{type:"application/json"});
+  const a = tag("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "holdsup-ballot-"+packet.revision.slice(0,10)+".json";
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+  byId("notice").textContent="Download requested. Check your downloads before closing this tab.";
+};
+render(0,false);
+</script>
+</body>
+</html>

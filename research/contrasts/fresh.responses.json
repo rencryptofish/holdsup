@@ -1,0 +1,851 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "inventory": {
+      "prompt_sha256": "b3cff454e58dd8a525e49712f9b8fba95dadda7139479a1d162fbd18d8980a66",
+      "answer_sha256": "c21af45603b4ab8d827b44595b7649e28c31d6c2523efeb5784d7196fa8c71e6",
+      "answer": {
+        "claims": {
+          "c1": {
+            "quote": {
+              "$span": [
+                73,
+                119
+              ]
+            }
+          },
+          "c2": {
+            "quote": {
+              "$span": [
+                120,
+                260
+              ]
+            },
+            "proposition": "Over the past year, talk in San Francisco has shifted from $10 billion compute clusters to $100 billion clusters to trillion-dollar clusters."
+          },
+          "c3": {
+            "quote": {
+              "$span": [
+                261,
+                323
+              ]
+            }
+          },
+          "c4": {
+            "quote": {
+              "$span": [
+                324,
+                500
+              ]
+            }
+          },
+          "c5": {
+            "quote": {
+              "$span": [
+                501,
+                627
+              ]
+            }
+          },
+          "c6": {
+            "quote": {
+              "$span": [
+                628,
+                717
+              ]
+            }
+          },
+          "c7": {
+            "quote": {
+              "$span": [
+                719,
+                825
+              ]
+            },
+            "proposition": "By the end of the decade, hundreds of millions of GPUs will hum from the shale fields of Pennsylvania to the solar farms of Nevada."
+          },
+          "c8": {
+            "quote": {
+              "$span": [
+                826,
+                849
+              ]
+            }
+          },
+          "c9": {
+            "quote": {
+              "$span": [
+                850,
+                901
+              ]
+            }
+          },
+          "c10": {
+            "quote": {
+              "$span": [
+                902,
+                965
+              ]
+            },
+            "proposition": "By 2025/26, the machines we are building that can think and reason will outpace many college graduates."
+          },
+          "c11": {
+            "quote": {
+              "$span": [
+                966,
+                1026
+              ]
+            },
+            "proposition": "By the end of the decade, the machines we are building will be smarter than you or I."
+          },
+          "c12": {
+            "quote": {
+              "$span": [
+                1028,
+                1090
+              ]
+            },
+            "proposition": "By the end of the decade, we will have superintelligence, in the true sense of the word."
+          },
+          "c13": {
+            "quote": {
+              "$span": [
+                1091,
+                1175
+              ]
+            },
+            "proposition": "On the way to superintelligence, national security forces not seen in half a century will be unleashed."
+          },
+          "c14": {
+            "quote": {
+              "$span": [
+                1181,
+                1217
+              ]
+            }
+          },
+          "c15": {
+            "quote": {
+              "$span": [
+                1218,
+                1274
+              ]
+            }
+          },
+          "c16": {
+            "quote": {
+              "$span": [
+                1276,
+                1309
+              ]
+            },
+            "proposition": "If we’re unlucky, we’ll be in an all-out war with the CCP."
+          },
+          "c17": {
+            "quote": {
+              "$span": [
+                1310,
+                1342
+              ]
+            }
+          },
+          "c18": {
+            "quote": {
+              "$span": [
+                1348,
+                1407
+              ]
+            }
+          },
+          "c19": {
+            "quote": {
+              "$span": [
+                1408,
+                1468
+              ]
+            },
+            "speaker": "Nvidia analysts"
+          },
+          "c20": {
+            "quote": {
+              "$span": [
+                1469,
+                1563
+              ]
+            }
+          },
+          "c21": {
+            "quote": {
+              "$span": [
+                1527,
+                1561
+              ]
+            },
+            "proposition": "AI is just predicting the next word.",
+            "speaker": "Mainstream pundits"
+          },
+          "c22": {
+            "quote": {
+              "$span": [
+                1564,
+                1604
+              ]
+            },
+            "proposition": "Mainstream pundits see only hype and business-as-usual in AI.",
+            "speaker": "Mainstream pundits"
+          },
+          "c23": {
+            "quote": {
+              "$span": [
+                1606,
+                1673
+              ]
+            },
+            "proposition": "At most, mainstream pundits entertain the possibility of another internet-scale technological change from AI.",
+            "speaker": "Mainstream pundits"
+          },
+          "c24": {
+            "quote": {
+              "$span": [
+                1674,
+                1710
+              ]
+            }
+          },
+          "c25": {
+            "quote": {
+              "$span": [
+                1715,
+                1845
+              ]
+            },
+            "proposition": "Right now, perhaps a few hundred people have situational awareness."
+          },
+          "c26": {
+            "quote": {
+              "$span": [
+                1766,
+                1811
+              ]
+            },
+            "proposition": "Most of the people with situational awareness are in San Francisco and the AI labs."
+          },
+          "c27": {
+            "quote": {
+              "$span": [
+                1846,
+                1921
+              ]
+            },
+            "proposition": "Leopold Aschenbrenner counts himself among the people with situational awareness."
+          },
+          "c28": {
+            "quote": {
+              "$span": [
+                1922,
+                1973
+              ]
+            },
+            "proposition": "A few years ago, people with situational awareness were derided as crazy."
+          },
+          "c29": {
+            "quote": {
+              "$span": [
+                1978,
+                2005
+              ]
+            },
+            "proposition": "The people with situational awareness trusted the trendlines."
+          },
+          "c30": {
+            "quote": {
+              "$span": [
+                2007,
+                2085
+              ]
+            },
+            "proposition": "Trusting the trendlines allowed the people with situational awareness to correctly predict the AI advances of the past few years."
+          },
+          "c31": {
+            "quote": {
+              "$span": [
+                2086,
+                2166
+              ]
+            },
+            "proposition": "Whether the people with situational awareness are also right about the next few years remains to be seen."
+          },
+          "c32": {
+            "quote": {
+              "$span": [
+                2171,
+                2198
+              ]
+            },
+            "proposition": "The people with situational awareness are very smart."
+          },
+          "c33": {
+            "quote": {
+              "$span": [
+                2199,
+                2234
+              ]
+            },
+            "proposition": "The people with situational awareness are the smartest people Leopold Aschenbrenner has ever met."
+          },
+          "c34": {
+            "quote": {
+              "$span": [
+                2239,
+                2282
+              ]
+            },
+            "proposition": "The people with situational awareness are the ones building this AI technology."
+          },
+          "c35": {
+            "quote": {
+              "$span": [
+                2283,
+                2330
+              ]
+            },
+            "proposition": "Perhaps the people with situational awareness will be an odd footnote in history."
+          },
+          "c36": {
+            "quote": {
+              "$span": [
+                2335,
+                2412
+              ]
+            },
+            "proposition": "Perhaps the people with situational awareness will go down in history like Szilard and Oppenheimer and Teller."
+          },
+          "c37": {
+            "quote": {
+              "$span": [
+                2413,
+                2494
+              ]
+            },
+            "proposition": "If the people with situational awareness are seeing the future even close to correctly, we are in for a wild ride."
+          }
+        }
+      }
+    },
+    "reading_1": {
+      "prompt_sha256": "a6e233c177cffc9b7d00c7d460792c3280c4af00f415c5596619dcf27cea727d",
+      "answer_sha256": "4b20ecc7acf1ae28ecebe9bdadcd510572fdda757d835495345040f4e041f5e4",
+      "answer": {
+        "revision": "d8c15def04d936c302cc4d81a37ac0fc76bfe8718c6f06428a40379d3c091788",
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c7",
+              "c4"
+            ],
+            "conclusion": "c6"
+          },
+          "s4": {
+            "premises": [
+              "c5",
+              "c9"
+            ],
+            "conclusion": "c8"
+          },
+          "s5": {
+            "premises": [
+              "c19",
+              "c7"
+            ],
+            "conclusion": "c18"
+          },
+          "s6": {
+            "premises": [
+              "c21",
+              "c9"
+            ],
+            "conclusion": "c20"
+          },
+          "s7": {
+            "premises": [
+              "c20"
+            ],
+            "conclusion": "c18"
+          },
+          "s8": {
+            "premises": [
+              "c22",
+              "c8"
+            ],
+            "conclusion": "c18"
+          },
+          "s9": {
+            "premises": [
+              "c23",
+              "c12",
+              "c13"
+            ],
+            "conclusion": "c18"
+          },
+          "s10": {
+            "premises": [
+              "c25"
+            ],
+            "conclusion": "c18"
+          },
+          "s11": {
+            "premises": [
+              "c33"
+            ],
+            "conclusion": "c32"
+          },
+          "s12": {
+            "premises": [
+              "c30"
+            ],
+            "conclusion": "a1"
+          },
+          "s13": {
+            "premises": [
+              "c32"
+            ],
+            "conclusion": "a1"
+          },
+          "s14": {
+            "premises": [
+              "c34"
+            ],
+            "conclusion": "a1"
+          },
+          "s15": {
+            "premises": [
+              "c2",
+              "c8",
+              "c18"
+            ],
+            "conclusion": "c1"
+          },
+          "s16": {
+            "premises": [
+              "c26",
+              "c18",
+              "a1"
+            ],
+            "conclusion": "c1"
+          },
+          "s17": {
+            "premises": [
+              "c27",
+              "c6",
+              "c7"
+            ],
+            "conclusion": "c37"
+          },
+          "s18": {
+            "premises": [
+              "c27",
+              "c10",
+              "c11"
+            ],
+            "conclusion": "c37"
+          },
+          "s19": {
+            "premises": [
+              "c27",
+              "c12"
+            ],
+            "conclusion": "c37"
+          },
+          "s20": {
+            "premises": [
+              "c27",
+              "c13",
+              "c14"
+            ],
+            "conclusion": "c37"
+          },
+          "s21": {
+            "premises": [
+              "c27",
+              "c15",
+              "c16"
+            ],
+            "conclusion": "c37"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c21",
+            "kind": "rebut",
+            "target": "c9"
+          },
+          "o2": {
+            "by": "c31",
+            "kind": "undercut",
+            "target": "s12"
+          }
+        },
+        "omitted": {
+          "c17": "The ubiquity of talk sets up the contrast with how little people understand. Talk alone does not indicate understanding.",
+          "c24": "The forecast of eventual public recognition marks the change of time frame back to the present.",
+          "c28": "The earlier ridicule sets up the surprise of the successful predictions. The author reports no grounds for that ridicule.",
+          "c29": "The fact that the group trusted the trends is already included in the causal account in c30. Trust alone is not evidence of accuracy.",
+          "c35": "One possible retrospective judgment illustrates the uncertainty in c31. No reason for expecting this outcome is given.",
+          "c36": "The alternative historical comparison dramatizes the stakes without supplying evidence for the forecast."
+        },
+        "additional": {
+          "a1": {
+            "origin": "reconstructed",
+            "proposition": "The group’s judgments about the next few years of AI development deserve serious consideration as a guide to what is coming."
+          }
+        }
+      }
+    },
+    "reading_2": {
+      "prompt_sha256": "52d30ceab07305cc382693fe45c63490030da94daadfe4db9708334b58ca189a",
+      "answer_sha256": "078131bdbf8a37f29e5baa3415e2c40b28f4568d723642b7516a2b40999e64a4",
+      "answer": {
+        "revision": "d8c15def04d936c302cc4d81a37ac0fc76bfe8718c6f06428a40379d3c091788",
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c18",
+              "c26",
+              "a1"
+            ],
+            "conclusion": "c1"
+          },
+          "s2": {
+            "premises": [
+              "c25"
+            ],
+            "conclusion": "c18"
+          },
+          "s3": {
+            "premises": [
+              "c19",
+              "c5"
+            ],
+            "conclusion": "c18"
+          },
+          "s4": {
+            "premises": [
+              "c20"
+            ],
+            "conclusion": "c18"
+          },
+          "s5": {
+            "premises": [
+              "c22",
+              "c8"
+            ],
+            "conclusion": "c18"
+          },
+          "s6": {
+            "premises": [
+              "c23",
+              "c37",
+              "a1"
+            ],
+            "conclusion": "c18"
+          },
+          "s7": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c5"
+          },
+          "s8": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s9": {
+            "premises": [
+              "c5",
+              "c9"
+            ],
+            "conclusion": "c8"
+          },
+          "s10": {
+            "premises": [
+              "c6",
+              "c7"
+            ],
+            "conclusion": "c37"
+          },
+          "s11": {
+            "premises": [
+              "c10",
+              "c11"
+            ],
+            "conclusion": "c37"
+          },
+          "s12": {
+            "premises": [
+              "c12"
+            ],
+            "conclusion": "c37"
+          },
+          "s13": {
+            "premises": [
+              "c13",
+              "c14"
+            ],
+            "conclusion": "c37"
+          },
+          "s14": {
+            "premises": [
+              "c15",
+              "c16"
+            ],
+            "conclusion": "c37"
+          },
+          "s15": {
+            "premises": [
+              "c30"
+            ],
+            "conclusion": "a1"
+          },
+          "s16": {
+            "premises": [
+              "c32"
+            ],
+            "conclusion": "a1"
+          },
+          "s17": {
+            "premises": [
+              "c34"
+            ],
+            "conclusion": "a1"
+          },
+          "s18": {
+            "premises": [
+              "c33"
+            ],
+            "conclusion": "c32"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c21",
+            "kind": "rebut",
+            "target": "c9"
+          },
+          "o2": {
+            "by": "c31",
+            "kind": "undercut",
+            "target": "s15"
+          }
+        },
+        "omitted": {
+          "c17": "Widespread discussion sets up the contrast with limited understanding. It provides no measure of understanding.",
+          "c24": "The prediction of eventual public recognition follows the assessment of present ignorance without supplying evidence for it.",
+          "c27": "The author identifies his vantage point. His self-identification supplies no independent reason to trust the group.",
+          "c28": "Past ridicule is a foil for the successful predictions. The source gives no grounds for the ridicule as a substantive challenge.",
+          "c29": "The role of trusting the trendlines in the group’s record is already expressed in c30.",
+          "c35": "One possible historical verdict illustrates the uncertainty already acknowledged in c31.",
+          "c36": "The analogy illustrates the opposite possible historical verdict without giving a reason to expect it."
+        },
+        "additional": {
+          "a1": {
+            "origin": "reconstructed",
+            "proposition": "The forecasts of this small group about the next few years of AI development deserve serious weight."
+          }
+        }
+      }
+    },
+    "reading_3": {
+      "prompt_sha256": "e7c17b90e5456cabaca3e16188b92881ab9aafbac23e2cf0cfd2448399b251ea",
+      "answer_sha256": "2f090c4a871f05343ebd70ee2c8a348100826eb43eb77f2ee6d7b96501ce2f78",
+      "answer": {
+        "revision": "d8c15def04d936c302cc4d81a37ac0fc76bfe8718c6f06428a40379d3c091788",
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5",
+              "c9"
+            ],
+            "conclusion": "c8"
+          },
+          "s4": {
+            "premises": [
+              "c5",
+              "c4"
+            ],
+            "conclusion": "c6"
+          },
+          "s5": {
+            "premises": [
+              "c5",
+              "c2"
+            ],
+            "conclusion": "c7"
+          },
+          "s6": {
+            "premises": [
+              "c25"
+            ],
+            "conclusion": "c18"
+          },
+          "s7": {
+            "premises": [
+              "c19",
+              "c7"
+            ],
+            "conclusion": "c18"
+          },
+          "s8": {
+            "premises": [
+              "c20",
+              "c9"
+            ],
+            "conclusion": "c18"
+          },
+          "s9": {
+            "premises": [
+              "c22",
+              "c12"
+            ],
+            "conclusion": "c18"
+          },
+          "s10": {
+            "premises": [
+              "c23",
+              "c13"
+            ],
+            "conclusion": "c18"
+          },
+          "s11": {
+            "premises": [
+              "c33"
+            ],
+            "conclusion": "c32"
+          },
+          "s12": {
+            "premises": [
+              "c30"
+            ],
+            "conclusion": "n1"
+          },
+          "s13": {
+            "premises": [
+              "c32",
+              "c34"
+            ],
+            "conclusion": "n1"
+          },
+          "s14": {
+            "premises": [
+              "c26",
+              "n1",
+              "c18"
+            ],
+            "conclusion": "c1"
+          },
+          "s15": {
+            "premises": [
+              "c2",
+              "c8",
+              "c18"
+            ],
+            "conclusion": "c1"
+          },
+          "s16": {
+            "premises": [
+              "c6",
+              "c7"
+            ],
+            "conclusion": "c37"
+          },
+          "s17": {
+            "premises": [
+              "c10",
+              "c11"
+            ],
+            "conclusion": "c37"
+          },
+          "s18": {
+            "premises": [
+              "c12"
+            ],
+            "conclusion": "c37"
+          },
+          "s19": {
+            "premises": [
+              "c13",
+              "c14"
+            ],
+            "conclusion": "c37"
+          },
+          "s20": {
+            "premises": [
+              "c15",
+              "c16"
+            ],
+            "conclusion": "c37"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c21",
+            "kind": "rebut",
+            "target": "c9"
+          },
+          "o2": {
+            "by": "c31",
+            "kind": "undercut",
+            "target": "s12"
+          }
+        },
+        "omitted": {
+          "c17": "Widespread discussion sets up the contrast with limited understanding. The author does not equate attention with understanding.",
+          "c24": "The author predicts eventual recognition without giving an argument about when it will happen.",
+          "c27": "The author identifies himself as a member of the group whose outlook he presents. This identifies the speaker without independently verifying his outlook.",
+          "c28": "Past ridicule supplies the setting for the successful predictions. The author reports no grounds for the ridicule.",
+          "c29": "The account of how the group predicted earlier advances in c30 already includes its reliance on trendlines.",
+          "c35": "One possible historical verdict illustrates the uncertainty acknowledged in c31.",
+          "c36": "The alternative historical comparison illustrates possible significance without providing evidence for the forecasts."
+        },
+        "additional": {
+          "n1": {
+            "origin": "reconstructed",
+            "proposition": "The group’s forecasts deserve weight as an early indication of forthcoming AI developments."
+          }
+        }
+      }
+    }
+  }
+}

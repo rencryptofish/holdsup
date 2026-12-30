@@ -11,6 +11,7 @@ from typing import get_args
 
 from pydantic import ValidationError
 
+from . import _contrast_cli
 from .analysis import Analyzer
 from .comparison import ReadingQuery, Repair, Views, compare_readings, compare_views
 from .consensus import RelationConsensus, RelationPanel, consensus_relations
@@ -73,6 +74,7 @@ from .uncertainty import ProbabilityQuery, ProbabilityResult, probability_bounds
 from .wording import WordingQuestion, wording_questions
 
 _SCHEMAS: dict[str, type[Model]] = {
+    **_contrast_cli.SCHEMAS,
     "passage": PassageInput,
     "checked-input": CheckedInput,
     "checked-passage": CheckedPassage,
@@ -168,6 +170,7 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="holdsup", description="Check a structured argument.")
     parser.add_argument("--version", action="version", version=f"%(prog)s {version('holdsup')}")
     commands = parser.add_subparsers(dest="command", required=True)
+    _contrast_cli.register(commands)
     passage = commands.add_parser(
         "extract", help="request or review a whole-passage extraction"
     )
@@ -567,6 +570,8 @@ def _fidelity(args: argparse.Namespace) -> str:
 
 
 def _run(args: argparse.Namespace) -> str:
+    if getattr(args, "contrast_command", False):
+        return _contrast_cli.execute(args, _read)
     if args.command == "schema":
         return json.dumps(_SCHEMAS[args.part].model_json_schema(), indent=2, ensure_ascii=False)
     if args.command == "example":

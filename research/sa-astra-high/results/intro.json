@@ -1,0 +1,1702 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+          "answer_sha256": "b7ca72001168a81ed410c7b2d0b060cabcb368ccb51e8cea69cf375f3ebf6370"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "procurement",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ]
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "race"
+            ]
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ]
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ]
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "builders",
+              "stakes"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "race",
+              "stakes"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner pairs escalating compute plans and procurement with progress in reasoning to identify an AGI race, then contrasts mainstream expectations with the local builders’ record and firsthand knowledge to argue that their forecasts merit attention. The mainstream views illustrate the perception gap, while uncertainty about future predictions limits the inference from past success alone and leaves the builders’ direct experience and the conditional stakes intact.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "procurement",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "analysts": "unsupported",
+              "budgets": "unsupported",
+              "clusters": "unsupported",
+              "insiders": "unsupported",
+              "procurement": "unsupported",
+              "reasoning": "unsupported",
+              "record": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "analysts": "unsupported",
+              "budgets": "unsupported",
+              "clusters": "unsupported",
+              "insiders": "unsupported",
+              "reasoning": "unsupported",
+              "record": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "conflict": "unsupported",
+              "insiders": "unsupported",
+              "pundits": "unsupported",
+              "race": "unsupported",
+              "record": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "race"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "conflict": "unsupported",
+              "insiders": "unsupported",
+              "pundits": "unsupported",
+              "race": "unsupported",
+              "record": "unsupported",
+              "uncertainty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "conflict": "unsupported",
+              "insiders": "unsupported",
+              "pundits": "unsupported",
+              "race": "unsupported",
+              "record": "conditional",
+              "uncertainty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "race"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "conflict": "unsupported",
+              "insiders": "unsupported",
+              "pundits": "unsupported",
+              "race": "unsupported",
+              "uncertainty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "builders",
+              "stakes"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "race",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "insiders": "unsupported",
+              "race": "unsupported",
+              "stakes": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "warning",
+      "counts": {
+        "claims": 22,
+        "steps": 15,
+        "objections": 1,
+        "stated": 21,
+        "explicit_rules": 0,
+        "modality": 2
+      },
+      "location": {
+        "unique": 21,
+        "reconstructed": 1
+      },
+      "flagged": {
+        "early": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "uncertainty": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "warning",
+        "unreviewed": "unsupported",
+        "roots": [
+          "analysts",
+          "budgets",
+          "builders",
+          "clusters",
+          "conflict",
+          "graduates",
+          "insiders",
+          "procurement",
+          "pundits",
+          "reasoning",
+          "record",
+          "uncertainty"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "analysts",
+          "blind",
+          "budgets",
+          "builders",
+          "buildout",
+          "clusters",
+          "conflict",
+          "early",
+          "graduates",
+          "hype",
+          "insiders",
+          "mobilization",
+          "procurement",
+          "project",
+          "pundits",
+          "race",
+          "reasoning",
+          "record",
+          "stakes",
+          "superintelligence",
+          "warning"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "conflict",
+              "graduates",
+              "insiders",
+              "procurement",
+              "pundits",
+              "reasoning",
+              "record"
+            ],
+            "status": "conditional",
+            "objections": []
+          },
+          "all": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "conflict",
+              "graduates",
+              "insiders",
+              "procurement",
+              "pundits",
+              "reasoning",
+              "record",
+              "uncertainty"
+            ],
+            "status": "conditional",
+            "objections": [
+              "uncertainTransfer"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "analysts",
+              "budgets",
+              "builders",
+              "clusters",
+              "conflict",
+              "graduates",
+              "insiders",
+              "procurement",
+              "pundits",
+              "reasoning",
+              "record",
+              "uncertainty"
+            ],
+            "status": "conditional",
+            "objections": [
+              "uncertainTransfer"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "analysts",
+          "budgets",
+          "builders",
+          "clusters",
+          "insiders",
+          "procurement",
+          "reasoning"
+        ],
+        "path": {
+          "claims": [
+            "analysts",
+            "blind",
+            "budgets",
+            "builders",
+            "buildout",
+            "clusters",
+            "early",
+            "insiders",
+            "mobilization",
+            "procurement",
+            "race",
+            "reasoning",
+            "stakes",
+            "warning"
+          ],
+          "steps": [
+            "firsthandKnowledge",
+            "industrialPlans",
+            "industrialStakes",
+            "marketBlindness",
+            "powerDemand",
+            "raceUnderway",
+            "takeSeriously"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "budgets",
+            "clusters",
+            "insiders",
+            "procurement",
+            "reasoning"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "firsthandKnowledge",
+          "industrialPlans",
+          "industrialStakes",
+          "marketBlindness",
+          "powerDemand",
+          "raceUnderway",
+          "takeSeriously"
+        ],
+        "critical_across_roots": [
+          "industrialPlans",
+          "raceUnderway",
+          "takeSeriously"
+        ]
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+          "answer_sha256": "564829e9dcf12cd8d2d69dd312e0451fba1db225322b9313e64b7ce72a123e26"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "circle",
+              "nextWord",
+              "builders",
+              "security",
+              "conflict"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "power",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "first",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "first"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner argues that the accelerating industrial buildup and the gulf between mainstream expectations and those of a small AI circle give San Francisco an early view of a potentially momentous shift. He uses the forecasts to illustrate the stakes if roughly right, treats the mainstream views as examples of inattention, and offers the builders’ expertise as a separate reason to listen even if past predictive success need not carry over.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "circle": "unsupported",
+              "graduates": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "record": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "circle": "unsupported",
+              "graduates": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "record": "unsupported",
+              "uncertainty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "builders": "unsupported",
+              "circle": "unsupported",
+              "graduates": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "record": "conditional",
+              "uncertainty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "circle",
+              "nextWord",
+              "builders",
+              "security",
+              "conflict"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "builders": "unsupported",
+              "circle": "unsupported",
+              "conflict": "conditional",
+              "nextWord": "unsupported",
+              "security": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "power",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "builders": "unsupported",
+              "clusters": "unsupported",
+              "plans": "conditional",
+              "power": "unsupported",
+              "reasoning": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "clusters": "unsupported",
+              "plans": "unsupported",
+              "reasoning": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "first",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "first"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "first": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "warning",
+      "counts": {
+        "claims": 22,
+        "steps": 16,
+        "objections": 1,
+        "stated": 21,
+        "explicit_rules": 0,
+        "modality": 2
+      },
+      "location": {
+        "unique": 21,
+        "reconstructed": 1
+      },
+      "flagged": {
+        "first": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "uncertainty": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "warning",
+        "unreviewed": "unsupported",
+        "roots": [
+          "builders",
+          "circle",
+          "clusters",
+          "conflict",
+          "graduates",
+          "nextWord",
+          "peak",
+          "plans",
+          "power",
+          "reasoning",
+          "record",
+          "security",
+          "uncertainty"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "blindSpot",
+          "builders",
+          "businessAsUsual",
+          "circle",
+          "clusters",
+          "conflict",
+          "first",
+          "graduates",
+          "grid",
+          "mobilization",
+          "nextWord",
+          "peak",
+          "plans",
+          "power",
+          "race",
+          "reasoning",
+          "record",
+          "security",
+          "stakes",
+          "superintelligence",
+          "warning"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "conflict",
+              "graduates",
+              "nextWord",
+              "peak",
+              "plans",
+              "power",
+              "reasoning",
+              "record",
+              "security"
+            ],
+            "status": "conditional",
+            "objections": []
+          },
+          "all": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "conflict",
+              "graduates",
+              "nextWord",
+              "peak",
+              "plans",
+              "power",
+              "reasoning",
+              "record",
+              "security",
+              "uncertainty"
+            ],
+            "status": "conditional",
+            "objections": [
+              "limitsOfRecord"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "conflict",
+              "graduates",
+              "nextWord",
+              "peak",
+              "plans",
+              "power",
+              "reasoning",
+              "record",
+              "security",
+              "uncertainty"
+            ],
+            "status": "conditional",
+            "objections": [
+              "limitsOfRecord"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "builders",
+          "circle",
+          "conflict",
+          "nextWord"
+        ],
+        "path": {
+          "claims": [
+            "blindSpot",
+            "builders",
+            "businessAsUsual",
+            "circle",
+            "conflict",
+            "first",
+            "nextWord",
+            "stakes",
+            "warning"
+          ],
+          "steps": [
+            "expertise",
+            "headStart",
+            "mediaExample",
+            "punditOutlook",
+            "strategicStakes"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "expertise",
+          "headStart",
+          "mediaExample",
+          "punditOutlook",
+          "strategicStakes"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+          "answer_sha256": "24e0beae98c564fd6a61785f6a9260f855ba96a356577a569fefa6414ed694e4"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "clusters",
+              "scramble",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence",
+              "mobilization"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "mobilization"
+            ]
+          },
+          {
+            "grants": [
+              "circle",
+              "security",
+              "rivalry"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "record",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "record",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "stakes"
+            ]
+          },
+          {
+            "grants": [
+              "builders",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "stakes"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner asks readers to take the San Francisco circle seriously because the consequences of even approximate accuracy would be enormous, and its early view of the buildout, past successes and hands-on expertise each give a reason to listen. The analysts and pundits illustrate how much others may be missing, while the concession about future accuracy limits what the track record establishes without defeating the case for attention.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "clusters",
+              "scramble",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "clusters": "unsupported",
+              "graduates": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "scramble": "unsupported",
+              "superintelligence": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "clusters": "unsupported",
+              "graduates": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "superintelligence": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence",
+              "mobilization"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "mobilization"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "clusters": "unsupported",
+              "graduates": "unsupported",
+              "mobilization": "unsupported",
+              "peak": "unsupported",
+              "reasoning": "unsupported",
+              "superintelligence": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "circle",
+              "security",
+              "rivalry"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "circle": "unsupported",
+              "rivalry": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "record",
+              "builders"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "record": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "record",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "record": "unsupported",
+              "stakes": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "stakes"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "builders": "unsupported",
+              "stakes": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "attention",
+      "counts": {
+        "claims": 21,
+        "steps": 15,
+        "objections": 0,
+        "stated": 20,
+        "explicit_rules": 0,
+        "modality": 2
+      },
+      "location": {
+        "unique": 20,
+        "reconstructed": 1
+      },
+      "flagged": {
+        "early": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "attention",
+        "unreviewed": "unsupported",
+        "roots": [
+          "builders",
+          "circle",
+          "clusters",
+          "graduates",
+          "nextword",
+          "peak",
+          "plans",
+          "reasoning",
+          "record",
+          "rivalry",
+          "scramble",
+          "security",
+          "superintelligence"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "attention",
+          "builders",
+          "ceiling",
+          "circle",
+          "clusters",
+          "early",
+          "gap",
+          "graduates",
+          "grid",
+          "mobilization",
+          "nextword",
+          "peak",
+          "plans",
+          "race",
+          "reasoning",
+          "record",
+          "rivalry",
+          "scramble",
+          "security",
+          "stakes",
+          "superintelligence"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "graduates",
+              "nextword",
+              "peak",
+              "plans",
+              "reasoning",
+              "record",
+              "rivalry",
+              "scramble",
+              "security",
+              "superintelligence"
+            ],
+            "status": "conditional",
+            "objections": []
+          },
+          "all": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "graduates",
+              "nextword",
+              "peak",
+              "plans",
+              "reasoning",
+              "record",
+              "rivalry",
+              "scramble",
+              "security",
+              "superintelligence"
+            ],
+            "status": "conditional",
+            "objections": []
+          },
+          "stated": {
+            "grants": [
+              "builders",
+              "circle",
+              "clusters",
+              "graduates",
+              "nextword",
+              "peak",
+              "plans",
+              "reasoning",
+              "record",
+              "rivalry",
+              "scramble",
+              "security",
+              "superintelligence"
+            ],
+            "status": "conditional",
+            "objections": []
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "builders",
+          "graduates",
+          "superintelligence"
+        ],
+        "path": {
+          "claims": [
+            "attention",
+            "builders",
+            "graduates",
+            "stakes",
+            "superintelligence"
+          ],
+          "steps": [
+            "firsthandExpertise",
+            "rapidChange"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "firsthandExpertise",
+          "rapidChange"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "8a68a530b3f9742c18d5955cdec35b3d7916a91b5bc05e74efecfe287ea80c08",
+          "answer_sha256": "9ae7906cff19f3e224f017b5cf5da196c25d7ce60258dd88fdee5a74b5cdc4a1"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "fc94ece5d70df503507cd56a10f2c2f5392727a5e7f3fa2dd7d236610a4930fd",
+          "answer_sha256": "15e3dab1d7e6b27450b73777c2ecc6beb1071ec19e66288e96867fcce7e38172"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "race",
+      "counts": {
+        "claims": 25,
+        "steps": 22,
+        "objections": 5,
+        "stated": 24,
+        "explicit_rules": 0,
+        "modality": 0
+      },
+      "location": {
+        "unique": 24,
+        "reconstructed": 1
+      },
+      "flagged": {
+        "sf": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "wake": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "open": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "access",
+        "analysts",
+        "aware",
+        "build",
+        "ccp",
+        "change",
+        "conflict",
+        "discount",
+        "experts",
+        "few",
+        "grads",
+        "grid",
+        "hype",
+        "impact",
+        "legacy",
+        "location",
+        "near",
+        "open",
+        "past",
+        "peak",
+        "project",
+        "pundits",
+        "record",
+        "ride",
+        "rivalry",
+        "scaling",
+        "scarcity",
+        "sf",
+        "signal",
+        "stakes",
+        "super",
+        "trend",
+        "unclear",
+        "visible",
+        "wake",
+        "writer"
+      ],
+      "stress": {
+        "target": "race",
+        "unreviewed": "unsupported",
+        "roots": [
+          "experts",
+          "open",
+          "past",
+          "peak",
+          "power",
+          "reason",
+          "scaling",
+          "talk",
+          "token",
+          "writer"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "industry",
+          "plans",
+          "power",
+          "race",
+          "reason",
+          "talk"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "power",
+              "reason",
+              "talk"
+            ],
+            "status": "conditional",
+            "objections": [
+              "reply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "experts",
+              "open",
+              "past",
+              "peak",
+              "power",
+              "reason",
+              "scaling",
+              "talk",
+              "token",
+              "writer"
+            ],
+            "status": "undecided",
+            "objections": [
+              "slow",
+              "caution"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "experts",
+              "open",
+              "past",
+              "peak",
+              "power",
+              "reason",
+              "talk",
+              "token",
+              "writer"
+            ],
+            "status": "undecided",
+            "objections": [
+              "slow",
+              "caution"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out",
+          "undecided"
+        ],
+        "minimum": [
+          "power",
+          "reason"
+        ],
+        "path": {
+          "claims": [
+            "industry",
+            "power",
+            "race",
+            "reason"
+          ],
+          "steps": [
+            "mobilize",
+            "procure"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "reason"
+          ],
+          "off": [
+            "token"
+          ]
+        },
+        "critical_in_minimum": [
+          "mobilize",
+          "procure"
+        ],
+        "critical_across_roots": [
+          "mobilize"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "e19319297d8bd29a6ae0a2a182eb07508bceea7303fb53ba4a4e79625d764a7d",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 21,
+          "right": 21,
+          "common": 21,
+          "union": 21
+        },
+        "arcs": {
+          "left": 22,
+          "right": 19,
+          "common": 17,
+          "union": 24
+        },
+        "groups": {
+          "left": 14,
+          "right": 14,
+          "common": 9,
+          "union": 19
+        },
+        "shared_endpoints": {
+          "left": 22,
+          "right": 19,
+          "common": 17,
+          "union": 24
+        },
+        "same_thesis_span": false
+      },
+      "A/C": {
+        "spans": {
+          "left": 21,
+          "right": 20,
+          "common": 20,
+          "union": 21
+        },
+        "arcs": {
+          "left": 22,
+          "right": 20,
+          "common": 14,
+          "union": 28
+        },
+        "groups": {
+          "left": 14,
+          "right": 12,
+          "common": 3,
+          "union": 23
+        },
+        "shared_endpoints": {
+          "left": 22,
+          "right": 20,
+          "common": 14,
+          "union": 28
+        },
+        "same_thesis_span": false
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 21,
+          "right": 24,
+          "common": 21,
+          "union": 24
+        },
+        "arcs": {
+          "left": 22,
+          "right": 29,
+          "common": 17,
+          "union": 34
+        },
+        "groups": {
+          "left": 14,
+          "right": 20,
+          "common": 8,
+          "union": 26
+        },
+        "shared_endpoints": {
+          "left": 22,
+          "right": 27,
+          "common": 17,
+          "union": 32
+        },
+        "same_thesis_span": false
+      },
+      "B/C": {
+        "spans": {
+          "left": 21,
+          "right": 20,
+          "common": 20,
+          "union": 21
+        },
+        "arcs": {
+          "left": 19,
+          "right": 20,
+          "common": 16,
+          "union": 23
+        },
+        "groups": {
+          "left": 14,
+          "right": 12,
+          "common": 4,
+          "union": 22
+        },
+        "shared_endpoints": {
+          "left": 19,
+          "right": 20,
+          "common": 16,
+          "union": 23
+        },
+        "same_thesis_span": false
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 21,
+          "right": 24,
+          "common": 21,
+          "union": 24
+        },
+        "arcs": {
+          "left": 19,
+          "right": 29,
+          "common": 15,
+          "union": 33
+        },
+        "groups": {
+          "left": 14,
+          "right": 20,
+          "common": 7,
+          "union": 27
+        },
+        "shared_endpoints": {
+          "left": 19,
+          "right": 27,
+          "common": 15,
+          "union": 31
+        },
+        "same_thesis_span": false
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 20,
+          "right": 24,
+          "common": 20,
+          "union": 24
+        },
+        "arcs": {
+          "left": 20,
+          "right": 29,
+          "common": 13,
+          "union": 36
+        },
+        "groups": {
+          "left": 12,
+          "right": 20,
+          "common": 5,
+          "union": 27
+        },
+        "shared_endpoints": {
+          "left": 20,
+          "right": 27,
+          "common": 13,
+          "union": 34
+        },
+        "same_thesis_span": false
+      }
+    },
+    "rule_changes": []
+  }
+}

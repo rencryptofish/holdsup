@@ -1,0 +1,4238 @@
+{
+  "choices_sha256": "c0d42db68ba31cc892677e5cd7de37ada45b22dcbe4571be4d39407c39ec17e4",
+  "plan_sha256": "1809e128b6c1aa4cc9fc979f6c2d3b19e7ed9e536372da7562ee41b857d2587a",
+  "statuses": {
+    "ambiguous": 65,
+    "conflict": 37,
+    "no_questions": 331,
+    "selected": 41,
+    "unresolved": 30
+  },
+  "table": {
+    "all": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 0,
+          "decisive": 1956,
+          "decisive_correct": 1276,
+          "decisive_recall": 0.6523517382413088,
+          "different_graphs": 0,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 161,
+          "macro_claim_coverage": 0.9345828609221466,
+          "macro_passed": 0.6640117157974301,
+          "macro_paths": 0.7130857898715042,
+          "macro_source_coverage": 0.9028493497243497,
+          "macro_verdicts": 0.8942838246409675,
+          "matched_claims": 2953,
+          "matched_objections": 533,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 0,
+          "passed": 1998,
+          "paths": 2145,
+          "total": 3066,
+          "unassessed": 677,
+          "valid": 504,
+          "verdicts": 2727,
+          "wrong_path": 582
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": -0.030205971277399848,
+            "passage_resampling": [
+              -0.0838718820861678,
+              0.02294028722600151
+            ],
+            "won_tied_lost": [
+              30,
+              97,
+              41
+            ]
+          },
+          "paths": {
+            "mean": -0.026540060468631894,
+            "passage_resampling": [
+              -0.0837207105064248,
+              0.030867346938775513
+            ],
+            "won_tied_lost": [
+              33,
+              90,
+              45
+            ]
+          },
+          "verdicts": {
+            "mean": -0.03926681783824641,
+            "passage_resampling": [
+              -0.07708805744520031,
+              -0.004185563114134543
+            ],
+            "won_tied_lost": [
+              28,
+              107,
+              33
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 504,
+          "decisive": 1956,
+          "decisive_correct": 1209,
+          "decisive_recall": 0.6180981595092024,
+          "different_graphs": 504,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 135,
+          "macro_claim_coverage": 0.9580545391557296,
+          "macro_passed": 0.6338057445200302,
+          "macro_paths": 0.6865457294028723,
+          "macro_source_coverage": 0.9222088427445571,
+          "macro_verdicts": 0.8550170068027211,
+          "matched_claims": 3032,
+          "matched_objections": 537,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 168,
+          "passed": 1932,
+          "paths": 2092,
+          "total": 3066,
+          "unassessed": 514,
+          "valid": 504,
+          "verdicts": 2618,
+          "wrong_path": 526
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": 0.02352607709750567,
+            "passage_resampling": [
+              -0.003968253968253967,
+              0.05300453514739229
+            ],
+            "won_tied_lost": [
+              10,
+              154,
+              4
+            ]
+          },
+          "paths": {
+            "mean": 0.0195578231292517,
+            "passage_resampling": [
+              -0.012188208616780044,
+              0.051303854875283446
+            ],
+            "won_tied_lost": [
+              11,
+              153,
+              4
+            ]
+          },
+          "verdicts": {
+            "mean": -0.006188586545729404,
+            "passage_resampling": [
+              -0.026464474678760393,
+              0.010903250188964474
+            ],
+            "won_tied_lost": [
+              11,
+              153,
+              4
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 37,
+          "decisive": 1956,
+          "decisive_correct": 1326,
+          "decisive_recall": 0.6779141104294478,
+          "different_graphs": 37,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 133,
+          "macro_claim_coverage": 0.9432374338624339,
+          "macro_passed": 0.6875377928949358,
+          "macro_paths": 0.7326436130007559,
+          "macro_source_coverage": 0.9114230401432782,
+          "macro_verdicts": 0.888095238095238,
+          "matched_claims": 2982,
+          "matched_objections": 540,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 15,
+          "passed": 2083,
+          "paths": 2220,
+          "total": 3066,
+          "unassessed": 580,
+          "valid": 504,
+          "verdicts": 2715,
+          "wrong_path": 495
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.10880574452003024,
+            "passage_resampling": [
+              0.07508503401360545,
+              0.145275888133031
+            ],
+            "won_tied_lost": [
+              39,
+              129,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.08878495842781557,
+            "passage_resampling": [
+              0.057823129251700675,
+              0.1241307634164777
+            ],
+            "won_tied_lost": [
+              30,
+              138,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.025066137566137566,
+            "passage_resampling": [
+              0.013076341647770218,
+              0.03966364323507181
+            ],
+            "won_tied_lost": [
+              21,
+              146,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 83,
+          "decisive": 1956,
+          "decisive_correct": 1476,
+          "decisive_recall": 0.754601226993865,
+          "different_graphs": 83,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 102,
+          "macro_claim_coverage": 0.954816232048375,
+          "macro_passed": 0.7728174603174603,
+          "macro_paths": 0.8018707482993197,
+          "macro_source_coverage": 0.9270755974625022,
+          "macro_verdicts": 0.9193499622071051,
+          "matched_claims": 3016,
+          "matched_objections": 566,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 39,
+          "passed": 2340,
+          "paths": 2429,
+          "total": 3066,
+          "unassessed": 471,
+          "valid": 504,
+          "verdicts": 2807,
+          "wrong_path": 378
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.06986016628873772,
+            "passage_resampling": [
+              0.042157974300831444,
+              0.10137944066515495
+            ],
+            "won_tied_lost": [
+              26,
+              142,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0675453514739229,
+            "passage_resampling": [
+              0.03970143613000755,
+              0.09902683295540438
+            ],
+            "won_tied_lost": [
+              24,
+              144,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.016676114890400603,
+            "passage_resampling": [
+              0.008597883597883597,
+              0.025736961451247164
+            ],
+            "won_tied_lost": [
+              17,
+              150,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 48,
+          "decisive": 1956,
+          "decisive_correct": 1409,
+          "decisive_recall": 0.7203476482617587,
+          "different_graphs": 48,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 104,
+          "macro_claim_coverage": 0.946114417989418,
+          "macro_passed": 0.7338718820861678,
+          "macro_paths": 0.7806311413454271,
+          "macro_source_coverage": 0.9156385226325703,
+          "macro_verdicts": 0.9109599395313681,
+          "matched_claims": 2990,
+          "matched_objections": 548,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 26,
+          "passed": 2221,
+          "paths": 2362,
+          "total": 3066,
+          "unassessed": 497,
+          "valid": 504,
+          "verdicts": 2782,
+          "wrong_path": 420
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.013841647770219198,
+            "passage_resampling": [
+              -0.03032879818594104,
+              -0.0009448223733938019
+            ],
+            "won_tied_lost": [
+              2,
+              160,
+              6
+            ]
+          },
+          "paths": {
+            "mean": -0.015495086923658351,
+            "passage_resampling": [
+              -0.036044973544973546,
+              0.0037792894935752084
+            ],
+            "won_tied_lost": [
+              3,
+              156,
+              9
+            ]
+          },
+          "verdicts": {
+            "mean": -0.00963718820861678,
+            "passage_resampling": [
+              -0.024045729402872258,
+              0.002645502645502646
+            ],
+            "won_tied_lost": [
+              4,
+              156,
+              8
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 27,
+          "decisive": 1956,
+          "decisive_correct": 1250,
+          "decisive_recall": 0.6390593047034765,
+          "different_graphs": 27,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 153,
+          "macro_claim_coverage": 0.9381888614031472,
+          "macro_passed": 0.6501700680272109,
+          "macro_paths": 0.6975907029478458,
+          "macro_source_coverage": 0.9057452302988017,
+          "macro_verdicts": 0.8846466364323508,
+          "matched_claims": 2964,
+          "matched_objections": 533,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 16,
+          "passed": 1956,
+          "paths": 2097,
+          "total": 3066,
+          "unassessed": 642,
+          "valid": 504,
+          "verdicts": 2698,
+          "wrong_path": 601
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": -0.13380574452003022,
+            "passage_resampling": [
+              -0.19026832955404385,
+              -0.07914777021919879
+            ],
+            "won_tied_lost": [
+              22,
+              81,
+              65
+            ]
+          },
+          "paths": {
+            "mean": -0.03733938019652305,
+            "passage_resampling": [
+              -0.07668178382464096,
+              0.00343915343915344
+            ],
+            "won_tied_lost": [
+              19,
+              110,
+              39
+            ]
+          },
+          "verdicts": {
+            "mean": -0.04071239606953893,
+            "passage_resampling": [
+              -0.062037037037037036,
+              -0.02104119425547997
+            ],
+            "won_tied_lost": [
+              16,
+              115,
+              37
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 504,
+          "decisive": 1956,
+          "decisive_correct": 990,
+          "decisive_recall": 0.5061349693251533,
+          "different_graphs": 504,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 171,
+          "macro_claim_coverage": 0.9163164381914382,
+          "macro_passed": 0.5302059712773999,
+          "macro_paths": 0.6757464096749811,
+          "macro_source_coverage": 0.8868684996661187,
+          "macro_verdicts": 0.8535714285714285,
+          "matched_claims": 2908,
+          "matched_objections": 530,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 168,
+          "passed": 1597,
+          "paths": 2038,
+          "total": 3066,
+          "unassessed": 536,
+          "valid": 504,
+          "verdicts": 2607,
+          "wrong_path": 569
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              168,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              168,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              168,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 0,
+          "decisive": 1956,
+          "decisive_correct": 1276,
+          "decisive_recall": 0.6523517382413088,
+          "different_graphs": 0,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 161,
+          "macro_claim_coverage": 0.9345828609221466,
+          "macro_passed": 0.6640117157974301,
+          "macro_paths": 0.7130857898715042,
+          "macro_source_coverage": 0.9028493497243497,
+          "macro_verdicts": 0.8942838246409675,
+          "matched_claims": 2953,
+          "matched_objections": 533,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 0,
+          "passed": 1998,
+          "paths": 2145,
+          "total": 3066,
+          "unassessed": 677,
+          "valid": 504,
+          "verdicts": 2727,
+          "wrong_path": 582
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": -0.001984126984126984,
+            "passage_resampling": [
+              -0.005952380952380952,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              167,
+              1
+            ]
+          },
+          "paths": {
+            "mean": -0.001984126984126984,
+            "passage_resampling": [
+              -0.005952380952380952,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              167,
+              1
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              168,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 2502,
+          "changed": 1,
+          "decisive": 1956,
+          "decisive_correct": 1272,
+          "decisive_recall": 0.6503067484662577,
+          "different_graphs": 1,
+          "draws": 504,
+          "expected_claims": 3183,
+          "expected_objections": 747,
+          "false_accepts": 161,
+          "macro_claim_coverage": 0.9345828609221466,
+          "macro_passed": 0.6620275888133031,
+          "macro_paths": 0.7111016628873772,
+          "macro_source_coverage": 0.9028493497243497,
+          "macro_verdicts": 0.8942838246409675,
+          "matched_claims": 2953,
+          "matched_objections": 533,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 2502,
+          "negatives": 2502,
+          "passages": 168,
+          "passages_changed": 1,
+          "passed": 1992,
+          "paths": 2139,
+          "total": 3066,
+          "unassessed": 677,
+          "valid": 504,
+          "verdicts": 2727,
+          "wrong_path": 588
+        }
+      }
+    },
+    "existing": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 0,
+          "decisive": 219,
+          "decisive_correct": 117,
+          "decisive_recall": 0.5342465753424658,
+          "different_graphs": 0,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.8473544973544973,
+          "macro_passed": 0.5164021164021164,
+          "macro_paths": 0.5886243386243386,
+          "macro_source_coverage": 0.8065476190476191,
+          "macro_verdicts": 0.8227513227513228,
+          "matched_claims": 266,
+          "matched_objections": 52,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 0,
+          "passed": 171,
+          "paths": 192,
+          "total": 333,
+          "unassessed": 117,
+          "valid": 54,
+          "verdicts": 273,
+          "wrong_path": 81
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": 0.12821869488536156,
+            "passage_resampling": [
+              0.008024691358024692,
+              0.2752204585537919
+            ],
+            "won_tied_lost": [
+              6,
+              9,
+              3
+            ]
+          },
+          "paths": {
+            "mean": 0.20767195767195767,
+            "passage_resampling": [
+              0.04850088183421517,
+              0.3827160493827161
+            ],
+            "won_tied_lost": [
+              7,
+              8,
+              3
+            ]
+          },
+          "verdicts": {
+            "mean": 0.12433862433862433,
+            "passage_resampling": [
+              0.029541446208112873,
+              0.23985890652557318
+            ],
+            "won_tied_lost": [
+              7,
+              9,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 54,
+          "decisive": 219,
+          "decisive_correct": 128,
+          "decisive_recall": 0.5844748858447488,
+          "different_graphs": 54,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 9,
+          "macro_claim_coverage": 0.942063492063492,
+          "macro_passed": 0.644620811287478,
+          "macro_paths": 0.7962962962962963,
+          "macro_source_coverage": 0.8977807172251616,
+          "macro_verdicts": 0.9470899470899471,
+          "matched_claims": 297,
+          "matched_objections": 59,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 18,
+          "passed": 211,
+          "paths": 263,
+          "total": 333,
+          "unassessed": 96,
+          "valid": 54,
+          "verdicts": 315,
+          "wrong_path": 52
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 0,
+          "decisive": 219,
+          "decisive_correct": 117,
+          "decisive_recall": 0.5342465753424658,
+          "different_graphs": 0,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.8473544973544973,
+          "macro_passed": 0.5164021164021164,
+          "macro_paths": 0.5886243386243386,
+          "macro_source_coverage": 0.8065476190476191,
+          "macro_verdicts": 0.8227513227513228,
+          "matched_claims": 266,
+          "matched_objections": 52,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 0,
+          "passed": 171,
+          "paths": 192,
+          "total": 333,
+          "unassessed": 117,
+          "valid": 54,
+          "verdicts": 273,
+          "wrong_path": 81
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.1595238095238095,
+            "passage_resampling": [
+              0.05,
+              0.29497354497354494
+            ],
+            "won_tied_lost": [
+              7,
+              11,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0873015873015873,
+            "passage_resampling": [
+              0.0,
+              0.2222222222222222
+            ],
+            "won_tied_lost": [
+              2,
+              16,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0480599647266314,
+            "passage_resampling": [
+              -0.012345679012345678,
+              0.14858906525573193
+            ],
+            "won_tied_lost": [
+              2,
+              15,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 21,
+          "decisive": 219,
+          "decisive_correct": 135,
+          "decisive_recall": 0.6164383561643836,
+          "different_graphs": 21,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.9156084656084656,
+          "macro_passed": 0.6759259259259259,
+          "macro_paths": 0.6759259259259259,
+          "macro_source_coverage": 0.8796296296296297,
+          "macro_verdicts": 0.8708112874779541,
+          "matched_claims": 288,
+          "matched_objections": 61,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 7,
+          "passed": 222,
+          "paths": 222,
+          "total": 333,
+          "unassessed": 96,
+          "valid": 54,
+          "verdicts": 289,
+          "wrong_path": 67
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.0030864197530864196,
+            "passage_resampling": [
+              0.0,
+              0.009259259259259259
+            ],
+            "won_tied_lost": [
+              1,
+              17,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 1,
+          "decisive": 219,
+          "decisive_correct": 117,
+          "decisive_recall": 0.5342465753424658,
+          "different_graphs": 1,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.8504409171075837,
+          "macro_passed": 0.5194885361552029,
+          "macro_paths": 0.5886243386243386,
+          "macro_source_coverage": 0.8088624338624338,
+          "macro_verdicts": 0.8227513227513228,
+          "matched_claims": 267,
+          "matched_objections": 52,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 1,
+          "passed": 172,
+          "paths": 192,
+          "total": 333,
+          "unassessed": 116,
+          "valid": 54,
+          "verdicts": 273,
+          "wrong_path": 81
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.009259259259259259,
+            "passage_resampling": [
+              -0.027777777777777776,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              17,
+              1
+            ]
+          },
+          "paths": {
+            "mean": 0.03395061728395062,
+            "passage_resampling": [
+              -0.037037037037037035,
+              0.1388888888888889
+            ],
+            "won_tied_lost": [
+              1,
+              16,
+              1
+            ]
+          },
+          "verdicts": {
+            "mean": 0.00925925925925926,
+            "passage_resampling": [
+              -0.05555555555555555,
+              0.08333333333333333
+            ],
+            "won_tied_lost": [
+              1,
+              16,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 4,
+          "decisive": 219,
+          "decisive_correct": 114,
+          "decisive_recall": 0.5205479452054794,
+          "different_graphs": 4,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 33,
+          "macro_claim_coverage": 0.859700176366843,
+          "macro_passed": 0.5071428571428571,
+          "macro_paths": 0.6225749559082893,
+          "macro_source_coverage": 0.8204365079365079,
+          "macro_verdicts": 0.832010582010582,
+          "matched_claims": 270,
+          "matched_objections": 54,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 2,
+          "passed": 168,
+          "paths": 203,
+          "total": 333,
+          "unassessed": 122,
+          "valid": 54,
+          "verdicts": 276,
+          "wrong_path": 73
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": 0.04400352733686067,
+            "passage_resampling": [
+              -0.025573192239858905,
+              0.12901234567901232
+            ],
+            "won_tied_lost": [
+              4,
+              12,
+              2
+            ]
+          },
+          "paths": {
+            "mean": -0.02821869488536155,
+            "passage_resampling": [
+              -0.06878306878306878,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              16,
+              2
+            ]
+          },
+          "verdicts": {
+            "mean": -0.024691358024691357,
+            "passage_resampling": [
+              -0.06790123456790123,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              16,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 54,
+          "decisive": 219,
+          "decisive_correct": 113,
+          "decisive_recall": 0.5159817351598174,
+          "different_graphs": 54,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.942063492063492,
+          "macro_passed": 0.560405643738977,
+          "macro_paths": 0.560405643738977,
+          "macro_source_coverage": 0.883450911228689,
+          "macro_verdicts": 0.7980599647266314,
+          "matched_claims": 297,
+          "matched_objections": 53,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 18,
+          "passed": 182,
+          "paths": 182,
+          "total": 333,
+          "unassessed": 102,
+          "valid": 54,
+          "verdicts": 265,
+          "wrong_path": 83
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 0,
+          "decisive": 219,
+          "decisive_correct": 117,
+          "decisive_recall": 0.5342465753424658,
+          "different_graphs": 0,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.8473544973544973,
+          "macro_passed": 0.5164021164021164,
+          "macro_paths": 0.5886243386243386,
+          "macro_source_coverage": 0.8065476190476191,
+          "macro_verdicts": 0.8227513227513228,
+          "matched_claims": 266,
+          "matched_objections": 52,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 0,
+          "passed": 171,
+          "paths": 192,
+          "total": 333,
+          "unassessed": 117,
+          "valid": 54,
+          "verdicts": 273,
+          "wrong_path": 81
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              18,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 267,
+          "changed": 0,
+          "decisive": 219,
+          "decisive_correct": 117,
+          "decisive_recall": 0.5342465753424658,
+          "different_graphs": 0,
+          "draws": 54,
+          "expected_claims": 315,
+          "expected_objections": 81,
+          "false_accepts": 42,
+          "macro_claim_coverage": 0.8473544973544973,
+          "macro_passed": 0.5164021164021164,
+          "macro_paths": 0.5886243386243386,
+          "macro_source_coverage": 0.8065476190476191,
+          "macro_verdicts": 0.8227513227513228,
+          "matched_claims": 266,
+          "matched_objections": 52,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 267,
+          "negatives": 267,
+          "passages": 18,
+          "passages_changed": 0,
+          "passed": 171,
+          "paths": 192,
+          "total": 333,
+          "unassessed": 117,
+          "valid": 54,
+          "verdicts": 273,
+          "wrong_path": 81
+        }
+      }
+    },
+    "natural": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 0,
+          "decisive": 318,
+          "decisive_correct": 152,
+          "decisive_recall": 0.4779874213836478,
+          "different_graphs": 0,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 33,
+          "macro_claim_coverage": 0.9269179894179894,
+          "macro_passed": 0.49702380952380953,
+          "macro_paths": 0.5317460317460317,
+          "macro_source_coverage": 0.857189454064454,
+          "macro_verdicts": 0.9285714285714286,
+          "matched_claims": 473,
+          "matched_objections": 60,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 0,
+          "passed": 241,
+          "paths": 256,
+          "total": 489,
+          "unassessed": 169,
+          "valid": 72,
+          "verdicts": 453,
+          "wrong_path": 197
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": 0.25992063492063494,
+            "passage_resampling": [
+              0.10317460317460318,
+              0.41865079365079366
+            ],
+            "won_tied_lost": [
+              12,
+              11,
+              1
+            ]
+          },
+          "paths": {
+            "mean": 0.26256613756613756,
+            "passage_resampling": [
+              0.08796296296296297,
+              0.43452380952380953
+            ],
+            "won_tied_lost": [
+              13,
+              9,
+              2
+            ]
+          },
+          "verdicts": {
+            "mean": 0.061507936507936505,
+            "passage_resampling": [
+              0.011904761904761899,
+              0.11309523809523808
+            ],
+            "won_tied_lost": [
+              8,
+              15,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 72,
+          "decisive": 318,
+          "decisive_correct": 234,
+          "decisive_recall": 0.7358490566037735,
+          "different_graphs": 72,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 0,
+          "macro_claim_coverage": 0.9878472222222222,
+          "macro_passed": 0.7569444444444444,
+          "macro_paths": 0.7943121693121693,
+          "macro_source_coverage": 0.9450822711239378,
+          "macro_verdicts": 0.9900793650793651,
+          "matched_claims": 504,
+          "matched_objections": 85,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 24,
+          "passed": 370,
+          "paths": 388,
+          "total": 489,
+          "unassessed": 21,
+          "valid": 72,
+          "verdicts": 484,
+          "wrong_path": 96
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": 0.20634920634920634,
+            "passage_resampling": [
+              0.07738095238095238,
+              0.35714285714285715
+            ],
+            "won_tied_lost": [
+              7,
+              17,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.20634920634920634,
+            "passage_resampling": [
+              0.07738095238095238,
+              0.35714285714285715
+            ],
+            "won_tied_lost": [
+              7,
+              17,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.06547619047619047,
+            "passage_resampling": [
+              0.023809523809523808,
+              0.11309523809523808
+            ],
+            "won_tied_lost": [
+              7,
+              17,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 21,
+          "decisive": 318,
+          "decisive_correct": 216,
+          "decisive_recall": 0.6792452830188679,
+          "different_graphs": 21,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 3,
+          "macro_claim_coverage": 0.9756944444444444,
+          "macro_passed": 0.7033730158730158,
+          "macro_paths": 0.7380952380952381,
+          "macro_source_coverage": 0.9117489377906045,
+          "macro_verdicts": 0.9940476190476191,
+          "matched_claims": 497,
+          "matched_objections": 69,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 7,
+          "passed": 345,
+          "paths": 360,
+          "total": 489,
+          "unassessed": 49,
+          "valid": 72,
+          "verdicts": 486,
+          "wrong_path": 126
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.2876984126984127,
+            "passage_resampling": [
+              0.15079365079365079,
+              0.43253968253968256
+            ],
+            "won_tied_lost": [
+              12,
+              12,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.2876984126984127,
+            "passage_resampling": [
+              0.15079365079365079,
+              0.43253968253968256
+            ],
+            "won_tied_lost": [
+              12,
+              12,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.06349206349206349,
+            "passage_resampling": [
+              0.023809523809523808,
+              0.10912698412698413
+            ],
+            "won_tied_lost": [
+              7,
+              17,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 28,
+          "decisive": 318,
+          "decisive_correct": 244,
+          "decisive_recall": 0.7672955974842768,
+          "different_graphs": 28,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 4,
+          "macro_claim_coverage": 0.9826388888888888,
+          "macro_passed": 0.7847222222222222,
+          "macro_paths": 0.8194444444444444,
+          "macro_source_coverage": 0.9339711600128267,
+          "macro_verdicts": 0.9920634920634921,
+          "matched_claims": 501,
+          "matched_objections": 80,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 12,
+          "passed": 384,
+          "paths": 399,
+          "total": 489,
+          "unassessed": 35,
+          "valid": 72,
+          "verdicts": 485,
+          "wrong_path": 86
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.23412698412698413,
+            "passage_resampling": [
+              0.10317460317460318,
+              0.3829365079365079
+            ],
+            "won_tied_lost": [
+              9,
+              15,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.23412698412698413,
+            "passage_resampling": [
+              0.10317460317460318,
+              0.3829365079365079
+            ],
+            "won_tied_lost": [
+              9,
+              15,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.06349206349206349,
+            "passage_resampling": [
+              0.023809523809523808,
+              0.10912698412698413
+            ],
+            "won_tied_lost": [
+              7,
+              17,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 22,
+          "decisive": 318,
+          "decisive_correct": 224,
+          "decisive_recall": 0.7044025157232704,
+          "different_graphs": 22,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 4,
+          "macro_claim_coverage": 0.9791666666666666,
+          "macro_passed": 0.7311507936507936,
+          "macro_paths": 0.7658730158730158,
+          "macro_source_coverage": 0.9214711600128267,
+          "macro_verdicts": 0.9920634920634921,
+          "matched_claims": 499,
+          "matched_objections": 74,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 9,
+          "passed": 359,
+          "paths": 374,
+          "total": 489,
+          "unassessed": 42,
+          "valid": 72,
+          "verdicts": 485,
+          "wrong_path": 111
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.001984126984126984,
+            "passage_resampling": [
+              -0.041666666666666664,
+              0.03571428571428571
+            ],
+            "won_tied_lost": [
+              1,
+              22,
+              1
+            ]
+          },
+          "paths": {
+            "mean": -0.001984126984126984,
+            "passage_resampling": [
+              -0.041666666666666664,
+              0.03571428571428571
+            ],
+            "won_tied_lost": [
+              1,
+              22,
+              1
+            ]
+          },
+          "verdicts": {
+            "mean": 0.005952380952380952,
+            "passage_resampling": [
+              0.0,
+              0.017857142857142856
+            ],
+            "won_tied_lost": [
+              1,
+              23,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 4,
+          "decisive": 318,
+          "decisive_correct": 153,
+          "decisive_recall": 0.4811320754716981,
+          "different_graphs": 4,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 30,
+          "macro_claim_coverage": 0.9321263227513228,
+          "macro_passed": 0.49503968253968256,
+          "macro_paths": 0.5297619047619048,
+          "macro_source_coverage": 0.8655227873977874,
+          "macro_verdicts": 0.9345238095238095,
+          "matched_claims": 476,
+          "matched_objections": 63,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 2,
+          "passed": 240,
+          "paths": 255,
+          "total": 489,
+          "unassessed": 148,
+          "valid": 72,
+          "verdicts": 456,
+          "wrong_path": 201
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": -0.007936507936507934,
+            "passage_resampling": [
+              -0.16302910052910052,
+              0.13921957671957672
+            ],
+            "won_tied_lost": [
+              5,
+              11,
+              8
+            ]
+          },
+          "paths": {
+            "mean": 0.052248677248677246,
+            "passage_resampling": [
+              -0.10251322751322751,
+              0.20899470899470898
+            ],
+            "won_tied_lost": [
+              7,
+              13,
+              4
+            ]
+          },
+          "verdicts": {
+            "mean": 0.017857142857142856,
+            "passage_resampling": [
+              -0.019841269841269844,
+              0.05555555555555555
+            ],
+            "won_tied_lost": [
+              6,
+              15,
+              3
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 72,
+          "decisive": 318,
+          "decisive_correct": 144,
+          "decisive_recall": 0.4528301886792453,
+          "different_graphs": 72,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 20,
+          "macro_claim_coverage": 0.9329530423280423,
+          "macro_passed": 0.48908730158730157,
+          "macro_paths": 0.583994708994709,
+          "macro_source_coverage": 0.8624032988616321,
+          "macro_verdicts": 0.9464285714285714,
+          "matched_claims": 475,
+          "matched_objections": 60,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 24,
+          "passed": 238,
+          "paths": 284,
+          "total": 489,
+          "unassessed": 93,
+          "valid": 72,
+          "verdicts": 462,
+          "wrong_path": 178
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 0,
+          "decisive": 318,
+          "decisive_correct": 152,
+          "decisive_recall": 0.4779874213836478,
+          "different_graphs": 0,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 33,
+          "macro_claim_coverage": 0.9269179894179894,
+          "macro_passed": 0.49702380952380953,
+          "macro_paths": 0.5317460317460317,
+          "macro_source_coverage": 0.857189454064454,
+          "macro_verdicts": 0.9285714285714286,
+          "matched_claims": 473,
+          "matched_objections": 60,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 0,
+          "passed": 241,
+          "paths": 256,
+          "total": 489,
+          "unassessed": 169,
+          "valid": 72,
+          "verdicts": 453,
+          "wrong_path": 197
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              24,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 480,
+          "changed": 0,
+          "decisive": 318,
+          "decisive_correct": 152,
+          "decisive_recall": 0.4779874213836478,
+          "different_graphs": 0,
+          "draws": 72,
+          "expected_claims": 510,
+          "expected_objections": 117,
+          "false_accepts": 33,
+          "macro_claim_coverage": 0.9269179894179894,
+          "macro_passed": 0.49702380952380953,
+          "macro_paths": 0.5317460317460317,
+          "macro_source_coverage": 0.857189454064454,
+          "macro_verdicts": 0.9285714285714286,
+          "matched_claims": 473,
+          "matched_objections": 60,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 480,
+          "negatives": 480,
+          "passages": 24,
+          "passages_changed": 0,
+          "passed": 241,
+          "paths": 256,
+          "total": 489,
+          "unassessed": 169,
+          "valid": 72,
+          "verdicts": 453,
+          "wrong_path": 197
+        }
+      }
+    },
+    "prospective": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 0,
+          "decisive": 489,
+          "decisive_correct": 425,
+          "decisive_recall": 0.869120654396728,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9862433862433863,
+          "macro_passed": 0.8665910808767952,
+          "macro_paths": 0.936885865457294,
+          "macro_source_coverage": 0.9808893927941547,
+          "macro_verdicts": 0.9845049130763417,
+          "matched_claims": 747,
+          "matched_objections": 162,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 682,
+          "paths": 736,
+          "total": 789,
+          "unassessed": 51,
+          "valid": 126,
+          "verdicts": 776,
+          "wrong_path": 40
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": -0.12377173091458805,
+            "passage_resampling": [
+              -0.218442932728647,
+              -0.031746031746031744
+            ],
+            "won_tied_lost": [
+              2,
+              26,
+              14
+            ]
+          },
+          "paths": {
+            "mean": -0.1464474678760393,
+            "passage_resampling": [
+              -0.23582766439909297,
+              -0.06462585034013606
+            ],
+            "won_tied_lost": [
+              2,
+              26,
+              14
+            ]
+          },
+          "verdicts": {
+            "mean": -0.06194255479969766,
+            "passage_resampling": [
+              -0.12498110355253213,
+              -0.008881330309901738
+            ],
+            "won_tied_lost": [
+              2,
+              34,
+              6
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 126,
+          "decisive": 489,
+          "decisive_correct": 366,
+          "decisive_recall": 0.7484662576687117,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 23,
+          "macro_claim_coverage": 0.9813492063492063,
+          "macro_passed": 0.7428193499622071,
+          "macro_paths": 0.7904383975812547,
+          "macro_source_coverage": 0.9650762156714537,
+          "macro_verdicts": 0.922562358276644,
+          "matched_claims": 744,
+          "matched_objections": 150,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 588,
+          "paths": 624,
+          "total": 789,
+          "unassessed": 66,
+          "valid": 126,
+          "verdicts": 729,
+          "wrong_path": 105
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": -0.023809523809523808,
+            "passage_resampling": [
+              -0.06349206349206349,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              40,
+              2
+            ]
+          },
+          "paths": {
+            "mean": -0.031746031746031744,
+            "passage_resampling": [
+              -0.09523809523809523,
+              0.015873015873015872
+            ],
+            "won_tied_lost": [
+              1,
+              39,
+              2
+            ]
+          },
+          "verdicts": {
+            "mean": -0.0335978835978836,
+            "passage_resampling": [
+              -0.08888888888888889,
+              0.0026455026455026454
+            ],
+            "won_tied_lost": [
+              1,
+              39,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 6,
+          "decisive": 489,
+          "decisive_correct": 415,
+          "decisive_recall": 0.8486707566462167,
+          "different_graphs": 6,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 12,
+          "macro_claim_coverage": 0.9842592592592593,
+          "macro_passed": 0.8427815570672713,
+          "macro_paths": 0.9051398337112623,
+          "macro_source_coverage": 0.9777714789619552,
+          "macro_verdicts": 0.9509070294784581,
+          "matched_claims": 746,
+          "matched_objections": 161,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 3,
+          "passed": 665,
+          "paths": 715,
+          "total": 789,
+          "unassessed": 72,
+          "valid": 126,
+          "verdicts": 753,
+          "wrong_path": 38
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.03476946334089191,
+            "passage_resampling": [
+              0.0,
+              0.08012093726379439
+            ],
+            "won_tied_lost": [
+              3,
+              39,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.012093726379440664,
+            "passage_resampling": [
+              0.0,
+              0.0309901738473167
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.005668934240362812,
+            "passage_resampling": [
+              0.0,
+              0.017006802721088437
+            ],
+            "won_tied_lost": [
+              1,
+              41,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 5,
+          "decisive": 489,
+          "decisive_correct": 444,
+          "decisive_recall": 0.9079754601226994,
+          "different_graphs": 5,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9894179894179894,
+          "macro_passed": 0.9013605442176871,
+          "macro_paths": 0.9489795918367347,
+          "macro_source_coverage": 0.9840639959687578,
+          "macro_verdicts": 0.9901738473167044,
+          "matched_claims": 749,
+          "matched_objections": 162,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 3,
+          "passed": 710,
+          "paths": 746,
+          "total": 789,
+          "unassessed": 45,
+          "valid": 126,
+          "verdicts": 781,
+          "wrong_path": 35
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.012093726379440664,
+            "passage_resampling": [
+              0.0,
+              0.0309901738473167
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.012093726379440664,
+            "passage_resampling": [
+              0.0,
+              0.0309901738473167
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.005668934240362812,
+            "passage_resampling": [
+              0.0,
+              0.017006802721088437
+            ],
+            "won_tied_lost": [
+              1,
+              41,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 2,
+          "decisive": 489,
+          "decisive_correct": 432,
+          "decisive_recall": 0.8834355828220859,
+          "different_graphs": 2,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9862433862433863,
+          "macro_passed": 0.8786848072562359,
+          "macro_paths": 0.9489795918367347,
+          "macro_source_coverage": 0.9808893927941547,
+          "macro_verdicts": 0.9901738473167044,
+          "matched_claims": 747,
+          "matched_objections": 162,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 2,
+          "passed": 692,
+          "paths": 746,
+          "total": 789,
+          "unassessed": 45,
+          "valid": 126,
+          "verdicts": 781,
+          "wrong_path": 35
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.007936507936507936,
+            "passage_resampling": [
+              -0.023809523809523808,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              41,
+              1
+            ]
+          },
+          "paths": {
+            "mean": -0.031746031746031744,
+            "passage_resampling": [
+              -0.07142857142857142,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              39,
+              3
+            ]
+          },
+          "verdicts": {
+            "mean": -0.011337868480725623,
+            "passage_resampling": [
+              -0.03061224489795918,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              40,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 4,
+          "decisive": 489,
+          "decisive_correct": 421,
+          "decisive_recall": 0.8609406952965235,
+          "different_graphs": 4,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9862433862433863,
+          "macro_passed": 0.8586545729402872,
+          "macro_paths": 0.9051398337112623,
+          "macro_source_coverage": 0.9797556059460821,
+          "macro_verdicts": 0.973167044595616,
+          "matched_claims": 747,
+          "matched_objections": 161,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 3,
+          "passed": 676,
+          "paths": 711,
+          "total": 789,
+          "unassessed": 51,
+          "valid": 126,
+          "verdicts": 767,
+          "wrong_path": 56
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": -0.2981859410430839,
+            "passage_resampling": [
+              -0.4178004535147392,
+              -0.17819349962207104
+            ],
+            "won_tied_lost": [
+              3,
+              15,
+              24
+            ]
+          },
+          "paths": {
+            "mean": -0.09372637944066516,
+            "passage_resampling": [
+              -0.16250944822373392,
+              -0.032879818594104306
+            ],
+            "won_tied_lost": [
+              2,
+              29,
+              11
+            ]
+          },
+          "verdicts": {
+            "mean": -0.017195767195767195,
+            "passage_resampling": [
+              -0.042328042328042326,
+              0.005668934240362812
+            ],
+            "won_tied_lost": [
+              1,
+              36,
+              5
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 126,
+          "decisive": 489,
+          "decisive_correct": 276,
+          "decisive_recall": 0.5644171779141104,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 16,
+          "macro_claim_coverage": 0.9052059712773999,
+          "macro_passed": 0.5684051398337112,
+          "macro_paths": 0.8431594860166288,
+          "macro_source_coverage": 0.9124086671705719,
+          "macro_verdicts": 0.9673091458805745,
+          "matched_claims": 690,
+          "matched_objections": 158,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 450,
+          "paths": 663,
+          "total": 789,
+          "unassessed": 57,
+          "valid": 126,
+          "verdicts": 763,
+          "wrong_path": 100
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 0,
+          "decisive": 489,
+          "decisive_correct": 425,
+          "decisive_recall": 0.869120654396728,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9862433862433863,
+          "macro_passed": 0.8665910808767952,
+          "macro_paths": 0.936885865457294,
+          "macro_source_coverage": 0.9808893927941547,
+          "macro_verdicts": 0.9845049130763417,
+          "matched_claims": 747,
+          "matched_objections": 162,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 682,
+          "paths": 736,
+          "total": 789,
+          "unassessed": 51,
+          "valid": 126,
+          "verdicts": 776,
+          "wrong_path": 40
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": -0.007936507936507936,
+            "passage_resampling": [
+              -0.023809523809523808,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              41,
+              1
+            ]
+          },
+          "paths": {
+            "mean": -0.007936507936507936,
+            "passage_resampling": [
+              -0.023809523809523808,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              41,
+              1
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 645,
+          "changed": 1,
+          "decisive": 489,
+          "decisive_correct": 421,
+          "decisive_recall": 0.8609406952965235,
+          "different_graphs": 1,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 168,
+          "false_accepts": 5,
+          "macro_claim_coverage": 0.9862433862433863,
+          "macro_passed": 0.8586545729402872,
+          "macro_paths": 0.9289493575207861,
+          "macro_source_coverage": 0.9808893927941547,
+          "macro_verdicts": 0.9845049130763417,
+          "matched_claims": 747,
+          "matched_objections": 162,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 645,
+          "negatives": 645,
+          "passages": 42,
+          "passages_changed": 1,
+          "passed": 676,
+          "paths": 730,
+          "total": 789,
+          "unassessed": 51,
+          "valid": 126,
+          "verdicts": 776,
+          "wrong_path": 46
+        }
+      }
+    },
+    "transfer": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 471,
+          "decisive_correct": 410,
+          "decisive_recall": 0.8704883227176221,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 11,
+          "macro_claim_coverage": 0.9933862433862434,
+          "macro_passed": 0.8648148148148148,
+          "macro_paths": 0.8846560846560847,
+          "macro_source_coverage": 0.9877173091458805,
+          "macro_verdicts": 0.9661375661375662,
+          "matched_claims": 751,
+          "matched_objections": 164,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 607,
+          "paths": 623,
+          "total": 702,
+          "unassessed": 21,
+          "valid": 126,
+          "verdicts": 677,
+          "wrong_path": 54
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": -0.1021164021164021,
+            "passage_resampling": [
+              -0.20555555555555555,
+              0.001058201058201063
+            ],
+            "won_tied_lost": [
+              4,
+              27,
+              11
+            ]
+          },
+          "paths": {
+            "mean": -0.11402116402116402,
+            "passage_resampling": [
+              -0.22222222222222224,
+              -0.00767195767195767
+            ],
+            "won_tied_lost": [
+              3,
+              28,
+              11
+            ]
+          },
+          "verdicts": {
+            "mean": -0.09206349206349207,
+            "passage_resampling": [
+              -0.16984126984126985,
+              -0.02486772486772487
+            ],
+            "won_tied_lost": [
+              2,
+              33,
+              7
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 126,
+          "decisive": 471,
+          "decisive_correct": 352,
+          "decisive_recall": 0.7473460721868365,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 24,
+          "macro_claim_coverage": 1.0,
+          "macro_passed": 0.7626984126984127,
+          "macro_paths": 0.7706349206349207,
+          "macro_source_coverage": 0.9802847064751826,
+          "macro_verdicts": 0.8740740740740741,
+          "matched_claims": 756,
+          "matched_objections": 151,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 534,
+          "paths": 541,
+          "total": 702,
+          "unassessed": 36,
+          "valid": 126,
+          "verdicts": 611,
+          "wrong_path": 70
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": -0.015873015873015872,
+            "passage_resampling": [
+              -0.06349206349206349,
+              0.031746031746031744
+            ],
+            "won_tied_lost": [
+              1,
+              39,
+              2
+            ]
+          },
+          "paths": {
+            "mean": -0.023809523809523808,
+            "passage_resampling": [
+              -0.09523809523809523,
+              0.031746031746031744
+            ],
+            "won_tied_lost": [
+              1,
+              39,
+              2
+            ]
+          },
+          "verdicts": {
+            "mean": -0.03253968253968254,
+            "passage_resampling": [
+              -0.0880952380952381,
+              0.006349206349206349
+            ],
+            "won_tied_lost": [
+              1,
+              39,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 7,
+          "decisive": 471,
+          "decisive_correct": 400,
+          "decisive_recall": 0.8492569002123143,
+          "different_graphs": 7,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 9,
+          "macro_claim_coverage": 0.9973544973544973,
+          "macro_passed": 0.8489417989417989,
+          "macro_paths": 0.8608465608465609,
+          "macro_source_coverage": 0.9899848828420257,
+          "macro_verdicts": 0.9335978835978836,
+          "matched_claims": 754,
+          "matched_objections": 163,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 3,
+          "passed": 593,
+          "paths": 603,
+          "total": 702,
+          "unassessed": 41,
+          "valid": 126,
+          "verdicts": 652,
+          "wrong_path": 49
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.07089947089947089,
+            "passage_resampling": [
+              0.01984126984126984,
+              0.1388888888888889
+            ],
+            "won_tied_lost": [
+              7,
+              35,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.058994708994708996,
+            "passage_resampling": [
+              0.010052910052910051,
+              0.12566137566137567
+            ],
+            "won_tied_lost": [
+              5,
+              37,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.010052910052910053,
+            "passage_resampling": [
+              0.0,
+              0.02275132275132275
+            ],
+            "won_tied_lost": [
+              3,
+              39,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 11,
+          "decisive": 471,
+          "decisive_correct": 440,
+          "decisive_recall": 0.9341825902335457,
+          "different_graphs": 11,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 2,
+          "macro_claim_coverage": 0.9986772486772487,
+          "macro_passed": 0.9357142857142857,
+          "macro_paths": 0.9436507936507936,
+          "macro_source_coverage": 0.9950081884605694,
+          "macro_verdicts": 0.9761904761904762,
+          "matched_claims": 755,
+          "matched_objections": 167,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 7,
+          "passed": 656,
+          "paths": 662,
+          "total": 702,
+          "unassessed": 6,
+          "valid": 126,
+          "verdicts": 684,
+          "wrong_path": 22
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.05105820105820106,
+            "passage_resampling": [
+              0.005291005291005291,
+              0.11587301587301586
+            ],
+            "won_tied_lost": [
+              5,
+              37,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.05105820105820106,
+            "passage_resampling": [
+              0.005291005291005291,
+              0.11587301587301586
+            ],
+            "won_tied_lost": [
+              5,
+              37,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.004761904761904762,
+            "passage_resampling": [
+              -0.005291005291005291,
+              0.01746031746031746
+            ],
+            "won_tied_lost": [
+              2,
+              39,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 8,
+          "decisive": 471,
+          "decisive_correct": 429,
+          "decisive_recall": 0.910828025477707,
+          "different_graphs": 8,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 4,
+          "macro_claim_coverage": 0.9973544973544973,
+          "macro_passed": 0.9158730158730158,
+          "macro_paths": 0.9357142857142857,
+          "macro_source_coverage": 0.9918902746283699,
+          "macro_verdicts": 0.9708994708994709,
+          "matched_claims": 754,
+          "matched_objections": 165,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 5,
+          "passed": 640,
+          "paths": 656,
+          "total": 702,
+          "unassessed": 6,
+          "valid": 126,
+          "verdicts": 680,
+          "wrong_path": 24
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": 0.0013227513227513227,
+            "passage_resampling": [
+              0.0,
+              0.003968253968253968
+            ],
+            "won_tied_lost": [
+              1,
+              41,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0013227513227513227,
+            "passage_resampling": [
+              0.0,
+              0.003968253968253968
+            ],
+            "won_tied_lost": [
+              1,
+              41,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": -0.0026455026455026454,
+            "passage_resampling": [
+              -0.007936507936507936,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              41,
+              1
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 1,
+          "decisive": 471,
+          "decisive_correct": 410,
+          "decisive_recall": 0.8704883227176221,
+          "different_graphs": 1,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 9,
+          "macro_claim_coverage": 0.9933862433862434,
+          "macro_passed": 0.8661375661375661,
+          "macro_paths": 0.885978835978836,
+          "macro_source_coverage": 0.986725245653817,
+          "macro_verdicts": 0.9634920634920635,
+          "matched_claims": 751,
+          "matched_objections": 163,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 1,
+          "passed": 608,
+          "paths": 624,
+          "total": 702,
+          "unassessed": 21,
+          "valid": 126,
+          "verdicts": 675,
+          "wrong_path": 51
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": -0.1939153439153439,
+            "passage_resampling": [
+              -0.30687830687830686,
+              -0.07566137566137565
+            ],
+            "won_tied_lost": [
+              4,
+              19,
+              19
+            ]
+          },
+          "paths": {
+            "mean": -0.06402116402116402,
+            "passage_resampling": [
+              -0.1513227513227513,
+              0.029100529100529102
+            ],
+            "won_tied_lost": [
+              3,
+              29,
+              10
+            ]
+          },
+          "verdicts": {
+            "mean": -0.07989417989417989,
+            "passage_resampling": [
+              -0.14206349206349206,
+              -0.02539682539682539
+            ],
+            "won_tied_lost": [
+              1,
+              32,
+              9
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 126,
+          "decisive": 471,
+          "decisive_correct": 308,
+          "decisive_recall": 0.6539278131634819,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 17,
+          "macro_claim_coverage": 0.9583522297808013,
+          "macro_passed": 0.6708994708994709,
+          "macro_paths": 0.8206349206349206,
+          "macro_source_coverage": 0.9547115142353237,
+          "macro_verdicts": 0.8862433862433863,
+          "matched_claims": 725,
+          "matched_objections": 159,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 468,
+          "paths": 576,
+          "total": 702,
+          "unassessed": 30,
+          "valid": 126,
+          "verdicts": 621,
+          "wrong_path": 45
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 471,
+          "decisive_correct": 410,
+          "decisive_recall": 0.8704883227176221,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 11,
+          "macro_claim_coverage": 0.9933862433862434,
+          "macro_passed": 0.8648148148148148,
+          "macro_paths": 0.8846560846560847,
+          "macro_source_coverage": 0.9877173091458805,
+          "macro_verdicts": 0.9661375661375662,
+          "matched_claims": 751,
+          "matched_objections": 164,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 607,
+          "paths": 623,
+          "total": 702,
+          "unassessed": 21,
+          "valid": 126,
+          "verdicts": 677,
+          "wrong_path": 54
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 471,
+          "decisive_correct": 410,
+          "decisive_recall": 0.8704883227176221,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 756,
+          "expected_objections": 171,
+          "false_accepts": 11,
+          "macro_claim_coverage": 0.9933862433862434,
+          "macro_passed": 0.8648148148148148,
+          "macro_paths": 0.8846560846560847,
+          "macro_source_coverage": 0.9877173091458805,
+          "macro_verdicts": 0.9661375661375662,
+          "matched_claims": 751,
+          "matched_objections": 164,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 607,
+          "paths": 623,
+          "total": 702,
+          "unassessed": 21,
+          "valid": 126,
+          "verdicts": 677,
+          "wrong_path": 54
+        }
+      }
+    },
+    "validation": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 459,
+          "decisive_correct": 172,
+          "decisive_recall": 0.3747276688453159,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 70,
+          "macro_claim_coverage": 0.8658824640967498,
+          "macro_passed": 0.4193121693121693,
+          "macro_paths": 0.47467876039304613,
+          "macro_source_coverage": 0.8073048864715532,
+          "macro_verdicts": 0.7432728647014362,
+          "matched_claims": 716,
+          "matched_objections": 95,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 297,
+          "paths": 338,
+          "total": 753,
+          "unassessed": 319,
+          "valid": 126,
+          "verdicts": 548,
+          "wrong_path": 210
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": -0.09841269841269841,
+            "passage_resampling": [
+              -0.20132275132275132,
+              -0.005555555555555555
+            ],
+            "won_tied_lost": [
+              6,
+              24,
+              12
+            ]
+          },
+          "paths": {
+            "mean": -0.08473167044595616,
+            "passage_resampling": [
+              -0.18533635676492818,
+              0.01500377928949358
+            ],
+            "won_tied_lost": [
+              8,
+              19,
+              15
+            ]
+          },
+          "verdicts": {
+            "mean": -0.09149659863945578,
+            "passage_resampling": [
+              -0.17894935752078608,
+              -0.009712773998488283
+            ],
+            "won_tied_lost": [
+              9,
+              16,
+              17
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 126,
+          "decisive": 459,
+          "decisive_correct": 129,
+          "decisive_recall": 0.28104575163398693,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 79,
+          "macro_claim_coverage": 0.8826433266909457,
+          "macro_passed": 0.3208994708994709,
+          "macro_paths": 0.38994708994708993,
+          "macro_source_coverage": 0.8186642722357008,
+          "macro_verdicts": 0.6517762660619804,
+          "matched_claims": 731,
+          "matched_objections": 92,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 229,
+          "paths": 276,
+          "total": 753,
+          "unassessed": 295,
+          "valid": 126,
+          "verdicts": 479,
+          "wrong_path": 203
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": 0.015873015873015872,
+            "passage_resampling": [
+              0.0,
+              0.03968253968253968
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.015873015873015872,
+            "passage_resampling": [
+              0.0,
+              0.03968253968253968
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.003968253968253968,
+            "passage_resampling": [
+              0.0,
+              0.010582010582010581
+            ],
+            "won_tied_lost": [
+              2,
+              40,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 3,
+          "decisive": 459,
+          "decisive_correct": 178,
+          "decisive_recall": 0.3877995642701525,
+          "different_graphs": 3,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 67,
+          "macro_claim_coverage": 0.8706443688586546,
+          "macro_passed": 0.4351851851851852,
+          "macro_paths": 0.490551776266062,
+          "macro_source_coverage": 0.8112731404398071,
+          "macro_verdicts": 0.7472411186696901,
+          "matched_claims": 719,
+          "matched_objections": 95,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 2,
+          "passed": 309,
+          "paths": 350,
+          "total": 753,
+          "unassessed": 301,
+          "valid": 126,
+          "verdicts": 551,
+          "wrong_path": 201
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.09678760393046107,
+            "passage_resampling": [
+              0.04285714285714285,
+              0.15997732426303854
+            ],
+            "won_tied_lost": [
+              10,
+              32,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.08223733938019652,
+            "passage_resampling": [
+              0.03359788359788359,
+              0.1394179894179894
+            ],
+            "won_tied_lost": [
+              9,
+              33,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.02766439909297052,
+            "passage_resampling": [
+              0.01020408163265306,
+              0.048563869992441416
+            ],
+            "won_tied_lost": [
+              8,
+              34,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 18,
+          "decisive": 459,
+          "decisive_correct": 213,
+          "decisive_recall": 0.46405228758169936,
+          "different_graphs": 18,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 49,
+          "macro_claim_coverage": 0.8772581254724112,
+          "macro_passed": 0.5160997732426303,
+          "macro_paths": 0.5569160997732426,
+          "macro_source_coverage": 0.8185482727149394,
+          "macro_verdicts": 0.7709372637944066,
+          "matched_claims": 723,
+          "matched_objections": 96,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 10,
+          "passed": 368,
+          "paths": 400,
+          "total": 753,
+          "unassessed": 289,
+          "valid": 126,
+          "verdicts": 568,
+          "wrong_path": 168
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.08117913832199546,
+            "passage_resampling": [
+              0.03193499622071051,
+              0.13881330309901738
+            ],
+            "won_tied_lost": [
+              9,
+              33,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.07324263038548752,
+            "passage_resampling": [
+              0.025623582766439907,
+              0.13012093726379442
+            ],
+            "won_tied_lost": [
+              8,
+              34,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.01999244142101285,
+            "passage_resampling": [
+              0.006613756613756614,
+              0.03601662887377173
+            ],
+            "won_tied_lost": [
+              7,
+              35,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 15,
+          "decisive": 459,
+          "decisive_correct": 207,
+          "decisive_recall": 0.45098039215686275,
+          "different_graphs": 15,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 49,
+          "macro_claim_coverage": 0.8768613000755858,
+          "macro_passed": 0.5004913076341648,
+          "macro_paths": 0.5479213907785336,
+          "macro_source_coverage": 0.8165641457308124,
+          "macro_verdicts": 0.763265306122449,
+          "matched_claims": 723,
+          "matched_objections": 95,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 9,
+          "passed": 358,
+          "paths": 394,
+          "total": 753,
+          "unassessed": 288,
+          "valid": 126,
+          "verdicts": 563,
+          "wrong_path": 169
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.04365079365079365,
+            "passage_resampling": [
+              -0.09920634920634921,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              39,
+              3
+            ]
+          },
+          "paths": {
+            "mean": -0.04497354497354497,
+            "passage_resampling": [
+              -0.10052910052910054,
+              -0.0013227513227513227
+            ],
+            "won_tied_lost": [
+              0,
+              38,
+              4
+            ]
+          },
+          "verdicts": {
+            "mean": -0.031934996220710506,
+            "passage_resampling": [
+              -0.08087679516250945,
+              -0.00037792894935752074
+            ],
+            "won_tied_lost": [
+              2,
+              36,
+              4
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 14,
+          "decisive": 459,
+          "decisive_correct": 152,
+          "decisive_recall": 0.3311546840958606,
+          "different_graphs": 14,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 76,
+          "macro_claim_coverage": 0.872039270253556,
+          "macro_passed": 0.37566137566137564,
+          "macro_paths": 0.42970521541950113,
+          "macro_source_coverage": 0.8102999733952115,
+          "macro_verdicts": 0.7113378684807257,
+          "matched_claims": 720,
+          "matched_objections": 92,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 8,
+          "passed": 264,
+          "paths": 304,
+          "total": 753,
+          "unassessed": 300,
+          "valid": 126,
+          "verdicts": 524,
+          "wrong_path": 220
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": -0.05744520030234316,
+            "passage_resampling": [
+              -0.15978835978835979,
+              0.03809523809523809
+            ],
+            "won_tied_lost": [
+              6,
+              24,
+              12
+            ]
+          },
+          "paths": {
+            "mean": -0.009372637944066516,
+            "passage_resampling": [
+              -0.07683295540438397,
+              0.06307634164777022
+            ],
+            "won_tied_lost": [
+              7,
+              23,
+              12
+            ]
+          },
+          "verdicts": {
+            "mean": -0.06538170823885109,
+            "passage_resampling": [
+              -0.11012849584278155,
+              -0.022826908541194253
+            ],
+            "won_tied_lost": [
+              8,
+              16,
+              18
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 126,
+          "decisive": 459,
+          "decisive_correct": 149,
+          "decisive_recall": 0.32461873638344224,
+          "different_graphs": 126,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 76,
+          "macro_claim_coverage": 0.8648500309214595,
+          "macro_passed": 0.3618669690098262,
+          "macro_paths": 0.4653061224489796,
+          "macro_source_coverage": 0.8089301130967798,
+          "macro_verdicts": 0.677891156462585,
+          "matched_claims": 721,
+          "matched_objections": 100,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 42,
+          "passed": 259,
+          "paths": 333,
+          "total": 753,
+          "unassessed": 254,
+          "valid": 126,
+          "verdicts": 496,
+          "wrong_path": 163
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 459,
+          "decisive_correct": 172,
+          "decisive_recall": 0.3747276688453159,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 70,
+          "macro_claim_coverage": 0.8658824640967498,
+          "macro_passed": 0.4193121693121693,
+          "macro_paths": 0.47467876039304613,
+          "macro_source_coverage": 0.8073048864715532,
+          "macro_verdicts": 0.7432728647014362,
+          "matched_claims": 716,
+          "matched_objections": 95,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 297,
+          "paths": 338,
+          "total": 753,
+          "unassessed": 319,
+          "valid": 126,
+          "verdicts": 548,
+          "wrong_path": 210
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              42,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 555,
+          "changed": 0,
+          "decisive": 459,
+          "decisive_correct": 172,
+          "decisive_recall": 0.3747276688453159,
+          "different_graphs": 0,
+          "draws": 126,
+          "expected_claims": 846,
+          "expected_objections": 210,
+          "false_accepts": 70,
+          "macro_claim_coverage": 0.8658824640967498,
+          "macro_passed": 0.4193121693121693,
+          "macro_paths": 0.47467876039304613,
+          "macro_source_coverage": 0.8073048864715532,
+          "macro_verdicts": 0.7432728647014362,
+          "matched_claims": 716,
+          "matched_objections": 95,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 555,
+          "negatives": 555,
+          "passages": 42,
+          "passages_changed": 0,
+          "passed": 297,
+          "paths": 338,
+          "total": 753,
+          "unassessed": 319,
+          "valid": 126,
+          "verdicts": 548,
+          "wrong_path": 210
+        }
+      }
+    },
+    "validation_separate": {
+      "checked": {
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 0,
+          "decisive": 258,
+          "decisive_correct": 12,
+          "decisive_recall": 0.046511627906976744,
+          "different_graphs": 0,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 52,
+          "macro_claim_coverage": 0.7625850340136054,
+          "macro_passed": 0.06613756613756613,
+          "macro_paths": 0.1689342403628118,
+          "macro_source_coverage": 0.654443484205389,
+          "macro_verdicts": 0.5759637188208617,
+          "matched_claims": 343,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 0,
+          "passed": 24,
+          "paths": 62,
+          "total": 399,
+          "unassessed": 280,
+          "valid": 63,
+          "verdicts": 225,
+          "wrong_path": 163
+        }
+      },
+      "grounded": {
+        "paired": {
+          "passed": {
+            "mean": -0.015873015873015872,
+            "passage_resampling": [
+              -0.06084656084656084,
+              0.021164021164021163
+            ],
+            "won_tied_lost": [
+              2,
+              17,
+              2
+            ]
+          },
+          "paths": {
+            "mean": -0.11866969009826152,
+            "passage_resampling": [
+              -0.20861678004535145,
+              -0.03930461073318216
+            ],
+            "won_tied_lost": [
+              2,
+              11,
+              8
+            ]
+          },
+          "verdicts": {
+            "mean": -0.10627362055933484,
+            "passage_resampling": [
+              -0.2055933484504913,
+              -0.01020408163265306
+            ],
+            "won_tied_lost": [
+              3,
+              7,
+              11
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 63,
+          "decisive": 258,
+          "decisive_correct": 11,
+          "decisive_recall": 0.04263565891472868,
+          "different_graphs": 63,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 72,
+          "macro_claim_coverage": 0.8045723676676058,
+          "macro_passed": 0.05026455026455026,
+          "macro_paths": 0.05026455026455026,
+          "macro_source_coverage": 0.6857979322265036,
+          "macro_verdicts": 0.4696900982615268,
+          "matched_claims": 362,
+          "matched_objections": 19,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 21,
+          "passed": 18,
+          "paths": 18,
+          "total": 399,
+          "unassessed": 280,
+          "valid": 63,
+          "verdicts": 184,
+          "wrong_path": 166
+        }
+      },
+      "match": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 0,
+          "decisive": 258,
+          "decisive_correct": 12,
+          "decisive_recall": 0.046511627906976744,
+          "different_graphs": 0,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 52,
+          "macro_claim_coverage": 0.7625850340136054,
+          "macro_passed": 0.06613756613756613,
+          "macro_paths": 0.1689342403628118,
+          "macro_source_coverage": 0.654443484205389,
+          "macro_verdicts": 0.5759637188208617,
+          "matched_claims": 343,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 0,
+          "passed": 24,
+          "paths": 62,
+          "total": 399,
+          "unassessed": 280,
+          "valid": 63,
+          "verdicts": 225,
+          "wrong_path": 163
+        }
+      },
+      "oracle": {
+        "paired": {
+          "passed": {
+            "mean": 0.08881330309901739,
+            "passage_resampling": [
+              0.021164021164021163,
+              0.172713529856387
+            ],
+            "won_tied_lost": [
+              5,
+              16,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.05971277399848828,
+            "passage_resampling": [
+              0.007936507936507936,
+              0.12093726379440664
+            ],
+            "won_tied_lost": [
+              4,
+              17,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.02569916855631141,
+            "passage_resampling": [
+              0.0026455026455026454,
+              0.05328798185941043
+            ],
+            "won_tied_lost": [
+              4,
+              17,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 10,
+          "decisive": 258,
+          "decisive_correct": 32,
+          "decisive_recall": 0.12403100775193798,
+          "different_graphs": 10,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 37,
+          "macro_claim_coverage": 0.7726379440665155,
+          "macro_passed": 0.15495086923658352,
+          "macro_paths": 0.22864701436130008,
+          "macro_source_coverage": 0.6640806724140057,
+          "macro_verdicts": 0.6016628873771731,
+          "matched_claims": 346,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 5,
+          "passed": 57,
+          "paths": 86,
+          "total": 399,
+          "unassessed": 274,
+          "valid": 63,
+          "verdicts": 235,
+          "wrong_path": 149
+        }
+      },
+      "oracle_if_question": {
+        "paired": {
+          "passed": {
+            "mean": 0.07029478458049887,
+            "passage_resampling": [
+              0.015873015873015876,
+              0.1341647770219199
+            ],
+            "won_tied_lost": [
+              5,
+              16,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.05442176870748299,
+            "passage_resampling": [
+              0.0026455026455026454,
+              0.11564625850340138
+            ],
+            "won_tied_lost": [
+              4,
+              17,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.023053665910808766,
+            "passage_resampling": [
+              0.0026455026455026454,
+              0.04875283446712018
+            ],
+            "won_tied_lost": [
+              4,
+              17,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 8,
+          "decisive": 258,
+          "decisive_correct": 28,
+          "decisive_recall": 0.10852713178294573,
+          "different_graphs": 8,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 37,
+          "macro_claim_coverage": 0.7718442932728647,
+          "macro_passed": 0.136432350718065,
+          "macro_paths": 0.2233560090702948,
+          "macro_source_coverage": 0.6623799921418969,
+          "macro_verdicts": 0.5990173847316704,
+          "matched_claims": 346,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 5,
+          "passed": 51,
+          "paths": 84,
+          "total": 399,
+          "unassessed": 273,
+          "valid": 63,
+          "verdicts": 234,
+          "wrong_path": 150
+        }
+      },
+      "review": {
+        "paired": {
+          "passed": {
+            "mean": -0.015873015873015872,
+            "passage_resampling": [
+              -0.047619047619047616,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              20,
+              1
+            ]
+          },
+          "paths": {
+            "mean": -0.018518518518518517,
+            "passage_resampling": [
+              -0.052910052910052914,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              19,
+              2
+            ]
+          },
+          "verdicts": {
+            "mean": -0.01625094482237339,
+            "passage_resampling": [
+              -0.04497354497354497,
+              0.0045351473922902496
+            ],
+            "won_tied_lost": [
+              1,
+              18,
+              2
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 8,
+          "decisive": 258,
+          "decisive_correct": 9,
+          "decisive_recall": 0.03488372093023256,
+          "different_graphs": 8,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 59,
+          "macro_claim_coverage": 0.7717240431526146,
+          "macro_passed": 0.05026455026455026,
+          "macro_paths": 0.15041572184429328,
+          "macro_source_coverage": 0.6625500601691078,
+          "macro_verdicts": 0.5597127739984883,
+          "matched_claims": 346,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 5,
+          "passed": 18,
+          "paths": 55,
+          "total": 399,
+          "unassessed": 267,
+          "valid": 63,
+          "verdicts": 219,
+          "wrong_path": 164
+        }
+      },
+      "roles": {
+        "paired": {
+          "passed": {
+            "mean": 0.041194255479969764,
+            "passage_resampling": [
+              -0.037037037037037035,
+              0.1311413454270597
+            ],
+            "won_tied_lost": [
+              4,
+              15,
+              2
+            ]
+          },
+          "paths": {
+            "mean": -0.048374905517762655,
+            "passage_resampling": [
+              -0.12849584278155707,
+              0.036281179138321996
+            ],
+            "won_tied_lost": [
+              3,
+              11,
+              7
+            ]
+          },
+          "verdicts": {
+            "mean": -0.11489040060468632,
+            "passage_resampling": [
+              -0.19009826152683296,
+              -0.04383975812547241
+            ],
+            "won_tied_lost": [
+              4,
+              3,
+              14
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 63,
+          "decisive": 258,
+          "decisive_correct": 24,
+          "decisive_recall": 0.09302325581395349,
+          "different_graphs": 63,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 59,
+          "macro_claim_coverage": 0.8151309008451866,
+          "macro_passed": 0.1073318216175359,
+          "macro_paths": 0.12055933484504913,
+          "macro_source_coverage": 0.7033855474331665,
+          "macro_verdicts": 0.46107331821617537,
+          "matched_claims": 370,
+          "matched_objections": 26,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 21,
+          "passed": 39,
+          "paths": 44,
+          "total": 399,
+          "unassessed": 234,
+          "valid": 63,
+          "verdicts": 179,
+          "wrong_path": 135
+        }
+      },
+      "same_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 0,
+          "decisive": 258,
+          "decisive_correct": 12,
+          "decisive_recall": 0.046511627906976744,
+          "different_graphs": 0,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 52,
+          "macro_claim_coverage": 0.7625850340136054,
+          "macro_passed": 0.06613756613756613,
+          "macro_paths": 0.1689342403628118,
+          "macro_source_coverage": 0.654443484205389,
+          "macro_verdicts": 0.5759637188208617,
+          "matched_claims": 343,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 0,
+          "passed": 24,
+          "paths": 62,
+          "total": 399,
+          "unassessed": 280,
+          "valid": 63,
+          "verdicts": 225,
+          "wrong_path": 163
+        }
+      },
+      "shared_roots": {
+        "paired": {
+          "passed": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "paths": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          },
+          "verdicts": {
+            "mean": 0.0,
+            "passage_resampling": [
+              0.0,
+              0.0
+            ],
+            "won_tied_lost": [
+              0,
+              21,
+              0
+            ]
+          }
+        },
+        "summary": {
+          "answered_negatives": 300,
+          "changed": 0,
+          "decisive": 258,
+          "decisive_correct": 12,
+          "decisive_recall": 0.046511627906976744,
+          "different_graphs": 0,
+          "draws": 63,
+          "expected_claims": 462,
+          "expected_objections": 129,
+          "false_accepts": 52,
+          "macro_claim_coverage": 0.7625850340136054,
+          "macro_passed": 0.06613756613756613,
+          "macro_paths": 0.1689342403628118,
+          "macro_source_coverage": 0.654443484205389,
+          "macro_verdicts": 0.5759637188208617,
+          "matched_claims": 343,
+          "matched_objections": 21,
+          "negative_coverage": 1.0,
+          "negative_endpoints": 300,
+          "negatives": 300,
+          "passages": 21,
+          "passages_changed": 0,
+          "passed": 24,
+          "paths": 62,
+          "total": 399,
+          "unassessed": 280,
+          "valid": 63,
+          "verdicts": 225,
+          "wrong_path": 163
+        }
+      }
+    }
+  },
+  "totals": {
+    "disputes": 32,
+    "questions": 155
+  }
+}

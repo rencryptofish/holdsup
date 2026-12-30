@@ -21,7 +21,7 @@ from ._meaning import (
     scale,
 )
 from ._meaning import unit as _unit
-from .models import Argument, Claim, Interval, Model, Source, locate
+from .models import Argument, Claim, Interval, Model, Source, _QuoteIndex
 
 
 class GroundingIssue(Model):
@@ -577,15 +577,15 @@ def _surrounding(text: str, start: int, end: int) -> tuple[int, int]:
     return left, last.start()
 
 
-def _inspect(source: Source | None, claim: Claim) -> Grounding:
+def _inspect(source: Source | None, claim: Claim, index: _QuoteIndex | None) -> Grounding:
     speaker = source.speaker if source and claim.origin == "stated" else None
     result = Grounding(
         location="reconstructed" if claim.origin == "reconstructed" else "no_source",
         quote=claim.quote,
         speaker=claim.speaker or speaker,
     )
-    if source and claim.quote:
-        spans = locate(source.text, claim.quote, claim.selector)
+    if source and index and claim.quote:
+        spans = index.locate(claim.quote, claim.selector)
         if len(spans) == 1:
             result.location = "unique"
             start, end = spans[0]
@@ -618,12 +618,14 @@ def _inspect(source: Source | None, claim: Claim) -> Grounding:
 def check_grounding(argument: Argument | dict[str, Any]) -> dict[str, Grounding]:
     """Locate claims and check for changes in meaning. Silence is not certification."""
     arg = Argument.model_validate(argument)
-    return {cid: _inspect(arg.source, claim) for cid, claim in arg.claims.items()}
+    index = _QuoteIndex(arg.source.text) if arg.source else None
+    return {cid: _inspect(arg.source, claim, index) for cid, claim in arg.claims.items()}
 
 
 def check_warrants(argument: Argument | dict[str, Any]) -> dict[str, Grounding]:
     """Apply the same location and fidelity checks to each supplied warrant."""
     arg = Argument.model_validate(argument)
+    index = _QuoteIndex(arg.source.text) if arg.source else None
     return {
         sid: _inspect(
             arg.source,
@@ -633,6 +635,7 @@ def check_warrants(argument: Argument | dict[str, Any]) -> dict[str, Grounding]:
                 quote=step.warrant_quote,
                 selector=step.warrant_selector,
             ),
+            index,
         )
         for sid, step in arg.steps.items()
         if step.warrant is not None

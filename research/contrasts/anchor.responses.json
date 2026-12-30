@@ -1,0 +1,3490 @@
+{
+  "p01": {
+    "prompt_sha256": {
+      "D": "051c1cc1e40c91bb4f5b5d4ebf59319b65efeb7dd0b9c97dbccab02ad0ce9854",
+      "M": "77c14a68898dafee99b8f56fb568d76bd083e1f991bee58a920975da99a539ee",
+      "reading_2": "324a200290a3d3fc7e16a4ad397141e22e21795800e7ab1900d7e015ab367767",
+      "reading_3": "32613b6a886df5b10085478560524cba529deb0e798de0454f437deceb3cc54c"
+    },
+    "responses": {
+      "D": {
+        "thesis": "swap",
+        "claims": {
+          "swap": {
+            "quote": "We ought to swap the fish stall and the flower stall on the unloading rota.",
+            "speaker": "Inez"
+          },
+          "slots": {
+            "quote": "The swap gives the fishmonger the six o’clock slot and the florist the seven.",
+            "speaker": "Inez"
+          },
+          "deadline": {
+            "quote": "The fish truck has to leave the square by half past six.",
+            "speaker": "Inez"
+          },
+          "round": {
+            "quote": "That earlier slot would save the fishmonger his delivery round.",
+            "speaker": "Inez"
+          },
+          "driver": {
+            "quote": "I’m the driver, and my deadline is half past seven.",
+            "speaker": "Sol"
+          },
+          "florist": {
+            "quote": "The swap would be worth it for the florist alone, then.",
+            "speaker": "Inez"
+          },
+          "train": {
+            "quote": "Her first train doesn’t get in till ten to seven.",
+            "speaker": "Inez"
+          },
+          "early": {
+            "quote": "The stationmaster says she can catch the new early train and be here by six.",
+            "speaker": "Sol"
+          }
+        },
+        "steps": {
+          "save": {
+            "premises": [
+              "slots",
+              "deadline"
+            ],
+            "conclusion": "round"
+          },
+          "fish": {
+            "premises": [
+              "round"
+            ],
+            "conclusion": "swap"
+          },
+          "arrival": {
+            "premises": [
+              "slots",
+              "train"
+            ],
+            "conclusion": "florist"
+          },
+          "flowers": {
+            "premises": [
+              "florist"
+            ],
+            "conclusion": "swap"
+          }
+        },
+        "objections": {
+          "time": {
+            "by": "driver",
+            "kind": "undermine",
+            "target": "deadline"
+          },
+          "service": {
+            "by": "early",
+            "kind": "undermine",
+            "target": "train"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c1"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c7"
+            ],
+            "conclusion": "c6"
+          },
+          "s4": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "c1fb3270cbb73ef4d034365a6b1d9a60529221222817bd883e3feccefd5c61de"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c1"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c7"
+            ],
+            "conclusion": "c6"
+          },
+          "s4": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undermine",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "undermine",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "c1fb3270cbb73ef4d034365a6b1d9a60529221222817bd883e3feccefd5c61de"
+      }
+    }
+  },
+  "p02": {
+    "prompt_sha256": {
+      "D": "30b28cfd39797675a4a0337b9270f47e69f6f3cb4136aaef3beec84d86ea63d3",
+      "M": "627e2e067e3985b72d9cb21bc3d5d3cf67ab5f16bfa6738845ad6189e2f3ee6b",
+      "reading_2": "7e9c168c35c649b94a596fb3feece69477385ff503cf5928284f4d72b43ac4a8",
+      "reading_3": "c0eb2af345d6d1e16616a9dd580408cdf97381caca12a6cc785c1930d6a51c5d"
+    },
+    "responses": {
+      "D": {
+        "thesis": "winner",
+        "claims": {
+          "winner": {
+            "quote": "The guild bulletin should name Kit as the winner of the miniature quilt class.",
+            "speaker": "Nia"
+          },
+          "prize": {
+            "quote": "The prize goes to the quilt with the most blue pins.",
+            "speaker": "Nia"
+          },
+          "field": {
+            "quote": "Kit and Leon were the only entrants.",
+            "speaker": "Nia"
+          },
+          "kit": {
+            "quote": "By my count Kit’s quilt had more blue pins than Leon’s.",
+            "speaker": "Nia"
+          },
+          "leon": {
+            "quote": "By my count Leon’s quilt had more blue pins than Kit’s.",
+            "speaker": "Owen"
+          },
+          "green": {
+            "quote": "Owen, I watched you include the green pins in your tally.",
+            "speaker": "Pat"
+          }
+        },
+        "steps": {
+          "award": {
+            "premises": [
+              "prize",
+              "field",
+              "kit"
+            ],
+            "conclusion": "winner"
+          }
+        },
+        "objections": {
+          "nia": {
+            "by": "kit",
+            "kind": "undermine",
+            "target": "leon"
+          },
+          "owen": {
+            "by": "leon",
+            "kind": "undermine",
+            "target": "kit"
+          },
+          "pat": {
+            "by": "green",
+            "kind": "undermine",
+            "target": "leon"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c5"
+          },
+          "o3": {
+            "by": "c6",
+            "kind": "undermine",
+            "target": "c5"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "ccdd15e5d987899a61a6aea1cf0675fe28198f8858658e7a64a10e8ab71aa283"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c5"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          },
+          "o3": {
+            "by": "c6",
+            "kind": "undermine",
+            "target": "c5"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "ccdd15e5d987899a61a6aea1cf0675fe28198f8858658e7a64a10e8ab71aa283"
+      }
+    }
+  },
+  "p03": {
+    "prompt_sha256": {
+      "D": "96fc796ce59fdba18b0ca77ffbb2be7fcc8cf9bf437fefab3dffa7101bd5b559",
+      "M": "aacf972651865524122e42eeed99920eea6b1891c02de66d44ada7c475e10cb9",
+      "reading_2": "fba0625c207cee8aad5936f70ea7d6cdea36ec61245987f9865dabdb7ee957ab",
+      "reading_3": "ab7d006a5484534a9eef133e2e6c3044f1d7a2149fe10af3ae7bbb3c7507b214"
+    },
+    "responses": {
+      "D": {
+        "thesis": "sunday",
+        "claims": {
+          "vote": {
+            "quote": "Sunday beat Saturday fourteen to three in the café ballot.",
+            "speaker": "Jo"
+          },
+          "sunday": {
+            "quote": "I’d let that result decide it and hold the club’s sketch walk on Sunday.",
+            "speaker": "Jo"
+          },
+          "bias": {
+            "quote": "That was a poll of the weekday group alone, so it tells us little about what the whole club wants.",
+            "speaker": "Wes"
+          },
+          "place": {
+            "quote": "In any case, our only destination is the sculpture court.",
+            "speaker": "Liv"
+          },
+          "locked": {
+            "quote": "The court is locked on Sundays.",
+            "speaker": "Liv"
+          },
+          "exclude": {
+            "quote": "That rules out Sunday for the walk.",
+            "speaker": "Liv"
+          },
+          "sign": {
+            "quote": "The new sign on the gate lists Sunday opening hours from ten till four.",
+            "speaker": "Jo"
+          },
+          "both": {
+            "quote": "And the café ballot was open to the weekday group and the weekend group alike.",
+            "speaker": "Jo"
+          }
+        },
+        "steps": {
+          "choose": {
+            "premises": [
+              "vote"
+            ],
+            "conclusion": "sunday"
+          },
+          "access": {
+            "premises": [
+              "place",
+              "locked"
+            ],
+            "conclusion": "exclude"
+          }
+        },
+        "objections": {
+          "sample": {
+            "by": "bias",
+            "kind": "undercut",
+            "target": "choose"
+          },
+          "conflict": {
+            "by": "exclude",
+            "kind": "rebut",
+            "target": "sunday"
+          },
+          "opening": {
+            "by": "sign",
+            "kind": "rebut",
+            "target": "locked"
+          },
+          "groups": {
+            "by": "both",
+            "kind": "rebut",
+            "target": "bias"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1"
+            ],
+            "conclusion": "c2"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c2"
+          },
+          "o3": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c5"
+          },
+          "o4": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "71720b44a4fc60f9f8cfada0fffd5a136e282769467ff3e89e0db98fc0cabb6c"
+      },
+      "reading_3": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1"
+            ],
+            "conclusion": "c2"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undercut",
+            "target": "s1"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c2"
+          },
+          "o3": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c5"
+          },
+          "o4": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "71720b44a4fc60f9f8cfada0fffd5a136e282769467ff3e89e0db98fc0cabb6c"
+      }
+    }
+  },
+  "p04": {
+    "prompt_sha256": {
+      "D": "5ec6d897ac0c522514ef042e6f19f6b5f89e7949de35c731a2aeee994ee05d40",
+      "M": "f0561f0f27ec3f711591c883c26d3b5270e7bf52b697a9700b1311f58cf851bc",
+      "reading_2": "0a07fb188e7db5aae0bd54725d6058051899997d2a3b4d08588bb16a7c0c39ac",
+      "reading_3": "d81498bd36ed8e98f3c25db5b4f6754147036ea03082a4fce500766b96a6d3ef"
+    },
+    "responses": {
+      "D": {
+        "thesis": "qualifies",
+        "claims": {
+          "demand": {
+            "quote": "At Crow Hill Arts Center, a class qualifies for an extra section if it turns away at least ten paying customers."
+          },
+          "tally": {
+            "quote": "The cashier’s tally puts the number of paying customers turned away from Saturday ceramics at twelve."
+          },
+          "parent": {
+            "quote": "One parent disputes that tally, saying four of the twelve were turned away from the Friday class."
+          },
+          "qualifies": {
+            "quote": "Saturday ceramics still qualifies for an extra section."
+          },
+          "funding": {
+            "quote": "The center also grants a second section to any class whose instructor secures full outside funding for it."
+          },
+          "grant": {
+            "quote": "On Tuesday the ceramics teacher won a guild grant covering the entire cost of a second Saturday section."
+          }
+        },
+        "steps": {
+          "customers": {
+            "premises": [
+              "demand",
+              "tally"
+            ],
+            "conclusion": "qualifies"
+          },
+          "finances": {
+            "premises": [
+              "funding",
+              "grant"
+            ],
+            "conclusion": "qualifies"
+          }
+        },
+        "objections": {
+          "day": {
+            "by": "parent",
+            "kind": "undermine",
+            "target": "tally"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c4",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c5",
+              "c6"
+            ],
+            "conclusion": "c4"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "79497c857598add248ade78cbbaaffe7a176440ba268ab164a96d93ec2aade66"
+      },
+      "reading_3": {
+        "thesis": "c4",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c5",
+              "c6"
+            ],
+            "conclusion": "c4"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "79497c857598add248ade78cbbaaffe7a176440ba268ab164a96d93ec2aade66"
+      }
+    }
+  },
+  "p05": {
+    "prompt_sha256": {
+      "D": "6e9d43a7a4700e7c0f8d9bd283293666fa5cb7c382f9dc04f3bb1628b68de16e",
+      "M": "a5f15b4581b4cf2d9ea24d2557a930099d0c981f8f4b49c4b66e48a3bcb2fb99",
+      "reading_2": "7529f7dd1c734830fd9fee5362690cd8a1ea6b6f59545383cda87614484d46c6",
+      "reading_3": "6a74c7997d51ddba9d7961d0e5b4dc48fda3946f6d19f8085e9497d59ec3af31"
+    },
+    "responses": {
+      "D": {
+        "thesis": "trial",
+        "claims": {
+          "bowl": {
+            "quote": "For years the little green bowl from my mother’s bench has rattled around in my button tin."
+          },
+          "criterion": {
+            "quote": "In her cupboards a pot qualified as a glaze trial if you could recover both the recipe and the shelf it occupied in the kiln."
+          },
+          "pv": {
+            "quote": "The letters PV scratched into the foot were her shorthand for pine over violet."
+          },
+          "recipe": {
+            "quote": "That gives me the recipe."
+          },
+          "book": {
+            "quote": "Her mixing book gives the full formula alongside a rubbing of this very foot."
+          },
+          "shelf": {
+            "quote": "The solitary three inside the rim is her usual sign for the third shelf."
+          },
+          "trial": {
+            "quote": "By her own reckoning, then, the green bowl belongs with the glaze trials."
+          }
+        },
+        "steps": {
+          "decode": {
+            "premises": [
+              "pv"
+            ],
+            "conclusion": "recipe"
+          },
+          "lookup": {
+            "premises": [
+              "book"
+            ],
+            "conclusion": "recipe"
+          },
+          "classify": {
+            "premises": [
+              "criterion",
+              "recipe",
+              "shelf"
+            ],
+            "conclusion": "trial"
+          }
+        },
+        "objections": {}
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c4"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c4",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {},
+        "omitted": {
+          "c1": "The bowl’s storage history introduces the subject and supplies neither criterion for a glaze trial."
+        },
+        "additional": {},
+        "revision": "5411485515d052c7de2690995bb5fb0c225c3cc04d2ed218567b0c440dc4ad33"
+      },
+      "reading_3": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c4"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c4",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {},
+        "omitted": {
+          "c1": "The opening introduces the bowl and its storage history. Neither is offered as evidence of the recipe or kiln shelf."
+        },
+        "additional": {},
+        "revision": "5411485515d052c7de2690995bb5fb0c225c3cc04d2ed218567b0c440dc4ad33"
+      }
+    }
+  },
+  "p06": {
+    "prompt_sha256": {
+      "D": "9e84b24c7d94621c84ab66e8c446026783ca05aae7006055af3f412029165b95",
+      "M": "827086406b74e730d5199a210d06fa3914b4bd5976092f5f1e2d6817c175ff76",
+      "reading_2": "c0104f184d22569d47e082707eaddd1d6bb2e362304050ccef59ab44d04cb436",
+      "reading_3": "8da5e63fa5f100d0b73d970ce2078ef1f114be890a80d9b7c151d0f854d8aa05"
+    },
+    "responses": {
+      "D": {
+        "thesis": "miss",
+        "claims": {
+          "miss": {
+            "quote": "Mill Street commuters will probably miss the first ferry next week."
+          },
+          "bus": {
+            "quote": "The revised timetable puts the first bus at the quay at 6:43 each morning."
+          },
+          "boat": {
+            "quote": "The crew pulls up the gangway at 6:45 sharp."
+          },
+          "time": {
+            "quote": "That leaves two minutes to get from the stop to the boat."
+          },
+          "walk": {
+            "quote": "Walking briskly along the old seawall, a Gazette reporter clocked four minutes and ten seconds on Tuesday."
+          },
+          "bridge": {
+            "quote": "The harbor office says the opening of a footbridge next week makes the reporter’s walk a poor guide to the journey."
+          },
+          "locked": {
+            "quote": "But the contractor says the bridge will stay padlocked all next week."
+          }
+        },
+        "steps": {
+          "interval": {
+            "premises": [
+              "bus",
+              "boat"
+            ],
+            "conclusion": "time"
+          },
+          "predict": {
+            "premises": [
+              "time",
+              "walk"
+            ],
+            "conclusion": "miss"
+          }
+        },
+        "objections": {
+          "route": {
+            "by": "bridge",
+            "kind": "undercut",
+            "target": "predict"
+          },
+          "reply": {
+            "by": "locked",
+            "kind": "rebut",
+            "target": "bridge"
+          }
+        }
+      },
+      "M": {
+        "modalities": {
+          "miss": {
+            "cue": "probably",
+            "modality": "likely"
+          }
+        }
+      },
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "15c463020b1fec27a2e40f965703d0c7397cb007fd9a3030681c579cae9aa338"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c6"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "15c463020b1fec27a2e40f965703d0c7397cb007fd9a3030681c579cae9aa338"
+      }
+    }
+  },
+  "p07": {
+    "prompt_sha256": {
+      "D": "9ed1b9cfbfc3f02487f7730412c1754f5b191a7771e1120b09b319fecd892cd1",
+      "M": "83fdf96a548e3560a01f34ffd92c191758b779ea5b0bcada5a9c27dc5717c03e",
+      "reading_2": "3e7a04b2f7f64441455537faad2d05a41c07f4bedee5edfffb9eb64739d7bd16",
+      "reading_3": "74f0440cc79e4480850e30f316a0df9b9dbbf58fd9699192e3479148f5a58a69"
+    },
+    "responses": {
+      "D": {
+        "thesis": "qualifies",
+        "claims": {
+          "qualifies": {
+            "quote": "Canal Street, a model railway complete with a lock keeper’s vegetable patch, qualifies for the autumn fair, its builders say."
+          },
+          "criteria": {
+            "quote": "The fair accepts any layout that fits a six-foot table and is ready for inspection in half an hour."
+          },
+          "sections": {
+            "quote": "The railway consists of three identical sections laid end to end."
+          },
+          "size": {
+            "quote": "Each section occupies just under two feet of table."
+          },
+          "fit": {
+            "quote": "So the whole railway will fit."
+          },
+          "rate": {
+            "quote": "In rehearsals the crew wired and assembled one section every eight minutes."
+          },
+          "ready": {
+            "quote": "At that rate, the builders figure, they’ll be ready for inspection with six minutes to spare."
+          },
+          "demo": {
+            "quote": "His clock includes a full demonstration run on top of the assembly time."
+          }
+        },
+        "steps": {
+          "length": {
+            "premises": [
+              "criteria",
+              "sections",
+              "size"
+            ],
+            "conclusion": "fit"
+          },
+          "time": {
+            "premises": [
+              "criteria",
+              "sections",
+              "rate"
+            ],
+            "conclusion": "ready"
+          },
+          "entry": {
+            "premises": [
+              "criteria",
+              "fit",
+              "ready"
+            ],
+            "conclusion": "qualifies"
+          }
+        },
+        "objections": {
+          "extra": {
+            "by": "demo",
+            "kind": "undercut",
+            "target": "time"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c3",
+              "c6"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c5",
+              "c7"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c8",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "7109aa7add11f2418a9d5ee887373136d9b7963a96b43fd7479b1cbfeb9533a8"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c3",
+              "c6"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c2",
+              "c5",
+              "c7"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c8",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "7109aa7add11f2418a9d5ee887373136d9b7963a96b43fd7479b1cbfeb9533a8"
+      }
+    }
+  },
+  "p08": {
+    "prompt_sha256": {
+      "D": "0367d2ac86803cf5a0839562c6c28294f8cea4337b45dd9a15dd50a065bcb431",
+      "M": "e0d2d63a4b8dc7a53061d956f5bd68b03f20265ebb8b69805e51511df58a9ede",
+      "reading_2": "4ccdba76d725e7c5ff4ba7910a9fd41591dbc83193faf92dfc1a029e1e0bc608",
+      "reading_3": "a0af22ee3803febc35d85347025b627822a1dac710afb14fd294c76c09279ac7"
+    },
+    "responses": {
+      "D": {
+        "thesis": "year",
+        "claims": {
+          "box": {
+            "quote": "In the museum’s undated photograph of a summer regatta, a striped starter’s box peeps out between two straw hats."
+          },
+          "first": {
+            "quote": "The club put up that box for the first time in 1932."
+          },
+          "earliest": {
+            "quote": "That makes 1932 the earliest possible year for the photograph."
+          },
+          "wheel": {
+            "quote": "Over by the landing, the ferry still sports a paddle wheel in the picture."
+          },
+          "removed": {
+            "quote": "The yard removed the wheel for good in November 1932."
+          },
+          "latest": {
+            "quote": "The ferry evidence puts the latest possible date in 1932."
+          },
+          "year": {
+            "quote": "Taken together, the two clues date the photograph to 1932."
+          }
+        },
+        "steps": {
+          "lower": {
+            "premises": [
+              "box",
+              "first"
+            ],
+            "conclusion": "earliest"
+          },
+          "upper": {
+            "premises": [
+              "wheel",
+              "removed"
+            ],
+            "conclusion": "latest"
+          },
+          "date": {
+            "premises": [
+              "earliest",
+              "latest"
+            ],
+            "conclusion": "year"
+          }
+        },
+        "objections": {}
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c3",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {},
+        "omitted": {},
+        "additional": {},
+        "revision": "038af8331ad3be7a881a881d2865f69451bdcdaff3d2b14afb4f5adaad3408ea"
+      },
+      "reading_3": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c3",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {},
+        "omitted": {},
+        "additional": {},
+        "revision": "038af8331ad3be7a881a881d2865f69451bdcdaff3d2b14afb4f5adaad3408ea"
+      }
+    }
+  },
+  "p09": {
+    "prompt_sha256": {
+      "D": "6ee7c6d4a279934fecb2a2428e0b110daaec2a400486e5d7bbd2d12d38cbaae0",
+      "M": "a072f13b062769456e9aeeb758daa1fb12ebf960dd45bcbeedd1068213ac2a83",
+      "reading_2": "afd31f4fbc92f84987747766fb45993035eb7fdec0deebf97facedf5e208d097",
+      "reading_3": "a59bf8c831038093a805913d14f7a595e427bdbf49448ba9ae7776462950e2d5"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c1",
+        "claims": {
+          "c1": {
+            "speaker": "Rae",
+            "quote": "I’d keep the twelve-second pause in our radio portrait of Alf."
+          },
+          "c2": {
+            "speaker": "Rae",
+            "quote": "You could see him counting the boats on his fingers as he tried to remember the last one in the harbour."
+          },
+          "c3": {
+            "speaker": "Rae",
+            "quote": "Leaving him that time lets the audience feel the effort it took to remember."
+          },
+          "c4": {
+            "speaker": "Rae",
+            "quote": "Quite apart from that, Alf himself asked us to leave the pause in."
+          },
+          "c5": {
+            "speaker": "Kit",
+            "quote": "People will take the pause for a transmitter failure."
+          },
+          "c6": {
+            "speaker": "Kit",
+            "quote": "For that reason I’d cut the pause altogether."
+          },
+          "c7": {
+            "speaker": "Rae",
+            "quote": "People only suspect a fault when the sound drops out completely."
+          },
+          "c8": {
+            "speaker": "Rae",
+            "quote": "You can hear the wash of the tide under every second of that pause."
+          },
+          "c9": {
+            "speaker": "Rae",
+            "quote": "So nobody’s going to mistake this pause for a breakdown."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c1"
+          },
+          "s3": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c1"
+          },
+          "s4": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s5": {
+            "premises": [
+              "c7",
+              "c8"
+            ],
+            "conclusion": "c9"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c9",
+            "kind": "rebut",
+            "target": "c5"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c1"
+          },
+          "s3": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c1"
+          },
+          "s4": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s5": {
+            "premises": [
+              "c7",
+              "c8"
+            ],
+            "conclusion": "c9"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c9",
+            "kind": "rebut",
+            "target": "c5"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "99405fd5bffe4fb63c613d8805af1d1cb659bfe8cbd37843a9e92576d6c8fb5a"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c1"
+          },
+          "s3": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c1"
+          },
+          "s4": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s5": {
+            "premises": [
+              "c7",
+              "c8"
+            ],
+            "conclusion": "c9"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c9",
+            "kind": "rebut",
+            "target": "c5"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "99405fd5bffe4fb63c613d8805af1d1cb659bfe8cbd37843a9e92576d6c8fb5a"
+      }
+    }
+  },
+  "p10": {
+    "prompt_sha256": {
+      "D": "a28fe29280772cf3224d3f2994363cbfe4c2e9e42dc14ea2d06e6f66d40d9c88",
+      "M": "1bfc6c05b3a7aee604cceba9de70d2e834c56d79d93298072a67391d494aaee4",
+      "reading_2": "c400cb2a91cbafe6dc87eff594a2050d954433997cd58ef73de8f2653fa81047",
+      "reading_3": "fd2790c07de45212cd6d2d28e41541d860f2699bc3a5334dc3fbb12adbb18339"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c6",
+        "claims": {
+          "c1": {
+            "quote": "There may finally be a name for the carver of the reading room’s oak fox."
+          },
+          "c2": {
+            "quote": "The workshop ledger assigns the job to one of the Bell twins without saying which."
+          },
+          "c3": {
+            "quote": "The fox was carved on site in the first week of May."
+          },
+          "c4": {
+            "quote": "Edie Bell was at sea throughout that week."
+          },
+          "c5": {
+            "quote": "That rules out Edie."
+          },
+          "c6": {
+            "quote": "The carver, the town archivist concludes, was her twin Lou Bell."
+          },
+          "c7": {
+            "quote": "Quite independently, a letter from the first librarian names Lou as the carver of the oak fox."
+          },
+          "c8": {
+            "quote": "The historical society’s paper specialist, however, calls the letter a modern forgery."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c7"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c8",
+            "kind": "undermine",
+            "target": "c7"
+          }
+        }
+      },
+      "M": {
+        "modalities": {
+          "c1": {
+            "cue": "may",
+            "modality": "possible"
+          }
+        }
+      },
+      "reading_2": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c7"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c8",
+            "kind": "undermine",
+            "target": "c7"
+          }
+        },
+        "omitted": {
+          "c1": "The opening introduces the question of the carver’s identity. The specific identification is the conclusion argued for."
+        },
+        "additional": {},
+        "revision": "9bc9e7668761d3eea07a5af82465bcf7a40ae5e04d46cc7a4e8d969f7bc02251"
+      },
+      "reading_3": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c7"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c8",
+            "kind": "undermine",
+            "target": "c7"
+          }
+        },
+        "omitted": {
+          "c1": "The opening previews the identification without offering evidence or naming a candidate."
+        },
+        "additional": {},
+        "revision": "9bc9e7668761d3eea07a5af82465bcf7a40ae5e04d46cc7a4e8d969f7bc02251"
+      }
+    }
+  },
+  "p11": {
+    "prompt_sha256": {
+      "D": "2b8a08133c00861e7622d26312f5a95cfb6e4cd6438f4f621e44ca9334ae51b1",
+      "M": "7a044fbc52f11713f862f8fd4e13dc81ebd69dc294d2f847b39c251d50f9fdcc",
+      "reading_2": "a4d05445046c18f76498074cf72012bf70f2d08a20f3474fc334b8d99d175540",
+      "reading_3": "bf3617969c930e65144829bde844fe50ae3093d3d45092e6028c01319faec9b6"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c6",
+        "claims": {
+          "c1": {
+            "quote": "I’d give up the ten minutes our shifts overlap at the print shop if the next operator could pick up a half-finished job alone."
+          },
+          "c2": {
+            "quote": "On Monday I came in to an empty room and finished the alderman’s wedding invitations from the new job ticket."
+          },
+          "c3": {
+            "quote": "The lesson I took from Monday is that the ticket lets one operator carry on unaided."
+          },
+          "c4": {
+            "quote": "Even if you set my experience aside, June did just as well on Thursday with the museum catalog and nothing but a ticket."
+          },
+          "c5": {
+            "quote": "Our supervisor insists the ticket still leaves an incoming operator dependent on the outgoing crew."
+          },
+          "c6": {
+            "quote": "I think we should drop the overlap."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c3"
+          },
+          "s3": {
+            "premises": [
+              "c1",
+              "c3"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c3"
+          },
+          "s3": {
+            "premises": [
+              "c1",
+              "c3"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "15586e6c899daacdc08a8656a4380fdaf6efdefcb7606a01ea71bebf58c5b541"
+      },
+      "reading_3": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c3"
+          },
+          "s3": {
+            "premises": [
+              "c1",
+              "c3"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "15586e6c899daacdc08a8656a4380fdaf6efdefcb7606a01ea71bebf58c5b541"
+      }
+    }
+  },
+  "p12": {
+    "prompt_sha256": {
+      "D": "89bce58ea050a573bde449f13c06c7295e8d1b2c925bbe4cfe505edbcfeb19f4",
+      "M": "ef27deb5b42f6a30d64c620e41b14db85fb6d8d031a80628512d9cec77c624d8",
+      "reading_2": "a044f517adc600d22b01c55fd197ed44b455974917ae6abba36cce8b704d6c67",
+      "reading_3": "f0d8429bd02d34c88f686982c2574e41138721d61d2e3761440daf32023cf2a1"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c3",
+        "claims": {
+          "c1": {
+            "speaker": "Rafi",
+            "quote": "The teachers have asked for an interval at Saturday’s school matinee."
+          },
+          "c2": {
+            "speaker": "Rafi",
+            "quote": "We promised them the last word on breaks."
+          },
+          "c3": {
+            "speaker": "Rafi",
+            "quote": "So we should give Saturday’s matinee an interval."
+          },
+          "c4": {
+            "speaker": "Bea",
+            "quote": "The motor that drives the painted sun runs continuously from curtain up to curtain down."
+          },
+          "c5": {
+            "speaker": "Bea",
+            "quote": "A break would put the sunset ahead of the puppets when we came back."
+          },
+          "c6": {
+            "speaker": "Bea",
+            "quote": "On those grounds I say we should play straight through on Saturday."
+          },
+          "c7": {
+            "speaker": "Rafi",
+            "quote": "You can slip the belt off for a break while the motor keeps turning."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "d906c2c2177ee1deabbfd37be498bb8f90438d99cab0bee96ae737739731a1e4"
+      },
+      "reading_3": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "d906c2c2177ee1deabbfd37be498bb8f90438d99cab0bee96ae737739731a1e4"
+      }
+    }
+  },
+  "p13": {
+    "prompt_sha256": {
+      "D": "01319fd217778d39ede7f04cf6c6cd0d8fcdbd288ac1406548877ea97d0cf99a",
+      "M": "fc353feb54ce209aa184f9cab2af82d32ff688224731ab807df2946a6a3acb58",
+      "reading_2": "a2725396a82e435ae070007bfb4d6b1bc4e5e703c9e41b38bc13f95222d91ffc",
+      "reading_3": "6feb20f38c3862712abecc7909fbd0ef77837021e0d93c8ba89fa2cf36417362"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c7",
+        "claims": {
+          "c1": {
+            "quote": "When I collected first drafts from my seventh graders last fall, even the margins were spotless."
+          },
+          "c2": {
+            "quote": "Once I stopped collecting the books, the margins filled with crossed-out verbs, little drawings and arguments with the author."
+          },
+          "c3": {
+            "quote": "I suspect a little privacy gave the children room to experiment.",
+            "meaning": {
+              "modality": "plausible"
+            }
+          },
+          "c4": {
+            "quote": "My teaching partner reminds me that we switched from grammar drills to ghost stories the very week I stopped collecting drafts."
+          },
+          "c5": {
+            "quote": "With the work itself changing, the difference in the margins tells us precious little about the effect of privacy."
+          },
+          "c6": {
+            "quote": "Quite apart from what they might write, children deserve a page at school that no adult is entitled to inspect."
+          },
+          "c7": {
+            "quote": "I want each of my seventh graders to have a private notebook for rough work."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c7"
+          },
+          "s4": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s4": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "19b5ac40de51c2dd89c93cf1f53386dd96a776e423563851cfa1312d3c20d5f2"
+      },
+      "reading_3": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c7"
+          },
+          "s4": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "19b5ac40de51c2dd89c93cf1f53386dd96a776e423563851cfa1312d3c20d5f2"
+      }
+    }
+  },
+  "p14": {
+    "prompt_sha256": {
+      "D": "b90a0c3f18235776d70224932bc36262ee0fbcb152f5e131086e423fc463e494",
+      "M": "cfd1a6c6b4bffd54536b994b11c1755c492de7154d5519fa6ca6327fdd4ccf76",
+      "reading_2": "06c73ec877f856173c1283b7a4a1f4ea320a3162071b066fd9de534bf0f1a163",
+      "reading_3": "ca289ab415b59a4be29f7d272263b8b11b685bdda2ffe0ccd259519f6b6a5fed"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c8",
+        "claims": {
+          "c1": {
+            "quote": "An argument over a bird the size of my thumb has kept the parlour clock in pieces all winter."
+          },
+          "c2": {
+            "quote": "A fleck of blue paint survives deep in a crease under the tin wing."
+          },
+          "c3": {
+            "quote": "That’s why I think the bird was originally blue."
+          },
+          "c4": {
+            "quote": "My brother found a receipt for green enamel in the clockmaker’s papers."
+          },
+          "c5": {
+            "quote": "From that he concludes that the bird was originally green."
+          },
+          "c6": {
+            "quote": "He overlooks the heading on the receipt, which reads ‘Garden chairs’."
+          },
+          "c7": {
+            "quote": "I promised Gran I’d put the bird back in its original colour."
+          },
+          "c8": {
+            "quote": "So I’m going to paint it blue."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c3",
+              "c7"
+            ],
+            "conclusion": "c8"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c8",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c3",
+              "c7"
+            ],
+            "conclusion": "c8"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {
+          "c1": "The delay in repairing the clock supplies narrative context only."
+        },
+        "additional": {},
+        "revision": "76f1443dabd09ad226e2f1748b575cba9194af395cc34c2fc6d87803a6c7616e"
+      },
+      "reading_3": {
+        "thesis": "c8",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c3",
+              "c7"
+            ],
+            "conclusion": "c8"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          }
+        },
+        "omitted": {
+          "c1": "The delay sets the scene and does not bear on the choice of colour."
+        },
+        "additional": {},
+        "revision": "76f1443dabd09ad226e2f1748b575cba9194af395cc34c2fc6d87803a6c7616e"
+      }
+    }
+  },
+  "p15": {
+    "prompt_sha256": {
+      "D": "edf3e81727ce664864e3cb68dd82846092ea47223f37895108866a9bf69a639f",
+      "M": "b8fa36df70e697a4524f6f139b8f2fdb71359f212113da0f9017d7185ed58348",
+      "reading_2": "2ddc08887a2114cf39e8329233733fcc029784e654e2c5e0d1536835c2a52f8d",
+      "reading_3": "b9e5038df4859d73664f1fd4cfcda23dae30476b08e1c53d030ff4bfafde0a36"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c2",
+        "claims": {
+          "c1": {
+            "quote": "It’s March again, and I’ve carried my latest linocut to the print exchange in a cake tin."
+          },
+          "c2": {
+            "quote": "This time I reckon I qualify for a free loan of the little green press."
+          },
+          "c3": {
+            "quote": "The exchange lends it free to any member who has taught two workshops there in the past year."
+          },
+          "c4": {
+            "quote": "Last October I taught a workshop there on cutting skies."
+          },
+          "c5": {
+            "quote": "In January I taught another there on printing snow."
+          },
+          "c6": {
+            "quote": "That makes two workshops in the past year."
+          },
+          "c7": {
+            "quote": "Our secretary remembers the snow session as a demonstration, which wouldn’t count."
+          },
+          "c8": {
+            "quote": "The printed programme, though, lists it under hands-on workshops."
+          },
+          "c9": {
+            "origin": "reconstructed",
+            "proposition": "The writer is a member of the print exchange."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s2": {
+            "premises": [
+              "c3",
+              "c6",
+              "c9"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c5"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "undermine",
+            "target": "c7"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s2": {
+            "premises": [
+              "c3",
+              "c6",
+              "a1"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c5"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {
+          "a1": {
+            "origin": "reconstructed",
+            "proposition": "I am a member of the print exchange."
+          }
+        },
+        "revision": "e18927d6d61986c733dd90097249fa8ee456ff985c5e460904b2d612b8e40114"
+      },
+      "reading_3": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s2": {
+            "premises": [
+              "c3",
+              "c6",
+              "a1"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "rebut",
+            "target": "c5"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {
+          "a1": {
+            "origin": "reconstructed",
+            "proposition": "I am a member of the print exchange."
+          }
+        },
+        "revision": "e18927d6d61986c733dd90097249fa8ee456ff985c5e460904b2d612b8e40114"
+      }
+    }
+  },
+  "p16": {
+    "prompt_sha256": {
+      "D": "7b1392870e974eb529e35a7e3c376432769c6006801481c08763e56b1c27e8f8",
+      "M": "86501e5305d6831626025a1fcb90d6ea3303c1060cfda7669b9854fd3a14af52",
+      "reading_2": "1127ce891e31c5f89301f2a627d89f809e466cb2d79a775e68732c80a644547b",
+      "reading_3": "bea7ae3361ae1c86769c213caba9762e56b06d86bfb88a0f868be13675578faa"
+    },
+    "responses": {
+      "D": {
+        "thesis": "c2",
+        "claims": {
+          "c1": {
+            "quote": "Cinder Lane Print Room gained thirty names in the month it began opening on Sundays."
+          },
+          "c2": {
+            "quote": "On the strength of that jump, the trustees reckon the Sunday hours probably attracted some first-time printmakers."
+          },
+          "c3": {
+            "quote": "The press at Dock Lane, a studio with thirty regulars, broke down that same month."
+          },
+          "c4": {
+            "quote": "By long custom, each studio puts the other’s entire membership on its own roll for the duration of a breakdown."
+          },
+          "c5": {
+            "quote": "A temporary transfer could therefore explain the whole jump without a single beginner walking in."
+          },
+          "c6": {
+            "quote": "Five beginners, interviewed as they pulled their first prints at Cinder Lane, said Sunday was the only day they could come."
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1"
+            ],
+            "conclusion": "c2"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        }
+      },
+      "M": {
+        "modalities": {
+          "c2": {
+            "cue": "probably",
+            "modality": "likely"
+          },
+          "c5": {
+            "cue": "could",
+            "modality": "possible"
+          }
+        }
+      },
+      "reading_2": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1"
+            ],
+            "conclusion": "c2"
+          },
+          "s2": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "86c9a59d7828ed8d360bad1c61e55fd5beb9f207f5ec66622cafdff4d0b92e9c"
+      },
+      "reading_3": {
+        "thesis": "c2",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1"
+            ],
+            "conclusion": "c2"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c2"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "86c9a59d7828ed8d360bad1c61e55fd5beb9f207f5ec66622cafdff4d0b92e9c"
+      }
+    }
+  },
+  "p17": {
+    "prompt_sha256": {
+      "D": "617c02f5b4ab167001738d86156b971a5f72c4318be0318f48ace94bedaa3a75",
+      "M": "64a633c7ce6a95de563db2ed8ab31c65d6a8577ef86637a7203967b57d0a0fc3",
+      "reading_2": "c710afc95eb922f7bb5efa57d18ee0b5f86f9e641586b76501c88e6380d572cb",
+      "reading_3": "a261b1b38d3f6c264384005c81eb6ce744f6b394aeb65a7f8926f2e39a5a5474"
+    },
+    "responses": {
+      "D": {
+        "thesis": "start",
+        "claims": {
+          "start": {
+            "quote": "I owe her the start on Saturday in our cup opener."
+          },
+          "promise": {
+            "quote": "At the start of the season I promised the first cup start to the keeper who put in the most time at practice."
+          },
+          "nell": {
+            "quote": "Nell has logged 470 minutes in my green ledger."
+          },
+          "kit": {
+            "quote": "Kit’s total is 455 minutes."
+          },
+          "omission": {
+            "quote": "My assistant says I left Thursday’s session out of Kit’s total."
+          },
+          "entry": {
+            "quote": "But there in the final column is Kit’s Thursday entry, ticked off and carried into the sum in my own red pencil."
+          },
+          "most": {
+            "quote": "So Nell has the most practice time of any keeper up for the job."
+          },
+          "others": {
+            "origin": "reconstructed",
+            "proposition": "Every eligible keeper other than Nell and Kit has fewer than 470 minutes of practice."
+          }
+        },
+        "steps": {
+          "compare": {
+            "premises": [
+              "nell",
+              "kit",
+              "others"
+            ],
+            "conclusion": "most"
+          },
+          "honor": {
+            "premises": [
+              "promise",
+              "most"
+            ],
+            "conclusion": "start"
+          }
+        },
+        "objections": {
+          "dispute": {
+            "by": "omission",
+            "kind": "undermine",
+            "target": "kit"
+          },
+          "response": {
+            "by": "entry",
+            "kind": "rebut",
+            "target": "omission"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c6"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undermine",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "c9fb9d15aefbd414a20ed4f8b11e1c26806c6a5238e3dc39dc4702317b36ceb9"
+      },
+      "reading_3": {
+        "thesis": "c7",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c6"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c6"
+            ],
+            "conclusion": "c7"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c4",
+            "kind": "undermine",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c4"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "c9fb9d15aefbd414a20ed4f8b11e1c26806c6a5238e3dc39dc4702317b36ceb9"
+      }
+    }
+  },
+  "p18": {
+    "prompt_sha256": {
+      "D": "8e34c0aa1efb6633dbe8b2f4ea1e9497c91ddf8e09109194f5b09ae386ee12f2",
+      "M": "70808d0449c0f09b7e5645701ef9bb5e81096b89aebaba88ff9c505a3403d08a",
+      "reading_2": "e404a83dfcb3b0077a53564a30acfb75efd02e108ac4883297ff8b150243d803",
+      "reading_3": "99ee7b8647f206d44d251bbcd04432de0c28f0f8c147bda3f1687152d47e8d30"
+    },
+    "responses": {
+      "D": {
+        "thesis": "play",
+        "claims": {
+          "play": {
+            "quote": "The final should go ahead on Friday as scheduled."
+          },
+          "agreement": {
+            "quote": "Meadow Cup organizers agreed to keep Friday’s twilight final on the calendar if the new lights passed Tuesday’s visibility test."
+          },
+          "pass": {
+            "quote": "Both umpires signed a pass certificate as the last of the spectators filed out."
+          },
+          "inside": {
+            "quote": "The groundskeeper objects that a sinkhole has opened inside the boundary rope."
+          },
+          "rule": {
+            "quote": "League rules call for postponement whenever a sinkhole lies inside the playing area."
+          },
+          "postpone": {
+            "quote": "On those grounds he says the final must be postponed."
+          },
+          "outside": {
+            "quote": "A surveyor sent out at dawn on Wednesday located the sinkhole six feet outside the rope."
+          }
+        },
+        "steps": {
+          "schedule": {
+            "premises": [
+              "agreement",
+              "pass"
+            ],
+            "conclusion": "play"
+          },
+          "safety": {
+            "premises": [
+              "inside",
+              "rule"
+            ],
+            "conclusion": "postpone"
+          }
+        },
+        "objections": {
+          "delay": {
+            "by": "postpone",
+            "kind": "rebut",
+            "target": "play"
+          },
+          "location": {
+            "by": "outside",
+            "kind": "rebut",
+            "target": "inside"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c4"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "f481ec97e768450e08434e43c936af64d9845f77939cb00e3173603afba642f4"
+      },
+      "reading_3": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c6",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c4"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "f481ec97e768450e08434e43c936af64d9845f77939cb00e3173603afba642f4"
+      }
+    }
+  },
+  "p19": {
+    "prompt_sha256": {
+      "D": "a0643930bbc197b6d24b03dfc3bbf1c4bc6e9ebf4249ffab5accd89a2ba58a88",
+      "M": "929a98df9b97fe6f9fad766aec15ad7b76ce214bdc5dbe1ccffa7aab36b9751a",
+      "reading_2": "8e77c560a04170a8b33f6bf00ac74f63bdd705cec8e92afc07681a110d1f1de0",
+      "reading_3": "ab1709d527d4da506f9ee3aa6d1a63f5072851cfbfc6164ca4eaa1f26f600a0f"
+    },
+    "responses": {
+      "D": {
+        "thesis": "install",
+        "claims": {
+          "install": {
+            "quote": "We should put a return chute in the side door.",
+            "speaker": "Rina"
+          },
+          "hours": {
+            "quote": "Half our tool library members work right through our return hours.",
+            "speaker": "Rina"
+          },
+          "access": {
+            "quote": "A locked chute would let them bring the drills back after work.",
+            "speaker": "Rina"
+          },
+          "policy": {
+            "quote": "Our insurance policy forbids unattended returns of power tools.",
+            "speaker": "Cal"
+          },
+          "reject": {
+            "quote": "That’s why we ought to turn down the chute proposal.",
+            "speaker": "Cal"
+          },
+          "allow": {
+            "quote": "The endorsement in my hand expressly allows drill returns through a locked chute.",
+            "speaker": "Rina"
+          },
+          "branch": {
+            "quote": "You’ve got the endorsement for the branch across town.",
+            "speaker": "Cal"
+          }
+        },
+        "steps": {
+          "benefit": {
+            "premises": [
+              "hours",
+              "access"
+            ],
+            "conclusion": "install"
+          },
+          "insurance": {
+            "premises": [
+              "policy"
+            ],
+            "conclusion": "reject"
+          }
+        },
+        "objections": {
+          "oppose": {
+            "by": "reject",
+            "kind": "rebut",
+            "target": "install"
+          },
+          "exception": {
+            "by": "allow",
+            "kind": "rebut",
+            "target": "policy"
+          },
+          "document": {
+            "by": "branch",
+            "kind": "undermine",
+            "target": "allow"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undermine",
+            "target": "c4"
+          },
+          "o3": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c6"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "66e71d975e1a0a9bffcc3cc6f58ae9b517ebd5e76bd8f957344d26be55c3aa2c"
+      },
+      "reading_3": {
+        "thesis": "c3",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c1",
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c5",
+            "kind": "rebut",
+            "target": "c3"
+          },
+          "o2": {
+            "by": "c6",
+            "kind": "undercut",
+            "target": "s2"
+          },
+          "o3": {
+            "by": "c7",
+            "kind": "undermine",
+            "target": "c6"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "66e71d975e1a0a9bffcc3cc6f58ae9b517ebd5e76bd8f957344d26be55c3aa2c"
+      }
+    }
+  },
+  "p20": {
+    "prompt_sha256": {
+      "D": "c9c4506a1e05fc17c6461ca5c2f4fd774b789c1b0fc4b8d467a43c510ecfa9b0",
+      "M": "a74ac1680566e7e8322948a513f8bc7320a4539df06f58665c090a0e5cf82711",
+      "reading_2": "8bee050b6808fbe2a11baa3e0bfbdf07c92a94f1a93889d316d052a624e9fe4a",
+      "reading_3": "8ab4c9372c6bfec3479b17db452d0bf2551912758972534ddef8387cf84c9e9c"
+    },
+    "responses": {
+      "D": {
+        "thesis": "loss",
+        "claims": {
+          "loss": {
+            "quote": "Making its own carton dividers is costing Birch Lane Mill money on balance."
+          },
+          "saving": {
+            "quote": "The packing crew saves $90 a week on purchases by cutting the dividers in the shop."
+          },
+          "time": {
+            "quote": "Each Friday the job adds two hours to the cutter’s weekly running time, according to the machine log."
+          },
+          "rate": {
+            "quote": "The mill pays $60 per machine hour, including the operator’s wages."
+          },
+          "bill": {
+            "quote": "The new cutting bill therefore comes to $120 a week."
+          },
+          "other": {
+            "quote": "The bookkeeper found no other change in weekly expenses attributable to the switch."
+          }
+        },
+        "steps": {
+          "multiply": {
+            "premises": [
+              "time",
+              "rate"
+            ],
+            "conclusion": "bill"
+          },
+          "balance": {
+            "premises": [
+              "saving",
+              "bill",
+              "other"
+            ],
+            "conclusion": "loss"
+          }
+        },
+        "objections": {}
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c5",
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {},
+        "omitted": {},
+        "additional": {},
+        "revision": "6808e21a7e9c84a633ecd9debcb9768a3492635f3b5ded98862af5674f8c6f36"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c3",
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c2",
+              "c5",
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {},
+        "omitted": {},
+        "additional": {},
+        "revision": "6808e21a7e9c84a633ecd9debcb9768a3492635f3b5ded98862af5674f8c6f36"
+      }
+    }
+  },
+  "p21": {
+    "prompt_sha256": {
+      "D": "99f4ba8e53b433da5bf7e560b94015379f68b03c98461f65133bb431b95031c5",
+      "M": "560f28006a6c4934544340d3530592ea5d45f2f6a62d1717e119da96ee4047a9",
+      "reading_2": "eebf0435cedc6ffa8f596b33e7e1f72f579177fc439cd2f273287b4ae316e77e",
+      "reading_3": "4c284a8aaad5d639ecef102ad8bd09aa6f82c43f66354912f26b57d2753292ec"
+    },
+    "responses": {
+      "D": {
+        "thesis": "keep",
+        "claims": {
+          "keep": {
+            "quote": "I’m keeping the pencilled finger numbers in the facsimile of June’s fiddle book."
+          },
+          "writing": {
+            "quote": "Those figures are the only surviving specimen of June’s musical handwriting."
+          },
+          "collector": {
+            "quote": "My cousin insists a collector added them after June died."
+          },
+          "photo": {
+            "quote": "Yet there they are, down to the backward four, in a photograph of the page taken on June’s fiftieth birthday."
+          },
+          "success": {
+            "quote": "Following the numbers got all six of my beginners through the awkward shift in the last bar on their first try."
+          },
+          "aid": {
+            "quote": "That makes the figures a teaching aid worth passing on to the next class."
+          }
+        },
+        "steps": {
+          "history": {
+            "premises": [
+              "writing"
+            ],
+            "conclusion": "keep"
+          },
+          "learn": {
+            "premises": [
+              "success"
+            ],
+            "conclusion": "aid"
+          },
+          "teach": {
+            "premises": [
+              "aid"
+            ],
+            "conclusion": "keep"
+          }
+        },
+        "objections": {
+          "authenticity": {
+            "by": "collector",
+            "kind": "undermine",
+            "target": "writing"
+          },
+          "date": {
+            "by": "photo",
+            "kind": "rebut",
+            "target": "collector"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c1"
+          },
+          "s2": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "d82c8d0f4b3a4f6169e50454bb9504751631b433d4cfe44a63529f5df292d85c"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c1"
+          },
+          "s2": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s3": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "undermine",
+            "target": "c2"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "rebut",
+            "target": "c3"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "d82c8d0f4b3a4f6169e50454bb9504751631b433d4cfe44a63529f5df292d85c"
+      }
+    }
+  },
+  "p22": {
+    "prompt_sha256": {
+      "D": "0d39a723d37a4ed455e0765b145e9f1bceb1f2f5d274e6ff403b45c67f8f7f93",
+      "M": "c31db7f0fb17ab4fa5f17a35471dce8146df887ae085190173b2b7362f2deb0b",
+      "reading_2": "07f74b0976b0e78ba09e877d37066325c43848986c0323d7bdb58de88fa3044c",
+      "reading_3": "b0648cc7eb597c1fffa24f805ced13ceaa686f8fadc6eadcf518b4c95a2e93cd"
+    },
+    "responses": {
+      "D": {
+        "thesis": "solo",
+        "claims": {
+          "solo": {
+            "quote": "With both hurdles cleared, I think I should take the solo."
+          },
+          "terms": {
+            "quote": "I’ll take the solo in the winter concert if I can reach that last high A and make the dress rehearsal."
+          },
+          "sunday": {
+            "quote": "I sang the whole thing twice on Sunday with my sister at the piano, right up to the A at the end."
+          },
+          "range": {
+            "quote": "I reckon the note is within my reach."
+          },
+          "hours": {
+            "quote": "As for the rehearsal, it falls on the one Thursday in January when the bakery shuts at noon."
+          },
+          "free": {
+            "quote": "That leaves me free for the evening run-through."
+          },
+          "tuning": {
+            "quote": "My sister has since told me the piano was tuned a whole tone low, which makes Sunday a pretty poor test of my range."
+          }
+        },
+        "steps": {
+          "sing": {
+            "premises": [
+              "sunday"
+            ],
+            "conclusion": "range"
+          },
+          "attend": {
+            "premises": [
+              "hours"
+            ],
+            "conclusion": "free"
+          },
+          "accept": {
+            "premises": [
+              "terms",
+              "range",
+              "free"
+            ],
+            "conclusion": "solo"
+          }
+        },
+        "objections": {
+          "pitch": {
+            "by": "tuning",
+            "kind": "undercut",
+            "target": "sing"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c1",
+              "c3",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "221cc641ccb6dd0a469ae9ec179b703156a8a3e69e0fb6f084eef6071daec07d"
+      },
+      "reading_3": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c1",
+              "c3",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s1"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "221cc641ccb6dd0a469ae9ec179b703156a8a3e69e0fb6f084eef6071daec07d"
+      }
+    }
+  },
+  "p23": {
+    "prompt_sha256": {
+      "D": "0daa9e924f8ab9af12dca6223004c5349c0bc54cd6a481b2796545c9d31286c9",
+      "M": "9db74790b3476e65f1b00922738d66015ec5a032eb46f4a0c6bd8c5c805c875e",
+      "reading_2": "f86d386abcf68f4a40cfb67565affb62cd9471b0a6c27294ba260fe6feed199f",
+      "reading_3": "ed3e18046c137d95961a3ee0236ab897bab6627c3bf240c7b507d51ec6a454c5"
+    },
+    "responses": {
+      "D": {
+        "thesis": "qualify",
+        "claims": {
+          "qualify": {
+            "quote": "So Bayside takes the last qualifying place.",
+            "speaker": "Luis"
+          },
+          "tie": {
+            "quote": "Bayside and the Rooks finished level on points for the last qualifying place.",
+            "speaker": "Luis"
+          },
+          "bayside": {
+            "quote": "Bayside’s goal difference is plus four.",
+            "speaker": "Luis"
+          },
+          "rooks": {
+            "quote": "The Rooks ended up on plus one.",
+            "speaker": "Luis"
+          },
+          "ahead": {
+            "quote": "That puts Bayside ahead on goal difference.",
+            "speaker": "Luis"
+          },
+          "rule": {
+            "quote": "The league normally gives the last qualifying place to the side with the better goal difference when two teams tie on points.",
+            "speaker": "Jo"
+          },
+          "playoff": {
+            "quote": "We can’t use that rule here because this is one of the special groups that settles ties with a play-off.",
+            "speaker": "Jo"
+          },
+          "list": {
+            "quote": "The league’s list of play-off groups leaves ours out.",
+            "speaker": "Luis"
+          }
+        },
+        "steps": {
+          "compare": {
+            "premises": [
+              "bayside",
+              "rooks"
+            ],
+            "conclusion": "ahead"
+          },
+          "decide": {
+            "premises": [
+              "tie",
+              "ahead",
+              "rule"
+            ],
+            "conclusion": "qualify"
+          }
+        },
+        "objections": {
+          "exception": {
+            "by": "playoff",
+            "kind": "undercut",
+            "target": "decide"
+          },
+          "excluded": {
+            "by": "list",
+            "kind": "rebut",
+            "target": "playoff"
+          }
+        }
+      },
+      "M": {},
+      "reading_2": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s2"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "69c792d4d3dc6562da4d8b88159bf7082f334ee294dd804d7c2e98328b322420"
+      },
+      "reading_3": {
+        "thesis": "c6",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c4"
+          },
+          "s2": {
+            "premises": [
+              "c1",
+              "c4",
+              "c5"
+            ],
+            "conclusion": "c6"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c7",
+            "kind": "undercut",
+            "target": "s2"
+          },
+          "o2": {
+            "by": "c8",
+            "kind": "rebut",
+            "target": "c7"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "69c792d4d3dc6562da4d8b88159bf7082f334ee294dd804d7c2e98328b322420"
+      }
+    }
+  },
+  "p24": {
+    "prompt_sha256": {
+      "D": "feac7973448ae4bf37174d7031d2ba5e53cd31b1bea6271bd06060cc9a7743e2",
+      "M": "0f3cc9e4c0a9c4a402ee9933056ade381c3126e10eefb43228837f702c658abd",
+      "reading_2": "368210dc795cc7ac80cb22c50bc08662920ab16ce274181783d9e7465298d199",
+      "reading_3": "6f4eaad043b951cf1ac00ab07fea72a4863f25fa49465ce631d29242e7066c9a"
+    },
+    "responses": {
+      "D": {
+        "thesis": "shortage",
+        "claims": {
+          "shortage": {
+            "quote": "I think a shortage of laptops probably caused yesterday’s line outside the homework room.",
+            "speaker": "Nadia"
+          },
+          "late": {
+            "quote": "The tutor got there twenty minutes late.",
+            "speaker": "Ben"
+          },
+          "wait": {
+            "quote": "So the wait for the tutor alone explains yesterday’s line.",
+            "speaker": "Ben"
+          },
+          "early": {
+            "quote": "The tutor signed in at the homework room five minutes before it opened.",
+            "speaker": "Nadia"
+          },
+          "pupils": {
+            "quote": "I counted twenty-three pupils waiting to do the map exercise.",
+            "speaker": "Nadia"
+          },
+          "laptops": {
+            "quote": "There were only sixteen working laptops in the room.",
+            "speaker": "Nadia"
+          },
+          "seven": {
+            "quote": "That left seven pupils without a machine.",
+            "speaker": "Nadia"
+          },
+          "rule": {
+            "quote": "Each pupil had to open the map exercise on a separate laptop from that room.",
+            "speaker": "Nadia"
+          }
+        },
+        "steps": {
+          "delay": {
+            "premises": [
+              "late"
+            ],
+            "conclusion": "wait"
+          },
+          "count": {
+            "premises": [
+              "pupils",
+              "laptops"
+            ],
+            "conclusion": "seven"
+          },
+          "explain": {
+            "premises": [
+              "seven",
+              "rule"
+            ],
+            "conclusion": "shortage"
+          }
+        },
+        "objections": {
+          "rival": {
+            "by": "wait",
+            "kind": "rebut",
+            "target": "shortage"
+          },
+          "arrival": {
+            "by": "early",
+            "kind": "rebut",
+            "target": "late"
+          }
+        }
+      },
+      "M": {
+        "modalities": {
+          "shortage": {
+            "cue": "probably",
+            "modality": "likely"
+          }
+        }
+      },
+      "reading_2": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c5",
+              "c6"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c7",
+              "c8"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "8a5802ebbe68450e71b3af573cff9b813e0b7a79b470fdeaa00a4ff2f75a2330"
+      },
+      "reading_3": {
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c5",
+              "c6",
+              "c8"
+            ],
+            "conclusion": "c7"
+          },
+          "s3": {
+            "premises": [
+              "c7"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c3",
+            "kind": "rebut",
+            "target": "c1"
+          },
+          "o2": {
+            "by": "c4",
+            "kind": "undermine",
+            "target": "c2"
+          }
+        },
+        "omitted": {},
+        "additional": {},
+        "revision": "8a5802ebbe68450e71b3af573cff9b813e0b7a79b470fdeaa00a4ff2f75a2330"
+      }
+    }
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "name": "synthetic_contrasts",
+  "synthetic": true,
+  "provenance": "Original toy passages and scripted model ballots illustrating the protocol. No human annotations or independent measurement.",
+  "cases": {
+    "gallery": {
+      "article": "Synthetic gallery bulletin",
+      "author": "Synthetic author A",
+      "split": "held_out",
+      "packet": {
+        "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+        "source": {
+          "text": "The east gate is open. The west gate is open. Either gate alone gives courtyard access. The courtyard is accessible. The lift works. Courtyard access and a working lift together are necessary and sufficient for reopening. The gallery can reopen."
+        },
+        "questions": {
+          "q1": {
+            "target": {
+              "start": 222,
+              "end": 245,
+              "quote": "The gallery can reopen.",
+              "proposition": "The gallery can reopen."
+            },
+            "facts": {
+              "f1": {
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open."
+              },
+              "f2": {
+                "start": 23,
+                "end": 45,
+                "quote": "The west gate is open.",
+                "proposition": "The west gate is open."
+              },
+              "f3": {
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works."
+              }
+            },
+            "before": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "after": [
+              "f2",
+              "f3"
+            ]
+          },
+          "q2": {
+            "target": {
+              "start": 222,
+              "end": 245,
+              "quote": "The gallery can reopen.",
+              "proposition": "The gallery can reopen."
+            },
+            "facts": {
+              "f1": {
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open."
+              },
+              "f2": {
+                "start": 23,
+                "end": 45,
+                "quote": "The west gate is open.",
+                "proposition": "The west gate is open."
+              },
+              "f3": {
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works."
+              }
+            },
+            "before": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "after": [
+              "f1",
+              "f2"
+            ]
+          },
+          "q3": {
+            "target": {
+              "start": 88,
+              "end": 116,
+              "quote": "The courtyard is accessible.",
+              "proposition": "The courtyard is accessible."
+            },
+            "facts": {
+              "f1": {
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open."
+              },
+              "f2": {
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works."
+              }
+            },
+            "before": [
+              "f1",
+              "f2"
+            ],
+            "after": [
+              "f1"
+            ]
+          }
+        }
+      },
+      "kinds": {
+        "q1": "solver",
+        "q2": "independent",
+        "q3": "audit"
+      },
+      "ballots": [
+        {
+          "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+          "reviewer": "synthetic_A",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ]
+              },
+              "rationale": "One gate plus the lift suffices. The west gate remains."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "Both routes require the lift."
+            },
+            "q3": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "rationale": "Access through the east gate is independent of the lift."
+            }
+          }
+        },
+        {
+          "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+          "reviewer": "synthetic_B",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f3",
+                    "f2"
+                  ],
+                  [
+                    "f3",
+                    "f1"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f3",
+                    "f2"
+                  ]
+                ]
+              },
+              "rationale": "Either gate supplies access. A working lift is still granted."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "ambiguous"
+              },
+              "rationale": "I am unsure whether the lift is necessary for every visitor."
+            },
+            "q3": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "rationale": "Only the east gate is needed in both situations."
+            }
+          }
+        }
+      ],
+      "adjudicator": {
+        "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+        "reviewer": "synthetic_C",
+        "kind": "model",
+        "answers": {
+          "q2": {
+            "before": {
+              "support": "yes",
+              "reasons": [
+                [
+                  "f1",
+                  "f3"
+                ],
+                [
+                  "f2",
+                  "f3"
+                ]
+              ]
+            },
+            "after": {
+              "support": "no"
+            },
+            "rationale": "The passage explicitly calls the lift necessary for reopening, even with both gates open."
+          }
+        }
+      },
+      "reference": {
+        "thesis": "gallery",
+        "claims": {
+          "east": {
+            "proposition": "The east gate is open.",
+            "quote": "The east gate is open."
+          },
+          "west": {
+            "proposition": "The west gate is open.",
+            "quote": "The west gate is open."
+          },
+          "court": {
+            "proposition": "The courtyard is accessible.",
+            "quote": "The courtyard is accessible."
+          },
+          "lift": {
+            "proposition": "The lift works.",
+            "quote": "The lift works."
+          },
+          "gallery": {
+            "proposition": "The gallery can reopen.",
+            "quote": "The gallery can reopen."
+          }
+        },
+        "steps": {
+          "via_east": {
+            "premises": [
+              "east"
+            ],
+            "conclusion": "court"
+          },
+          "via_west": {
+            "premises": [
+              "west"
+            ],
+            "conclusion": "court"
+          },
+          "reopen": {
+            "premises": [
+              "court",
+              "lift"
+            ],
+            "conclusion": "gallery"
+          }
+        }
+      }
+    },
+    "market": {
+      "article": "Synthetic market proposal",
+      "author": "Synthetic author B",
+      "split": "held_out",
+      "packet": {
+        "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+        "source": {
+          "text": "River Street has heavy foot traffic. Elm Street has heavy foot traffic. With that much foot traffic, the market deserves a trial."
+        },
+        "questions": {
+          "q1": {
+            "target": {
+              "start": 101,
+              "end": 129,
+              "quote": "the market deserves a trial.",
+              "proposition": "the market deserves a trial."
+            },
+            "facts": {
+              "f1": {
+                "start": 0,
+                "end": 36,
+                "quote": "River Street has heavy foot traffic.",
+                "proposition": "River Street has heavy foot traffic."
+              }
+            },
+            "before": [
+              "f1"
+            ],
+            "after": []
+          },
+          "q2": {
+            "target": {
+              "start": 101,
+              "end": 129,
+              "quote": "the market deserves a trial.",
+              "proposition": "the market deserves a trial."
+            },
+            "facts": {
+              "f1": {
+                "start": 37,
+                "end": 71,
+                "quote": "Elm Street has heavy foot traffic.",
+                "proposition": "Elm Street has heavy foot traffic."
+              }
+            },
+            "before": [
+              "f1"
+            ],
+            "after": []
+          }
+        }
+      },
+      "kinds": {
+        "q1": "solver",
+        "q2": "independent"
+      },
+      "ballots": [
+        {
+          "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+          "reviewer": "synthetic_A",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "ambiguous"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "The author gives no threshold for how much traffic suffices. Neither street is granted afterward."
+            },
+            "q2": {
+              "before": {
+                "support": "ambiguous"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "The author gives no threshold for how much traffic suffices. Neither street is granted afterward."
+            }
+          }
+        },
+        {
+          "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+          "reviewer": "synthetic_B",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "ambiguous"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "A single street may be enough. Without any traffic claim the argument has no basis."
+            },
+            "q2": {
+              "before": {
+                "support": "ambiguous"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "A single street may be enough. Without any traffic claim the argument has no basis."
+            }
+          }
+        }
+      ],
+      "alternatives": {
+        "joint": {
+          "reviewer": "synthetic_panel",
+          "rationale": "Read the two street counts as joint evidence.",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "no"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "One street alone falls short."
+            },
+            "q2": {
+              "before": {
+                "support": "no"
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "One street alone falls short."
+            }
+          }
+        },
+        "either": {
+          "reviewer": "synthetic_panel",
+          "rationale": "Read each street as independently sufficient.",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "A single busy street suffices."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ]
+              },
+              "after": {
+                "support": "no"
+              },
+              "rationale": "A single busy street suffices."
+            }
+          }
+        }
+      }
+    }
+  }
+}

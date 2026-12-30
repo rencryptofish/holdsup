@@ -1,0 +1,2663 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "32c52668c07949cfb4c47b84355e79ae38c41cea5cbeac5643a799d13826b841",
+          "answer_sha256": "0e975b7afa958a9347368211aadcd314cd4656eca832d71c407f11b6c211369a"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "fewPlayers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "exceptional",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "exceptional",
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "safePath",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "noRescue"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "circle",
+              "noRescue",
+              "risks",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "builders",
+              "noRescue"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "circle",
+              "noRescue",
+              "risks",
+              "security"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner argues that the few people now shaping AGI have a duty to secure American leadership and prepare for catastrophic risks, drawing on the builders’ expectations, a concrete technical path and the absence of a rescue team. His criticisms of indefinite pause and risk denial support the comparative case for AGI Realism, while the acknowledged uncertainty qualifies his forecast without removing the reason to prepare.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "builders": "unsupported",
+              "fewPlayers": "unsupported",
+              "leaders": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "builders": "unsupported",
+              "fewPlayers": "unsupported",
+              "leaders": "unsupported",
+              "liberty": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "fewPlayers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "boom": "conditional",
+              "builders": "unsupported",
+              "fewPlayers": "unsupported",
+              "leaders": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "exceptional",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "exceptional",
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "boom": "conditional",
+              "builders": "unsupported",
+              "exceptional": "unsupported",
+              "fewPlayers": "unsupported",
+              "leaders": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "safePath",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "builders": "unsupported",
+              "fewPlayers": "unsupported",
+              "leaders": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "safePath": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "noRescue"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "circle",
+              "noRescue",
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "bestGuess": "unsupported",
+              "circle": "unsupported",
+              "decade": "unsupported",
+              "dismissal": "conditional",
+              "errors": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "noRescue": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "builders",
+              "noRescue"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "circle",
+              "noRescue",
+              "risks",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "bestGuess": "conditional",
+              "builders": "unsupported",
+              "circle": "unsupported",
+              "decade": "conditional",
+              "dismissal": "conditional",
+              "errors": "conditional",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "noRescue": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "duty",
+      "counts": {
+        "claims": 43,
+        "steps": 32,
+        "objections": 6,
+        "stated": 39,
+        "explicit_rules": 1,
+        "modality": 5
+      },
+      "location": {
+        "unique": 39,
+        "reconstructed": 4
+      },
+      "flagged": {
+        "decade": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "boom": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "continueProgress": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "thirdWay": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "safePath": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "power": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "dismissal": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          }
+        ],
+        "range": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "duty",
+        "unreviewed": "unsupported",
+        "roots": [
+          "aware",
+          "bestGuess",
+          "boom",
+          "builders",
+          "decade",
+          "denial",
+          "dismissal",
+          "doomerFlaws",
+          "errors",
+          "fewPlayers",
+          "funding",
+          "leaders",
+          "liberty",
+          "manageable",
+          "progress",
+          "range",
+          "roadmap",
+          "safePath",
+          "thirdWay",
+          "wall",
+          "weapon"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "aware",
+          "bestGuess",
+          "builders",
+          "circle",
+          "continueProgress",
+          "control",
+          "decade",
+          "denial",
+          "doomerFlaws",
+          "duty",
+          "errors",
+          "fewPlayers",
+          "funding",
+          "labs",
+          "lead",
+          "leaders",
+          "liberty",
+          "livePossibility",
+          "manageable",
+          "noRescue",
+          "polarization",
+          "power",
+          "progress",
+          "qualifiedForecast",
+          "range",
+          "realism",
+          "rejectPause",
+          "responsibility",
+          "risks",
+          "roadmap",
+          "safePath",
+          "security",
+          "seriousness",
+          "sham",
+          "stagnation",
+          "stakes",
+          "thirdWay",
+          "visible",
+          "weapon"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "aware",
+              "bestGuess",
+              "builders",
+              "decade",
+              "denial",
+              "doomerFlaws",
+              "errors",
+              "fewPlayers",
+              "funding",
+              "leaders",
+              "liberty",
+              "manageable",
+              "progress",
+              "range",
+              "roadmap",
+              "safePath",
+              "thirdWay",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerDismissal",
+              "answerBoom"
+            ]
+          },
+          "all": {
+            "grants": [
+              "aware",
+              "bestGuess",
+              "boom",
+              "builders",
+              "decade",
+              "denial",
+              "dismissal",
+              "doomerFlaws",
+              "errors",
+              "fewPlayers",
+              "funding",
+              "leaders",
+              "liberty",
+              "manageable",
+              "progress",
+              "range",
+              "roadmap",
+              "safePath",
+              "thirdWay",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerDismissal",
+              "answerBoom"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "aware",
+              "bestGuess",
+              "boom",
+              "builders",
+              "decade",
+              "denial",
+              "dismissal",
+              "doomerFlaws",
+              "errors",
+              "fewPlayers",
+              "funding",
+              "leaders",
+              "liberty",
+              "manageable",
+              "progress",
+              "range",
+              "roadmap",
+              "safePath",
+              "thirdWay",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerDismissal",
+              "answerBoom"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "aware",
+          "builders",
+          "fewPlayers",
+          "leaders",
+          "liberty",
+          "manageable",
+          "weapon"
+        ],
+        "path": {
+          "claims": [
+            "aware",
+            "builders",
+            "circle",
+            "control",
+            "duty",
+            "fewPlayers",
+            "labs",
+            "lead",
+            "leaders",
+            "liberty",
+            "livePossibility",
+            "manageable",
+            "noRescue",
+            "power",
+            "realism",
+            "responsibility",
+            "risks",
+            "security",
+            "seriousness",
+            "stakes",
+            "weapon"
+          ],
+          "steps": [
+            "applyTenets",
+            "callToDuty",
+            "combineTenets",
+            "defendFreedom",
+            "domesticScale",
+            "existentialStakes",
+            "expertJudgment",
+            "identifyPlayers",
+            "nationalPriority",
+            "politicalStakes",
+            "prepare",
+            "presentBurden",
+            "recognizeRisks",
+            "secureInfrastructure",
+            "strategicPower",
+            "thinLeadership"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "aware",
+            "fewPlayers",
+            "leaders",
+            "weapon"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "callToDuty",
+          "defendFreedom",
+          "expertJudgment",
+          "identifyPlayers",
+          "prepare",
+          "presentBurden",
+          "recognizeRisks",
+          "strategicPower",
+          "thinLeadership"
+        ],
+        "critical_across_roots": [
+          "callToDuty",
+          "identifyPlayers",
+          "presentBurden",
+          "recognizeRisks",
+          "thinLeadership"
+        ]
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "32c52668c07949cfb4c47b84355e79ae38c41cea5cbeac5643a799d13826b841",
+          "answer_sha256": "fe4e0fb04b3349f147b731ff695a1c6e76c2a5d6b1a56c901e7afcb014f68cd9"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders",
+              "wall"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders",
+              "wall",
+              "details"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "responsibility",
+              "doomerFlaws",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "responsibility"
+            ]
+          },
+          {
+            "grants": [
+              "responsibility",
+              "doomerFlaws",
+              "money",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "responsibility"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner urges the few people who can still shape AGI to take responsibility for continued, US-led development with national security and serious safety planning at its core. His criticism of both polarized camps supports the case for AGI Realism, while uncertainty weakens confidence in the precise forecast but leaves the builders’ judgment and a concrete technical path as independent reasons to take the prospect seriously.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "awareness": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "network": "unsupported",
+              "progress": "unsupported",
+              "scenario": "unsupported",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "awareness": "unsupported",
+              "errors": "conditional",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "network": "unsupported",
+              "progress": "unsupported",
+              "scenario": "unsupported",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "awareness": "unsupported",
+              "builders": "unsupported",
+              "errors": "conditional",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "network": "unsupported",
+              "progress": "unsupported",
+              "scenario": "conditional",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders",
+              "wall"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "awareness": "unsupported",
+              "builders": "unsupported",
+              "errors": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "network": "unsupported",
+              "progress": "unsupported",
+              "scenario": "unsupported",
+              "wall": "conditional",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "progress",
+              "weapon",
+              "manageable",
+              "liberty",
+              "awareness",
+              "network",
+              "scenario",
+              "errors",
+              "builders",
+              "wall",
+              "details"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "awareness": "unsupported",
+              "builders": "conditional",
+              "details": "unsupported",
+              "errors": "conditional",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "network": "unsupported",
+              "progress": "unsupported",
+              "scenario": "conditional",
+              "wall": "conditional",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "responsibility",
+              "doomerFlaws",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "responsibility"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "chatbots": "unsupported",
+              "convergence": "unsupported",
+              "doomerFlaws": "unsupported",
+              "responsibility": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "responsibility",
+              "doomerFlaws",
+              "money",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "responsibility"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "convergence": "unsupported",
+              "doomerFlaws": "unsupported",
+              "money": "unsupported",
+              "responsibility": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "duty",
+      "counts": {
+        "claims": 43,
+        "steps": 30,
+        "objections": 8,
+        "stated": 40,
+        "explicit_rules": 1,
+        "modality": 5
+      },
+      "location": {
+        "unique": 40,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "deadline": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "boom": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "continueAI": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "convergence": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "safePath": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "power": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "range": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "duty",
+        "unreviewed": "unsupported",
+        "roots": [
+          "awareness",
+          "boom",
+          "builders",
+          "chatbots",
+          "convergence",
+          "details",
+          "doomerFlaws",
+          "errors",
+          "fewPlayers",
+          "handover",
+          "heroes",
+          "liberty",
+          "manageable",
+          "money",
+          "network",
+          "progress",
+          "range",
+          "safePath",
+          "scenario",
+          "wall",
+          "weapon"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "awareness",
+          "builders",
+          "canSee",
+          "chatbots",
+          "circle",
+          "continueAI",
+          "control",
+          "convergence",
+          "deadline",
+          "details",
+          "doomerFlaws",
+          "duty",
+          "fewPlayers",
+          "handover",
+          "labs",
+          "lead",
+          "liberty",
+          "live",
+          "manageable",
+          "money",
+          "network",
+          "noTeam",
+          "polarization",
+          "power",
+          "progress",
+          "realism",
+          "rejectDoom",
+          "responsibility",
+          "risks",
+          "safePath",
+          "scenario",
+          "security",
+          "seriousness",
+          "sham",
+          "stagnation",
+          "stakes",
+          "weapon"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "awareness",
+              "builders",
+              "chatbots",
+              "convergence",
+              "details",
+              "doomerFlaws",
+              "fewPlayers",
+              "handover",
+              "liberty",
+              "manageable",
+              "money",
+              "network",
+              "progress",
+              "safePath",
+              "scenario",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "extraordinary",
+              "crediblePath",
+              "reality"
+            ]
+          },
+          "all": {
+            "grants": [
+              "awareness",
+              "boom",
+              "builders",
+              "chatbots",
+              "convergence",
+              "details",
+              "doomerFlaws",
+              "errors",
+              "fewPlayers",
+              "handover",
+              "heroes",
+              "liberty",
+              "manageable",
+              "money",
+              "network",
+              "progress",
+              "range",
+              "safePath",
+              "scenario",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "extraordinary",
+              "crediblePath",
+              "alternatives",
+              "forecastLimits",
+              "reality"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "awareness",
+              "boom",
+              "builders",
+              "chatbots",
+              "convergence",
+              "details",
+              "doomerFlaws",
+              "errors",
+              "fewPlayers",
+              "handover",
+              "heroes",
+              "liberty",
+              "manageable",
+              "money",
+              "network",
+              "progress",
+              "range",
+              "safePath",
+              "scenario",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "extraordinary",
+              "crediblePath",
+              "alternatives",
+              "forecastLimits",
+              "reality"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "awareness",
+          "builders",
+          "liberty",
+          "manageable",
+          "network",
+          "progress",
+          "weapon"
+        ],
+        "path": {
+          "claims": [
+            "awareness",
+            "builders",
+            "circle",
+            "continueAI",
+            "control",
+            "duty",
+            "labs",
+            "lead",
+            "liberty",
+            "live",
+            "manageable",
+            "network",
+            "noTeam",
+            "power",
+            "progress",
+            "realism",
+            "responsibility",
+            "risks",
+            "security",
+            "seriousness",
+            "stakes",
+            "weapon"
+          ],
+          "steps": [
+            "burden",
+            "call",
+            "danger",
+            "defendLiberty",
+            "domesticBuild",
+            "expertView",
+            "humanFuture",
+            "insiders",
+            "labObligations",
+            "military",
+            "noPause",
+            "noReserve",
+            "preparation",
+            "program",
+            "safeguard"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "awareness",
+            "liberty",
+            "network",
+            "weapon"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "burden",
+          "call",
+          "danger",
+          "defendLiberty",
+          "domesticBuild",
+          "expertView",
+          "humanFuture",
+          "insiders",
+          "labObligations",
+          "military",
+          "noPause",
+          "noReserve",
+          "preparation",
+          "program",
+          "safeguard"
+        ],
+        "critical_across_roots": [
+          "burden",
+          "call",
+          "danger",
+          "humanFuture",
+          "insiders"
+        ]
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "32c52668c07949cfb4c47b84355e79ae38c41cea5cbeac5643a799d13826b841",
+          "answer_sha256": "cbbb0ad826d32012c2ab2fdaa57b045ccf0ad551cf9c473e587706bf0cbd2906"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "network",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": []
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "fate"
+            ]
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "boom",
+              "security"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "fate",
+              "security"
+            ]
+          },
+          {
+            "grants": [
+              "fate",
+              "safePath",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "fate"
+            ]
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "noRescue"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "noRescue",
+              "peers",
+              "realism",
+              "stakes"
+            ]
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "rapid",
+              "specifics",
+              "wall",
+              "noRescue"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "noRescue",
+              "peers",
+              "realism",
+              "stakes"
+            ]
+          }
+        ]
+      },
+      "interpretation": "Aschenbrenner calls the few people currently able to steer AGI to duty because builders see a credible path, liberty and human survival are at stake, and no rescue team is coming. He argues for AGI Realism both by contrasting it with the doomers and accelerationists and by spelling out the security, leadership and safety requirements, while uncertainty challenges a firm deadline even if the prospect still warrants preparation.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "network",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [],
+            "without_intermediate": "conditional",
+            "withdrawals": {
+              "aware": "unsupported",
+              "builders": "unsupported",
+              "chatbots": "unsupported",
+              "convergence": "unsupported",
+              "doomerFaults": "unsupported",
+              "liberty": "unsupported",
+              "network": "unsupported",
+              "risks": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "builders",
+              "liberty",
+              "risks",
+              "aware",
+              "doomerFaults",
+              "chatbots",
+              "convergence"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "aware": "unsupported",
+              "builders": "unsupported",
+              "chatbots": "unsupported",
+              "convergence": "unsupported",
+              "doomerFaults": "unsupported",
+              "liberty": "unsupported",
+              "risks": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "fate"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "boom": "conditional",
+              "fate": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "fate",
+              "liberty",
+              "risks",
+              "manageable",
+              "boom",
+              "security"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "fate",
+              "security"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "boom": "conditional",
+              "fate": "unsupported",
+              "liberty": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "security": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "fate",
+              "safePath",
+              "risks",
+              "manageable",
+              "weapon",
+              "boom"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "fate"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "boom": "conditional",
+              "fate": "unsupported",
+              "manageable": "unsupported",
+              "risks": "unsupported",
+              "safePath": "unsupported",
+              "weapon": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "noRescue"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "noRescue",
+              "peers",
+              "realism",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "errors": "unsupported",
+              "favorite": "unsupported",
+              "noRescue": "unsupported",
+              "peers": "unsupported",
+              "range": "unsupported",
+              "realism": "unsupported",
+              "stakes": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "realism",
+              "peers",
+              "stakes",
+              "favorite",
+              "range",
+              "errors",
+              "rapid",
+              "specifics",
+              "wall",
+              "noRescue"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "noRescue",
+              "peers",
+              "realism",
+              "stakes"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "errors": "conditional",
+              "favorite": "conditional",
+              "noRescue": "unsupported",
+              "peers": "unsupported",
+              "range": "conditional",
+              "rapid": "unsupported",
+              "realism": "unsupported",
+              "specifics": "unsupported",
+              "stakes": "unsupported",
+              "wall": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "duty",
+      "counts": {
+        "claims": 40,
+        "steps": 26,
+        "objections": 6,
+        "stated": 37,
+        "explicit_rules": 0,
+        "modality": 4
+      },
+      "location": {
+        "unique": 37,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "deadline": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "boom": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "convergence": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "safePath": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "power": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "range": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "duty",
+        "unreviewed": "unsupported",
+        "roots": [
+          "aware",
+          "boom",
+          "builders",
+          "chatbots",
+          "convergence",
+          "doomerFaults",
+          "errors",
+          "favorite",
+          "fewActors",
+          "funding",
+          "liberty",
+          "manageable",
+          "network",
+          "range",
+          "rapid",
+          "risks",
+          "safePath",
+          "specifics",
+          "wall",
+          "weapon"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "aware",
+          "builders",
+          "chatbots",
+          "control",
+          "convergence",
+          "deadline",
+          "doomerFaults",
+          "duty",
+          "fate",
+          "favorite",
+          "fewActors",
+          "funding",
+          "labs",
+          "lead",
+          "liberty",
+          "live",
+          "manageable",
+          "network",
+          "noRescue",
+          "peers",
+          "poles",
+          "power",
+          "rapid",
+          "realism",
+          "rejectPause",
+          "risks",
+          "safePath",
+          "security",
+          "seriousness",
+          "sham",
+          "specifics",
+          "stagnation",
+          "stakes",
+          "visible",
+          "weapon"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "aware",
+              "builders",
+              "chatbots",
+              "convergence",
+              "doomerFaults",
+              "favorite",
+              "fewActors",
+              "funding",
+              "liberty",
+              "manageable",
+              "network",
+              "rapid",
+              "risks",
+              "safePath",
+              "specifics",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerBoom"
+            ]
+          },
+          "all": {
+            "grants": [
+              "aware",
+              "boom",
+              "builders",
+              "chatbots",
+              "convergence",
+              "doomerFaults",
+              "errors",
+              "favorite",
+              "fewActors",
+              "funding",
+              "liberty",
+              "manageable",
+              "network",
+              "range",
+              "rapid",
+              "risks",
+              "safePath",
+              "specifics",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerBoom",
+              "uncertainty",
+              "alternatives"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "aware",
+              "boom",
+              "builders",
+              "chatbots",
+              "convergence",
+              "doomerFaults",
+              "errors",
+              "favorite",
+              "fewActors",
+              "funding",
+              "liberty",
+              "manageable",
+              "network",
+              "range",
+              "rapid",
+              "risks",
+              "safePath",
+              "specifics",
+              "wall",
+              "weapon"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerWall",
+              "answerBoom",
+              "uncertainty",
+              "alternatives"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "aware",
+          "builders",
+          "liberty",
+          "manageable",
+          "network",
+          "risks",
+          "weapon"
+        ],
+        "path": {
+          "claims": [
+            "aware",
+            "builders",
+            "control",
+            "duty",
+            "fate",
+            "labs",
+            "lead",
+            "liberty",
+            "live",
+            "manageable",
+            "network",
+            "noRescue",
+            "peers",
+            "power",
+            "realism",
+            "risks",
+            "security",
+            "seriousness",
+            "stakes",
+            "weapon"
+          ],
+          "steps": [
+            "call",
+            "consequences",
+            "domesticBuild",
+            "freedom",
+            "insiderAssessment",
+            "participants",
+            "preparation",
+            "priorities",
+            "program",
+            "protect",
+            "responsibility",
+            "smallCircle",
+            "strategic"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "aware",
+            "liberty",
+            "network",
+            "risks"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "call",
+          "consequences",
+          "domesticBuild",
+          "freedom",
+          "insiderAssessment",
+          "participants",
+          "preparation",
+          "priorities",
+          "program",
+          "protect",
+          "responsibility",
+          "smallCircle",
+          "strategic"
+        ],
+        "critical_across_roots": [
+          "call",
+          "consequences",
+          "participants",
+          "responsibility"
+        ]
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "bf78bc455c70209f6e47dafd34f9e25603d7e57835354436f3b59c2863f8d813",
+          "answer_sha256": "8dcc167d415dbbf964fcdafc9022eec5d520a35d912506923c73bd436509b2fc"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "b4f6a8a269706a50de21bdcf445f2ac104fcc3f27d37e689f7beae3b4b49b4f5",
+          "answer_sha256": "5d0d01445ebf547217a9c8013463c12466df657bee0db293be5916813b475f58"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "duty",
+      "counts": {
+        "claims": 66,
+        "steps": 53,
+        "objections": 13,
+        "stated": 64,
+        "explicit_rules": 1,
+        "modality": 0
+      },
+      "location": {
+        "unique": 64,
+        "reconstructed": 2
+      },
+      "flagged": {
+        "decade": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "screen": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "order": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "boom": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "credit": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "continue": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "realism": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "safe": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "power": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "shrill": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "crazy": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          }
+        ],
+        "range": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "choice": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "later": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "honor": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "abstract",
+        "account",
+        "blind",
+        "burden",
+        "chadwick",
+        "change",
+        "choice",
+        "concrete",
+        "contrast",
+        "credit",
+        "dismiss",
+        "doubt",
+        "errors",
+        "eventful",
+        "example",
+        "forecast",
+        "handover",
+        "hard",
+        "honor",
+        "human",
+        "last",
+        "later",
+        "next",
+        "noise",
+        "order",
+        "passing",
+        "politics",
+        "real",
+        "reluctance",
+        "scenario",
+        "screen",
+        "series",
+        "shrill",
+        "steward",
+        "urgency",
+        "weight",
+        "wish"
+      ],
+      "stress": {
+        "target": "duty",
+        "unreviewed": "unsupported",
+        "roots": [
+          "abstract",
+          "acc",
+          "boom",
+          "bots",
+          "cash",
+          "chadwick",
+          "continue",
+          "crazy",
+          "credit",
+          "details",
+          "doomers",
+          "errors",
+          "few",
+          "flaws",
+          "heroes",
+          "honor",
+          "human",
+          "know",
+          "makers",
+          "manage",
+          "order",
+          "range",
+          "realism",
+          "rival",
+          "safe",
+          "screen",
+          "series",
+          "small",
+          "supply",
+          "wall",
+          "xi"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "acc",
+          "alone",
+          "avoid",
+          "bots",
+          "cash",
+          "circle",
+          "continue",
+          "control",
+          "decade",
+          "details",
+          "doomers",
+          "duty",
+          "fate",
+          "few",
+          "flaws",
+          "important",
+          "know",
+          "labs",
+          "lead",
+          "makers",
+          "manage",
+          "path",
+          "poles",
+          "power",
+          "realism",
+          "reject",
+          "risks",
+          "rival",
+          "safe",
+          "security",
+          "serious",
+          "sham",
+          "small",
+          "speed",
+          "stagnant",
+          "stakes",
+          "supply",
+          "weapon",
+          "xi"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "acc",
+              "bots",
+              "cash",
+              "continue",
+              "details",
+              "doomers",
+              "few",
+              "flaws",
+              "know",
+              "makers",
+              "manage",
+              "realism",
+              "rival",
+              "safe",
+              "small",
+              "supply",
+              "xi"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answer",
+              "advance",
+              "ability",
+              "hazards",
+              "authority",
+              "reality"
+            ]
+          },
+          "all": {
+            "grants": [
+              "abstract",
+              "acc",
+              "boom",
+              "bots",
+              "cash",
+              "chadwick",
+              "continue",
+              "crazy",
+              "credit",
+              "details",
+              "doomers",
+              "errors",
+              "few",
+              "flaws",
+              "heroes",
+              "honor",
+              "human",
+              "know",
+              "makers",
+              "manage",
+              "order",
+              "range",
+              "realism",
+              "rival",
+              "safe",
+              "screen",
+              "series",
+              "small",
+              "supply",
+              "wall",
+              "xi"
+            ],
+            "status": "conditional",
+            "objections": [
+              "authority",
+              "uncertain",
+              "fallible",
+              "reality"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "abstract",
+              "acc",
+              "boom",
+              "bots",
+              "cash",
+              "chadwick",
+              "continue",
+              "crazy",
+              "credit",
+              "details",
+              "doomers",
+              "errors",
+              "few",
+              "flaws",
+              "heroes",
+              "honor",
+              "human",
+              "know",
+              "makers",
+              "manage",
+              "order",
+              "range",
+              "realism",
+              "safe",
+              "screen",
+              "series",
+              "small",
+              "wall",
+              "xi"
+            ],
+            "status": "conditional",
+            "objections": [
+              "authority",
+              "uncertain",
+              "fallible",
+              "reality"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out",
+          "undecided"
+        ],
+        "minimum": [
+          "details"
+        ],
+        "path": {
+          "claims": [
+            "details",
+            "duty",
+            "important",
+            "path",
+            "speed",
+            "weapon"
+          ],
+          "steps": [
+            "progress",
+            "scale",
+            "significance",
+            "specify",
+            "vocation"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "progress",
+          "scale",
+          "significance",
+          "specify",
+          "vocation"
+        ],
+        "critical_across_roots": []
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "a78cca65ddcf198cfaec45f3761642e5dd9eaabc77dba1e19a0c99b775360d9f",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 39,
+          "right": 40,
+          "common": 38,
+          "union": 41
+        },
+        "arcs": {
+          "left": 30,
+          "right": 32,
+          "common": 25,
+          "union": 37
+        },
+        "groups": {
+          "left": 21,
+          "right": 22,
+          "common": 13,
+          "union": 30
+        },
+        "shared_endpoints": {
+          "left": 30,
+          "right": 32,
+          "common": 25,
+          "union": 37
+        },
+        "same_thesis_span": false
+      },
+      "A/C": {
+        "spans": {
+          "left": 39,
+          "right": 37,
+          "common": 37,
+          "union": 39
+        },
+        "arcs": {
+          "left": 30,
+          "right": 28,
+          "common": 25,
+          "union": 33
+        },
+        "groups": {
+          "left": 21,
+          "right": 19,
+          "common": 15,
+          "union": 25
+        },
+        "shared_endpoints": {
+          "left": 28,
+          "right": 28,
+          "common": 25,
+          "union": 31
+        },
+        "same_thesis_span": false
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 39,
+          "right": 64,
+          "common": 39,
+          "union": 64
+        },
+        "arcs": {
+          "left": 30,
+          "right": 74,
+          "common": 27,
+          "union": 77
+        },
+        "groups": {
+          "left": 21,
+          "right": 51,
+          "common": 13,
+          "union": 59
+        },
+        "shared_endpoints": {
+          "left": 30,
+          "right": 41,
+          "common": 27,
+          "union": 44
+        },
+        "same_thesis_span": false
+      },
+      "B/C": {
+        "spans": {
+          "left": 40,
+          "right": 37,
+          "common": 37,
+          "union": 40
+        },
+        "arcs": {
+          "left": 32,
+          "right": 28,
+          "common": 23,
+          "union": 37
+        },
+        "groups": {
+          "left": 22,
+          "right": 19,
+          "common": 14,
+          "union": 27
+        },
+        "shared_endpoints": {
+          "left": 31,
+          "right": 28,
+          "common": 23,
+          "union": 36
+        },
+        "same_thesis_span": false
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 40,
+          "right": 64,
+          "common": 40,
+          "union": 64
+        },
+        "arcs": {
+          "left": 32,
+          "right": 74,
+          "common": 27,
+          "union": 79
+        },
+        "groups": {
+          "left": 22,
+          "right": 51,
+          "common": 11,
+          "union": 62
+        },
+        "shared_endpoints": {
+          "left": 32,
+          "right": 42,
+          "common": 27,
+          "union": 47
+        },
+        "same_thesis_span": false
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 37,
+          "right": 64,
+          "common": 37,
+          "union": 64
+        },
+        "arcs": {
+          "left": 28,
+          "right": 74,
+          "common": 24,
+          "union": 78
+        },
+        "groups": {
+          "left": 19,
+          "right": 51,
+          "common": 10,
+          "union": 60
+        },
+        "shared_endpoints": {
+          "left": 28,
+          "right": 40,
+          "common": 24,
+          "union": 44
+        },
+        "same_thesis_span": false
+      }
+    },
+    "rule_changes": []
+  }
+}

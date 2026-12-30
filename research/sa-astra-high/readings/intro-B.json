@@ -1,0 +1,381 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+      "answer_sha256": "564829e9dcf12cd8d2d69dd312e0451fba1db225322b9313e64b7ce72a123e26",
+      "answer": {
+        "interpretation": "Aschenbrenner argues that the accelerating industrial buildup and the gulf between mainstream expectations and those of a small AI circle give San Francisco an early view of a potentially momentous shift. He uses the forecasts to illustrate the stakes if roughly right, treats the mainstream views as examples of inattention, and offers the builders’ expertise as a separate reason to listen even if past predictive success need not carry over.",
+        "graph": {
+          "thesis": "warning",
+          "claims": {
+            "first": {
+              "quote": {
+                "$span": [
+                  73,
+                  119
+                ]
+              }
+            },
+            "clusters": {
+              "quote": {
+                "$span": [
+                  120,
+                  260
+                ]
+              }
+            },
+            "plans": {
+              "quote": {
+                "$span": [
+                  261,
+                  323
+                ]
+              }
+            },
+            "power": {
+              "quote": {
+                "$span": [
+                  324,
+                  500
+                ]
+              }
+            },
+            "mobilization": {
+              "quote": {
+                "$span": [
+                  501,
+                  627
+                ]
+              }
+            },
+            "grid": {
+              "quote": {
+                "$span": [
+                  628,
+                  825
+                ]
+              }
+            },
+            "race": {
+              "quote": {
+                "$span": [
+                  826,
+                  849
+                ]
+              }
+            },
+            "reasoning": {
+              "quote": {
+                "$span": [
+                  850,
+                  901
+                ]
+              }
+            },
+            "graduates": {
+              "quote": {
+                "$span": [
+                  902,
+                  965
+                ]
+              }
+            },
+            "superintelligence": {
+              "quote": {
+                "$span": [
+                  966,
+                  1090
+                ]
+              }
+            },
+            "security": {
+              "quote": {
+                "$span": [
+                  1091,
+                  1217
+                ]
+              }
+            },
+            "conflict": {
+              "quote": {
+                "$span": [
+                  1218,
+                  1309
+                ]
+              }
+            },
+            "blindSpot": {
+              "quote": {
+                "$span": [
+                  1310,
+                  1407
+                ]
+              }
+            },
+            "peak": {
+              "quote": {
+                "$span": [
+                  1408,
+                  1468
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "nextWord": {
+              "quote": {
+                "$span": [
+                  1469,
+                  1563
+                ]
+              }
+            },
+            "businessAsUsual": {
+              "quote": {
+                "$span": [
+                  1564,
+                  1673
+                ]
+              }
+            },
+            "circle": {
+              "quote": {
+                "$span": [
+                  1711,
+                  1845
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "record": {
+              "quote": {
+                "$span": [
+                  1922,
+                  2085
+                ]
+              }
+            },
+            "uncertainty": {
+              "quote": {
+                "$span": [
+                  2086,
+                  2166
+                ]
+              }
+            },
+            "builders": {
+              "quote": {
+                "$span": [
+                  2167,
+                  2282
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  2413,
+                  2494
+                ]
+              }
+            },
+            "warning": {
+              "origin": "reconstructed",
+              "proposition": "The San Francisco and AI lab circle’s warning of extraordinary upheaval from AI this decade deserves serious attention."
+            }
+          },
+          "steps": {
+            "scale": {
+              "premises": [
+                "clusters",
+                "power"
+              ],
+              "conclusion": "mobilization"
+            },
+            "commitment": {
+              "premises": [
+                "plans",
+                "power"
+              ],
+              "conclusion": "mobilization"
+            },
+            "deployment": {
+              "premises": [
+                "mobilization"
+              ],
+              "conclusion": "grid"
+            },
+            "competition": {
+              "premises": [
+                "mobilization",
+                "reasoning"
+              ],
+              "conclusion": "race"
+            },
+            "punditOutlook": {
+              "premises": [
+                "nextWord"
+              ],
+              "conclusion": "businessAsUsual"
+            },
+            "marketExample": {
+              "premises": [
+                "peak"
+              ],
+              "conclusion": "blindSpot"
+            },
+            "mediaExample": {
+              "premises": [
+                "businessAsUsual"
+              ],
+              "conclusion": "blindSpot"
+            },
+            "headStart": {
+              "premises": [
+                "circle",
+                "blindSpot"
+              ],
+              "conclusion": "first"
+            },
+            "localSigns": {
+              "premises": [
+                "clusters",
+                "race"
+              ],
+              "conclusion": "first"
+            },
+            "industrialStakes": {
+              "premises": [
+                "grid"
+              ],
+              "conclusion": "stakes"
+            },
+            "trajectory": {
+              "premises": [
+                "reasoning",
+                "graduates"
+              ],
+              "conclusion": "superintelligence"
+            },
+            "technicalStakes": {
+              "premises": [
+                "superintelligence"
+              ],
+              "conclusion": "stakes"
+            },
+            "strategicStakes": {
+              "premises": [
+                "conflict"
+              ],
+              "conclusion": "stakes"
+            },
+            "stateMobilization": {
+              "premises": [
+                "security"
+              ],
+              "conclusion": "stakes"
+            },
+            "extrapolate": {
+              "premises": [
+                "first",
+                "record",
+                "stakes"
+              ],
+              "conclusion": "warning"
+            },
+            "expertise": {
+              "premises": [
+                "first",
+                "builders",
+                "stakes"
+              ],
+              "conclusion": "warning"
+            }
+          },
+          "objections": {
+            "limitsOfRecord": {
+              "by": "uncertainty",
+              "kind": "undercut",
+              "target": "extrapolate"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "circle",
+              "peak",
+              "record",
+              "reasoning",
+              "graduates",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "circle",
+              "nextWord",
+              "builders",
+              "security",
+              "conflict"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "power",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "clusters",
+              "plans",
+              "reasoning",
+              "builders"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "first",
+              "builders"
+            ],
+            "expected": "unsupported"
+          }
+        ]
+      }
+    }
+  }
+}

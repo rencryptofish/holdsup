@@ -1,0 +1,5 @@
+# Transfer of the reversed-direction question
+
+Specified after the first 94 results and before collecting any new comparison votes or unblinding the new prediction scores for Part 2. Compare the unchanged public two-pass I ensemble against the same bidirectional three-question policy on all 114 compatible English passages. Use the archived I draft and the independent replication reading as alternatives. The labels in the frozen part of this study are graph choices from model judges, separate from the published expert annotations.
+
+The starting model and the texts appeared in earlier work. This is a transfer check across collections, not a new human evaluation. Keep the model, effort, budget, eligibility, adjudication procedure, vote interpretation, baseline fallback, grouping, uncertainty and scoring protocol the same. Measure the upper bound with the strongest available whole graph on each item. Separately report a combined treatment with the local edit taking priority over the bidirectional review. No new tuning on Part 2.

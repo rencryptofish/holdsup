@@ -1,0 +1,2124 @@
+{
+  "rows": {
+    "0086493909709ccc": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 7,
+      "available": 3,
+      "cases": {
+        "no_acceptance_difference": 2,
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "2b16edd1a696d54dbd8b4379c5da90e8e4993c62c58b33fba51ffd299f7b2f95",
+      "complete": true,
+      "determinate": 3,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_e49ad5d27262af7aacc70a4e8fb4e1404515c2e910c7182f454b7a517c13b6f3"
+        ],
+        "ensemble": [
+          "q_cb6c20fbeae2e360be74952515e3613a221cdeb7159a0cee3032c12a5e0e22f9",
+          "q_e49ad5d27262af7aacc70a4e8fb4e1404515c2e910c7182f454b7a517c13b6f3"
+        ],
+        "independent": [
+          "q_e14a2022050d682399294f07b802bf6ced987127b50a253b84fbfc6565f87964"
+        ]
+      },
+      "prompt_sha256": "a63d9a3542cd2c3b5a86f433472140da8d51d7742db27deeef710e5aa03f866c",
+      "questions": 3,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {
+        "independent": [
+          "q_cb6c20fbeae2e360be74952515e3613a221cdeb7159a0cee3032c12a5e0e22f9",
+          "q_e49ad5d27262af7aacc70a4e8fb4e1404515c2e910c7182f454b7a517c13b6f3"
+        ]
+      },
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 3
+    },
+    "0186fae289f3cf04": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "025ed71275bc01ef": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "02d0e3b92979d864": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "03a37d07cd6e34a1": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "04a3f6ad103a94a9": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "078383bb238f928c": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "0959d65e3f764295": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 7,
+      "available": 2,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "909df955eddc48313b2e80f2897c1b7bc2c161c18210f083b33692702eaa7447",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "draft": [
+          "q_a46be330628b85f5c24efc3bbc02f58b09b6cfb32aa03cf6794eccf107b82098"
+        ],
+        "ensemble": [
+          "q_a3bd6e6d18dd3915b5e0b6cd208f1f6ffd2f0604f56b3ff8b05e44618d12f946",
+          "q_a46be330628b85f5c24efc3bbc02f58b09b6cfb32aa03cf6794eccf107b82098"
+        ]
+      },
+      "prompt_sha256": "4c6a1d4fb2b03b361bc08deff13f7b29b2f2b161c362025147af81498d541240",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "09c44e6828119478": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 4
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "1c673e79dd50108f12dfd8121106b4c98913ab0092c9d34771ac5d5df5d2ee18",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_781bdb3529e2852dee5574a11382007bafba23079ae4fab97a11b3a3dfb49bb1"
+        ],
+        "independent": [
+          "q_781bdb3529e2852dee5574a11382007bafba23079ae4fab97a11b3a3dfb49bb1"
+        ]
+      },
+      "prompt_sha256": "0462732865b9f27dd529276716f4074f6723840b2fddef82fa24599ae17374fd",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "draft",
+        "ensemble",
+        "independent"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "0d43c1c03490e9f0": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 4,
+      "available": 3,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "single_withdrawal": 3
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "93b5b3b43290c01335891b97640adadf9847064f16b57352b76c104e33a81665",
+      "complete": true,
+      "determinate": 3,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_6e45f244bd45e227e4abd243176385706fdb47479832ef20ece5a1d47fa04f5c"
+        ],
+        "independent": [
+          "q_617cbdc701a7d2ac21eb8597e5c0f461452407539c7eb2a5fed145b7beb976c8",
+          "q_6e45f244bd45e227e4abd243176385706fdb47479832ef20ece5a1d47fa04f5c",
+          "q_ac4cf0b2f639c4bbca03e8c96e5c3bbe4df01ca828de2536ccf7ac138d86349a"
+        ]
+      },
+      "prompt_sha256": "6128a66b31f05ad67dd332aabc0808303370350b93d5673516a89dfacc3488a3",
+      "questions": 3,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "draft",
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": null,
+      "skipped": {
+        "draft": [
+          "q_617cbdc701a7d2ac21eb8597e5c0f461452407539c7eb2a5fed145b7beb976c8"
+        ]
+      },
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 4
+    },
+    "0ef74874c618609f": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "190e6da7a130bc46": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "difference_without_single_withdrawal": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "df23c0223207c418644c4744190d16c1e1daa7462f38e164cd06c15f40f4dcd6",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_730eccb65539094b47be5674bcbdb533926f3643a0d82dad0ebe431ad5b68b17"
+        ]
+      },
+      "prompt_sha256": "0efe5ad8d2b80ad52c2ca5afecf17d5ccee38d16446454f5ae6581a142bf2fd0",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "1c9cc174be958902": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 9,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 3
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "5f7fca01a7d0d56f6e2790ee0d8a7d16ef9b11cd2ba10fca209171f08f669db7",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_2561fd014c478fba5ccbc3ded0c6c164aafd751659c2ccd1a31e0d7551d3cc56"
+        ]
+      },
+      "prompt_sha256": "287d3e4ada5c8520dd06c8fd588b03ef4cf26130d2ed48b56606cf09112614dd",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "draft",
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "1d45d2ea864dbc25": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "2144c33bf00cf285": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 2
+      },
+      "choice": "independent",
+      "choice_without_direct": "ensemble",
+      "comparison": "54cd034ecb330d6848e5e80ce63638a7b8ac062525bc9780fcae65a33f0c8778",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_0f0cd0e9bbbfc0ceb89131f4795101177de2143685901e9833ae38173c1d9882"
+        ]
+      },
+      "prompt_sha256": "17b3ce5416f8cd7337b8763e67da9160d2bff289c4e5898a52433a05bdfcc3e6",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "24c676fb2dba5ebc": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 7,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "single_withdrawal": 1
+      },
+      "choice": "draft",
+      "choice_without_direct": "draft",
+      "comparison": "3e6c1dce7363eebb41826d131bce7c1e8797eeb97038b2328956e57f9d87f493",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_0b4210708b745390857cdeef297540bc721d734d3c5f44fa697edb3e0bd25afd"
+        ]
+      },
+      "prompt_sha256": "cd86d0ed8560c61d4061ce991d84ece621d06636332a477090170b04775b191b",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [
+        "draft"
+      ],
+      "remaining_without_direct": [
+        "draft"
+      ],
+      "selected": "draft",
+      "selected_without_direct": "draft",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "267e288bdedb8abd": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "26839fc2af0a6d5b": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "2709cd4d5a296f74": {
+      "adjudicated": 1,
+      "agreed": 0,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "fb3a148f626868f1b7633662fa9d95b2ed4d4710d250e3a1657a3b7e73d76ece",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "draft": [
+          "q_22ff1bec94aecaca8ac29a6d2d45c7bc2500e7be73bd9d2cb455f9c09b9a89bc"
+        ]
+      },
+      "prompt_sha256": "ea5bba45ee1965b30dcf3ffe411a9931a1d4006067478efffa91d3f3c25a994d",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": "ensemble",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "28d8e55db7ae102e": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 5,
+      "available": 2,
+      "cases": {
+        "single_withdrawal": 2
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "ca4f19083e21fbd7cbccbaeba6cf0e77b56e86cfeb85d0cece5942ff7ed5dc9e",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_1c4627f1a2b1a984fc4febfa6f1c4d32c708fb7a3af0fe9b9ea350b12049bb37",
+          "q_92b12dbdc2d0f314abd6750765f067174f824ccb56aed9134f90aa480c572392"
+        ],
+        "independent": [
+          "q_1c4627f1a2b1a984fc4febfa6f1c4d32c708fb7a3af0fe9b9ea350b12049bb37"
+        ]
+      },
+      "prompt_sha256": "4d4ac982940ef9db351b48c4b9a903905c1791cabd15278a6dbc686761d22968",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "29103d4b46ca08d7": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "29117f74aa887d45": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 9,
+      "available": 1,
+      "cases": {
+        "difference_without_single_withdrawal": 1,
+        "no_acceptance_difference": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "c0ebe878b1443adec179492f4e1e373bba4caec0be19eff31d5aa7dd6f2c9108",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_edf2ef4c6141a9c2b6f31a3d31c45f906d003597db31067e939897eac57b8216"
+        ]
+      },
+      "prompt_sha256": "29f26e8aab75f68979dcfeb0e46f9e313b571484fae9f4704882e4f89dc96657",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "2a51f5ba8753b654": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "2a8f8eec065a70eb": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "2c0fdb7cc0dc1b27": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "2fbeaeacec95281b": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "32d9c26c61600a26": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "34f2e1938a8e474b": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "353ea7e1a207fb8a": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 3,
+      "available": 1,
+      "cases": {
+        "difference_without_single_withdrawal": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "c5807cf975a2faf0a1d01ed8a761c66c4c9e6c8061d0b78864e11dbf270104d7",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_7be862cb1c071cd867900fe94f99f50249a2044f27683f8ca729b92bc6564986"
+        ]
+      },
+      "prompt_sha256": "ab943162b8f3b942ad208142aa5415cc6e14081b522f9b8b3ef072263c3b3a89",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "384898ce8d806e23": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "3b997aea77ce2aab": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "3d79cf0435766885": {
+      "adjudicated": 1,
+      "agreed": 1,
+      "aligned": 6,
+      "available": 2,
+      "cases": {
+        "no_joint_support": 2
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "061418857508f99b3ba69cef4a63ef22f40fff2f33fecaeaa81fdc2eb0bbbc96",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_76373457d2667c63535bc988e78ed24fb53731b0fa030b155d32321d912b9dc0",
+          "q_e4ccd027e2f95bf59e59031632f0fd50463688988ad6fc5dd15d959aa3f8ee3e"
+        ]
+      },
+      "prompt_sha256": "14659ad7755a083907f7551b6d319920b0b6fe75e4f995e7f2e5ceffbaaecfa3",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "43a6f2c7e90a50b0": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "44137d0daa4eb0de": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "4636bf72f35b182a": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "4853101de3edd343": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "49de890e5d988515": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 4,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "ensemble",
+      "comparison": "92545ae0c5b4d4c90838cafd29ca1a16cd0b0ba06a53dda511f38bf77b20e6eb",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_37fc14a5a84825195a9f618bba4a428cb1c42d54a7730aeefb2e2eeb840ce6db"
+        ]
+      },
+      "prompt_sha256": "d588444b2d9973e446c088a16cc8090ff711960ff428a5e539ec6a051a8c9459",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "4b4c738d7d1500d7": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 6,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "no_joint_support": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "caa98955b401da08bafd13d40ed1a658bbbc9bb9fcff51b26d40a541c48355bf",
+      "complete": true,
+      "determinate": 2,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_cc67d0f6f24ae2e3303cb9757332e3ff83458442905bf4511babebf6d12200d2"
+        ],
+        "ensemble": [
+          "q_0077abfe9360669c51ce3b310f4d9ff1ef498c3ca0fc9ded5bd9f9947ebab558",
+          "q_cc67d0f6f24ae2e3303cb9757332e3ff83458442905bf4511babebf6d12200d2"
+        ]
+      },
+      "prompt_sha256": "1a0b861e9e34fcfdc3c35c48bac64bae48d42fe63bf1256c82f60cef5271022c",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "4c9140061f9fd308": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "51fefbd015a837a6": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "528635bab42a703b": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "552eaf6d35d5854c": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 8,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "ensemble",
+      "comparison": "97129065aa306f0f2e1e99b40795970e08aa09619f00a27edfcf6b963793de43",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_376a2b9ae73dab7919f9fcc8147cf7e4c58c0069c1b99db43c3a263f430f7e43"
+        ]
+      },
+      "prompt_sha256": "3ba148c243b8bc869af0d40832b7c600db5f3af24840b9e7d4dd41af7d2383a1",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "57473cbbfed4c357": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "584bfa1558df5fd6": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "588209f4f4c91f8a": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "5a390088de2cecc9": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 6,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "81758de7c509c198abac0a806bc3f5b251f5035e6716b0e4612ccb9ff0317341",
+      "complete": true,
+      "determinate": 2,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_0bd1fc559e3a049d9a262b2f827aec97e83e8637177392229048e9d7b5007d4d",
+          "q_6827e6550d5168e399b6b799ecde442502a2347d672ae9c90cf51d5eb7c53703"
+        ]
+      },
+      "prompt_sha256": "5458c237f1e56163014480b3825126923baafbb883d5135e0864057133fd129d",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": "ensemble",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "6013f5e002af016d": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 5,
+      "available": 2,
+      "cases": {
+        "difference_without_single_withdrawal": 2,
+        "no_acceptance_difference": 2
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "c14dcaa60eb3517b53bf00056cbb30c6f5e8acbba83dbc88bf5fdd06a3f71499",
+      "complete": true,
+      "determinate": 2,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_3ac26410de8d7da2513fe2c8887303bf7e6aea8ef3ccfd5e5663efe6c9378f9c",
+          "q_d101c28f47ac179136e58fc3b626f9b7943a5ab74e3193bd9cee1b1a32904248"
+        ],
+        "ensemble": [
+          "q_d101c28f47ac179136e58fc3b626f9b7943a5ab74e3193bd9cee1b1a32904248"
+        ]
+      },
+      "prompt_sha256": "fecc716b80b43e3f2c1d057d95e719ea3c8f18360fdcc9efbe1f0210f4a38289",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 3
+    },
+    "66822449df93b949": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "6a07426ac9ddb26f": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "6b4246143b580a81": {
+      "aligned": 4,
+      "available": 0,
+      "cases": {},
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "e3623b64f95644ecd3e8aa88aa48fdeeb7242d179da429e3777750a714856f53",
+      "complete": false,
+      "prompt_sha256": "509c0e6422416f3f37ee3018b3eec85050ee88688abb147d991bddc745c40d48",
+      "questions": 0,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "6c71e3d1a3b0908d": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "704c39b4f1a438a2": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 6,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "13b70af608ed8863ec08aaf229e4417c91850f51a11805095508d78cffabc181",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_ff2d8fe90320b54d11f60e6ef5ade5819092d45d3c9a78192ef206346d2cbf75"
+        ],
+        "ensemble": [
+          "q_ff2d8fe90320b54d11f60e6ef5ade5819092d45d3c9a78192ef206346d2cbf75"
+        ]
+      },
+      "prompt_sha256": "a8aec2b4568615664bc5aa7c5bcd93a64366fe0317067d043ca33229e956f3de",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "763e0d57f1ff0358": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "770f96b2abb9ace1": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "780d958193168902": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "7b5e51c0ef7d7174": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "7f2b7b94b3df8827": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 7,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 2
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "d7fc2fe82dd430247d8bc83662a23652a6c5fb434be1bff0f6add08c4cb0ed44",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "independent": [
+          "q_9c97cd2d167fa98b67e8bd4f3435961b6c01e05f09ea675e19a6d9e25f1a3a68"
+        ]
+      },
+      "prompt_sha256": "8529ced90f6376ca11ed1ec524812e3fe27f56aafb871fb4849f2570393473ee",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "81331f77699e69bd": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "ensemble",
+      "comparison": "149c85ad7c899f3381ebcc06192e14d10f70f32eecac085124f68a56c56655d9",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_ef2a796995b2b74b57ca95234744d336875ea520bb6d1702fa29eb05b950fed5"
+        ]
+      },
+      "prompt_sha256": "2014d016520e506443abeb44f1b613271b5f04be7959505cba0d74e819f22b02",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "8141b6da76a474ea": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "824e6e0b23cf61eb": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "82f84a96712615c1": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "835ac642df26fd32": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "87ac11a8d81d00f2": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "891292c9af9d0309": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "8b7fef5b9e20a765": {
+      "adjudicated": 1,
+      "agreed": 0,
+      "aligned": 9,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 2,
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "60494451f195b00e25756cfbecf3418554eb4f12cabaab4200620f7d6509392b",
+      "complete": true,
+      "determinate": 0,
+      "direct": 0,
+      "excluded": {},
+      "prompt_sha256": "ee3d15f1226caf7392fb963732c6cd2c497e071563ef90bfc46e7cd8013e7d9e",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "ambiguous",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "8ddb2b0d33c02a9b": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "8ff5cf2bd9eed898": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "90726c9bd56a9120": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "9139a287d8f545cd": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "91ddd6ecdf5c9a50": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 5,
+      "available": 2,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "73d65b5346d608e3c7a0dca6896000491b54ade1090cdb0fd9bab924913cb501",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "draft": [
+          "q_eeecf3d31260987c776a7701365054342548adb803510f9a621d8ead28cb36b2"
+        ],
+        "ensemble": [
+          "q_5a558d3e45b100fae186333feadab3af8e5620e02b56936ca4b96858d3d08fcd",
+          "q_eeecf3d31260987c776a7701365054342548adb803510f9a621d8ead28cb36b2"
+        ]
+      },
+      "prompt_sha256": "fef47b4648b9d21bd4a130bbdb67472be73dbd75c2d290a8b9802e489b679c5d",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "9342171ca7a15468": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 5,
+      "available": 3,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "no_joint_support": 1,
+        "single_withdrawal": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "9039e122a38ed49ff8aff324f6b5f9a8c130dd0379a64e7840b64c5ca7629440",
+      "complete": true,
+      "determinate": 3,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_0c4e019d382f3b7f75d51cf66401df8dc1a8f8ba5d97b38fbe1518431f0e10f1",
+          "q_22df2947906e8fe1fa5cc0a121e8efbbbf0baa0a61ee41f6ed62fbb6b87ac32d"
+        ],
+        "ensemble": [
+          "q_0c4e019d382f3b7f75d51cf66401df8dc1a8f8ba5d97b38fbe1518431f0e10f1",
+          "q_22df2947906e8fe1fa5cc0a121e8efbbbf0baa0a61ee41f6ed62fbb6b87ac32d",
+          "q_26742041890c3e7f67c24319fe7f9b7f7b7ebd292f8c69f6cb0d4d6cccf73ace"
+        ]
+      },
+      "prompt_sha256": "6f410192026e8cd5d2dd10afb2d952c1d5efa5aed734e8530886e1e6e26155f9",
+      "questions": 3,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {
+        "draft": [
+          "q_26742041890c3e7f67c24319fe7f9b7f7b7ebd292f8c69f6cb0d4d6cccf73ace"
+        ]
+      },
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 3
+    },
+    "93515cabfe448a00": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "no_joint_support": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "854c6dacd0fb93d78edc835fd66820d119b68eb36836b56c551931f4f1270bf9",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_516ab7b21c4a060a61d859fe56a5cb14c46feebf2129291a81b104b17cfa11d4"
+        ]
+      },
+      "prompt_sha256": "8fdfbea3a3d2446a8eed3895f1338353e1642900d0830ccd6b88e5575229cdf2",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "939d9be981ac5924": {
+      "adjudicated": 1,
+      "agreed": 0,
+      "aligned": 5,
+      "available": 1,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "independent",
+      "choice_without_direct": "independent",
+      "comparison": "9a5071392078e15be7ac26583cba9c92b590b492f305f933e6bc7da8cec389e0",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_b7beb54a1c8444b6b10e61b97b54c3507f1b822f88ceac5ab0738fe740e6a7d1"
+        ]
+      },
+      "prompt_sha256": "cccb34e5e42c58d96c2f484e8036bac482fcd48b2f4d9917bfa2dda14e616e11",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": "independent",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "95275fcbdc8728fa": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "97ff01c0d9c343c8": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "99b8acc44d8538c3": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "9e032da3ee4afb72": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "a2e61ab6c6b917d8": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "a34e7ee7ed635985": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 7,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 6
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "eeb554ef60587ccc5db8a6d3ee163be822b4610330f305d12dd7accaf7dfabb1",
+      "complete": true,
+      "determinate": 2,
+      "direct": 2,
+      "excluded": {
+        "draft": [
+          "q_33ad8f85f10ec08d644b924e921ed02c5ceafd764dff8ecbf3197cf9bea56b7a",
+          "q_451f62378a3d2c51b2b23f13d31c138c1d9e1b60915cb1c1f7a980ca1d38df64"
+        ],
+        "ensemble": [
+          "q_451f62378a3d2c51b2b23f13d31c138c1d9e1b60915cb1c1f7a980ca1d38df64"
+        ],
+        "independent": [
+          "q_451f62378a3d2c51b2b23f13d31c138c1d9e1b60915cb1c1f7a980ca1d38df64"
+        ]
+      },
+      "prompt_sha256": "74f3e906f5685d963d0be6ad7ddf89a01ab9183fa7cdfaa07562707eb0a46183",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [
+        "draft",
+        "ensemble",
+        "independent"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 4
+    },
+    "a77500d49ad003af": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 4,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 2
+      },
+      "choice": "independent",
+      "choice_without_direct": "ensemble",
+      "comparison": "8897fb1a8feae9f3ffc7a89ad2a708162fcaebb744ce81e6777bb45cd3d73e30",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_72f89ffcf463360108246dc3df62c974ced66b524ed7676104d89488a3f50d43"
+        ]
+      },
+      "prompt_sha256": "dadf8231cdf04ef65a8757d5f8b0585e3a360a34fe6847a382232e3074f196da",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "ensemble",
+        "independent"
+      ],
+      "selected": "independent",
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "aafe630667d89563": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "ab32669d1d980b6f": {
+      "aligned": 8,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "45a00d95c4c1e28ccfba04fe910b5345ce9d4f55d51ca66ab646ffd509d0dab2",
+      "complete": true,
+      "prompt_sha256": "495d72d23e20ac7b2aa7662c8a61471e2c89418ec587619c8da86f5311df27e0",
+      "questions": 0,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "ad8777ea388c5ea8": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 6,
+      "available": 2,
+      "cases": {
+        "no_acceptance_difference": 6,
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "5ad7e01db721fadf1e4ce9700ba6757c9bcb7781081536e8620f582a76e95ec7",
+      "complete": true,
+      "determinate": 2,
+      "direct": 1,
+      "excluded": {
+        "draft": [
+          "q_b2db3703367bf5f9be7740b06f2eaba750e13ce249fee3047bbc9125beea0da6",
+          "q_df2922a6a98097e2a7e5469f8acfd20953d683e1f841a36044798ad30e5d20e9"
+        ],
+        "ensemble": [
+          "q_b2db3703367bf5f9be7740b06f2eaba750e13ce249fee3047bbc9125beea0da6"
+        ]
+      },
+      "prompt_sha256": "278adb0f1ea8429660db768c22f1b9fd92c23a841cde63da71b3f0a1ed408864",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "remaining": [
+        "independent"
+      ],
+      "remaining_without_direct": [
+        "independent"
+      ],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {
+        "independent": [
+          "q_b2db3703367bf5f9be7740b06f2eaba750e13ce249fee3047bbc9125beea0da6",
+          "q_df2922a6a98097e2a7e5469f8acfd20953d683e1f841a36044798ad30e5d20e9"
+        ]
+      },
+      "status": "unresolved",
+      "unruled": 0,
+      "with_witnesses": 2
+    },
+    "ae8260ef8bf0a69d": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "b15cdcab27290ae1": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "b4a4b448b9ff9232": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "b4d6d65a702447dc": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "b4f461280ab9a650": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "b88be39131a769d5": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "bc0e3fee59f698c8": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "be72bc8db796d0fd": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "c4465e00f010125f": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "caafaaba79e9839e": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 6,
+      "available": 1,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "7c89e668bcc69a515161b2240f90235ff1c54e96d3efb604bb67b6244903f1e2",
+      "complete": true,
+      "determinate": 1,
+      "direct": 0,
+      "excluded": {
+        "draft": [
+          "q_f9632d0f1f367c1fad54f15b5ec19904b1286103e71251b6376d01410ca18def"
+        ]
+      },
+      "prompt_sha256": "93d69b9b2935805c6f486b7eefb57168828d67875d0cb559935d5ad263f49268",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": "ensemble",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "d055064aa383759a": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "d0dc5af4696ffcde": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "d165bba0f7ccc3fe": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "d1f0783acd12cf71": {
+      "adjudicated": 0,
+      "agreed": 1,
+      "aligned": 6,
+      "available": 1,
+      "cases": {
+        "no_acceptance_difference": 3
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "1e41c3b1e84cd948015db2243328585f9929da88949c7079d5a2fdda45d5aeed",
+      "complete": true,
+      "determinate": 1,
+      "direct": 1,
+      "excluded": {
+        "ensemble": [
+          "q_dc7a45f5867dbb2036a64e5ef8ccc590e0e7c5068829880f221668f416319900"
+        ],
+        "independent": [
+          "q_dc7a45f5867dbb2036a64e5ef8ccc590e0e7c5068829880f221668f416319900"
+        ]
+      },
+      "prompt_sha256": "5c54e9d8b8ca18e0fe27ae4e08af420424661ac7c6df3debcc6d6181bc4b3f02",
+      "questions": 1,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "d320ef01b9538c70": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "d396479b2f40c018": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "d961ac9c867ab006": {
+      "aligned": 6,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 1,
+        "no_joint_support": 3
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "264d20768efec376f821f655153b0fd3171d56414e34f41e25d943e6331a809b",
+      "complete": true,
+      "prompt_sha256": "b2f94a5a6f7d6a86a9290d9e33c46db3ad0044cfba1646045b4215839e87895e",
+      "questions": 0,
+      "readings": [
+        "ensemble",
+        "draft",
+        "independent"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    },
+    "e05272b1f8b173bd": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "e501b6bd815aee91": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "e6d90e2aea62e5ae": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "eb8641144d3f96aa": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "edcab0291d248e55": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "f0936de7f291f282": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "f481c4b591b4d758": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "f77a70fe36d38891": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 5,
+      "available": 2,
+      "cases": {
+        "single_withdrawal": 1
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "672db7736440452f9cf592a410a4faea4de24dfd2c0912f0fd86be76b3a6b9e7",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "independent": [
+          "q_21c1d6c11a1d09afde747ff4de8b0923b7e023126791af03e7dcfb79d070fa14",
+          "q_d413ebeab70ae010d9b1c0d1b2b0b952b4e8b1ad0b3703f5f4b30b9066e760f7"
+        ]
+      },
+      "prompt_sha256": "cbc00a47afce6c2405ecd2a750103b890571e18cc1d88d9de288ea43aa9f36c3",
+      "questions": 2,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [
+        "ensemble"
+      ],
+      "remaining_without_direct": [
+        "ensemble"
+      ],
+      "selected": "ensemble",
+      "selected_without_direct": "ensemble",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 1
+    },
+    "f7f0046ce2dc74ab": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "f85a06332a885781": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 6,
+      "available": 3,
+      "cases": {
+        "no_joint_support": 1,
+        "single_withdrawal": 2
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "726cf3fba0c1c62cd2a9304a098f8aebe23dea3c1d5336631e6328c70c049e40",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "ensemble": [
+          "q_7f60da85c72c86bebbfb56cecb86d906b39e5469c6e7f9102fb1e717ccaa6aca",
+          "q_c8a709f9911df3602fb24e29e54e7018057233bf2f5f0b43a6421f4dc3fabb30",
+          "q_d1788c926c8cb79e6a328a43cc69ade5405bb7123ef6ad417f213de372557a82"
+        ],
+        "independent": [
+          "q_d1788c926c8cb79e6a328a43cc69ade5405bb7123ef6ad417f213de372557a82"
+        ]
+      },
+      "prompt_sha256": "a324b70789134806dd88a39c81bcd456d0beca4465a1556caea1a177c4a384df",
+      "questions": 3,
+      "readings": [
+        "ensemble",
+        "independent"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 3
+    },
+    "f8fc7cbb8ef2fc44": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "fae77b0ba4b09374": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "fb07047f6d0fa31c": {
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "questions": 0,
+      "readings": [
+        "ensemble"
+      ],
+      "status": "identical"
+    },
+    "fe8951bf909e7f2c": {
+      "aligned": 7,
+      "available": 0,
+      "cases": {
+        "no_acceptance_difference": 2
+      },
+      "choice": "ensemble",
+      "choice_without_direct": "ensemble",
+      "comparison": "1d0f3ca71a2ecdd635171e1a2767b253cfff0d284598000d60fe85d4c9777b08",
+      "complete": true,
+      "prompt_sha256": "87f94ec2dc923b451a2f80f797f0adfd266dcb83559130a01039898e102993f4",
+      "questions": 0,
+      "readings": [
+        "ensemble",
+        "draft"
+      ],
+      "status": "no_questions",
+      "with_witnesses": 0
+    }
+  },
+  "statuses": {
+    "ambiguous": 1,
+    "conflict": 9,
+    "identical": 77,
+    "no_questions": 4,
+    "selected": 22,
+    "unresolved": 1
+  },
+  "totals": {
+    "adjudicated": 4,
+    "agreed": 47,
+    "determinate": 50,
+    "direct": 19,
+    "questions": 51,
+    "unruled": 0
+  }
+}

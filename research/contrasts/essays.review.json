@@ -1,0 +1,505 @@
+{
+  "rows": {
+    "I": {
+      "adjudicated": 2,
+      "agreed": 1,
+      "aligned": 118,
+      "available": 46,
+      "cases": {
+        "difference_without_single_withdrawal": 7,
+        "no_acceptance_difference": 38,
+        "no_joint_support": 30,
+        "single_withdrawal": 32
+      },
+      "comparison": "fe9c58effa84bff87bb16ed60a27bea6c18444dd161523f82006a4edfcab68bb",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_d6f3aca480e5f1f6ecedbe70fb4bcda19336439c2fc2b24b753f3a743294fe4a",
+          "q_f9704c0e13e4ff6f9e9c2e0101752bc3a47446dce3393c4c1793d1500a58c233"
+        ],
+        "B": [
+          "q_d6f3aca480e5f1f6ecedbe70fb4bcda19336439c2fc2b24b753f3a743294fe4a",
+          "q_f9704c0e13e4ff6f9e9c2e0101752bc3a47446dce3393c4c1793d1500a58c233"
+        ],
+        "C": [
+          "q_f9704c0e13e4ff6f9e9c2e0101752bc3a47446dce3393c4c1793d1500a58c233"
+        ]
+      },
+      "prompt_sha256": "a0f89dc92cd35f152468c0ac4cbeb797fa98e430a3141280956a74157709799f",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 54
+    },
+    "II": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 147,
+      "available": 94,
+      "cases": {
+        "difference_without_single_withdrawal": 7,
+        "no_acceptance_difference": 31,
+        "no_joint_support": 72,
+        "single_withdrawal": 60
+      },
+      "comparison": "e9150911a2e6a730cfdc3fd1b068c691822337c121aecff7059dd0f83a546342",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_504d8ffa54435f5140a35b4bc91f4cc112f192a8e0e81568fe683befe703752f",
+          "q_dc95e65089069923d03faf9cc94cecb5a17191761d69e4982151d95e3195bbb8",
+          "q_e09c74f42edbd501db9fc5d8709ad16b431943df8c4ea5f23c73d255d3396adb"
+        ],
+        "B": [
+          "q_dc95e65089069923d03faf9cc94cecb5a17191761d69e4982151d95e3195bbb8",
+          "q_e09c74f42edbd501db9fc5d8709ad16b431943df8c4ea5f23c73d255d3396adb"
+        ],
+        "C": [
+          "q_504d8ffa54435f5140a35b4bc91f4cc112f192a8e0e81568fe683befe703752f",
+          "q_e09c74f42edbd501db9fc5d8709ad16b431943df8c4ea5f23c73d255d3396adb"
+        ]
+      },
+      "prompt_sha256": "9cc37255bd5f398544cda136fce5d189770773afe8c4a440bb71d386122ed125",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 112
+    },
+    "IIIa": {
+      "adjudicated": 1,
+      "agreed": 2,
+      "aligned": 148,
+      "available": 71,
+      "cases": {
+        "difference_without_single_withdrawal": 2,
+        "no_acceptance_difference": 47,
+        "no_joint_support": 61,
+        "single_withdrawal": 63
+      },
+      "comparison": "8e268f5beb2ce3c2f38e7dd1b05fd67a4309c4d7f48223e6dc00267d53cfd51f",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_77eefa85df2d5dd5c0df8bbe29ca706ed57f7f67f1330a3f3993135684fe9fa5",
+          "q_7803191bf9c1eb8bd78e6fb745415ccd6a5af081de59d7511420cc664eaedcf8"
+        ],
+        "B": [
+          "q_77eefa85df2d5dd5c0df8bbe29ca706ed57f7f67f1330a3f3993135684fe9fa5"
+        ],
+        "C": [
+          "q_1afaecdbe3ed0ebb674b4af366dc5d041a26e6a0d426c20d7ea5ba15d9fe49d8",
+          "q_77eefa85df2d5dd5c0df8bbe29ca706ed57f7f67f1330a3f3993135684fe9fa5",
+          "q_7803191bf9c1eb8bd78e6fb745415ccd6a5af081de59d7511420cc664eaedcf8"
+        ]
+      },
+      "prompt_sha256": "71af5f0ecf290f6169c0ba4db5fa5c62ad71f40df08cb74b0006e61b7a49cf04",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 88
+    },
+    "IIIb": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 101,
+      "available": 45,
+      "cases": {
+        "difference_without_single_withdrawal": 3,
+        "no_acceptance_difference": 56,
+        "no_joint_support": 43,
+        "single_withdrawal": 30
+      },
+      "comparison": "8ed3acebc7ce43d570944f3fa19da48ff0c51318ac5e207402fd7d700548110b",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_f0bb56e1b6cad68f3b7104add0c716650a55f35c1dc30e34b3363f79795670a4"
+        ],
+        "B": [
+          "q_4ca043390156da04cbb8d449348d5193d83fa3475415fcd4da5566b826ab1285"
+        ],
+        "C": [
+          "q_612acba0c66d89eb5e03d8bc85eeb49104ce08e662490b85e92f115363496271",
+          "q_f0bb56e1b6cad68f3b7104add0c716650a55f35c1dc30e34b3363f79795670a4"
+        ]
+      },
+      "prompt_sha256": "ce53d80b0eff17581d946bcbb72da51c591b09ffe964bb3d9ac3cedd9317e2d9",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 62
+    },
+    "IIIc": {
+      "adjudicated": 1,
+      "agreed": 2,
+      "aligned": 117,
+      "available": 49,
+      "cases": {
+        "difference_without_single_withdrawal": 1,
+        "no_acceptance_difference": 33,
+        "no_joint_support": 94,
+        "single_withdrawal": 33
+      },
+      "comparison": "7cad40714fb50e9205b4887fe9e8e8123d7f88a87c95e6957e8b8a710ef44f29",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_a07cab21a1e86405159ba133e3d83039a632a79a67daa3abe1a178a6946c1123"
+        ],
+        "B": [
+          "q_2fb8373ea95186369686b9e5fe0f27d7fc5f8ced8383287c379383e4f97dd228",
+          "q_a07cab21a1e86405159ba133e3d83039a632a79a67daa3abe1a178a6946c1123",
+          "q_a1786015d5d5452db5c0efcdfba072d6a5791654ab0683a55bf4945dd15aa01d"
+        ],
+        "C": [
+          "q_2fb8373ea95186369686b9e5fe0f27d7fc5f8ced8383287c379383e4f97dd228",
+          "q_a1786015d5d5452db5c0efcdfba072d6a5791654ab0683a55bf4945dd15aa01d"
+        ]
+      },
+      "prompt_sha256": "04a8ecfb252084e41b1ca836ac8055387c3daa77ef071aae801ab155f62cc05c",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 59
+    },
+    "IIId": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 127,
+      "available": 56,
+      "cases": {
+        "difference_without_single_withdrawal": 5,
+        "no_acceptance_difference": 52,
+        "no_joint_support": 89,
+        "single_withdrawal": 12
+      },
+      "comparison": "6281ef39d52b0c7c1282726a179e9bb425cce53aa534ffe7e646a86df8dbe9fe",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_54d9b7b4419a2c34ac5d8d5db63683280e2e49fc88730f49bbfc0fa9c224b153",
+          "q_56102cd9f108dd1b91098b0a943af9a371f3092389001781cb532bc272c4df80"
+        ],
+        "B": [
+          "q_54d9b7b4419a2c34ac5d8d5db63683280e2e49fc88730f49bbfc0fa9c224b153",
+          "q_56102cd9f108dd1b91098b0a943af9a371f3092389001781cb532bc272c4df80"
+        ],
+        "C": [
+          "q_54d9b7b4419a2c34ac5d8d5db63683280e2e49fc88730f49bbfc0fa9c224b153",
+          "q_c33edacd5d96bd6b8095c39c06bb65ced27e0028c35ed72fbeaddb3d4a712a02"
+        ]
+      },
+      "prompt_sha256": "ceb89aa99bf3acfcc3a498c3aa10a74e277ea57f1ed4b7af2bb3af4ca72c6863",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 72
+    },
+    "IV": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 91,
+      "available": 56,
+      "cases": {
+        "no_acceptance_difference": 50,
+        "no_joint_support": 10,
+        "single_withdrawal": 56
+      },
+      "comparison": "410716daa02e5018d87d44718e467b5c11c1755dd01cf47005043a5fb96c8f8e",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_3de7e58a271be2fecb1c5174e76d79f1b45e72f0d675705441799ea60ec5d11d",
+          "q_58a9d9ce0b0ece25a2ab8f9a17539eaf1f4476bc91d5477755cc9cef96acb565",
+          "q_9b400b633698ce13b5cb99c8db6daf66a4bf9afc55665b5fc81afbbc2a2b7c9d"
+        ],
+        "B": [
+          "q_9b400b633698ce13b5cb99c8db6daf66a4bf9afc55665b5fc81afbbc2a2b7c9d"
+        ],
+        "C": [
+          "q_3de7e58a271be2fecb1c5174e76d79f1b45e72f0d675705441799ea60ec5d11d",
+          "q_58a9d9ce0b0ece25a2ab8f9a17539eaf1f4476bc91d5477755cc9cef96acb565",
+          "q_9b400b633698ce13b5cb99c8db6daf66a4bf9afc55665b5fc81afbbc2a2b7c9d"
+        ]
+      },
+      "prompt_sha256": "643ae57be0f0e85b9d8d28f24046a7648ff4f410deeac2e3a1291197fe79361f",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 75
+    },
+    "V": {
+      "adjudicated": 1,
+      "agreed": 2,
+      "aligned": 38,
+      "available": 20,
+      "cases": {
+        "no_acceptance_difference": 25,
+        "no_joint_support": 6,
+        "single_withdrawal": 20
+      },
+      "comparison": "ceae9030e39a88d8e0136400646db24bc09a42b205d54f534c746b6b017f6b02",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_abcfbdb655dc45d26f89d47dd8e685a55314b6adc4599d9c331c09de2aa5963e"
+        ],
+        "B": [
+          "q_abcfbdb655dc45d26f89d47dd8e685a55314b6adc4599d9c331c09de2aa5963e",
+          "q_c5f34c032559c28b22a5606180cf0c6dc14d385ca326758ce95b2daf24429bfd"
+        ],
+        "C": [
+          "q_abcfbdb655dc45d26f89d47dd8e685a55314b6adc4599d9c331c09de2aa5963e"
+        ]
+      },
+      "prompt_sha256": "35d87a41ce635ffac78f15038a5283a68fa5e1fd0011fb758e917728e78745ea",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 29
+    },
+    "example": {
+      "adjudicated": 0,
+      "agreed": 2,
+      "aligned": 21,
+      "available": 2,
+      "cases": {
+        "single_withdrawal": 3
+      },
+      "comparison": "7054e83e369a1e2d7f2ca1a82ee1153b6a92d13cb92a48ca9070e41981bb05fb",
+      "complete": true,
+      "determinate": 2,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_973c471dfd119247cd187dbe1c2685523fe1020066e59d1540492b387aedb165",
+          "q_ee6fb1c577a063c75c38f2b9350f6b429d389c68c62447dbeec84ab819df49e3"
+        ],
+        "B": [
+          "q_973c471dfd119247cd187dbe1c2685523fe1020066e59d1540492b387aedb165",
+          "q_ee6fb1c577a063c75c38f2b9350f6b429d389c68c62447dbeec84ab819df49e3"
+        ]
+      },
+      "prompt_sha256": "37334d99a4a28456ac46e3f35891c6fa78ae8bc4878f438b833a733ac6d23a1b",
+      "questions": 2,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [
+        "C"
+      ],
+      "remaining_without_direct": [
+        "C"
+      ],
+      "selected": "C",
+      "selected_without_direct": "C",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 3
+    },
+    "fresh": {
+      "adjudicated": 3,
+      "agreed": 0,
+      "aligned": 30,
+      "available": 12,
+      "cases": {
+        "no_acceptance_difference": 5,
+        "no_joint_support": 2,
+        "single_withdrawal": 13
+      },
+      "comparison": "3bf7fd2a316450a853d5141e030f57cd445c9e6c5ad18fde003b0b36a3df5e1b",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "reading_1": [
+          "q_1da8d700d36cb212918b6584a907940a2d77df2fe246162c30ca6a055044dd9e",
+          "q_6d02482ce304290bcde6d052b9787943073d045c83c577e9943db2c172512baf",
+          "q_7e79fdee53bc8fb363c42218f9bb7c6c609be8b9b7e8db0f269a70d7dcbe706a"
+        ],
+        "reading_2": [
+          "q_1da8d700d36cb212918b6584a907940a2d77df2fe246162c30ca6a055044dd9e",
+          "q_7e79fdee53bc8fb363c42218f9bb7c6c609be8b9b7e8db0f269a70d7dcbe706a"
+        ],
+        "reading_3": [
+          "q_1da8d700d36cb212918b6584a907940a2d77df2fe246162c30ca6a055044dd9e",
+          "q_6d02482ce304290bcde6d052b9787943073d045c83c577e9943db2c172512baf",
+          "q_7e79fdee53bc8fb363c42218f9bb7c6c609be8b9b7e8db0f269a70d7dcbe706a"
+        ]
+      },
+      "prompt_sha256": "c1b5ea3dfa944928bb292fa5bbaa0afb4d119f1bb21aebe8dbf0ff9319cc63c7",
+      "questions": 3,
+      "readings": [
+        "reading_1",
+        "reading_2",
+        "reading_3"
+      ],
+      "remaining": [],
+      "remaining_without_direct": [],
+      "selected": null,
+      "selected_without_direct": null,
+      "skipped": {},
+      "status": "conflict",
+      "unruled": 0,
+      "with_witnesses": 15
+    },
+    "intro": {
+      "adjudicated": 0,
+      "agreed": 3,
+      "aligned": 21,
+      "available": 15,
+      "cases": {
+        "no_acceptance_difference": 4,
+        "no_joint_support": 1,
+        "single_withdrawal": 17
+      },
+      "comparison": "150784038fd16b57df4c8bb5d23ec9f9f91a761f291df6eaad852094150f557d",
+      "complete": true,
+      "determinate": 3,
+      "direct": 0,
+      "excluded": {
+        "A": [
+          "q_4a33ebe932a98ca54e5539ded3db455967dbe06c9f4937e5fa230437c8e5c8ae",
+          "q_732d178b7b537cc21c72923bf6da8993f32156e0ef7fcb9a3d8c4d7d2386c70d",
+          "q_9fbd6a02a1adb7031dffaddfea058675c45d541451baf59d350207595a8e608a"
+        ],
+        "B": [
+          "q_4a33ebe932a98ca54e5539ded3db455967dbe06c9f4937e5fa230437c8e5c8ae",
+          "q_732d178b7b537cc21c72923bf6da8993f32156e0ef7fcb9a3d8c4d7d2386c70d",
+          "q_9fbd6a02a1adb7031dffaddfea058675c45d541451baf59d350207595a8e608a"
+        ]
+      },
+      "prompt_sha256": "c31d0a4845c3eb95327285ec7817e37e5386f7aaed989fff1db91b126c4d00b5",
+      "questions": 3,
+      "readings": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remaining": [
+        "C"
+      ],
+      "remaining_without_direct": [
+        "C"
+      ],
+      "selected": "C",
+      "selected_without_direct": "C",
+      "skipped": {},
+      "status": "selected",
+      "unruled": 0,
+      "with_witnesses": 18
+    }
+  },
+  "statuses": {
+    "conflict": 8,
+    "selected": 1
+  },
+  "totals": {
+    "adjudicated": 5,
+    "agreed": 22,
+    "determinate": 25,
+    "direct": 0,
+    "questions": 27,
+    "unruled": 0
+  }
+}

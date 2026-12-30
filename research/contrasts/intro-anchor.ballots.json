@@ -1,0 +1,122 @@
+{
+  "intro": {
+    "adjudicator": {
+      "answers": {
+        "q_509d45d9a2eb975316079aa2c900ecea11a75768c197ba870b9a7b0e4c651889": {
+          "after": {
+            "missing": [
+              "sha256-09a77602c830fd256a8ae8e241f846820e6d88971c4418955e990158c9ddd630"
+            ],
+            "support": "missing"
+          },
+          "before": {
+            "missing": [
+              "sha256-b40a05278648ef26fbe79821705d9d66e5839f83da465af895d50c408a3260d3"
+            ],
+            "support": "missing"
+          },
+          "rationale": "sha256-b4d57e0d4cbc50eff29ae6d1538ce9fc40d1a682c97d7b9b7295fb363494b150"
+        }
+      },
+      "kind": "model",
+      "reviewer": "third",
+      "revision": "1e8312b6f9f4565bc98448748e790f4018f317d3b1b29740f1038a4c83f244c2"
+    },
+    "ballots": [
+      {
+        "answers": {
+          "q_05ce3508ce3c2b7549be2dfb219b644af5d018069499adf29b0f21c02c630353": {
+            "after": {
+              "support": "no"
+            },
+            "before": {
+              "reasons": [
+                [
+                  "f1",
+                  "f2"
+                ]
+              ],
+              "support": "yes"
+            },
+            "rationale": "sha256-becea10649a7d4c0843b3335ea4893ee8d7c1b837ae7d3bb996c9b95808f754a"
+          },
+          "q_509d45d9a2eb975316079aa2c900ecea11a75768c197ba870b9a7b0e4c651889": {
+            "after": {
+              "missing": [
+                "sha256-62717c3af694e46929890de3128358c831cdc641c221dcda2dc4cbcbe4da3464"
+              ],
+              "support": "missing"
+            },
+            "before": {
+              "missing": [
+                "sha256-ba9ec995fa670779570cdfae978862d03726e1b226c195514e2570c228c7bb9e"
+              ],
+              "support": "missing"
+            },
+            "rationale": "sha256-bf59223553853ea1044d872ae7b23eaaf3ca1c477bd754d3d3a664cecb231185"
+          },
+          "q_65b661b7db91b693bebc29c100675fef57a47765bebefcbad6d0005344ff62c6": {
+            "after": {
+              "support": "yes"
+            },
+            "before": {
+              "support": "yes"
+            },
+            "rationale": "sha256-b3971ac9f5fdac6e70bb09b6cef32c257d4e00f48317d36e43fd237933697bb0"
+          }
+        },
+        "kind": "model",
+        "reviewer": "first",
+        "revision": "1e8312b6f9f4565bc98448748e790f4018f317d3b1b29740f1038a4c83f244c2"
+      },
+      {
+        "answers": {
+          "q_05ce3508ce3c2b7549be2dfb219b644af5d018069499adf29b0f21c02c630353": {
+            "after": {
+              "support": "no"
+            },
+            "before": {
+              "reasons": [
+                [
+                  "f1",
+                  "f2"
+                ]
+              ],
+              "support": "yes"
+            },
+            "rationale": "sha256-307e3f0b2e26a2163e22d87cad6977e869dea2a582ee3bcabb44c69fe1d3abb7"
+          },
+          "q_509d45d9a2eb975316079aa2c900ecea11a75768c197ba870b9a7b0e4c651889": {
+            "after": {
+              "missing": [
+                "sha256-7e0183f38c95cba2f0ae326de0711e726e41233acb5dd0114e4b7c40a20b711f"
+              ],
+              "support": "missing"
+            },
+            "before": {
+              "missing": [
+                "sha256-f1ff207dbbc59f25730586196346e68896b17761ed7e166dbcdbcbde922b1aaa"
+              ],
+              "support": "missing"
+            },
+            "rationale": "sha256-1dab3aae70d5c735c0f205f2682385585e25302fbef95451945dcbd539ba35a0"
+          },
+          "q_65b661b7db91b693bebc29c100675fef57a47765bebefcbad6d0005344ff62c6": {
+            "after": {
+              "support": "yes"
+            },
+            "before": {
+              "support": "yes"
+            },
+            "rationale": "sha256-333a00f748d6fe81f1c5fdde78635779f8e1d1b4c9c942828f8651190c2a49cd"
+          }
+        },
+        "kind": "model",
+        "reviewer": "second",
+        "revision": "1e8312b6f9f4565bc98448748e790f4018f317d3b1b29740f1038a4c83f244c2"
+      }
+    ],
+    "dispute_packet": "3ec2fd24220021c1b1442a9654ae0c864d3ef1b8950d0ab9d5a6d79fb2c15cc8",
+    "plan": "341f9de072872f5ba4d93621619ffd3782ce81d29615106a37b5cb8e97bed5c8"
+  }
+}

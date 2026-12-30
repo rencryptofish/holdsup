@@ -1,0 +1,639 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "8a68a530b3f9742c18d5955cdec35b3d7916a91b5bc05e74efecfe287ea80c08",
+      "answer_sha256": "9692c44ec690e6afd7be15c050000eabb1d1c0fb6852e05bf962f8267ace427d",
+      "answer": {
+        "thesis": "c7",
+        "claims": {
+          "c1": {
+            "quote": {
+              "$span": [
+                73,
+                119
+              ]
+            }
+          },
+          "c2": {
+            "quote": {
+              "$span": [
+                120,
+                260
+              ]
+            }
+          },
+          "c3": {
+            "quote": {
+              "$span": [
+                261,
+                323
+              ]
+            }
+          },
+          "c4": {
+            "quote": {
+              "$span": [
+                324,
+                500
+              ]
+            }
+          },
+          "c5": {
+            "quote": {
+              "$span": [
+                501,
+                627
+              ]
+            }
+          },
+          "c6": {
+            "quote": {
+              "$span": [
+                628,
+                825
+              ]
+            }
+          },
+          "c7": {
+            "quote": {
+              "$span": [
+                826,
+                849
+              ]
+            }
+          },
+          "c8": {
+            "quote": {
+              "$span": [
+                850,
+                901
+              ]
+            }
+          },
+          "c9": {
+            "quote": {
+              "$span": [
+                902,
+                965
+              ]
+            }
+          },
+          "c10": {
+            "quote": {
+              "$span": [
+                966,
+                1090
+              ]
+            }
+          },
+          "c11": {
+            "quote": {
+              "$span": [
+                1091,
+                1217
+              ]
+            }
+          },
+          "c12": {
+            "quote": {
+              "$span": [
+                1218,
+                1309
+              ]
+            }
+          },
+          "c13": {
+            "quote": {
+              "$span": [
+                1310,
+                1407
+              ]
+            }
+          },
+          "c14": {
+            "quote": {
+              "$span": [
+                1408,
+                1468
+              ]
+            }
+          },
+          "c15": {
+            "quote": {
+              "$span": [
+                1469,
+                1563
+              ]
+            }
+          },
+          "c16": {
+            "quote": {
+              "$span": [
+                1564,
+                1673
+              ]
+            }
+          },
+          "c17": {
+            "quote": {
+              "$span": [
+                1674,
+                1710
+              ]
+            }
+          },
+          "c18": {
+            "quote": {
+              "$span": [
+                1711,
+                1845
+              ]
+            }
+          },
+          "c19": {
+            "quote": {
+              "$span": [
+                1846,
+                1921
+              ]
+            }
+          },
+          "c20": {
+            "quote": {
+              "$span": [
+                1922,
+                2085
+              ]
+            }
+          },
+          "c21": {
+            "quote": {
+              "$span": [
+                2086,
+                2166
+              ]
+            }
+          },
+          "c22": {
+            "quote": {
+              "$span": [
+                2167,
+                2282
+              ]
+            }
+          },
+          "c23": {
+            "quote": {
+              "$span": [
+                2283,
+                2412
+              ]
+            }
+          },
+          "c24": {
+            "quote": {
+              "$span": [
+                2413,
+                2494
+              ]
+            }
+          }
+        },
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2"
+            ],
+            "conclusion": "c3"
+          },
+          "s2": {
+            "premises": [
+              "c3"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s4": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s5": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c7"
+          },
+          "s6": {
+            "premises": [
+              "c8"
+            ],
+            "conclusion": "c7"
+          },
+          "s7": {
+            "premises": [
+              "c8"
+            ],
+            "conclusion": "c9"
+          },
+          "s8": {
+            "premises": [
+              "c9"
+            ],
+            "conclusion": "c10"
+          },
+          "s9": {
+            "premises": [
+              "c10"
+            ],
+            "conclusion": "c11"
+          },
+          "s10": {
+            "premises": [
+              "c11"
+            ],
+            "conclusion": "c12"
+          },
+          "s11": {
+            "premises": [
+              "c14"
+            ],
+            "conclusion": "c13"
+          },
+          "s12": {
+            "premises": [
+              "c15"
+            ],
+            "conclusion": "c13"
+          },
+          "s13": {
+            "premises": [
+              "c16"
+            ],
+            "conclusion": "c13"
+          },
+          "s14": {
+            "premises": [
+              "c15"
+            ],
+            "conclusion": "c16"
+          },
+          "s15": {
+            "premises": [
+              "c9"
+            ],
+            "conclusion": "c17"
+          },
+          "s16": {
+            "premises": [
+              "c18"
+            ],
+            "conclusion": "c13"
+          },
+          "s17": {
+            "premises": [
+              "c20"
+            ],
+            "conclusion": "c18"
+          },
+          "s18": {
+            "premises": [
+              "c22"
+            ],
+            "conclusion": "c18"
+          },
+          "s19": {
+            "premises": [
+              "c18"
+            ],
+            "conclusion": "c1"
+          },
+          "s20": {
+            "premises": [
+              "c10"
+            ],
+            "conclusion": "c24"
+          },
+          "s21": {
+            "premises": [
+              "c12"
+            ],
+            "conclusion": "c24"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c14",
+            "kind": "rebut",
+            "target": "c6"
+          },
+          "o2": {
+            "by": "c15",
+            "kind": "rebut",
+            "target": "c8"
+          },
+          "o3": {
+            "by": "c16",
+            "kind": "rebut",
+            "target": "c24"
+          },
+          "o4": {
+            "by": "c21",
+            "kind": "undercut",
+            "target": "s17"
+          }
+        }
+      }
+    },
+    "M": {
+      "prompt_sha256": "024085906d9019adf8874ac26167b76426d75832dcb5578efc6adef5669e6b91",
+      "answer_sha256": "d08b92fe3c5944a38d8c8db74ab11fa86e9a576293847a58727aafd6c7bb5c3c",
+      "answer": {
+        "modalities": {
+          "c14": {
+            "cue": {
+              "$span": [
+                621,
+                626
+              ]
+            },
+            "modality": "possible"
+          },
+          "c18": {
+            "cue": {
+              "$span": [
+                1736,
+                1743
+              ]
+            },
+            "modality": "possible"
+          }
+        }
+      }
+    },
+    "reading_2": {
+      "prompt_sha256": "002d45f2b714bbdea87549264e5e244783c653dae7987bab260c746c1bcb25d6",
+      "answer_sha256": "fbe3b95db3988eed1b5bceb1d96ad85aed71cf447c58afe379b6a0ac0932fa76",
+      "answer": {
+        "revision": "601b1332b68d241a5f345742b19289308d6249e0183a193ed27a65cc89b20c20",
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s4": {
+            "premises": [
+              "c5",
+              "c8"
+            ],
+            "conclusion": "c7"
+          },
+          "s5": {
+            "premises": [
+              "c6"
+            ],
+            "conclusion": "c24"
+          },
+          "s6": {
+            "premises": [
+              "c7",
+              "c9"
+            ],
+            "conclusion": "c24"
+          },
+          "s7": {
+            "premises": [
+              "c10"
+            ],
+            "conclusion": "c24"
+          },
+          "s8": {
+            "premises": [
+              "c11"
+            ],
+            "conclusion": "c24"
+          },
+          "s9": {
+            "premises": [
+              "c12"
+            ],
+            "conclusion": "c24"
+          },
+          "s10": {
+            "premises": [
+              "c20"
+            ],
+            "conclusion": "a1"
+          },
+          "s11": {
+            "premises": [
+              "c22"
+            ],
+            "conclusion": "a1"
+          },
+          "s12": {
+            "premises": [
+              "c14",
+              "c5"
+            ],
+            "conclusion": "c13"
+          },
+          "s13": {
+            "premises": [
+              "c15",
+              "c8"
+            ],
+            "conclusion": "c13"
+          },
+          "s14": {
+            "premises": [
+              "c16",
+              "c24",
+              "a1"
+            ],
+            "conclusion": "c13"
+          },
+          "s15": {
+            "premises": [
+              "c13",
+              "c18",
+              "a1"
+            ],
+            "conclusion": "c1"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c21",
+            "kind": "undercut",
+            "target": "s10"
+          }
+        },
+        "omitted": {
+          "c17": "The author predicts a change in public awareness without giving its timing as a reason for the present contrast.",
+          "c19": "The author identifies himself as a member of the group to introduce the account he will give.",
+          "c23": "The two possible historical verdicts dramatize the uncertainty already expressed in c21."
+        },
+        "additional": {
+          "a1": {
+            "origin": "reconstructed",
+            "proposition": "The forecasts of this small group deserve to be taken seriously as a guide to the next few years."
+          }
+        }
+      }
+    },
+    "reading_3": {
+      "prompt_sha256": "5c7c4473950e5308982fe397ba5a41fc9a464a10e022900fd68526f88200f389",
+      "answer_sha256": "ddee35d61f87bf82f0cfb85b621722c30889e57f334f4f32c4c427b1174c90e0",
+      "answer": {
+        "revision": "601b1332b68d241a5f345742b19289308d6249e0183a193ed27a65cc89b20c20",
+        "thesis": "c1",
+        "steps": {
+          "s1": {
+            "premises": [
+              "c2",
+              "c3"
+            ],
+            "conclusion": "c5"
+          },
+          "s2": {
+            "premises": [
+              "c4"
+            ],
+            "conclusion": "c5"
+          },
+          "s3": {
+            "premises": [
+              "c5"
+            ],
+            "conclusion": "c6"
+          },
+          "s4": {
+            "premises": [
+              "c5",
+              "c8"
+            ],
+            "conclusion": "c7"
+          },
+          "s5": {
+            "premises": [
+              "c14",
+              "c6"
+            ],
+            "conclusion": "c13"
+          },
+          "s6": {
+            "premises": [
+              "c15"
+            ],
+            "conclusion": "c16"
+          },
+          "s7": {
+            "premises": [
+              "c16",
+              "c10"
+            ],
+            "conclusion": "c13"
+          },
+          "s8": {
+            "premises": [
+              "c16",
+              "c12"
+            ],
+            "conclusion": "c13"
+          },
+          "s9": {
+            "premises": [
+              "c20"
+            ],
+            "conclusion": "c18"
+          },
+          "s10": {
+            "premises": [
+              "c22"
+            ],
+            "conclusion": "c18"
+          },
+          "s11": {
+            "premises": [
+              "c18",
+              "c13"
+            ],
+            "conclusion": "c1"
+          },
+          "s12": {
+            "premises": [
+              "c10"
+            ],
+            "conclusion": "c24"
+          },
+          "s13": {
+            "premises": [
+              "c11"
+            ],
+            "conclusion": "c24"
+          },
+          "s14": {
+            "premises": [
+              "c12"
+            ],
+            "conclusion": "c24"
+          }
+        },
+        "objections": {
+          "o1": {
+            "by": "c21",
+            "kind": "undercut",
+            "target": "s9"
+          }
+        },
+        "omitted": {
+          "c9": "The author gives an earlier milestone in the forecast without arguing from it to the later one.",
+          "c17": "This prediction of eventual public recognition introduces the contrast with current awareness. The author gives no argument for its timing.",
+          "c19": "The author identifies himself as a member of the group whose outlook he is presenting. Membership supplies narrative attribution, without independently supporting the accuracy of that outlook.",
+          "c23": "The two possible historical reputations illustrate the uncertainty already expressed in c21."
+        },
+        "additional": {}
+      }
+    }
+  },
+  "rejected_M": {
+    "modalities": {
+      "c14": {
+        "cue": "might",
+        "modality": "possible"
+      },
+      "c18": {
+        "cue": "perhaps",
+        "modality": "possible"
+      },
+      "c23": {
+        "cue": "Perhaps",
+        "modality": "possible"
+      }
+    }
+  }
+}

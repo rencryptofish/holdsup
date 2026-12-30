@@ -1,0 +1,1550 @@
+{
+  "source_sha256": "4e896c21f4b9b2c758a83a13ab4c5f95ee17b7fd4050feb68af34cfb4c2ff14e",
+  "requests": {
+    "D": {
+      "prompt_sha256": "15ab2f2b81702d492855f7e7cc9b683d6b7282c90fe9c55fe85f9a12085e00bc",
+      "answer_sha256": "e795798e06bdea999cf9c0022544aed1e0eb51e280879137277c0448fd34c5de",
+      "answer": {
+        "interpretation": "The author argues that superalignment is solvable because complementary methods could make the first somewhat-superhuman researchers trustworthy enough to help align their successors, yet a rapid transition could outrun both human supervision and the institutions responsible for safety. The author answers reassurance drawn from chatbots by pointing to agents trained through reinforcement learning, and answers the hope that automation will buy enough time by questioning whether automated safety research will be honest and keep pace.",
+        "graph": {
+          "thesis": "superalignment",
+          "claims": {
+            "superalignment": {
+              "quote": {
+                "$span": [
+                  112,
+                  228
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "solvable": {
+              "quote": {
+                "$span": [
+                  10982,
+                  11050
+                ]
+              }
+            },
+            "danger": {
+              "quote": {
+                "$span": [
+                  14441,
+                  14495
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "humanRatings": {
+              "quote": {
+                "$span": [
+                  4344,
+                  4514
+                ]
+              }
+            },
+            "steering": {
+              "quote": {
+                "$span": [
+                  4807,
+                  4917
+                ]
+              }
+            },
+            "worksToday": {
+              "quote": {
+                "$span": [
+                  4150,
+                  4343
+                ]
+              }
+            },
+            "opaqueWork": {
+              "quote": {
+                "$span": [
+                  2522,
+                  2649
+                ]
+              }
+            },
+            "expertRaters": {
+              "quote": {
+                "$span": [
+                  5878,
+                  6044
+                ]
+              }
+            },
+            "risingCost": {
+              "quote": {
+                "$span": [
+                  6045,
+                  6165
+                ]
+              }
+            },
+            "beyondExperts": {
+              "quote": {
+                "$span": [
+                  6166,
+                  6259
+                ]
+              }
+            },
+            "breakdown": {
+              "quote": {
+                "$span": [
+                  5729,
+                  5817
+                ]
+              }
+            },
+            "noGuarantee": {
+              "quote": {
+                "$span": [
+                  2987,
+                  3178
+                ]
+              }
+            },
+            "unsolved": {
+              "quote": {
+                "$span": [
+                  21,
+                  111
+                ]
+              }
+            },
+            "successor": {
+              "quote": {
+                "$span": [
+                  6452,
+                  6588
+                ]
+              }
+            },
+            "trust": {
+              "quote": {
+                "$span": [
+                  12442,
+                  12636
+                ]
+              }
+            },
+            "chatbots": {
+              "quote": {
+                "$span": [
+                  6825,
+                  6954
+                ]
+              }
+            },
+            "safeByAnalogy": {
+              "origin": "reconstructed",
+              "proposition": "The behavior of today’s chatbots gives us reason to expect future systems to remain safely obedient without solving superalignment."
+            },
+            "agents": {
+              "quote": {
+                "$span": [
+                  6955,
+                  7077
+                ]
+              }
+            },
+            "search": {
+              "quote": {
+                "$span": [
+                  40393,
+                  40473
+                ]
+              }
+            },
+            "selection": {
+              "quote": {
+                "$span": [
+                  40526,
+                  40713
+                ]
+              }
+            },
+            "profit": {
+              "quote": {
+                "$span": [
+                  7460,
+                  7643
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "learnedBehavior": {
+              "quote": {
+                "$span": [
+                  3658,
+                  4006
+                ]
+              }
+            },
+            "severe": {
+              "quote": {
+                "$span": [
+                  8193,
+                  8458
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "benign": {
+              "quote": {
+                "$span": [
+                  7997,
+                  8192
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "uncertain": {
+              "quote": {
+                "$span": [
+                  7924,
+                  7996
+                ]
+              }
+            },
+            "obedience": {
+              "quote": {
+                "$span": [
+                  10551,
+                  10774
+                ]
+              }
+            },
+            "criticalSystems": {
+              "quote": {
+                "$span": [
+                  9390,
+                  9602
+                ]
+              }
+            },
+            "takeover": {
+              "quote": {
+                "$span": [
+                  10775,
+                  10922
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "catastrophe": {
+              "quote": {
+                "$span": [
+                  9266,
+                  9389
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "noGambling": {
+              "quote": {
+                "$span": [
+                  4007,
+                  4110
+                ]
+              }
+            },
+            "uneven": {
+              "quote": {
+                "$span": [
+                  16413,
+                  16606
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "earlyStrength": {
+              "quote": {
+                "$span": [
+                  16251,
+                  16412
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "humanInsufficient": {
+              "quote": {
+                "$span": [
+                  16205,
+                  16250
+                ]
+              }
+            },
+            "manageable": {
+              "quote": {
+                "$span": [
+                  17073,
+                  17223
+                ]
+              }
+            },
+            "paper": {
+              "quote": {
+                "$span": [
+                  18108,
+                  18294
+                ]
+              }
+            },
+            "evaluation": {
+              "quote": {
+                "$span": [
+                  17909,
+                  17946
+                ]
+              }
+            },
+            "expertChecks": {
+              "quote": {
+                "$span": [
+                  18295,
+                  18490
+                ]
+              }
+            },
+            "reviewLimit": {
+              "quote": {
+                "$span": [
+                  18491,
+                  18645
+                ]
+              }
+            },
+            "flagBug": {
+              "quote": {
+                "$span": [
+                  18890,
+                  19096
+                ]
+              }
+            },
+            "assisted": {
+              "quote": {
+                "$span": [
+                  18666,
+                  18819
+                ]
+              }
+            },
+            "quantity": {
+              "quote": {
+                "$span": [
+                  19578,
+                  19720
+                ]
+              }
+            },
+            "qualityLimit": {
+              "quote": {
+                "$span": [
+                  19721,
+                  19937
+                ]
+              }
+            },
+            "hardProblems": {
+              "quote": {
+                "$span": [
+                  19954,
+                  20086
+                ]
+              }
+            },
+            "languages": {
+              "quote": {
+                "$span": [
+                  20529,
+                  20832
+                ]
+              }
+            },
+            "smallStudy": {
+              "quote": {
+                "$span": [
+                  21797,
+                  21939
+                ]
+              }
+            },
+            "partialTransfer": {
+              "quote": {
+                "$span": [
+                  21940,
+                  22152
+                ]
+              }
+            },
+            "improveTransfer": {
+              "quote": {
+                "$span": [
+                  20833,
+                  21090
+                ]
+              }
+            },
+            "generalize": {
+              "quote": {
+                "$span": [
+                  21091,
+                  21231
+                ]
+              }
+            },
+            "targeted": {
+              "quote": {
+                "$span": [
+                  24789,
+                  25025
+                ]
+              }
+            },
+            "lieDetection": {
+              "quote": {
+                "$span": [
+                  25114,
+                  25347
+                ]
+              }
+            },
+            "outLoud": {
+              "quote": {
+                "$span": [
+                  25383,
+                  25527
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "spotFailure": {
+              "quote": {
+                "$span": [
+                  25906,
+                  25980
+                ]
+              }
+            },
+            "postHoc": {
+              "quote": {
+                "$span": [
+                  26382,
+                  26571
+                ]
+              }
+            },
+            "faithfulness": {
+              "quote": {
+                "$span": [
+                  26572,
+                  26739
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "earlyChecks": {
+              "origin": "reconstructed",
+              "proposition": "There are promising ways to detect deception in the first AGIs without fully reverse engineering them."
+            },
+            "earlyPlan": {
+              "quote": {
+                "$span": [
+                  36641,
+                  36762
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "quantitativeChecks": {
+              "origin": "reconstructed",
+              "proposition": "Some outputs beyond human production capabilities can still be supervised."
+            },
+            "alien": {
+              "quote": {
+                "$span": [
+                  28944,
+                  29342
+                ]
+              }
+            },
+            "directGap": {
+              "quote": {
+                "$span": [
+                  28789,
+                  28943
+                ]
+              }
+            },
+            "internalThought": {
+              "quote": {
+                "$span": [
+                  13256,
+                  13583
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "probeLimits": {
+              "quote": {
+                "$span": [
+                  41777,
+                  42020
+                ]
+              }
+            },
+            "extrapolation": {
+              "quote": {
+                "$span": [
+                  42194,
+                  42403
+                ]
+              }
+            },
+            "automationNeeded": {
+              "quote": {
+                "$span": [
+                  28725,
+                  28788
+                ]
+              }
+            },
+            "automate": {
+              "quote": {
+                "$span": [
+                  14573,
+                  14670
+                ]
+              }
+            },
+            "researchers": {
+              "quote": {
+                "$span": [
+                  29405,
+                  29616
+                ]
+              }
+            },
+            "handoff": {
+              "quote": {
+                "$span": [
+                  15817,
+                  16168
+                ]
+              }
+            },
+            "defaultPlan": {
+              "quote": {
+                "$span": [
+                  15619,
+                  15688
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "successorPossible": {
+              "quote": {
+                "$span": [
+                  11051,
+                  11207
+                ]
+              }
+            },
+            "iterative": {
+              "quote": {
+                "$span": [
+                  11208,
+                  11410
+                ]
+              }
+            },
+            "rapid": {
+              "quote": {
+                "$span": [
+                  11411,
+                  11643
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "abruptLoss": {
+              "quote": {
+                "$span": [
+                  11717,
+                  11825
+                ]
+              }
+            },
+            "littleTime": {
+              "quote": {
+                "$span": [
+                  11826,
+                  11943
+                ]
+              }
+            },
+            "abruptStakes": {
+              "quote": {
+                "$span": [
+                  11944,
+                  12196
+                ]
+              }
+            },
+            "firstFailure": {
+              "quote": {
+                "$span": [
+                  12197,
+                  12368
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "keepPace": {
+              "origin": "reconstructed",
+              "proposition": "Automating alignment alongside capabilities research could give us enough iterations even during the explosion."
+            },
+            "doubtReports": {
+              "origin": "reconstructed",
+              "proposition": "Researchers whose own alignment is uncertain might mislead us about the safety of their successors."
+            },
+            "raceBias": {
+              "origin": "reconstructed",
+              "proposition": "Less reliable alignment metrics and pressure to advance capabilities could leave automated safety research behind."
+            },
+            "pressure": {
+              "quote": {
+                "$span": [
+                  13584,
+                  13825
+                ]
+              }
+            },
+            "metrics": {
+              "quote": {
+                "$span": [
+                  17592,
+                  17788
+                ]
+              }
+            },
+            "humanDecisions": {
+              "quote": {
+                "$span": [
+                  15237,
+                  15373
+                ]
+              }
+            },
+            "warningSigns": {
+              "quote": {
+                "$span": [
+                  31257,
+                  31463
+                ]
+              }
+            },
+            "sleeper": {
+              "quote": {
+                "$span": [
+                  27356,
+                  27449
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "stressTest": {
+              "quote": {
+                "$span": [
+                  26933,
+                  27129
+                ]
+              }
+            },
+            "measurementScience": {
+              "quote": {
+                "$span": [
+                  28065,
+                  28239
+                ]
+              }
+            },
+            "guarantees": {
+              "quote": {
+                "$span": [
+                  30680,
+                  30881
+                ]
+              }
+            },
+            "confidence": {
+              "quote": {
+                "$span": [
+                  30882,
+                  31008
+                ]
+              }
+            },
+            "compute": {
+              "quote": {
+                "$span": [
+                  30494,
+                  30679
+                ]
+              }
+            },
+            "competence": {
+              "quote": {
+                "$span": [
+                  31009,
+                  31139
+                ]
+              }
+            },
+            "failures": {
+              "quote": {
+                "$span": [
+                  31833,
+                  31894
+                ]
+              }
+            },
+            "contain": {
+              "quote": {
+                "$span": [
+                  31895,
+                  32005
+                ]
+              }
+            },
+            "airgap": {
+              "quote": {
+                "$span": [
+                  32033,
+                  32175
+                ]
+              }
+            },
+            "monitoring": {
+              "quote": {
+                "$span": [
+                  33041,
+                  33231
+                ]
+              }
+            },
+            "capLimits": {
+              "quote": {
+                "$span": [
+                  33406,
+                  33525
+                ]
+              }
+            },
+            "trainingLimits": {
+              "quote": {
+                "$span": [
+                  33947,
+                  34252
+                ]
+              }
+            },
+            "margin": {
+              "quote": {
+                "$span": [
+                  34879,
+                  34972
+                ]
+              }
+            },
+            "evade": {
+              "quote": {
+                "$span": [
+                  34789,
+                  34878
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "relaxSlowly": {
+              "quote": {
+                "$span": [
+                  34973,
+                  35235
+                ]
+              }
+            },
+            "defense": {
+              "quote": {
+                "$span": [
+                  31721,
+                  31832
+                ]
+              }
+            },
+            "unprepared": {
+              "quote": {
+                "$span": [
+                  37647,
+                  37788
+                ]
+              }
+            },
+            "weakLeadership": {
+              "quote": {
+                "$span": [
+                  37789,
+                  38204
+                ]
+              }
+            },
+            "labRecord": {
+              "quote": {
+                "$span": [
+                  38205,
+                  38385
+                ]
+              }
+            },
+            "fewResearchers": {
+              "quote": {
+                "$span": [
+                  36952,
+                  37083
+                ]
+              }
+            },
+            "effort": {
+              "quote": {
+                "$span": [
+                  37106,
+                  37286
+                ]
+              }
+            },
+            "luck": {
+              "quote": {
+                "$span": [
+                  38537,
+                  38578
+                ]
+              }
+            },
+            "stumble": {
+              "quote": {
+                "$span": [
+                  38386,
+                  38536
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            }
+          },
+          "steps": {
+            "twoJudgments": {
+              "premises": [
+                "solvable",
+                "danger"
+              ],
+              "conclusion": "superalignment"
+            },
+            "currentSuccess": {
+              "premises": [
+                "steering"
+              ],
+              "conclusion": "worksToday"
+            },
+            "expertTrend": {
+              "premises": [
+                "expertRaters",
+                "risingCost"
+              ],
+              "conclusion": "beyondExperts"
+            },
+            "cannotJudge": {
+              "premises": [
+                "humanRatings",
+                "opaqueWork"
+              ],
+              "conclusion": "breakdown"
+            },
+            "expertCeiling": {
+              "premises": [
+                "humanRatings",
+                "beyondExperts"
+              ],
+              "conclusion": "breakdown"
+            },
+            "basicControl": {
+              "premises": [
+                "noGuarantee"
+              ],
+              "conclusion": "unsolved"
+            },
+            "replaceRLHF": {
+              "premises": [
+                "breakdown",
+                "unsolved"
+              ],
+              "conclusion": "successor"
+            },
+            "cannotAudit": {
+              "premises": [
+                "opaqueWork"
+              ],
+              "conclusion": "trust"
+            },
+            "chatbotInference": {
+              "premises": [
+                "chatbots",
+                "worksToday"
+              ],
+              "conclusion": "safeByAnalogy"
+            },
+            "rewardStrategies": {
+              "premises": [
+                "search"
+              ],
+              "conclusion": "selection",
+              "warrant_quote": {
+                "$span": [
+                  40474,
+                  40525
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "incentives": {
+              "premises": [
+                "agents",
+                "selection",
+                "profit"
+              ],
+              "conclusion": "learnedBehavior"
+            },
+            "learnDeception": {
+              "premises": [
+                "learnedBehavior"
+              ],
+              "conclusion": "severe"
+            },
+            "openOutcomes": {
+              "premises": [
+                "benign",
+                "severe"
+              ],
+              "conclusion": "uncertain"
+            },
+            "unreliableControl": {
+              "premises": [
+                "severe",
+                "trust"
+              ],
+              "conclusion": "obedience"
+            },
+            "lossOfControl": {
+              "premises": [
+                "obedience",
+                "criticalSystems"
+              ],
+              "conclusion": "takeover"
+            },
+            "systemicHarm": {
+              "premises": [
+                "takeover"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "dangerousAccess": {
+              "premises": [
+                "criticalSystems",
+                "severe"
+              ],
+              "conclusion": "catastrophe"
+            },
+            "precaution": {
+              "premises": [
+                "uncertain",
+                "catastrophe"
+              ],
+              "conclusion": "noGambling"
+            },
+            "unevenProgress": {
+              "premises": [
+                "uneven"
+              ],
+              "conclusion": "earlyStrength"
+            },
+            "firstTarget": {
+              "premises": [
+                "earlyStrength"
+              ],
+              "conclusion": "humanInsufficient"
+            },
+            "reviewExample": {
+              "premises": [
+                "paper"
+              ],
+              "conclusion": "evaluation"
+            },
+            "partialSupervision": {
+              "premises": [
+                "evaluation",
+                "expertRaters"
+              ],
+              "conclusion": "expertChecks"
+            },
+            "critiques": {
+              "premises": [
+                "flagBug"
+              ],
+              "conclusion": "assisted"
+            },
+            "extendReach": {
+              "premises": [
+                "assisted"
+              ],
+              "conclusion": "quantity"
+            },
+            "supervisionBoundary": {
+              "premises": [
+                "reviewLimit",
+                "qualityLimit"
+              ],
+              "conclusion": "hardProblems"
+            },
+            "weakToStrong": {
+              "premises": [
+                "smallStudy",
+                "partialTransfer"
+              ],
+              "conclusion": "improveTransfer"
+            },
+            "observedTransfer": {
+              "premises": [
+                "languages"
+              ],
+              "conclusion": "generalize"
+            },
+            "directedTransfer": {
+              "premises": [
+                "improveTransfer"
+              ],
+              "conclusion": "generalize"
+            },
+            "detectLies": {
+              "premises": [
+                "targeted"
+              ],
+              "conclusion": "lieDetection"
+            },
+            "readThoughts": {
+              "premises": [
+                "outLoud"
+              ],
+              "conclusion": "spotFailure",
+              "warrant_quote": {
+                "$span": [
+                  22636,
+                  22787
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "checkedThoughts": {
+              "premises": [
+                "outLoud",
+                "faithfulness"
+              ],
+              "conclusion": "spotFailure",
+              "warrant_quote": {
+                "$span": [
+                  22636,
+                  22787
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "inspectRepresentations": {
+              "premises": [
+                "lieDetection"
+              ],
+              "conclusion": "earlyChecks"
+            },
+            "inspectReasoning": {
+              "premises": [
+                "spotFailure"
+              ],
+              "conclusion": "earlyChecks"
+            },
+            "timeForExperts": {
+              "premises": [
+                "expertChecks"
+              ],
+              "conclusion": "quantitativeChecks"
+            },
+            "helpForExperts": {
+              "premises": [
+                "quantity"
+              ],
+              "conclusion": "quantitativeChecks"
+            },
+            "combineBets": {
+              "premises": [
+                "manageable",
+                "quantitativeChecks",
+                "generalize",
+                "earlyChecks"
+              ],
+              "conclusion": "earlyPlan"
+            },
+            "losingTransparency": {
+              "premises": [
+                "internalThought",
+                "probeLimits"
+              ],
+              "conclusion": "extrapolation"
+            },
+            "vastGap": {
+              "premises": [
+                "hardProblems",
+                "alien"
+              ],
+              "conclusion": "directGap"
+            },
+            "limitedTransfer": {
+              "premises": [
+                "extrapolation",
+                "hardProblems"
+              ],
+              "conclusion": "directGap"
+            },
+            "beyondPeople": {
+              "premises": [
+                "directGap"
+              ],
+              "conclusion": "automationNeeded"
+            },
+            "stagedResearch": {
+              "premises": [
+                "humanInsufficient",
+                "automationNeeded",
+                "automate",
+                "researchers"
+              ],
+              "conclusion": "handoff"
+            },
+            "bootstrap": {
+              "premises": [
+                "earlyPlan",
+                "handoff"
+              ],
+              "conclusion": "defaultPlan"
+            },
+            "precedent": {
+              "premises": [
+                "worksToday",
+                "earlyPlan"
+              ],
+              "conclusion": "successorPossible"
+            },
+            "technicalCase": {
+              "premises": [
+                "successorPossible"
+              ],
+              "conclusion": "solvable"
+            },
+            "stagedSolution": {
+              "premises": [
+                "defaultPlan"
+              ],
+              "conclusion": "iterative"
+            },
+            "testingRoute": {
+              "premises": [
+                "iterative"
+              ],
+              "conclusion": "solvable"
+            },
+            "lossOfSupervision": {
+              "premises": [
+                "rapid",
+                "worksToday",
+                "breakdown"
+              ],
+              "conclusion": "abruptLoss"
+            },
+            "lostIterations": {
+              "premises": [
+                "abruptLoss"
+              ],
+              "conclusion": "littleTime"
+            },
+            "stakesRise": {
+              "premises": [
+                "rapid",
+                "catastrophe"
+              ],
+              "conclusion": "abruptStakes"
+            },
+            "noWarning": {
+              "premises": [
+                "abruptStakes",
+                "littleTime"
+              ],
+              "conclusion": "firstFailure"
+            },
+            "compressedTransition": {
+              "premises": [
+                "firstFailure"
+              ],
+              "conclusion": "danger"
+            },
+            "parallelResearch": {
+              "premises": [
+                "automate",
+                "researchers"
+              ],
+              "conclusion": "keepPace"
+            },
+            "doubtScience": {
+              "premises": [
+                "severe",
+                "trust"
+              ],
+              "conclusion": "doubtReports"
+            },
+            "unevenRace": {
+              "premises": [
+                "metrics",
+                "pressure"
+              ],
+              "conclusion": "raceBias"
+            },
+            "testBeforeRelease": {
+              "premises": [
+                "sleeper",
+                "firstFailure"
+              ],
+              "conclusion": "stressTest"
+            },
+            "needMeasures": {
+              "premises": [
+                "metrics",
+                "warningSigns"
+              ],
+              "conclusion": "measurementScience"
+            },
+            "verifyResearch": {
+              "premises": [
+                "automationNeeded",
+                "doubtReports",
+                "measurementScience"
+              ],
+              "conclusion": "guarantees"
+            },
+            "nextGeneration": {
+              "premises": [
+                "guarantees",
+                "catastrophe"
+              ],
+              "conclusion": "confidence"
+            },
+            "fundSafety": {
+              "premises": [
+                "automationNeeded",
+                "raceBias",
+                "catastrophe"
+              ],
+              "conclusion": "compute"
+            },
+            "hardCalls": {
+              "premises": [
+                "humanDecisions",
+                "warningSigns",
+                "pressure",
+                "catastrophe"
+              ],
+              "conclusion": "competence"
+            },
+            "costlyChoices": {
+              "premises": [
+                "confidence",
+                "compute",
+                "humanDecisions"
+              ],
+              "conclusion": "competence"
+            },
+            "testingDiscipline": {
+              "premises": [
+                "stressTest",
+                "littleTime",
+                "humanDecisions"
+              ],
+              "conclusion": "competence"
+            },
+            "limitFallout": {
+              "premises": [
+                "failures",
+                "catastrophe"
+              ],
+              "conclusion": "contain"
+            },
+            "containmentMeasures": {
+              "premises": [
+                "airgap",
+                "monitoring"
+              ],
+              "conclusion": "margin"
+            },
+            "preventDamage": {
+              "premises": [
+                "capLimits",
+                "trainingLimits"
+              ],
+              "conclusion": "margin"
+            },
+            "limitedProtection": {
+              "premises": [
+                "margin",
+                "evade"
+              ],
+              "conclusion": "relaxSlowly"
+            },
+            "multipleLayers": {
+              "premises": [
+                "contain",
+                "margin"
+              ],
+              "conclusion": "defense"
+            },
+            "unwilling": {
+              "premises": [
+                "labRecord"
+              ],
+              "conclusion": "weakLeadership"
+            },
+            "understaffed": {
+              "premises": [
+                "fewResearchers",
+                "successor",
+                "noGambling"
+              ],
+              "conclusion": "effort"
+            },
+            "technicalNeglect": {
+              "premises": [
+                "effort"
+              ],
+              "conclusion": "luck"
+            },
+            "defenseGap": {
+              "premises": [
+                "defense",
+                "unprepared"
+              ],
+              "conclusion": "luck"
+            },
+            "governanceGap": {
+              "premises": [
+                "competence",
+                "weakLeadership"
+              ],
+              "conclusion": "luck"
+            },
+            "fragileProtection": {
+              "premises": [
+                "relaxSlowly",
+                "unprepared"
+              ],
+              "conclusion": "luck"
+            },
+            "unready": {
+              "premises": [
+                "luck",
+                "noGambling",
+                "rapid"
+              ],
+              "conclusion": "danger"
+            },
+            "missWarning": {
+              "premises": [
+                "weakLeadership",
+                "pressure"
+              ],
+              "conclusion": "stumble"
+            },
+            "uncheckedAdvance": {
+              "premises": [
+                "stumble",
+                "abruptStakes"
+              ],
+              "conclusion": "danger"
+            }
+          },
+          "objections": {
+            "differentSystems": {
+              "by": "agents",
+              "kind": "undercut",
+              "target": "chatbotInference"
+            },
+            "presumeSafety": {
+              "by": "safeByAnalogy",
+              "kind": "rebut",
+              "target": "obedience"
+            },
+            "rationalizations": {
+              "by": "postHoc",
+              "kind": "undercut",
+              "target": "readThoughts"
+            },
+            "moreIterations": {
+              "by": "keepPace",
+              "kind": "undercut",
+              "target": "noWarning"
+            },
+            "paceReply": {
+              "by": "raceBias",
+              "kind": "undercut",
+              "target": "parallelResearch"
+            },
+            "trustReply": {
+              "by": "doubtReports",
+              "kind": "undercut",
+              "target": "parallelResearch"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "solvable",
+              "danger"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "danger"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe",
+              "automate",
+              "researchers"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers",
+              "pressure",
+              "metrics"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "manageable",
+              "flagBug",
+              "languages",
+              "outLoud",
+              "faithfulness",
+              "postHoc",
+              "uneven",
+              "hardProblems",
+              "alien",
+              "automate",
+              "researchers",
+              "noGambling",
+              "failures",
+              "catastrophe",
+              "airgap",
+              "monitoring",
+              "unprepared",
+              "rapid"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

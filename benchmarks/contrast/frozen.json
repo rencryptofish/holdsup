@@ -1,0 +1,839 @@
+{
+  "name": "synthetic_contrasts",
+  "provenance": "Original toy passages and scripted model ballots illustrating the protocol. No human annotations or independent measurement.",
+  "synthetic": true,
+  "max_subsets": 256,
+  "cases": {
+    "gallery": {
+      "split": "held_out",
+      "article": "Synthetic gallery bulletin",
+      "author": "Synthetic author A",
+      "packet": {
+        "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+        "source": {
+          "text": "The east gate is open. The west gate is open. Either gate alone gives courtyard access. The courtyard is accessible. The lift works. Courtyard access and a working lift together are necessary and sufficient for reopening. The gallery can reopen.",
+          "speaker": null,
+          "context": null,
+          "url": null,
+          "published_on": null,
+          "snapshot": null
+        },
+        "questions": {
+          "q1": {
+            "target": {
+              "layer": "author",
+              "available_on": null,
+              "depends_on": [],
+              "start": 222,
+              "end": 245,
+              "quote": "The gallery can reopen.",
+              "proposition": "The gallery can reopen.",
+              "speaker": null,
+              "qualifier": null,
+              "meaning": null,
+              "question": null,
+              "kind": "observation",
+              "event_on": null
+            },
+            "facts": {
+              "f1": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              },
+              "f2": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 23,
+                "end": 45,
+                "quote": "The west gate is open.",
+                "proposition": "The west gate is open.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              },
+              "f3": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              }
+            },
+            "before": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "after": [
+              "f2",
+              "f3"
+            ],
+            "intermediates": null
+          },
+          "q2": {
+            "target": {
+              "layer": "author",
+              "available_on": null,
+              "depends_on": [],
+              "start": 222,
+              "end": 245,
+              "quote": "The gallery can reopen.",
+              "proposition": "The gallery can reopen.",
+              "speaker": null,
+              "qualifier": null,
+              "meaning": null,
+              "question": null,
+              "kind": "observation",
+              "event_on": null
+            },
+            "facts": {
+              "f1": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              },
+              "f2": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 23,
+                "end": 45,
+                "quote": "The west gate is open.",
+                "proposition": "The west gate is open.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              },
+              "f3": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              }
+            },
+            "before": [
+              "f1",
+              "f2",
+              "f3"
+            ],
+            "after": [
+              "f1",
+              "f2"
+            ],
+            "intermediates": null
+          },
+          "q3": {
+            "target": {
+              "layer": "author",
+              "available_on": null,
+              "depends_on": [],
+              "start": 88,
+              "end": 116,
+              "quote": "The courtyard is accessible.",
+              "proposition": "The courtyard is accessible.",
+              "speaker": null,
+              "qualifier": null,
+              "meaning": null,
+              "question": null,
+              "kind": "observation",
+              "event_on": null
+            },
+            "facts": {
+              "f1": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 0,
+                "end": 22,
+                "quote": "The east gate is open.",
+                "proposition": "The east gate is open.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              },
+              "f2": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 117,
+                "end": 132,
+                "quote": "The lift works.",
+                "proposition": "The lift works.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              }
+            },
+            "before": [
+              "f1",
+              "f2"
+            ],
+            "after": [
+              "f1"
+            ],
+            "intermediates": null
+          }
+        }
+      },
+      "kinds": {
+        "q1": "solver",
+        "q2": "independent",
+        "q3": "audit"
+      },
+      "ballots": [
+        {
+          "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+          "reviewer": "synthetic_A",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "One gate plus the lift suffices. The west gate remains."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "Both routes require the lift."
+            },
+            "q3": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "Access through the east gate is independent of the lift."
+            }
+          }
+        },
+        {
+          "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+          "reviewer": "synthetic_B",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f3",
+                    "f2"
+                  ],
+                  [
+                    "f3",
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f3",
+                    "f2"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "Either gate supplies access. A working lift is still granted."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1",
+                    "f3"
+                  ],
+                  [
+                    "f2",
+                    "f3"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "ambiguous",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "I am unsure whether the lift is necessary for every visitor."
+            },
+            "q3": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "Only the east gate is needed in both situations."
+            }
+          }
+        }
+      ],
+      "adjudicator": {
+        "revision": "65ebea99ac98512be25dd02b20b6439a91352de9ffa64510072887320f5041a9",
+        "reviewer": "synthetic_C",
+        "kind": "model",
+        "answers": {
+          "q2": {
+            "before": {
+              "support": "yes",
+              "reasons": [
+                [
+                  "f1",
+                  "f3"
+                ],
+                [
+                  "f2",
+                  "f3"
+                ]
+              ],
+              "direct": null,
+              "missing": []
+            },
+            "after": {
+              "support": "no",
+              "reasons": null,
+              "direct": null,
+              "missing": []
+            },
+            "rationale": "The passage explicitly calls the lift necessary for reopening, even with both gates open."
+          }
+        }
+      },
+      "reference": {
+        "source": null,
+        "thesis": "gallery",
+        "claims": {
+          "east": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "proposition": "The east gate is open.",
+            "kind": "observation",
+            "origin": "stated",
+            "quote": "The east gate is open.",
+            "speaker": null,
+            "qualifier": null,
+            "question": null,
+            "meaning": null,
+            "selector": null,
+            "event_on": null
+          },
+          "west": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "proposition": "The west gate is open.",
+            "kind": "observation",
+            "origin": "stated",
+            "quote": "The west gate is open.",
+            "speaker": null,
+            "qualifier": null,
+            "question": null,
+            "meaning": null,
+            "selector": null,
+            "event_on": null
+          },
+          "court": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "proposition": "The courtyard is accessible.",
+            "kind": "observation",
+            "origin": "stated",
+            "quote": "The courtyard is accessible.",
+            "speaker": null,
+            "qualifier": null,
+            "question": null,
+            "meaning": null,
+            "selector": null,
+            "event_on": null
+          },
+          "lift": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "proposition": "The lift works.",
+            "kind": "observation",
+            "origin": "stated",
+            "quote": "The lift works.",
+            "speaker": null,
+            "qualifier": null,
+            "question": null,
+            "meaning": null,
+            "selector": null,
+            "event_on": null
+          },
+          "gallery": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "proposition": "The gallery can reopen.",
+            "kind": "observation",
+            "origin": "stated",
+            "quote": "The gallery can reopen.",
+            "speaker": null,
+            "qualifier": null,
+            "question": null,
+            "meaning": null,
+            "selector": null,
+            "event_on": null
+          }
+        },
+        "steps": {
+          "via_east": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "premises": [
+              "east"
+            ],
+            "conclusion": "court",
+            "scheme": "GENERAL",
+            "force": "defeasible",
+            "warrant": null,
+            "warrant_origin": "reconstructed",
+            "warrant_quote": null,
+            "backing": [],
+            "qualifier": null,
+            "question": null,
+            "warrant_selector": null
+          },
+          "via_west": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "premises": [
+              "west"
+            ],
+            "conclusion": "court",
+            "scheme": "GENERAL",
+            "force": "defeasible",
+            "warrant": null,
+            "warrant_origin": "reconstructed",
+            "warrant_quote": null,
+            "backing": [],
+            "qualifier": null,
+            "question": null,
+            "warrant_selector": null
+          },
+          "reopen": {
+            "layer": "author",
+            "available_on": null,
+            "depends_on": [],
+            "premises": [
+              "court",
+              "lift"
+            ],
+            "conclusion": "gallery",
+            "scheme": "GENERAL",
+            "force": "defeasible",
+            "warrant": null,
+            "warrant_origin": "reconstructed",
+            "warrant_quote": null,
+            "backing": [],
+            "qualifier": null,
+            "question": null,
+            "warrant_selector": null
+          }
+        },
+        "objections": {}
+      },
+      "alternatives": {}
+    },
+    "market": {
+      "split": "held_out",
+      "article": "Synthetic market proposal",
+      "author": "Synthetic author B",
+      "packet": {
+        "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+        "source": {
+          "text": "River Street has heavy foot traffic. Elm Street has heavy foot traffic. With that much foot traffic, the market deserves a trial.",
+          "speaker": null,
+          "context": null,
+          "url": null,
+          "published_on": null,
+          "snapshot": null
+        },
+        "questions": {
+          "q1": {
+            "target": {
+              "layer": "author",
+              "available_on": null,
+              "depends_on": [],
+              "start": 101,
+              "end": 129,
+              "quote": "the market deserves a trial.",
+              "proposition": "the market deserves a trial.",
+              "speaker": null,
+              "qualifier": null,
+              "meaning": null,
+              "question": null,
+              "kind": "observation",
+              "event_on": null
+            },
+            "facts": {
+              "f1": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 0,
+                "end": 36,
+                "quote": "River Street has heavy foot traffic.",
+                "proposition": "River Street has heavy foot traffic.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              }
+            },
+            "before": [
+              "f1"
+            ],
+            "after": [],
+            "intermediates": null
+          },
+          "q2": {
+            "target": {
+              "layer": "author",
+              "available_on": null,
+              "depends_on": [],
+              "start": 101,
+              "end": 129,
+              "quote": "the market deserves a trial.",
+              "proposition": "the market deserves a trial.",
+              "speaker": null,
+              "qualifier": null,
+              "meaning": null,
+              "question": null,
+              "kind": "observation",
+              "event_on": null
+            },
+            "facts": {
+              "f1": {
+                "layer": "author",
+                "available_on": null,
+                "depends_on": [],
+                "start": 37,
+                "end": 71,
+                "quote": "Elm Street has heavy foot traffic.",
+                "proposition": "Elm Street has heavy foot traffic.",
+                "speaker": null,
+                "qualifier": null,
+                "meaning": null,
+                "question": null,
+                "kind": "observation",
+                "event_on": null
+              }
+            },
+            "before": [
+              "f1"
+            ],
+            "after": [],
+            "intermediates": null
+          }
+        }
+      },
+      "kinds": {
+        "q1": "solver",
+        "q2": "independent"
+      },
+      "ballots": [
+        {
+          "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+          "reviewer": "synthetic_A",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "ambiguous",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "The author gives no threshold for how much traffic suffices. Neither street is granted afterward."
+            },
+            "q2": {
+              "before": {
+                "support": "ambiguous",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "The author gives no threshold for how much traffic suffices. Neither street is granted afterward."
+            }
+          }
+        },
+        {
+          "revision": "8fe816608a2b9f05d45edfbae1b33ba6a6f6276f012b28d7f5b837b1f7550725",
+          "reviewer": "synthetic_B",
+          "kind": "model",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "ambiguous",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "A single street may be enough. Without any traffic claim the argument has no basis."
+            },
+            "q2": {
+              "before": {
+                "support": "ambiguous",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "A single street may be enough. Without any traffic claim the argument has no basis."
+            }
+          }
+        }
+      ],
+      "adjudicator": null,
+      "reference": null,
+      "alternatives": {
+        "joint": {
+          "reviewer": "synthetic_panel",
+          "rationale": "Read the two street counts as joint evidence.",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "One street alone falls short."
+            },
+            "q2": {
+              "before": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "One street alone falls short."
+            }
+          },
+          "reference": null
+        },
+        "either": {
+          "reviewer": "synthetic_panel",
+          "rationale": "Read each street as independently sufficient.",
+          "answers": {
+            "q1": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "A single busy street suffices."
+            },
+            "q2": {
+              "before": {
+                "support": "yes",
+                "reasons": [
+                  [
+                    "f1"
+                  ]
+                ],
+                "direct": null,
+                "missing": []
+              },
+              "after": {
+                "support": "no",
+                "reasons": null,
+                "direct": null,
+                "missing": []
+              },
+              "rationale": "A single busy street suffices."
+            }
+          },
+          "reference": null
+        }
+      }
+    }
+  },
+  "protocol": "contrast_benchmark_v1",
+  "revision": "905fae2cfc04b7faefc2b27f4e1e8410a57b258aa9bc10dfa04656b65e798fd6"
+}

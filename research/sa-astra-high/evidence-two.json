@@ -1,0 +1,1343 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "as_of": "2026-12-29",
+  "prompt_sha256": "eb63470b4f0ebd86b906df62ae772397e9a1866c35272e8052d0718d33859930",
+  "response": {
+    "I": {
+      "evidence": {
+        "research": {
+          "sources": [
+            "automation",
+            "judgment"
+          ],
+          "stance": "supports",
+          "note": "AI already led much of the sampled research under human management and performed well on defined technical tasks. That lends credibility to the 2027 possibility, although independent judgment across a whole job remains uncertain."
+        },
+        "experts": {
+          "sources": [
+            "judgment"
+          ],
+          "stance": "insufficient",
+          "note": "Strong performance on selected coding and optimization problems coexists with weaker judgment when feedback is scarce. The comparisons do not establish likely superiority to the best experts across a field."
+        },
+        "agent": {
+          "sources": [
+            "automation"
+          ],
+          "stance": "supports",
+          "note": "At Anthropic, AI took at least the lead under human management in 51% of the work sampled in the index. Leading work under supervision already resembles the coworker role the forecast describes."
+        }
+      },
+      "assessments": {
+        "byDeadline": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "open",
+          "reason": "The expected worker role and rapid early improvements bear on the forecast, but neither dates the remaining work. Whether those early gains predict the pace of harder improvements is uncertain."
+        },
+        "forecast": {
+          "relevance": "pass",
+          "sufficiency": "open",
+          "warrant": "pass",
+          "reason": "Combining expertise and the ability to act on tasks is a reasonable way to assess occupational plausibility. It is unclear whether the expertise would cover AI research and coincide with reliable agency in the same model by 2027."
+        }
+      }
+    },
+    "II": {
+      "evidence": {
+        "automate": {
+          "sources": [
+            "automation",
+            "judgment"
+          ],
+          "stance": "insufficient",
+          "note": "Individual tasks ran autonomously, but routine full autonomy covered none of 542 workstreams, and difficult judgment remained uneven. That leaves the feasibility of automating research end to end unresolved."
+        },
+        "decade": {
+          "sources": [
+            "pace",
+            "metr_pace",
+            "automation"
+          ],
+          "stance": "insufficient",
+          "note": "The roughly twofold estimates share a lab and capability index, with uncertain attribution. A separate ninefold rise in work units per person does not measure algorithmic gains under full automation."
+        },
+        "five": {
+          "sources": [
+            "pace",
+            "experiments"
+          ],
+          "stance": "insufficient",
+          "note": "Neither the capability index nor the experiment count translates into a factor of 100,000 in effective compute from algorithms in one year. The size of any gain under automation remains open."
+        },
+        "byStages": {
+          "sources": [
+            "automation",
+            "pace"
+          ],
+          "stance": "insufficient",
+          "note": "Supervised research leadership fits the early stage. The observations give little basis for timing full automation, a tenfold acceleration by 2028 or superintelligence by decade’s end."
+        }
+      },
+      "assessments": {
+        "compress": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "open",
+          "reason": "Greater effort, specialized advantages and feedback all favor faster discovery, but they supply no estimate of the bottlenecks left after automation. How strongly extra effort translates into validated progress is uncertain."
+        },
+        "computeRoute": {
+          "relevance": "pass",
+          "sufficiency": "pass",
+          "warrant": "pass",
+          "reason": "The premise already grants the plausibility of a tenfold rate of algorithmic progress. At that rate over a year, ten baseline years of progress follow by conversion of units."
+        },
+        "estimate": {
+          "relevance": "pass",
+          "sufficiency": "pass",
+          "warrant": "pass",
+          "reason": "Ten baseline years at roughly half an order of magnitude per year give about five orders, with further gains possible from improvements in how models are used. This supports the stated possibility if the compressed decade resembles the historical one."
+        }
+      }
+    },
+    "IIIa": {
+      "evidence": {
+        "stateLoad": {
+          "sources": [
+            "power"
+          ],
+          "stance": "supports",
+          "note": "A continuous draw of 10 GW for 8,760 hours yields 87,600 GWh, equal to 87.6 TWh."
+        },
+        "states": {
+          "sources": [
+            "oregon",
+            "washington"
+          ],
+          "stance": "contradicts",
+          "note": "The cited profiles give Oregon 46.7 TWh and Washington 92.3 TWh annually. Washington agrees after rounding, but the Oregon figure of 27 TWh is materially wrong."
+        },
+        "nearRevenue": {
+          "sources": [
+            "revenue"
+          ],
+          "stance": "insufficient",
+          "note": "The June 2025 disclosure puts recurring revenue near the predicted amount without establishing when a comparable run rate was reached. It also leaves the assumed doubling trend over the forecast interval uncertain."
+        },
+        "nextCluster": {
+          "sources": [
+            "infrastructure",
+            "power",
+            "washington"
+          ],
+          "stance": "insufficient",
+          "note": "A constant 10 GW would consume nearly the historical Washington total. Capacity secured across multiple sites leaves the scale and cost of a single training cluster by 2028, including the space station comparison, unresolved."
+        }
+      },
+      "assessments": {
+        "compareStates": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "pass",
+          "reason": "Comparing annual electricity use over the same duration legitimately illustrates the scale of the assumed load. The premises supply neither a buildout trajectory to 2028 nor a space station cost benchmark."
+        }
+      }
+    },
+    "IIIb": {
+      "evidence": {
+        "stateHelp": {
+          "sources": [
+            "security"
+          ],
+          "stance": "insufficient",
+          "note": "RAND identifies serious theft risks at differing threat levels. It does not establish that private defenses alone cannot reduce the specified state threat to a single-digit probability."
+        }
+      },
+      "assessments": {}
+    },
+    "IIIc": {
+      "evidence": {
+        "unsolved": {
+          "sources": [
+            "control"
+          ],
+          "stance": "supports",
+          "note": "Documented safeguard failures and limits on real-world validation support treating reliable control of much more capable systems as unresolved. The report tests present safeguards and cannot settle whether future control is possible."
+        }
+      },
+      "assessments": {}
+    },
+    "IV": {
+      "evidence": {
+        "project_by_28": {
+          "sources": [
+            "genesis",
+            "memorandum"
+          ],
+          "stance": "insufficient",
+          "note": "Genesis targets scientific discovery, and the memorandum directs national security adoption and coordination. Neither specifies a federal AGI development project, and the 2027–28 window is still ahead."
+        },
+        "state_steps_in": {
+          "sources": [
+            "memorandum",
+            "genesis"
+          ],
+          "stance": "insufficient",
+          "note": "Federal partnerships and directives show national security involvement in AI. They leave open how extensively security agencies will participate in the race to develop AGI."
+        }
+      },
+      "assessments": {
+        "forecast_date": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "open",
+          "reason": "Alarm in 2026–27, a sudden mobilization and a single plausible response point toward a project. The lag between alarm and launch is unspecified, and the applicability of earlier crisis timelines is uncertain."
+        },
+        "dated_prediction": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "fail",
+          "reason": "A government AGI project bears on institutional involvement. Its existence alone cannot establish national security primacy over subsequent superintelligence, since civilian and private efforts could still dominate."
+        }
+      }
+    },
+    "series": {
+      "evidence": {
+        "super": {
+          "sources": [
+            "pace",
+            "judgment"
+          ],
+          "stance": "insufficient",
+          "note": "Faster progress on one capability index and mixed expert judgment results give no calibrated arrival date for superintelligence. The decade has yet to end."
+        },
+        "projectNeed": {
+          "sources": [
+            "security",
+            "control",
+            "memorandum"
+          ],
+          "stance": "insufficient",
+          "note": "The evidence gives reasons to protect model weights, layer safeguards and coordinate with government. It offers no comparison that rules out every alternative to the proposed project."
+        }
+      },
+      "assessments": {
+        "multiplyEffort": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "open",
+          "reason": "Copy counts and operating speed bear on research capacity, but they do not quantify the time needed for a decade of discoveries. Returns to parallel work depend on shared experimental resources and sequential dependencies."
+        },
+        "fastRoute": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "fail",
+          "reason": "Early research capability followed by a rapid transition would fit the deadline. Two plausible stages cannot by themselves justify a categorical prediction that both will occur in time."
+        },
+        "gradualRoute": {
+          "relevance": "pass",
+          "sufficiency": "fail",
+          "warrant": "fail",
+          "reason": "The staged scenario explicitly reaches the target by decade’s end. Describing one possible path gives no basis for upgrading its outcome to a definite forecast."
+        },
+        "timing": {
+          "relevance": "pass",
+          "sufficiency": "pass",
+          "warrant": "pass",
+          "reason": "If the project is inevitable, the years needed to secure it, train officials and integrate teams give a concrete reason to prefer an earlier start. The conclusion expresses a conditional preference."
+        },
+        "prepareNow": {
+          "relevance": "pass",
+          "sufficiency": "open",
+          "warrant": "pass",
+          "reason": "An imminent high-stakes outcome, a leadership goal and a need for layered protection give sound reasons for advance preparation. The premises leave allied participation implicit and do not clearly establish the inevitability required by the timing preference."
+        }
+      }
+    }
+  },
+  "checks": {
+    "I": {
+      "binding": "current",
+      "conflict_or_ambiguity": [],
+      "thesis": "supported",
+      "evidence": {
+        "research": "supported",
+        "experts": "insufficient",
+        "agent": "supported"
+      },
+      "claims": {
+        "research": "supported",
+        "experts": "unsupported",
+        "agent": "supported"
+      },
+      "steps": {
+        "byDeadline": "rejected",
+        "forecast": "open"
+      },
+      "receipt": {
+        "version": 1,
+        "dependencies": {
+          "finding:ev_research": {
+            "record": "ca11e25b36b0d8af9678c4d6bdbff85fc7201174b4cccee73228dd1bcc7b573d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:research": "2120d521bae670afbbede5dbb45ee119035640781042173a9864f983984b01fb",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5"
+          },
+          "finding:ev_experts": {
+            "record": "703217714f63931e5924094711553023e51394d61ed99cdc9ad48436fefbf7a6",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:experts": "5e9e76fd6eb48ec420059effb2d6eab0f2dcfe4a327696f969c4750b42f391c1",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5"
+          },
+          "finding:ev_agent": {
+            "record": "1af6ef2c0a231e57898f25e4745daa47e27f4ec1cfab5e7748652b5deda65665",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:agent": "66b2bfa26ad30ab3bbf10c0d8b4acdc9c4452f5cac5969c7e389e9c4ca52134e",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5"
+          },
+          "assessment:byDeadline": {
+            "record": "9e95780d098fbaaee6b7a97beaf5b1409ca5f2a103c93a0cc8d9e099fc0a4f9d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "step:byDeadline": "d2599c763faecc7874397fad1321e3439eae5cc5c1138f641510c7184ac25ca8",
+            "claim:worker": "d2f96619b42ae068ec3b1fcf311828d4fd9201b5985c4f16dbd7a7f31175cc88",
+            "claim:pace": "58fac24708365ef0c936019074980b6f8bee06a4d4a57d0058e524daf5cda741",
+            "claim:agent": "66b2bfa26ad30ab3bbf10c0d8b4acdc9c4452f5cac5969c7e389e9c4ca52134e",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:agent": "7649b444a37e5ea51af536af65bdde29d549803a064bdd0707db6a00c9285673"
+          },
+          "assessment:forecast": {
+            "record": "b3dffccee10037d26a074985a4381afd7187b35dc0ce47d7f72dc9d77d9d03b4",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "step:forecast": "1863ca3c346a48d6e376bfa562761c315308bcf4ad193837a8a53d8e943a94e8",
+            "claim:experts": "5e9e76fd6eb48ec420059effb2d6eab0f2dcfe4a327696f969c4750b42f391c1",
+            "claim:agent": "66b2bfa26ad30ab3bbf10c0d8b4acdc9c4452f5cac5969c7e389e9c4ca52134e",
+            "claim:research": "2120d521bae670afbbede5dbb45ee119035640781042173a9864f983984b01fb",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:research": "5f8368d643022c015855422d0a88d1968b456809d58389653f8fc970701b8870"
+          },
+          "objection:patchy": {
+            "record": "4b756cf2c3602ec89b9ffba96955bbfdc3043434ee1d91f49d0510c9b80ee34a",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:patchy": "4b756cf2c3602ec89b9ffba96955bbfdc3043434ee1d91f49d0510c9b80ee34a",
+            "claim:doubt": "1b928d1222f381da4cbc48db8d601efb76e090500e1e60181d28cffb25e5e359",
+            "step:assess": "add240eac8df962e064a47242200c806d4485b42146f6d5258f1ddca3015a5fe",
+            "claim:exams": "c795cd4a155a2267cbea13f1b77ecc51aaecc66a64bd7e6a89c442ccb5b0b80c",
+            "claim:coding": "00978c43b600095a773ec322fa3b3e2f4e9b30fa98efda563b673a05105fdbaa",
+            "claim:school": "6682c23c204f084756d90488e39f3a0fe916a04b8410aef9c85771fc5f5d4055",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:school": "cf9d76d8bb7eab264907d4d299e7597e11ce6cbb3f9c7649c0b2466ad2bd8260"
+          },
+          "objection:constraintReply": {
+            "record": "acd33b94f773dc5ba5d2a559faa7335222b2667ae49da7b0a9f6ae3a8744b13b",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:constraintReply": "acd33b94f773dc5ba5d2a559faa7335222b2667ae49da7b0a9f6ae3a8744b13b",
+            "claim:latent": "728457955887170bdd60b823dce8819c37c4e4ff7cbbabaf37674aeddf814138",
+            "step:assessGap": "f1739cf264627beae4cd1b6e44c0d0c313869edc0856b2b4b8ff82572665f0b1",
+            "claim:uneven": "296ce366ba750fa2c838bfcc062d1867bdb8eb7d3523d76591507b57e813ae6d",
+            "claim:doubt": "1b928d1222f381da4cbc48db8d601efb76e090500e1e60181d28cffb25e5e359",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:doubt": "8aabb76406818ed9d31c54b5bfc49dc114b534721f70db9fe2cfa7f25a65128a"
+          },
+          "objection:trendRisk": {
+            "record": "8a5eb83101b6f1f7d53c9e8bccdfe0e0fc80a88ee254088c149f0d7a16d527d6",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:trendRisk": "8a5eb83101b6f1f7d53c9e8bccdfe0e0fc80a88ee254088c149f0d7a16d527d6",
+            "claim:break": "f45f8d310336d3441da66a2bb3d0e1b59b0fdfaa35caf0e51818d57e9c054dab",
+            "step:compare": "8087d71f0b6217ff1ebf11eda4dc5556625cdc9e1adb45c6a66f46834ede18ee",
+            "claim:past": "1cf5c69aae4bebf3fa5b1322718a7c6ee7df1df662f68e66a4121bb9f518987c",
+            "claim:future": "fad8666dad8cbfd1f4402edf2c5b6a3b545fe069f9d439e2c7cdc64a4028e7e0",
+            "claim:progress": "bbdc8d747eb89c64fc6f40994ed9e23af58ba31b4926cdeaf3e42b1ca0cc3fda",
+            "claim:regular": "739cafc8c5daf2e6de3a5be571b430cb5f4185b5d60bf46f676cc5af9bf10006",
+            "claim:jump": "60e9cdb1405945d539cdfc7ced2f223d191c08801734d5a6a4e775726bc15d2d",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:jump": "0c41a29d18e6b83755e54bb36471b6bb2f0b85527e079d297f9597b25aa368e7"
+          },
+          "objection:pipeline": {
+            "record": "0bc2d74f620fddab6a61b54813284ac180f41aed564cbe65cd5f3e7f8fbe7eba",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:pipeline": "0bc2d74f620fddab6a61b54813284ac180f41aed564cbe65cd5f3e7f8fbe7eba",
+            "claim:newCompute": "9a718f80fde5db83c9952acd27cb7e54c305f70d5a642732ff2ea6c0d111fe9d",
+            "step:quietInference": "2d81c84b72817755ff19a4130817f4d411f7e4b9472967170b2ab3f7c8f79bf8",
+            "claim:quiet": "ff60ab84cc948f91b0ab6747715e5b0921759338b3fd689f2a0228824186a5ac",
+            "claim:break": "f45f8d310336d3441da66a2bb3d0e1b59b0fdfaa35caf0e51818d57e9c054dab",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:break": "1ab79ed46313660d87d4b65652b0e49b479a92ba4a80b48885096329a3d06a83"
+          },
+          "objection:priceReply": {
+            "record": "aaa9e001b008d365d1dd4078dab5d84e011d8a28b9e3dab887209a751dc4dbab",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:priceReply": "aaa9e001b008d365d1dd4078dab5d84e011d8a28b9e3dab887209a751dc4dbab",
+            "claim:cheaper": "388265f138ebb27b7b6c9f9c50ae7b3d896aff60f7f37c94ada8666a86813e9e",
+            "step:quietInference": "2d81c84b72817755ff19a4130817f4d411f7e4b9472967170b2ab3f7c8f79bf8",
+            "claim:quiet": "ff60ab84cc948f91b0ab6747715e5b0921759338b3fd689f2a0228824186a5ac",
+            "claim:break": "f45f8d310336d3441da66a2bb3d0e1b59b0fdfaa35caf0e51818d57e9c054dab",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:break": "1ab79ed46313660d87d4b65652b0e49b479a92ba4a80b48885096329a3d06a83"
+          },
+          "objection:proxyLimit": {
+            "record": "e445b8a89daf1b538fc633ddd10ada3a3cfbd902bf2bb1144006d7b993953b5d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:proxyLimit": "e445b8a89daf1b538fc633ddd10ada3a3cfbd902bf2bb1144006d7b993953b5d",
+            "claim:divergence": "f48d931cba45707c252e4bcba368d4b9d1b18067726f0f3fc82183b1f889bcbb",
+            "step:inferTraining": "6351087d92fffa9ae4967bd196fdb5c43bbbb676830bdf60379a8fa9962b315f",
+            "claim:samePrice": "9d59f4859a9af562e9c800260ff44dfd1e90dc9b5cdad613212d294f39110784",
+            "claim:parameterRate": "e664a130fd15abe532a333924d3238687e9a6288326f46dc468d7698ed5a9c0a",
+            "claim:parameterCost": "33672e5a1e621c6522ac316e805e91fce7193b0993aae1912fd6a59a5dc955c9",
+            "claim:priceEstimate": "e412d857e2f7b717caf4ed250a3a870f555970eb8faaaf186b92ad472666fc79",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:priceEstimate": "2f99ae6494d31d8ec147b009f89cc02a65d302a4f79b3a76b2ecb4f0306a0f8c"
+          },
+          "objection:proxyCaution": {
+            "record": "0a5ffba889a4af040b2debaf5be93b5335037da10a06107c98dd5f40ce89553d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:proxyCaution": "0a5ffba889a4af040b2debaf5be93b5335037da10a06107c98dd5f40ce89553d",
+            "claim:divergence": "f48d931cba45707c252e4bcba368d4b9d1b18067726f0f3fc82183b1f889bcbb",
+            "step:recentRate": "5c3abeb39ca62dac568ff2aacecd020fb5a33c22c5330f823615fdf52b739f05",
+            "claim:pastEfficiency": "d06da72ab5d3665e0c7310233cc09779deb3db9909f4c2fe81da44ac05a1ee82",
+            "claim:cheaper": "388265f138ebb27b7b6c9f9c50ae7b3d896aff60f7f37c94ada8666a86813e9e",
+            "claim:effort": "aec327309e687c176c665b17884aa76edfdc7e2e467ef5b24449191489c4bece",
+            "claim:centralRate": "2d4360e71e1ed026b6326712a9a0410ab0cf598797c4f269753139538472b6b4",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:centralRate": "7f97079354e14072ad85e21d69ffc6440eab5690900f7e2321dde1799c15e751"
+          },
+          "objection:dataLimit": {
+            "record": "da04bc64bfefd5c2be2d4b1e470bfd810072da7ecee582d5bc72f3a86d30b228",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:dataLimit": "da04bc64bfefd5c2be2d4b1e470bfd810072da7ecee582d5bc72f3a86d30b228",
+            "claim:risk": "4943fe949b07dcff50c8b331d7db943c36abd5e10ea0a51ba3061207bd0e2c26",
+            "step:compare": "8087d71f0b6217ff1ebf11eda4dc5556625cdc9e1adb45c6a66f46834ede18ee",
+            "claim:past": "1cf5c69aae4bebf3fa5b1322718a7c6ee7df1df662f68e66a4121bb9f518987c",
+            "claim:future": "fad8666dad8cbfd1f4402edf2c5b6a3b545fe069f9d439e2c7cdc64a4028e7e0",
+            "claim:progress": "bbdc8d747eb89c64fc6f40994ed9e23af58ba31b4926cdeaf3e42b1ca0cc3fda",
+            "claim:regular": "739cafc8c5daf2e6de3a5be571b430cb5f4185b5d60bf46f676cc5af9bf10006",
+            "claim:jump": "60e9cdb1405945d539cdfc7ced2f223d191c08801734d5a6a4e775726bc15d2d",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:jump": "0c41a29d18e6b83755e54bb36471b6bb2f0b85527e079d297f9597b25aa368e7"
+          },
+          "objection:solveLimit": {
+            "record": "0b3dcc1573924f463522769d37d77d5f084bb6bf0cc61c245797d5f76ffb48f1",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:solveLimit": "0b3dcc1573924f463522769d37d77d5f084bb6bf0cc61c245797d5f76ffb48f1",
+            "claim:solution": "d7b8a1ba8a49f1730fb6bbf0756ab8cdaab2a676476f9dd68b1c82364663b17b",
+            "step:stall": "1bbf91e51ff500e8d1dc8f51fe405dc4a1906a53443542e8873ef3fda8ddb0e9",
+            "claim:scarcity": "8b3951d9cb1a8d46a4add6fa41ee6f096a93adfa49fc75e43ba7898dce8c97e6",
+            "claim:risk": "4943fe949b07dcff50c8b331d7db943c36abd5e10ea0a51ba3061207bd0e2c26",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:risk": "0d1b2b5d80429c0c47800dd161e760f594bcb347f68421831c5c7d415cb20781"
+          },
+          "objection:agencyLimit": {
+            "record": "30195c29dd432c66afaa7afd26b42b85543fe0362b3422d08917e12f68483232",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:agencyLimit": "30195c29dd432c66afaa7afd26b42b85543fe0362b3422d08917e12f68483232",
+            "claim:chatOnly": "f3303da54c6bae8b2298a1ebc02deb425ae8e6adf253bff7ed19375fe665151c",
+            "step:byDeadline": "d2599c763faecc7874397fad1321e3439eae5cc5c1138f641510c7184ac25ca8",
+            "claim:worker": "d2f96619b42ae068ec3b1fcf311828d4fd9201b5985c4f16dbd7a7f31175cc88",
+            "claim:pace": "58fac24708365ef0c936019074980b6f8bee06a4d4a57d0058e524daf5cda741",
+            "claim:agent": "66b2bfa26ad30ab3bbf10c0d8b4acdc9c4452f5cac5969c7e389e9c4ca52134e",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:agent": "7649b444a37e5ea51af536af65bdde29d549803a064bdd0707db6a00c9285673"
+          },
+          "objection:trainingReply": {
+            "record": "6231fccfeb76899cc0bb4249fadc45b0900759e9e577bfee10b88a78a1a72d9c",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:trainingReply": "6231fccfeb76899cc0bb4249fadc45b0900759e9e577bfee10b88a78a1a72d9c",
+            "claim:loops": "8d3e0165efab7cf66f8b47a7397be049bb563849d09dff23c3948e99a21332b2",
+            "step:horizon": "2bbf640c3909d4623d5ad2c2bd4de1b2bc44b9d0a4d3bccb75eea7afe3463ac4",
+            "claim:stuck": "183541f514a9227a66b5cd308ab41223ba4f185eb63e1e3ce8d6d4e3a0216194",
+            "claim:longTasks": "6e9972b15ce425a7d4be18ddedba18b580fd3c9387fb29969f5bcde10449dd91",
+            "claim:chatOnly": "f3303da54c6bae8b2298a1ebc02deb425ae8e6adf253bff7ed19375fe665151c",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:chatOnly": "10cde8299b4607464eb90a20a23b306132e0ef1dfb5dc952d28996ffdc4037f9"
+          },
+          "objection:timingDoubt": {
+            "record": "9dc2847fb41a5809c32f9266cee801299668907b9e0b6c615acc8e2579bdbe1f",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:timingDoubt": "9dc2847fb41a5809c32f9266cee801299668907b9e0b6c615acc8e2579bdbe1f",
+            "claim:skeptic": "6e1db9c97da071a56dcaa8ed0bf86bff2807fa14661889701e08c2c413df3c9f",
+            "step:forecast": "1863ca3c346a48d6e376bfa562761c315308bcf4ad193837a8a53d8e943a94e8",
+            "claim:experts": "5e9e76fd6eb48ec420059effb2d6eab0f2dcfe4a327696f969c4750b42f391c1",
+            "claim:agent": "66b2bfa26ad30ab3bbf10c0d8b4acdc9c4452f5cac5969c7e389e9c4ca52134e",
+            "claim:research": "2120d521bae670afbbede5dbb45ee119035640781042173a9864f983984b01fb",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:research": "5f8368d643022c015855422d0a88d1968b456809d58389653f8fc970701b8870"
+          },
+          "objection:timingReply": {
+            "record": "59417e232df839b8c8a24f62a97e36b1b7d97712e2d830e88af8ab36a5098a8d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:timingReply": "59417e232df839b8c8a24f62a97e36b1b7d97712e2d830e88af8ab36a5098a8d",
+            "claim:modal": "7637a70bb9af2524f99260ca9fbf3f60c7d80767499a598ee995f53ff0d979ff",
+            "claim:skeptic": "6e1db9c97da071a56dcaa8ed0bf86bff2807fa14661889701e08c2c413df3c9f",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "9e54b7ec0bfa47799a3600201ce944dfe4e5115cd1f1733d9fb75c49e987c6e5",
+            "target:skeptic": "1bb8bc4585473aa04e4ae6b922a7ae4ba98244c6565c27b03dea669f4b87f7ce"
+          }
+        },
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    "II": {
+      "binding": "unbound",
+      "conflict_or_ambiguity": [
+        "noCeiling",
+        "absurd"
+      ],
+      "thesis": "unsupported",
+      "evidence": {
+        "automate": "insufficient",
+        "decade": "insufficient",
+        "five": "insufficient",
+        "byStages": "insufficient"
+      },
+      "claims": {
+        "automate": "unsupported",
+        "decade": "unsupported",
+        "five": "unsupported",
+        "byStages": "unsupported"
+      },
+      "steps": {
+        "compress": "rejected",
+        "computeRoute": "approved",
+        "estimate": "approved"
+      },
+      "receipt": null
+    },
+    "IIIa": {
+      "binding": "current",
+      "conflict_or_ambiguity": [],
+      "thesis": "unsupported",
+      "evidence": {
+        "stateLoad": "supported",
+        "states": "contradicted",
+        "nearRevenue": "insufficient",
+        "nextCluster": "insufficient"
+      },
+      "claims": {
+        "stateLoad": "supported",
+        "states": "contradicted",
+        "nearRevenue": "unsupported",
+        "nextCluster": "unsupported"
+      },
+      "steps": {
+        "compareStates": "rejected"
+      },
+      "receipt": {
+        "version": 1,
+        "dependencies": {
+          "finding:ev_stateLoad": {
+            "record": "736a8d5f24403b9c1f868f0588d6e9cff261c4ab62e02cf84d8c06c917e03452",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:stateLoad": "04215c1dc8dd796577e3ed4cf751a1eacafba1dcd38d7d445376189c52036901",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a"
+          },
+          "finding:ev_states": {
+            "record": "6a7feff8f3acf40c3a58ce20abee9ba0d28c49ea87da8dd527e0c3365769e629",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:states": "82f625f485d620d97b431ce43fc1262b311d468c9a88676a6d6ade2c895d29db",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a"
+          },
+          "finding:ev_nearRevenue": {
+            "record": "3f010fad984c09722dcf9bac338886e9b4d28efe9a2bb47085947f4ebc3ecb81",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:nearRevenue": "61032944907a5321f4088b01b7a1f438214f1bd6ea9e7faf0a18e88b5df9e358",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a"
+          },
+          "finding:ev_nextCluster": {
+            "record": "826bba84efc223e0ec57c01169c8ad9c1bea2f7fab1faf863dd3ae41a11cbf22",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:nextCluster": "f05dc2488cff760add4ea32b3188109e3834e12e88a22dac8dd79b4d3d3dde4c",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a"
+          },
+          "assessment:compareStates": {
+            "record": "b60d83914801fac6f2c71d0e64d135e6e786c5b049275c01ec21716c8c9d3d96",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "step:compareStates": "f1f96ed23e55a882fe72cc151611fc2aa8ce85178c275c885566d28347273352",
+            "claim:sizes": "aa7d6327c0ede9f71631a31ab4c00a73e68f5d0f208b6345d1d6a096757e483b",
+            "claim:stateLoad": "04215c1dc8dd796577e3ed4cf751a1eacafba1dcd38d7d445376189c52036901",
+            "claim:states": "82f625f485d620d97b431ce43fc1262b311d468c9a88676a6d6ade2c895d29db",
+            "claim:nextCluster": "f05dc2488cff760add4ea32b3188109e3834e12e88a22dac8dd79b4d3d3dde4c",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:nextCluster": "aa1a7aef3e0c4e9a52bad11c2113c232d5b8d755a7fcfcbd83a7a71bbecb2cad"
+          },
+          "objection:costScope": {
+            "record": "9a4425b79dfb57b2107b9ed9352d26a737ad934f50dddd9f74c491b56da6df47",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:costScope": "9a4425b79dfb57b2107b9ed9352d26a737ad934f50dddd9f74c491b56da6df47",
+            "claim:buildCost": "9663d10ce145b8e2ec6ac64adc9ed42f92da6199474541d0db0e14b9146d0877",
+            "step:useRent": "516b09e75e4b5b42d46ef6c1bee5b5d613e6c926dd3ded5b8f0d2558aa327018",
+            "claim:rent": "24b2400e26447df0d301908242919bc8fe7d3d403bbc9e4ede686153d4065346",
+            "claim:shortBase": "7e33dc9dd4ad9852dccc1460de5fa408cfb025a1c20b353f614ae6eed40f86c5",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:shortBase": "e58788bcf4e34b48617742329a967c46205f4a63423df4e43497513e1c4e2423"
+          },
+          "objection:cheaperBase": {
+            "record": "ab13451aa3f9e0b2e88e7dba5e98485a99af81087d789c8cf1ef69c7b1ae6a82",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:cheaperBase": "ab13451aa3f9e0b2e88e7dba5e98485a99af81087d789c8cf1ef69c7b1ae6a82",
+            "claim:shortBase": "7e33dc9dd4ad9852dccc1460de5fa408cfb025a1c20b353f614ae6eed40f86c5",
+            "step:priceScale": "6a120cf7d986901a666ff074cef7dee4054414b87a293b229d5b1a0dfcadd603",
+            "claim:baseCost": "89be08e580e57388a360726d16416bd4748537fff60a3ced976f5a21614049b7",
+            "claim:deflator": "044e6d7200790f5c055e7811a87a8b7468693e371e5d450193ea1922033ed8b9",
+            "claim:capitalModel": "2d988990e4b1355d0637d659c9d2cbf3c7b8155b29a416c429ca79c71305558d",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:capitalModel": "b0af557e17527ba6343bc988c6c46ff9ca820c5a9c6c70ddf7cd1c0b39a1a305"
+          },
+          "objection:optimize": {
+            "record": "7ea78b57589a7e34473934f0c60076b2d47a939d2e4ffaa4967c4f4006343b5a",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:optimize": "7ea78b57589a7e34473934f0c60076b2d47a939d2e4ffaa4967c4f4006343b5a",
+            "claim:savings": "ffec959afea99f372a61ea68359dd34267007561f339110044480bb26d3165e3",
+            "step:budget": "9f319eb690d0f3a26118fa63a8e715687bf31a037d2d47fb19a87d7f856b82f3",
+            "claim:watts": "396a46e0ddaee4ce4ef9840cc931c67b45ffa8804a935b38247fbd6cb57f2336",
+            "claim:wattLimit": "237b769f47c02500dfffdb8e440e9a95d23a8df0e2bb53aa4abfe7a425fa6ddc",
+            "claim:density": "76c89736b3009d4f066b3970c96c8c3c67703683bad9038ed265cc1853a59c4e",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:density": "def322bcdaaad80a326e5ee24d0c12ab5f9f0292e89945d23dc0392c59c97193"
+          },
+          "objection:remainingLoad": {
+            "record": "c692e4fccb9ace486801a9ac0e83d88408e07e5017976bfda099f4677548d9df",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:remainingLoad": "c692e4fccb9ace486801a9ac0e83d88408e07e5017976bfda099f4677548d9df",
+            "claim:nonChip": "35299fe31da99430b287c9ff3dfb7a03b0b380eb97db213d4384020c674896de",
+            "step:chipSavings": "e454eb7c7879cd94c872e52f7cdd3f33a11a9bab190245678c21a59a77d6820e",
+            "claim:redesign": "4ff618d4e3051a75790d92600b483a4194da530c354686b5bd76061a32bcca8d",
+            "claim:savings": "ffec959afea99f372a61ea68359dd34267007561f339110044480bb26d3165e3",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:savings": "93468e9eac0d23f79043461abbff0482a98dc41de5917d6e5d6fdd964a0a7128"
+          },
+          "objection:beyondAGI": {
+            "record": "6fe0da77a4acfca90322d86959044ff8b33e34e1d152a7d67d295df3df8c0b3f",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:beyondAGI": "6fe0da77a4acfca90322d86959044ff8b33e34e1d152a7d67d295df3df8c0b3f",
+            "claim:computeEdge": "8719d76a2e75ff31b2f10e89a82c21258d3951bc71b4bda36149e228d91d9687",
+            "step:earlyAGI": "58741c9442d34317a69c4ce8e0697e0d4e8410cb34599fab686f104c29735a34",
+            "claim:enough": "9b649041688940d19c02d37a9b6e2ac952eee337dc2c09ed1369b4c5359f488e",
+            "claim:stop": "6f1d5c2b28b95964adffefd64f840be53ef374dd4cbb66416a0c8e4c5561bbb6",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:stop": "6f2be2fe58ca2ba48e809c9588269fb710ce2535ba22acafb1123cdbb7421a02"
+          },
+          "objection:furtherTraining": {
+            "record": "d88bdd42bea15f6d650ccb844bb867d2f4656e39a999f7d52014b00bed529889",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:furtherTraining": "d88bdd42bea15f6d650ccb844bb867d2f4656e39a999f7d52014b00bed529889",
+            "claim:furtherUse": "cabeeb3000921a895b78c15912c12b79193f7b161d5f4921e9d681a7bed45c85",
+            "step:earlyAGI": "58741c9442d34317a69c4ce8e0697e0d4e8410cb34599fab686f104c29735a34",
+            "claim:enough": "9b649041688940d19c02d37a9b6e2ac952eee337dc2c09ed1369b4c5359f488e",
+            "claim:stop": "6f1d5c2b28b95964adffefd64f840be53ef374dd4cbb66416a0c8e4c5561bbb6",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:stop": "6f2be2fe58ca2ba48e809c9588269fb710ce2535ba22acafb1123cdbb7421a02"
+          },
+          "objection:plateau": {
+            "record": "c53efaf148fbfaaf2184d6c3af0c751081cf414d3907770a809ac12ef721bf6e",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:plateau": "c53efaf148fbfaaf2184d6c3af0c751081cf414d3907770a809ac12ef721bf6e",
+            "claim:stop": "6f1d5c2b28b95964adffefd64f840be53ef374dd4cbb66416a0c8e4c5561bbb6",
+            "step:extrapolate": "31e8472887cc05398408579544f99cd17262c2a6d9b7595d25f6dfb1f96b8f3a",
+            "claim:baseline": "d16f678c7db5a6c7588da4503678371d9b0ec191b07c7d2a1e6e69f2a3430c81",
+            "claim:pace": "a7b3b3e7a41d7cdf969e0304ec4f5581d2a67d5eed9c018dc1ee5162e9dab657",
+            "claim:trajectory": "e7d78850af32eef8b77f147136655ebffa8aa3c4ff2b31c820efc95122e23246",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:trajectory": "6cfa8340f51bd4fb2ae8122c93583349f7e0c238470aca6970982ff6bcdc3058"
+          },
+          "objection:diffusion": {
+            "record": "3e11ec5079c16480501dd23046b745a0087d21f05a1b967f751039c4e3c8cb6d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:diffusion": "3e11ec5079c16480501dd23046b745a0087d21f05a1b967f751039c4e3c8cb6d",
+            "claim:lag": "b52c1b66f9d5734088835a96ca6b3a8417e6f9ecddcabff11132a6ba2a773717",
+            "step:compound": "bcfb4c5ec14aa849358386456d8f8e10e2711e7d52311e7776dc45ba7aa77c61",
+            "claim:doubling": "7f470bd1bf9e1e7b15cecf5a54189caaf9369e5e4684d7c9564eac55981a689d",
+            "claim:nearRevenue": "61032944907a5321f4088b01b7a1f438214f1bd6ea9e7faf0a18e88b5df9e358",
+            "claim:projection": "6c396ca4b8b1d2624b631b3ee90588cc6ae78c264cf07a258c55aa94e38125d5",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:projection": "7d224da17f7bfed2501ef06eb5e2decc8b0e3ef419bbba90b0ddd41adca47669"
+          },
+          "objection:jump": {
+            "record": "f7817ac384d09ace7a82674f068c0944692d16c2bb0a10d779eb9289d27373d5",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:jump": "f7817ac384d09ace7a82674f068c0944692d16c2bb0a10d779eb9289d27373d5",
+            "claim:timing": "4c3f82546cb03e1765b7c9e2ce0bd017119152115f91bb60f65b0a6e95232247",
+            "step:earlySales": "36f4b9bd7b28f5734e245337efe1998cae801f669364d482d1acf5b751bcd679",
+            "claim:projection": "6c396ca4b8b1d2624b631b3ee90588cc6ae78c264cf07a258c55aa94e38125d5",
+            "claim:milestone": "d169581f3ff12b637c2f71d74af348ba32152278d2361d7ed2d5de8dcc43697b",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:milestone": "a87a851fe2afda68676ffc8fbeaf03bbc653dbc190bb28f96c6f6fa7b29b0dea"
+          },
+          "objection:splitSites": {
+            "record": "ec7809901fdbee7e6d3cdc33b77813ca9b36b82eade7e58f7ef4dbf4d17627a2",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:splitSites": "ec7809901fdbee7e6d3cdc33b77813ca9b36b82eade7e58f7ef4dbf4d17627a2",
+            "claim:distributed": "555bd76a4080651c0a266d172d7df670851f40e25ad5119641edf7ca6b0e59a5",
+            "step:singleSite": "8b1be107ac23b0e0c8587cadf6a6124cb4566da42f2b4e89eaa71fa080c6b08d",
+            "claim:nextCluster": "f05dc2488cff760add4ea32b3188109e3834e12e88a22dac8dd79b4d3d3dde4c",
+            "claim:locked": "0c4ddcd81d53ccf97e013eae14a76110f9d3d193dcf2f93fb3b37678f9db33b3",
+            "claim:infra": "60a4d91613a4b03cb9be448f6b61c694f386c9da53d7833b975f52e8fc3325d1",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:infra": "f855fc059ad81af7c5ac5348170c9932fe1d5d9079ccc2331fabe2500bbf4590"
+          },
+          "objection:gasReply": {
+            "record": "9180d47543a9b456e7d0e743889b7e816330abc1ecff506f69802029d3889788",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:gasReply": "9180d47543a9b456e7d0e743889b7e816330abc1ecff506f69802029d3889788",
+            "claim:usPower": "fd55113599d199f6d4e8b8c95f421ff4fe8c64f82a0ac56750a5c6871afb79bd",
+            "step:ordinaryPace": "e0be1c0c1d0b3adc436eb010b9f56b054599dca01c43c7132e92cf6a1bc83d23",
+            "claim:electricity": "6e0e44e72bb6ac821f8ba5d20a42aa8fe3a244fbdc32b993126b274410c73099",
+            "claim:need": "e5f361482ed3ca965ba2f8d66447865927fafc23f96e1fad4fdedc21ca773f69",
+            "claim:flat": "69fe5fb5074174b56214b0aa42c088f345a19a6dee86b703057f4e512e8a32f2",
+            "claim:doubt": "a904bd850b5a32d61bf65ba62e0971e73862c8d3d6794d31191e5f59c9ee0776",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:doubt": "8aabb76406818ed9d31c54b5bfc49dc114b534721f70db9fe2cfa7f25a65128a"
+          },
+          "objection:allocation": {
+            "record": "fe69b4096b1684bd5e7d58f3fb72506cdd63481834e1fd32d69ed56ca6f5c681",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:allocation": "fe69b4096b1684bd5e7d58f3fb72506cdd63481834e1fd32d69ed56ca6f5c681",
+            "claim:noDiversion": "d9d03734abc033f46758d4735d331263183ce53db1c9e1c39fc45ba35ceb8007",
+            "step:singleFab": "d13fbec3cd92197c12015dd73a503ccb0d6eb0e629830252831ec53db40e95b9",
+            "claim:almost": "20762537c82cab73e888091735b1d72548d46dbf14e5dd1b1b92ae73fc99cc34",
+            "claim:dedicate": "353f0fa2efe7b613338ce0654c38190ad1b10b877ecb6464a38e7518289690ca",
+            "claim:electricity": "6e0e44e72bb6ac821f8ba5d20a42aa8fe3a244fbdc32b993126b274410c73099",
+            "claim:chipRank": "0e7cc1f6d5e2584b5fa13e3d99f66c818561a35ef56d2ca0d850c534f63f7308",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:chipRank": "f5b34ad339026eac74cb5a9ea77e333dd1a6ae98a7d785a739f58740a88f689e"
+          },
+          "objection:specialParts": {
+            "record": "23b44b71b77d11143e0f55f39d2273e15e83713eb0962d848553ac0913af6432",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:specialParts": "23b44b71b77d11143e0f55f39d2273e15e83713eb0962d848553ac0913af6432",
+            "claim:fabBlock": "2720b0ee28f6b4f9d09b1e68e65dd661e3bcdf55f28cabe3fa60993b1569d4c0",
+            "step:financeFabs": "7133b167e9ff940b759f00de40e0e4a7b02ce837249ed199b58ec4eeaa17414a",
+            "claim:fabCost": "fe996afee21e1fdb1acabbe04074735b3be14fd176422fb89df147e12d2bdfdb",
+            "claim:worldTrend": "c5bdfbcdd7f95d253a5fdd695cd793cedd439f335598a6d9065f4fc47e66c937",
+            "claim:fabReady": "ace411b91f63374a1b87299d110320e007b12737221d30b1a461e04373f8deb0",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:fabReady": "3a76a99ada559ed0448f05b1e0c5145c67f47bada15815243c55e35b8a59bcd8"
+          },
+          "objection:packagingReply": {
+            "record": "52e4476527ad8030eb7b157d35ebfc388d33d3f10cc6ca6462cbd5b8c6849661",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:packagingReply": "52e4476527ad8030eb7b157d35ebfc388d33d3f10cc6ca6462cbd5b8c6849661",
+            "claim:workaround": "096cdb1d0d437707df626024999d6ab7927b427b4cfb189f3ec2d9f7be7074cc",
+            "step:persist": "15340a7c2d768b0cfbf166812f360629cc5d661c105029c28e06aae724ac7644",
+            "claim:bottleneck": "f569b9af116745ed9e9684221ab96f0ee176de94f34a83ea4b69f685c4d35432",
+            "claim:fabBlock": "2720b0ee28f6b4f9d09b1e68e65dd661e3bcdf55f28cabe3fa60993b1569d4c0",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:fabBlock": "bc6ce3c99669082b31bc0c4a8e6beb144a6b48ff86a74f48ef39e821570c3851"
+          },
+          "objection:hesitation": {
+            "record": "46c4facef08242a5ed67ba455dec0cb6557dc4b6e37362d96eebc6c24164ddce",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:hesitation": "46c4facef08242a5ed67ba455dec0cb6557dc4b6e37362d96eebc6c24164ddce",
+            "claim:tsmc": "7e3e633b0c1db7d59e5267634da967c34fd82b2cfd888abeae2d35ebadc80f0a",
+            "step:forecast": "b91bbf9cfe0427b9d50e2095192695b295b6fb8332444a0fff228cbc16bc04c8",
+            "claim:worldTrend": "c5bdfbcdd7f95d253a5fdd695cd793cedd439f335598a6d9065f4fc47e66c937",
+            "claim:upturn": "ffcc9aea755c53def4b472049986823863035ab12c4e7c964df95734030173ca",
+            "claim:validate": "c9f4c6328e37aabba4235aef8ea981ff31c89385b143450334d24e78d80a833a",
+            "claim:buildout": "93daa0cff63df831ed659756de398d76eb1832339ca6ff3e515a2aa0464d9e89",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "8c3170758ad3ea7f01aa75e3206123f7c90ef517b2f83884183f7bebebf67b6a",
+            "target:buildout": "0bedf1f699d4a1c63941d11b2cc4d430356556fd0cf8e73b3aa4172cbca3bb56"
+          },
+          "objection:impossible": {
+            "record": "cc0991db3d05b525b614bcddc02e7e89020fc85b75b4705a3d67498fd99fac8f",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:impossible": "cc0991db3d05b525b614bcddc02e7e89020fc85b75b4705a3d67498fd99fac8f",
+            "claim:doubt": "a904bd850b5a32d61bf65ba62e0971e73862c8d3d6794d31191e5f59c9ee0776",
+            "claim:possibleUS": "06e3b3af127481646440f114ff2dccfcd98cde3b825cb7fa594303a47acb8d5a",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "target:possibleUS": "6643df47200b87715ffe8ee162ae545fd8b6a45f96487cbe8d0a4c793d68a9d4"
+          }
+        },
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    "IIIb": {
+      "binding": "current",
+      "conflict_or_ambiguity": [],
+      "thesis": "unsupported",
+      "evidence": {
+        "stateHelp": "insufficient"
+      },
+      "claims": {
+        "stateHelp": "unsupported"
+      },
+      "steps": {},
+      "receipt": {
+        "version": 1,
+        "dependencies": {
+          "finding:ev_stateHelp": {
+            "record": "359fe8278a832eadae654340c9bcb8d453d9935412e7c2182df2900582bf3e21",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:stateHelp": "dbcd8e34cf98e5402531cacd646e6c27b1b35a6a76532f002a7a8c3294aba738",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71"
+          },
+          "objection:impossibility": {
+            "record": "1c94cabecf842af88df7ee667582a014f60b35b0d5007da4ad5b5f2ca91ec3fa",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:impossibility": "1c94cabecf842af88df7ee667582a014f60b35b0d5007da4ad5b5f2ca91ec3fa",
+            "claim:futile": "57ccc04dfeb23e8c2bb2af82bca4d6eadd00844c63a0b222b7cca4ef0f8252fa",
+            "step:stageResponse": "4176688ea0aa793cdb6288a1d08552817db9003eecb679fe3556a8f33ef4e007",
+            "claim:bothAssets": "af0ca3fd910982bfe72370de012cc48627101be8c2058eff16d7a568beef94f9",
+            "claim:offTrack": "dc62909a5cf58a3393a9c25595ff5bcffc10d2ceac499fdb99a6ad340d5381e9",
+            "claim:regularDefense": "45a38e43a2a4cb9cf2069ac2a7c6849efdacaa95c57abbb9260397ae0f138a3e",
+            "claim:fullForce": "07e132a6f2c55f2d3865b8695fcbf23cab4667977c5762c9df66de8a60b2afd4",
+            "claim:stateHelp": "dbcd8e34cf98e5402531cacd646e6c27b1b35a6a76532f002a7a8c3294aba738",
+            "claim:secureLabs": "d0eb246357e457abdf78ad1f8aff395d863669992b89470278eac644a60ad4fd",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:secureLabs": "1e6aefcd028be630b36f67bb1b73a4c7de15d04ab50b7c237f94f8015210b731"
+          },
+          "objection:timeToImprove": {
+            "record": "405fd1cecbe0fd5971937293f52a129955b6fe57a3740fabe928ac0ba3c0d007",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:timeToImprove": "405fd1cecbe0fd5971937293f52a129955b6fe57a3740fabe928ac0ba3c0d007",
+            "claim:noFatalism": "87046485346e50e18dcfd2b3d721fa167b11ab3f46c9c2108598e9eb069b7ed1",
+            "claim:futile": "57ccc04dfeb23e8c2bb2af82bca4d6eadd00844c63a0b222b7cca4ef0f8252fa",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:futile": "12475de5b67259cd5b62803a0c644a5b266466aa29216f29bc0e8303bb2110e0"
+          },
+          "objection:delaySecurity": {
+            "record": "e305d2823bb06b952803372bd32fe04c8bee035d7d8427a2997b5f389b42473d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:delaySecurity": "e305d2823bb06b952803372bd32fe04c8bee035d7d8427a2997b5f389b42473d",
+            "claim:wait": "a82a6dd6e26bc35b6177639f5478c8fd6055082297e46eb2ed24c1c55d6f8888",
+            "claim:bothAssets": "af0ca3fd910982bfe72370de012cc48627101be8c2058eff16d7a568beef94f9",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:bothAssets": "d3ec4257c3be4e57698a66d0a039db7854c02bf7d9493db096f73a1989c45fed"
+          },
+          "objection:algorithmsAlreadyMatter": {
+            "record": "9ff20a7baf6d7d32684e725a083bdf4ebd7a24f861b9f0ac14d2fed43a053183",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:algorithmsAlreadyMatter": "9ff20a7baf6d7d32684e725a083bdf4ebd7a24f861b9f0ac14d2fed43a053183",
+            "claim:algorithmTiming": "601a44884c0a48d0cf5fcd1406816a0489030e4037f38d7dc0731908107c1a8a",
+            "claim:wait": "a82a6dd6e26bc35b6177639f5478c8fd6055082297e46eb2ed24c1c55d6f8888",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:wait": "f3010736707aae1a39dfde0a213d373f3b4342ab9e48d52dd049725e4bfa5fe2"
+          },
+          "objection:buildingTakesTime": {
+            "record": "ebe5a867635c04c5bc8dd0784ff57f0da8069fa3dc83fb7923a766163f450681",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:buildingTakesTime": "ebe5a867635c04c5bc8dd0784ff57f0da8069fa3dc83fb7923a766163f450681",
+            "claim:leadTime": "6e63bde0f3359d0ade157e973eb5b4d4fd4251be0b4bae7124728806f9cd03d0",
+            "claim:wait": "a82a6dd6e26bc35b6177639f5478c8fd6055082297e46eb2ed24c1c55d6f8888",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:wait": "f3010736707aae1a39dfde0a213d373f3b4342ab9e48d52dd049725e4bfa5fe2"
+          },
+          "objection:tooSlow": {
+            "record": "7649a29e11c6193b60198716bd2ae179622efbb5f35c4d105c84e8263919cff4",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:tooSlow": "7649a29e11c6193b60198716bd2ae179622efbb5f35c4d105c84e8263919cff4",
+            "claim:friction": "ca7f5b78cd51a62d771a71ce0b51b8f61000c6c465e390185fda961a7621736b",
+            "claim:secureLabs": "d0eb246357e457abdf78ad1f8aff395d863669992b89470278eac644a60ad4fd",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:secureLabs": "1e6aefcd028be630b36f67bb1b73a4c7de15d04ab50b7c237f94f8015210b731"
+          },
+          "objection:nationalInterest": {
+            "record": "0604a240f6e1ff47f19d09856fc8f72f1f0f6678f88f41c94a383be9616566b8",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:nationalInterest": "0604a240f6e1ff47f19d09856fc8f72f1f0f6678f88f41c94a383be9616566b8",
+            "claim:nationalGain": "fa00d16b445022b57e2721a18ed867a0d2c8b68083fc129567f7c12985b0ecfe",
+            "claim:friction": "ca7f5b78cd51a62d771a71ce0b51b8f61000c6c465e390185fda961a7621736b",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:friction": "e501a6ad98c6ee3dbe878f1028f63ff7370e30f12b9d965feec4661cf844e414"
+          },
+          "objection:delayingCostsMore": {
+            "record": "59c6f659f1b7338ed9220e8d32734cd18afa18bb273e3120a04c4a33c7bdfa2d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:delayingCostsMore": "59c6f659f1b7338ed9220e8d32734cd18afa18bb273e3120a04c4a33c7bdfa2d",
+            "claim:lowerCost": "b342aee3cb3c41f2b03d3915fc30ca2322201659ae7fdc39b3d4eb79d81cf9de",
+            "claim:friction": "ca7f5b78cd51a62d771a71ce0b51b8f61000c6c465e390185fda961a7621736b",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:friction": "e501a6ad98c6ee3dbe878f1028f63ff7370e30f12b9d965feec4661cf844e414"
+          },
+          "objection:otherAdvantages": {
+            "record": "026fe222869bc2a24718c78c1f5ba45df521d05c30cf66388e0bdb86b03945dd",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:otherAdvantages": "026fe222869bc2a24718c78c1f5ba45df521d05c30cf66388e0bdb86b03945dd",
+            "claim:stillWin": "9d2609ffd4fbafed8d0ccc228331db29372f7d7182d18f0c0f5d1642f939b587",
+            "claim:secureLabs": "d0eb246357e457abdf78ad1f8aff395d863669992b89470278eac644a60ad4fd",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:secureLabs": "1e6aefcd028be630b36f67bb1b73a4c7de15d04ab50b7c237f94f8015210b731"
+          },
+          "objection:chinaCouldWin": {
+            "record": "147b622210e05a96c6f7c50df126b0a64309036762a56c78421283df417d3db2",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:chinaCouldWin": "147b622210e05a96c6f7c50df126b0a64309036762a56c78421283df417d3db2",
+            "claim:parityRisk": "66f7ad7a742f7d6e5d5c94dd1c729113bbaaa89f723dfa5e30b01856a0bc490d",
+            "claim:stillWin": "9d2609ffd4fbafed8d0ccc228331db29372f7d7182d18f0c0f5d1642f939b587",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:stillWin": "183e61777be05b64f39919e99c945de5b8cc1c76e8a828f3cc8f8c7ebfcb5cb7"
+          },
+          "objection:thinMarginUnsafe": {
+            "record": "a348c7413079878d8db08848052bdb941ba74cbfc6979ec956699aac63d54e79",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:thinMarginUnsafe": "a348c7413079878d8db08848052bdb941ba74cbfc6979ec956699aac63d54e79",
+            "claim:marginMatters": "2631c99a445ff1a90eeca239b3c70ee55795ba1a87e1bd6ef28cbaf38986a4dd",
+            "claim:stillWin": "9d2609ffd4fbafed8d0ccc228331db29372f7d7182d18f0c0f5d1642f939b587",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:stillWin": "183e61777be05b64f39919e99c945de5b8cc1c76e8a828f3cc8f8c7ebfcb5cb7"
+          },
+          "objection:beyondChina": {
+            "record": "26da85138792de10a3b427bbeb794799d465d15cbd819efa2a7527b19f323338",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:beyondChina": "26da85138792de10a3b427bbeb794799d465d15cbd819efa2a7527b19f323338",
+            "claim:otherActors": "500c9e5bde6a793e7629aa67ed053afd81f11b66b8306ca952b1820922d054c6",
+            "claim:stillWin": "9d2609ffd4fbafed8d0ccc228331db29372f7d7182d18f0c0f5d1642f939b587",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "60ad098eaf680ababf2ff1e7da292875232eb6a9a8c80a8ffe46d123387d1d71",
+            "target:stillWin": "183e61777be05b64f39919e99c945de5b8cc1c76e8a828f3cc8f8c7ebfcb5cb7"
+          }
+        },
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    "IIIc": {
+      "binding": "current",
+      "conflict_or_ambiguity": [],
+      "thesis": "unsupported",
+      "evidence": {
+        "unsolved": "supported"
+      },
+      "claims": {
+        "unsolved": "supported"
+      },
+      "steps": {},
+      "receipt": {
+        "version": 1,
+        "dependencies": {
+          "finding:ev_unsolved": {
+            "record": "95ebe7278e48975b6ec89316a5cf9e258296048fba480c32b5ff4898df44a652",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:unsolved": "e77a06a420395cd05abcd307bbf55f9c97683f44fb87d97009ce47fb3e5908a1",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a"
+          },
+          "objection:chatbotAnalogy": {
+            "record": "8c72347298a7646110467f21653818f8bc369cb3b2cf12a6ab526e73a0d06ff8",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:chatbotAnalogy": "8c72347298a7646110467f21653818f8bc369cb3b2cf12a6ab526e73a0d06ff8",
+            "claim:chatbotForecast": "fb22976a445b9eacbf16f9e65ce189cd34fbc4fcfcba164b5e977f9a8edd6fd5",
+            "claim:seriousRisk": "2a39e0e009eeedece0ccd21a8d1017e80ca99cd3fd67f518bb8e54378283bc7d",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:seriousRisk": "9767b79591f94eb7248fd69a3e822811a15077fb804e796d5d5734e555ed5816"
+          },
+          "objection:differentSystems": {
+            "record": "66a0f99ea087c193e1028a83538882d370e9910270d70c6e016d5734345f3c50",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:differentSystems": "66a0f99ea087c193e1028a83538882d370e9910270d70c6e016d5734345f3c50",
+            "claim:agentTrend": "28321948eeb77c3494337d6fd2c043704c8fbf69d2e092e9a2d6cc8153b61454",
+            "step:projectChatbots": "453f09d684ae8420845b08330d25c23264e031c58b58415e90ab88ed7f32ae43",
+            "claim:chatbotIntuition": "8ab633d9d832d204fe9604af446814323680e1e254bc4c98690c30f1fe38436d",
+            "claim:chatbotForecast": "fb22976a445b9eacbf16f9e65ce189cd34fbc4fcfcba164b5e977f9a8edd6fd5",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:chatbotForecast": "c2851b36bca4f66ed748157759b553e6a373a74a4dbf44ac8c05f36c337546c2"
+          },
+          "objection:difficulty": {
+            "record": "16070cb5a34204ce93ad3e58733343e4ee27ca7b23b793e03a70f11a322f42ec",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:difficulty": "16070cb5a34204ce93ad3e58733343e4ee27ca7b23b793e03a70f11a322f42ec",
+            "claim:moonshot": "5e03766e0629f64688a5583361cf3007d3dd06614db39d2fcecab6de6349e752",
+            "step:inspectNetworks": "3f37cfc3f9fb7ece35b8b4005e2fd6078d713bba8735274b32920d6f2c7c764a",
+            "claim:innerAccess": "c28f19a97bffa2912f7c5fc3397a13b2cd146a1528b2031b7cf2dc744d52cf8b",
+            "claim:interpretability": "2f4aa9f2eb0ab405e8276d748565e2460f433aaa3b6c3e15c24d4b8525d8997e",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:interpretability": "486e80199995599aa1632174fcd02da9755d41384171dd3bfb4b05f3b2f5e342"
+          },
+          "objection:unfaithful": {
+            "record": "8d484e7a573362a31c9e3989e070f32d70ebca688bb1f57618415f1a1ccb82cd",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:unfaithful": "8d484e7a573362a31c9e3989e070f32d70ebca688bb1f57618415f1a1ccb82cd",
+            "claim:rationalization": "01bc2cafc9d4aca616e0a9ca6cc55c7b9a6372e491845d1e2cafdc04eb038684",
+            "step:inspectTranscript": "59909615c676ac7beeb76824d71c8856729a2f08d04cb010e758ac7a8a01f325",
+            "claim:reasonAloud": "ee45e3eb4386b2cbb57391d228b74d83905e5fda37530b737ce0e94696b8b8c7",
+            "claim:inspectReasoning": "a628d02069b973ab9696dbee3203d2c0b2e5ae7cfb12c4c283117b0d46c88d61",
+            "claim:detection": "2ad6a49a5953d88b0dc83f2d38ede3c4d6b85ab0e015a89983e56f5de7c8f445",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:detection": "79a8b5229a8e13c604f95946c28572e92be5f5a62ca27e49561572881170248e"
+          },
+          "objection:otherSolution": {
+            "record": "f325016b620590b3d89525b5e789a8e55701d2bfe90247d5985558bb797f29e4",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:otherSolution": "f325016b620590b3d89525b5e789a8e55701d2bfe90247d5985558bb797f29e4",
+            "claim:simpleSolution": "f7f405ee154b373810e298d85378dc0b44b5d1e0046ba4a68e76bc37eeab4d31",
+            "step:beyondHumans": "0b26e7db75ba08de98cbb33da9ea35e1ecddabbcfdd2cba2c05805b12df9a260",
+            "claim:noDirect": "f01c93723157285c39dc59d4f407dd80c553d56b37b355350b9195bc9e628bd2",
+            "claim:canAutomate": "d7c4856b55a55abbb28040aea06872f36dcfe1313c4adcd9aff3b859e7986ba1",
+            "claim:needAutomation": "8382690e698e7a6fa57949cbd76e1392eb7d566ebf3a666520c9329ad882110a",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:needAutomation": "3ef571995bbd28590bcf04019063391a77aeb498c5bceeeb3fdcee0d1351d3f5"
+          },
+          "objection:limitsOfPrecedent": {
+            "record": "e6cd4b656515d6326bdd277ae3a88e2f59490a977a593fa734276467c71a015e",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:limitsOfPrecedent": "e6cd4b656515d6326bdd277ae3a88e2f59490a977a593fa734276467c71a015e",
+            "claim:scalingCaution": "2d3946d96c870bde4cf0c88d66bdafb683c500394127e0997beee298999116da",
+            "step:repeatSuccess": "f61a3994f60dfcca2d061a022cd506173a407a087835a88b0d9b16f7acc45bb4",
+            "claim:currentSuccess": "a8e5bd1b8ac585083aaf706651330408c770cc70e7255db972680940b2a2a728",
+            "claim:analogy": "5c3f5fff44a9c22d7fe3f83c982920f49ad3570b753d11224f64d86ce5a6db1c",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:analogy": "f7558133538d9b7cea74e013644f7c6b7042a9e0c31b0486ce84b8e1f54bbb66"
+          },
+          "objection:speedup": {
+            "record": "c04a865b6cf71f73469a7d4ea84e47422aafee86e25c36fb412f523c242990d4",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:speedup": "c04a865b6cf71f73469a7d4ea84e47422aafee86e25c36fb412f523c242990d4",
+            "claim:automaticCatchup": "2976bc44cf5851a68b1352998448e6da576bacf93c83f1904006d0685a65ed40",
+            "step:rushRisk": "350d9127abe23f581ba8d21656afcedb7733cc980f0028af29c2ac7caab51862",
+            "claim:littleTime": "c006feb8e54a3f1da1bc443d626c2e26083e871a7d9ba650aa60f444b45e008f",
+            "claim:firstFailure": "11f254b1078a4d7868a2086981280f18635160f803ca37163fc18b9accfd4a72",
+            "claim:pressure": "b4fc21fcd0f7ef1537250cdef6264aabcc899b411010d24b02407be2e29da971",
+            "claim:derailment": "7572c9fa91df5a57a0f51113fe7f7d8525570c8ece9319f07e2a95ff227deea3",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:derailment": "2daa3b057ae8b5b0ebd4f57c9097339e28733ae45cadfabe726ec7bc8aa9773c"
+          },
+          "objection:notInterchangeable": {
+            "record": "1071a82271013d0c6a784d2c658abc5af99a44e2003fa5e9af9e3bbd781d70b2",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:notInterchangeable": "1071a82271013d0c6a784d2c658abc5af99a44e2003fa5e9af9e3bbd781d70b2",
+            "claim:humanJudgment": "c6787db1fd2fbc4d58f056ea2f258d1f80c46f598f97b6b0b866fb6d9025fad6",
+            "claim:automaticCatchup": "2976bc44cf5851a68b1352998448e6da576bacf93c83f1904006d0685a65ed40",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:automaticCatchup": "2b312870f9d94350f30ddcf1468c5e1027d6cd516594a28b50dab53e133d01d8"
+          },
+          "objection:differentRates": {
+            "record": "a5bc0fde8019bc04e03d73e547b23c577393b91ae836c3519adf36fecd31c59e",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:differentRates": "a5bc0fde8019bc04e03d73e547b23c577393b91ae836c3519adf36fecd31c59e",
+            "claim:paceDoubt": "c955ef2874b5d330924bb097f3d0729adf119ecec22ead66da847b649aca0dbe",
+            "step:parallelResearch": "8a286e6b8a61c4467e63baeaa5764cccf46f724dc82931cd7ea29356f3ba6d1b",
+            "claim:canAutomate": "d7c4856b55a55abbb28040aea06872f36dcfe1313c4adcd9aff3b859e7986ba1",
+            "claim:researchArmy": "971262a212f1d047e955243a2fb97d2449146beb24bb3f4029289eb9b1662d19",
+            "claim:automaticCatchup": "2976bc44cf5851a68b1352998448e6da576bacf93c83f1904006d0685a65ed40",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:automaticCatchup": "2b312870f9d94350f30ddcf1468c5e1027d6cd516594a28b50dab53e133d01d8"
+          },
+          "objection:unverifiedHelp": {
+            "record": "0846c582efc776c909cac0d2d87eaaf8fd28bf895072791763accc391b25182b",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:unverifiedHelp": "0846c582efc776c909cac0d2d87eaaf8fd28bf895072791763accc391b25182b",
+            "claim:trustDoubt": "27f78d831fff7824f65ab32ced5ccdd12bbb8af52ac17fc45dfab61dc07a0107",
+            "step:parallelResearch": "8a286e6b8a61c4467e63baeaa5764cccf46f724dc82931cd7ea29356f3ba6d1b",
+            "claim:canAutomate": "d7c4856b55a55abbb28040aea06872f36dcfe1313c4adcd9aff3b859e7986ba1",
+            "claim:researchArmy": "971262a212f1d047e955243a2fb97d2449146beb24bb3f4029289eb9b1662d19",
+            "claim:automaticCatchup": "2976bc44cf5851a68b1352998448e6da576bacf93c83f1904006d0685a65ed40",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:automaticCatchup": "2b312870f9d94350f30ddcf1468c5e1027d6cd516594a28b50dab53e133d01d8"
+          },
+          "objection:imperfectSecurity": {
+            "record": "2cc7754e67cb07eee95bf50de50229649763016feeb48792ec85f8e335f990f3",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:imperfectSecurity": "2cc7754e67cb07eee95bf50de50229649763016feeb48792ec85f8e335f990f3",
+            "claim:evasion": "3aac1f8988788ef48b26c64f4a2a91e05c2c9bfe9f2501222f07b26dd0830484",
+            "step:securityBuffer": "b2048737049150e2471876fcccd0c8e84f825e2ecb3a84a5a181f9cce61f2d19",
+            "claim:isolate": "ff96997a994fb857c72bed2ddbdda360cae072eaab6718a22a7395e74ec789cc",
+            "claim:margin": "3dbc5a84d466b54e11d4b1678ed88d08edc88fb510086b793b675c3ba76c5fe8",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "a270cf6a2c3df579251772dff93a4b7eae79076c341753c020306e941325736a",
+            "target:margin": "1c6e49ae99ec05c8c80f473c6c45df1cfb3349cf22c2c65dae133c854888389e"
+          }
+        },
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    "IV": {
+      "binding": "current",
+      "conflict_or_ambiguity": [],
+      "thesis": "unsupported",
+      "evidence": {
+        "project_by_28": "insufficient",
+        "state_steps_in": "insufficient"
+      },
+      "claims": {
+        "project_by_28": "unsupported",
+        "state_steps_in": "unsupported"
+      },
+      "steps": {
+        "forecast_date": "rejected",
+        "dated_prediction": "rejected"
+      },
+      "receipt": {
+        "version": 1,
+        "dependencies": {
+          "finding:ev_project_by_28": {
+            "record": "49ee7e238848320a8896a9c2770f6bbb9e050e8505e2c95c0e61ef4de37ed600",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:project_by_28": "96c7f6f9c62494017624071d042ee7dc5a6e04746cdb6ad9eeea0f8a13a83290",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c"
+          },
+          "finding:ev_state_steps_in": {
+            "record": "d15052fde5c4c5599aaf475e44eb03d8384067237fe744fe35b278c5394e0890",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "claim:state_steps_in": "346d5d352f873108eaf94283d0f38a5e5d23cca6350a5624a8c0b73cd3d432df",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c"
+          },
+          "assessment:forecast_date": {
+            "record": "9e563b68295e9563a8f8b2afa3846c7e2e6b217bf130ad9b56d06473fe40983d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "step:forecast_date": "16f8a6f7fc7da07bf0973b91720664e57fc21d521de90c171b38d6d393e40d9d",
+            "claim:washington_alarm": "2cd3df16f3bce4e44f5082746e90c3bb406511a76f818f2d920c798ec08bd7a8",
+            "claim:wake_up": "9f9604e0554ea236194c819ad13ad69f0069b443bbe92f87bad9f4cb30d286ee",
+            "claim:only_response": "f23ac3132fbc3cf92d655ea112f4f367695118f5ebe9f5655afb38599f2fdf42",
+            "claim:project_by_28": "96c7f6f9c62494017624071d042ee7dc5a6e04746cdb6ad9eeea0f8a13a83290",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:project_by_28": "4c4ca3d143e8f0317fcd324301409719d75c4ce67fc92130b292097f7dcb582a"
+          },
+          "assessment:dated_prediction": {
+            "record": "3e575e3df8e57465eff2046cd8aac09700c27fdff0243889871d4882fb1985fb",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "step:dated_prediction": "ca23a24009f55eb358c9d376b7403f8eed51a9b2edd0cbd88e9d4371fe6d4176",
+            "claim:project_by_28": "96c7f6f9c62494017624071d042ee7dc5a6e04746cdb6ad9eeea0f8a13a83290",
+            "claim:security_domain": "6dfc9c9f7304f020348b3fd3b4a699c7e039facca09709e4a5212f5a8aaeea99",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:security_domain": "cf5e9cfef21154600722e677b6552559b97b7ca7b68cb31401cc9ab51caf7824"
+          },
+          "objection:forecast_uncertainty": {
+            "record": "1cbd684aeebcfa4033ca089d5f37618aeb5de641489f7d4a1607de9c0033f21c",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:forecast_uncertainty": "1cbd684aeebcfa4033ca089d5f37618aeb5de641489f7d4a1607de9c0033f21c",
+            "claim:timing_open": "f05c61e968dcd0e08dbb455f8472e750fda6cf560f0e96506f9177a597bacbe7",
+            "step:forecast_date": "16f8a6f7fc7da07bf0973b91720664e57fc21d521de90c171b38d6d393e40d9d",
+            "claim:washington_alarm": "2cd3df16f3bce4e44f5082746e90c3bb406511a76f818f2d920c798ec08bd7a8",
+            "claim:wake_up": "9f9604e0554ea236194c819ad13ad69f0069b443bbe92f87bad9f4cb30d286ee",
+            "claim:only_response": "f23ac3132fbc3cf92d655ea112f4f367695118f5ebe9f5655afb38599f2fdf42",
+            "claim:project_by_28": "96c7f6f9c62494017624071d042ee7dc5a6e04746cdb6ad9eeea0f8a13a83290",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:project_by_28": "4c4ca3d143e8f0317fcd324301409719d75c4ce67fc92130b292097f7dcb582a"
+          },
+          "objection:prefer_industry": {
+            "record": "b392369d12a6a8aee95c8ebd604254a1bbcf189eed4b5b19081f90e9af5e1334",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:prefer_industry": "b392369d12a6a8aee95c8ebd604254a1bbcf189eed4b5b19081f90e9af5e1334",
+            "claim:private_case": "64792b2d9cdcfc6423ddcfc7b1e36288618023f0b1c52d4a4fe223822fe37366",
+            "step:organized_effort": "680b8b58082942173eee167b044e37c9db9e15090528ba8cf13809dbb874d9c7",
+            "claim:need_government": "f1db6fb3d566a84ea70074c33e364a58245acc0b27df0204d674e97402504830",
+            "claim:startup_unfit": "6cdba6256b5d7c25530b7319949b34219d0170f8cc1e7d3ae033703ab630a917",
+            "claim:only_response": "f23ac3132fbc3cf92d655ea112f4f367695118f5ebe9f5655afb38599f2fdf42",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:only_response": "c78d331700870154310a7d41aefd40757a9438d0bc8efada36b04ceac6807a79"
+          },
+          "objection:different_task": {
+            "record": "d2da3af2d4b06e34ae6c31f235c38756ebe35e606606a35dc04f1f23e3d55db7",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:different_task": "d2da3af2d4b06e34ae6c31f235c38756ebe35e606606a35dc04f1f23e3d55db7",
+            "claim:defense_project": "6750aa0ab56aac0f63f976dc27ef0017db4e6536e2979454285007d1cf0fa22b",
+            "step:commercial_advantage": "8b7656a3517679d04354c9d485b19704ea7bfa971ea670a3282d9fd1278048e2",
+            "claim:government_limits": "58a63dc11563e0bb4ce109c4e34daf290f24b44b26c0a56c088163771f1faecc",
+            "claim:lab_success": "fed71362f209d7dd0197410d1f7b4bc51697ba929f145c838fab3f4a190f6a20",
+            "claim:private_case": "64792b2d9cdcfc6423ddcfc7b1e36288618023f0b1c52d4a4fe223822fe37366",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:private_case": "21c0301b20b5d1d85d6343337c7e2c6a1b59174f106146e37bc9f2f0bb9eb52f"
+          },
+          "objection:retain_industry": {
+            "record": "4cf4553c340ed01adc31fd5d55f02f6dee6412bc2af91a81f80c26c16fe80fab",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:retain_industry": "4cf4553c340ed01adc31fd5d55f02f6dee6412bc2af91a81f80c26c16fe80fab",
+            "claim:no_takeover_required": "85de7f3c0ff134979b0e567ebc6dc349d06cb6bac9f6008abb1529c2a1a74f49",
+            "step:commercial_advantage": "8b7656a3517679d04354c9d485b19704ea7bfa971ea670a3282d9fd1278048e2",
+            "claim:government_limits": "58a63dc11563e0bb4ce109c4e34daf290f24b44b26c0a56c088163771f1faecc",
+            "claim:lab_success": "fed71362f209d7dd0197410d1f7b4bc51697ba929f145c838fab3f4a190f6a20",
+            "claim:private_case": "64792b2d9cdcfc6423ddcfc7b1e36288618023f0b1c52d4a4fe223822fe37366",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:private_case": "21c0301b20b5d1d85d6343337c7e2c6a1b59174f106146e37bc9f2f0bb9eb52f"
+          },
+          "objection:civilian_reply": {
+            "record": "5fc2e3efee0e3093486d9c924ee4817068cc1d92ec62cc4112aedeb904ae99a6",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:civilian_reply": "5fc2e3efee0e3093486d9c924ee4817068cc1d92ec62cc4112aedeb904ae99a6",
+            "claim:civilian_scope": "476b29431b907aec676ccb6a63232a3788cb31696e0e972d6536842859a88c6a",
+            "claim:lost_market": "771bdd58867b186cd484aff131694858acbfbe39b4c2ea08d6682c83302f4e78",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:lost_market": "885c460f5393dc2a19c332ffef302ba3dda63fb94eb8e756791633e9c6a2545c"
+          },
+          "objection:open_alternative": {
+            "record": "157eef7f794fa7fb60dfd9f3d17cf562f3aa5a3c2eecbba2a98d4f218ad77f75",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:open_alternative": "157eef7f794fa7fb60dfd9f3d17cf562f3aa5a3c2eecbba2a98d4f218ad77f75",
+            "claim:open_all": "22102fd39c42d8ff425f412b9d3ad8856e4f92d75a422f4fcd50c3be90a7c66f",
+            "claim:only_response": "f23ac3132fbc3cf92d655ea112f4f367695118f5ebe9f5655afb38599f2fdf42",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:only_response": "c78d331700870154310a7d41aefd40757a9438d0bc8efada36b04ceac6807a79"
+          },
+          "objection:open_consequences": {
+            "record": "725eb4c3ad87e7abbd9bf25c03dfd5870e0f3d05c9bb22bf77f96d53f2f0af4c",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:open_consequences": "725eb4c3ad87e7abbd9bf25c03dfd5870e0f3d05c9bb22bf77f96d53f2f0af4c",
+            "claim:open_harm": "e93d4a1bb334a6061b2135b71faf056e837035e492c4ad44ea3c969df0db05f7",
+            "claim:open_all": "22102fd39c42d8ff425f412b9d3ad8856e4f92d75a422f4fcd50c3be90a7c66f",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:open_all": "9c8566608c800536df2e23bfe88633c6729817b8e0b994870982b61b8407057e"
+          },
+          "objection:open_feasibility": {
+            "record": "d3dea208f28124745d9b980ce0cd9c5841bea8d16b5bec2c5fed6614e43a6ac4",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:open_feasibility": "d3dea208f28124745d9b980ce0cd9c5841bea8d16b5bec2c5fed6614e43a6ac4",
+            "claim:open_overrated": "1751608cd30fb6f0782a5714f2a423617803149ae43e810a14899f5688214e86",
+            "claim:open_all": "22102fd39c42d8ff425f412b9d3ad8856e4f92d75a422f4fcd50c3be90a7c66f",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:open_all": "9c8566608c800536df2e23bfe88633c6729817b8e0b994870982b61b8407057e"
+          },
+          "objection:voluntary_safety": {
+            "record": "a478c623e4b021bc1af84f4593506e838d291ef6e02ace9629ada6457ba50579",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:voluntary_safety": "a478c623e4b021bc1af84f4593506e838d291ef6e02ace9629ada6457ba50579",
+            "claim:self_policing": "8998c61e9c6dc2c47adc0208b098d84b0b9bb0dc41fccf258b2de8940c9f3617",
+            "claim:safety_needs_state": "dcc29c5d70d6ef106c9f7cfc8a08e3e55f7f31efd330b3e03d448ff8b896ac4c",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:safety_needs_state": "1bb825b72c70db7d549f9c5d19a9100fe2b13ffb833dc648008568668bf87038"
+          },
+          "objection:insufficient_record": {
+            "record": "3799b5d42678cfdc7c90c427847cf76eca4f69b25f5eed3415e88af53ca49be8",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:insufficient_record": "3799b5d42678cfdc7c90c427847cf76eca4f69b25f5eed3415e88af53ca49be8",
+            "claim:unproven": "0e588de18d8c7658d14164f5449b4b1f8aeb91816e06b95244dc289afe75f5a8",
+            "step:trusted_promises": "efa2e079907f0d9194a6053b379c25b2935beb44893f8382ad119f6023c9d55c",
+            "claim:pledges": "661664097279feefd251b8f5f4124b5038c5e28020c620a33be4225bbadf2d24",
+            "claim:self_policing": "8998c61e9c6dc2c47adc0208b098d84b0b9bb0dc41fccf258b2de8940c9f3617",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:self_policing": "1a68748ce3fb941ff23ad4a22a3df813cbe8c15902889e9ffcc190136a9f4d70"
+          },
+          "objection:commercial_conflict": {
+            "record": "0b6d569e34562021c0f930363eb57816ce6e4a2c25e2b4a3ae6717e7f494174d",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:commercial_conflict": "0b6d569e34562021c0f930363eb57816ce6e4a2c25e2b4a3ae6717e7f494174d",
+            "claim:race": "30bb272e67c44bff9cd17be1349a1068d77745b6a36b618197a4865e7cfde170",
+            "step:trusted_promises": "efa2e079907f0d9194a6053b379c25b2935beb44893f8382ad119f6023c9d55c",
+            "claim:pledges": "661664097279feefd251b8f5f4124b5038c5e28020c620a33be4225bbadf2d24",
+            "claim:self_policing": "8998c61e9c6dc2c47adc0208b098d84b0b9bb0dc41fccf258b2de8940c9f3617",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:self_policing": "1a68748ce3fb941ff23ad4a22a3df813cbe8c15902889e9ffcc190136a9f4d70"
+          },
+          "objection:foreign_misuse": {
+            "record": "374eb009804c78a2a6d761f24322a5c89a40aa07920a4b1e4383e28244e0a05e",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:foreign_misuse": "374eb009804c78a2a6d761f24322a5c89a40aa07920a4b1e4383e28244e0a05e",
+            "claim:stolen_weights": "7438aa468ee01b65743c96843e0051197a7a63bae47cbf105bcba742b1a19f1c",
+            "step:trusted_promises": "efa2e079907f0d9194a6053b379c25b2935beb44893f8382ad119f6023c9d55c",
+            "claim:pledges": "661664097279feefd251b8f5f4124b5038c5e28020c620a33be4225bbadf2d24",
+            "claim:self_policing": "8998c61e9c6dc2c47adc0208b098d84b0b9bb0dc41fccf258b2de8940c9f3617",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:self_policing": "1a68748ce3fb941ff23ad4a22a3df813cbe8c15902889e9ffcc190136a9f4d70"
+          },
+          "objection:rules_instead": {
+            "record": "a410132f128cc1aeb4907d5630576689c6bb64dfc6d3b5fb40ed96bea7e01b02",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:rules_instead": "a410132f128cc1aeb4907d5630576689c6bb64dfc6d3b5fb40ed96bea7e01b02",
+            "claim:regulate": "08b23504c1a7e233f2979a6084affbefb4264d0b276c1b9cceb8d838722a603b",
+            "step:safety_requirement": "cb74f0061b93f8fd4824d8cd4d28e66e85900c38be9741f9d65091f501aeda08",
+            "claim:safety_needs_state": "dcc29c5d70d6ef106c9f7cfc8a08e3e55f7f31efd330b3e03d448ff8b896ac4c",
+            "claim:only_response": "f23ac3132fbc3cf92d655ea112f4f367695118f5ebe9f5655afb38599f2fdf42",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:only_response": "c78d331700870154310a7d41aefd40757a9438d0bc8efada36b04ceac6807a79"
+          },
+          "objection:rules_too_slow": {
+            "record": "d447bed9115025adfd0c16a46f07e2ead3276c29b5163b18c4f8321ad3c55cf7",
+            "reviewed_on": "76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d",
+            "objection:rules_too_slow": "d447bed9115025adfd0c16a46f07e2ead3276c29b5163b18c4f8321ad3c55cf7",
+            "claim:regulation_limits": "c5064bccac2b3c851742fb605c99d90df9179c8e68e993ab1b0134d15011e623",
+            "claim:regulate": "08b23504c1a7e233f2979a6084affbefb4264d0b276c1b9cceb8d838722a603b",
+            "policy": "bb3817062d9c5f282fe522941c7c400d7e388fff306c9b14446baaca53848279",
+            "source": "90342f20318c652c2871d5b9244e8e7bf00a8abe58288755b42dc3168c5bae5c",
+            "target:regulate": "51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba"
+          }
+        },
+        "reviewed_on": "2026-12-29"
+      }
+    },
+    "series": {
+      "binding": "unbound",
+      "conflict_or_ambiguity": [
+        "research"
+      ],
+      "thesis": "unsupported",
+      "evidence": {
+        "super": "insufficient",
+        "projectNeed": "insufficient"
+      },
+      "claims": {
+        "super": "unsupported",
+        "projectNeed": "unsupported"
+      },
+      "steps": {
+        "multiplyEffort": "rejected",
+        "fastRoute": "rejected",
+        "gradualRoute": "rejected",
+        "timing": "approved",
+        "prepareNow": "open"
+      },
+      "receipt": null
+    }
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "source_sha256": "95199e2df4a6efb86717e406eab28f7a8bcbdd15447464d15afe2b0046a4f397",
+  "requests": {
+    "D": {
+      "prompt_sha256": "32c52668c07949cfb4c47b84355e79ae38c41cea5cbeac5643a799d13826b841",
+      "answer_sha256": "0e975b7afa958a9347368211aadcd314cd4656eca832d71c407f11b6c211369a",
+      "answer": {
+        "interpretation": "Aschenbrenner argues that the few people now shaping AGI have a duty to secure American leadership and prepare for catastrophic risks, drawing on the builders’ expectations, a concrete technical path and the absence of a rescue team. His criticisms of indefinite pause and risk denial support the comparative case for AGI Realism, while the acknowledged uncertainty qualifies his forecast without removing the reason to prepare.",
+        "graph": {
+          "thesis": "duty",
+          "claims": {
+            "decade": {
+              "quote": {
+                "$span": [
+                  811,
+                  874
+                ]
+              }
+            },
+            "wall": {
+              "quote": {
+                "$span": [
+                  1345,
+                  1406
+                ]
+              }
+            },
+            "boom": {
+              "quote": {
+                "$span": [
+                  1407,
+                  1464
+                ]
+              }
+            },
+            "polarization": {
+              "quote": {
+                "$span": [
+                  1465,
+                  1593
+                ]
+              }
+            },
+            "doomerFlaws": {
+              "quote": {
+                "$span": [
+                  1732,
+                  1932
+                ]
+              }
+            },
+            "rejectPause": {
+              "quote": {
+                "$span": [
+                  1933,
+                  2027
+                ]
+              }
+            },
+            "continueProgress": {
+              "quote": {
+                "$span": [
+                  2061,
+                  2125
+                ]
+              }
+            },
+            "sham": {
+              "quote": {
+                "$span": [
+                  2126,
+                  2282
+                ]
+              }
+            },
+            "funding": {
+              "quote": {
+                "$span": [
+                  2283,
+                  2398
+                ]
+              }
+            },
+            "stagnation": {
+              "quote": {
+                "$span": [
+                  2399,
+                  2438
+                ]
+              }
+            },
+            "denial": {
+              "quote": {
+                "$span": [
+                  2439,
+                  2565
+                ]
+              }
+            },
+            "thirdWay": {
+              "quote": {
+                "$span": [
+                  2622,
+                  2755
+                ]
+              }
+            },
+            "security": {
+              "quote": {
+                "$span": [
+                  2784,
+                  2835
+                ]
+              }
+            },
+            "progress": {
+              "quote": {
+                "$span": [
+                  2836,
+                  2902
+                ]
+              }
+            },
+            "exceptional": {
+              "quote": {
+                "$span": [
+                  2903,
+                  3067
+                ]
+              }
+            },
+            "weapon": {
+              "quote": {
+                "$span": [
+                  3068,
+                  3166
+                ]
+              }
+            },
+            "lead": {
+              "quote": {
+                "$span": [
+                  3241,
+                  3259
+                ]
+              }
+            },
+            "liberty": {
+              "quote": {
+                "$span": [
+                  3260,
+                  3319
+                ]
+              }
+            },
+            "safePath": {
+              "quote": {
+                "$span": [
+                  3320,
+                  3396
+                ]
+              }
+            },
+            "power": {
+              "quote": {
+                "$span": [
+                  3397,
+                  3526
+                ]
+              }
+            },
+            "control": {
+              "quote": {
+                "$span": [
+                  3527,
+                  3743
+                ]
+              }
+            },
+            "labs": {
+              "quote": {
+                "$span": [
+                  3744,
+                  3798
+                ]
+              }
+            },
+            "risks": {
+              "quote": {
+                "$span": [
+                  3904,
+                  4159
+                ]
+              }
+            },
+            "manageable": {
+              "quote": {
+                "$span": [
+                  4160,
+                  4210
+                ]
+              }
+            },
+            "seriousness": {
+              "quote": {
+                "$span": [
+                  4211,
+                  4335
+                ]
+              }
+            },
+            "dismissal": {
+              "quote": {
+                "$span": [
+                  4564,
+                  4644
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "builders": {
+              "quote": {
+                "$span": [
+                  4701,
+                  4983
+                ]
+              }
+            },
+            "errors": {
+              "quote": {
+                "$span": [
+                  4984,
+                  5136
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "range": {
+              "quote": {
+                "$span": [
+                  5137,
+                  5218
+                ]
+              }
+            },
+            "bestGuess": {
+              "quote": {
+                "$span": [
+                  5263,
+                  5407
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "visible": {
+              "quote": {
+                "$span": [
+                  5638,
+                  5670
+                ]
+              }
+            },
+            "roadmap": {
+              "quote": {
+                "$span": [
+                  5671,
+                  6006
+                ]
+              }
+            },
+            "noRescue": {
+              "quote": {
+                "$span": [
+                  6189,
+                  6271
+                ]
+              }
+            },
+            "fewPlayers": {
+              "quote": {
+                "$span": [
+                  6485,
+                  6678
+                ]
+              }
+            },
+            "aware": {
+              "quote": {
+                "$span": [
+                  6679,
+                  6862
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "leaders": {
+              "quote": {
+                "$span": [
+                  6863,
+                  6978
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "circle": {
+              "quote": {
+                "$span": [
+                  6979,
+                  7115
+                ]
+              }
+            },
+            "responsibility": {
+              "quote": {
+                "$span": [
+                  7185,
+                  7288
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  7418,
+                  7441
+                ]
+              }
+            },
+            "qualifiedForecast": {
+              "origin": "reconstructed",
+              "proposition": "The author offers a concrete best guess for this decade with considerable uncertainty about the details."
+            },
+            "livePossibility": {
+              "origin": "reconstructed",
+              "proposition": "The prospect of superintelligence this decade warrants serious consideration now."
+            },
+            "realism": {
+              "origin": "reconstructed",
+              "proposition": "AGI Realism is the appropriate response to the prospect of superintelligence."
+            },
+            "duty": {
+              "origin": "reconstructed",
+              "proposition": "The small circle now shaping AGI should take up AGI Realism as a duty, securing American leadership and managing the dangers of superintelligence."
+            }
+          },
+          "steps": {
+            "identifyPath": {
+              "premises": [
+                "roadmap"
+              ],
+              "conclusion": "visible"
+            },
+            "allowForErrors": {
+              "premises": [
+                "errors",
+                "bestGuess"
+              ],
+              "conclusion": "qualifiedForecast"
+            },
+            "allowForAlternatives": {
+              "premises": [
+                "range",
+                "bestGuess"
+              ],
+              "conclusion": "qualifiedForecast"
+            },
+            "expertJudgment": {
+              "premises": [
+                "builders"
+              ],
+              "conclusion": "livePossibility"
+            },
+            "technicalTrajectory": {
+              "premises": [
+                "progress",
+                "decade"
+              ],
+              "conclusion": "livePossibility"
+            },
+            "weighScenario": {
+              "premises": [
+                "decade",
+                "qualifiedForecast"
+              ],
+              "conclusion": "livePossibility"
+            },
+            "unusualPower": {
+              "premises": [
+                "progress",
+                "weapon"
+              ],
+              "conclusion": "exceptional"
+            },
+            "strategicPower": {
+              "premises": [
+                "weapon"
+              ],
+              "conclusion": "security"
+            },
+            "defendFreedom": {
+              "premises": [
+                "liberty"
+              ],
+              "conclusion": "lead"
+            },
+            "secureSafety": {
+              "premises": [
+                "safePath"
+              ],
+              "conclusion": "lead"
+            },
+            "domesticScale": {
+              "premises": [
+                "lead"
+              ],
+              "conclusion": "power"
+            },
+            "secureInfrastructure": {
+              "premises": [
+                "lead"
+              ],
+              "conclusion": "control"
+            },
+            "nationalPriority": {
+              "premises": [
+                "security",
+                "lead"
+              ],
+              "conclusion": "labs"
+            },
+            "rejectHalt": {
+              "premises": [
+                "power"
+              ],
+              "conclusion": "continueProgress"
+            },
+            "recognizeRisks": {
+              "premises": [
+                "weapon"
+              ],
+              "conclusion": "risks",
+              "warrant_origin": "stated",
+              "warrant_quote": {
+                "$span": [
+                  3827,
+                  3903
+                ]
+              }
+            },
+            "prepare": {
+              "premises": [
+                "risks",
+                "manageable"
+              ],
+              "conclusion": "seriousness"
+            },
+            "impracticality": {
+              "premises": [
+                "doomerFlaws"
+              ],
+              "conclusion": "rejectPause"
+            },
+            "alternativeToPause": {
+              "premises": [
+                "continueProgress",
+                "manageable"
+              ],
+              "conclusion": "rejectPause"
+            },
+            "limitedVision": {
+              "premises": [
+                "denial"
+              ],
+              "conclusion": "stagnation"
+            },
+            "emptyAcceleration": {
+              "premises": [
+                "stagnation"
+              ],
+              "conclusion": "sham"
+            },
+            "compromisedPrinciples": {
+              "premises": [
+                "funding"
+              ],
+              "conclusion": "sham"
+            },
+            "rejectPoles": {
+              "premises": [
+                "rejectPause",
+                "sham"
+              ],
+              "conclusion": "polarization"
+            },
+            "compareApproaches": {
+              "premises": [
+                "polarization",
+                "thirdWay",
+                "lead",
+                "continueProgress",
+                "risks"
+              ],
+              "conclusion": "realism"
+            },
+            "combineTenets": {
+              "premises": [
+                "security",
+                "lead",
+                "seriousness"
+              ],
+              "conclusion": "realism"
+            },
+            "applyTenets": {
+              "premises": [
+                "power",
+                "control",
+                "labs",
+                "seriousness"
+              ],
+              "conclusion": "realism"
+            },
+            "thinLeadership": {
+              "premises": [
+                "fewPlayers"
+              ],
+              "conclusion": "noRescue"
+            },
+            "identifyPlayers": {
+              "premises": [
+                "aware",
+                "leaders"
+              ],
+              "conclusion": "circle"
+            },
+            "politicalStakes": {
+              "premises": [
+                "liberty"
+              ],
+              "conclusion": "stakes"
+            },
+            "existentialStakes": {
+              "premises": [
+                "risks"
+              ],
+              "conclusion": "stakes"
+            },
+            "presentBurden": {
+              "premises": [
+                "livePossibility",
+                "stakes",
+                "noRescue",
+                "circle"
+              ],
+              "conclusion": "responsibility"
+            },
+            "callToDuty": {
+              "premises": [
+                "realism",
+                "responsibility"
+              ],
+              "conclusion": "duty"
+            },
+            "concreteProspect": {
+              "premises": [
+                "visible",
+                "progress"
+              ],
+              "conclusion": "livePossibility"
+            }
+          },
+          "objections": {
+            "doubtTrajectory": {
+              "by": "wall",
+              "kind": "undercut",
+              "target": "technicalTrajectory"
+            },
+            "answerWall": {
+              "by": "visible",
+              "kind": "rebut",
+              "target": "wall"
+            },
+            "doubtForecaster": {
+              "by": "dismissal",
+              "kind": "undercut",
+              "target": "weighScenario"
+            },
+            "answerDismissal": {
+              "by": "builders",
+              "kind": "rebut",
+              "target": "dismissal"
+            },
+            "ordinaryBoom": {
+              "by": "boom",
+              "kind": "rebut",
+              "target": "security"
+            },
+            "answerBoom": {
+              "by": "exceptional",
+              "kind": "rebut",
+              "target": "boom"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "fewPlayers"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "boom",
+              "exceptional",
+              "fewPlayers"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "builders",
+              "aware",
+              "leaders",
+              "safePath",
+              "risks",
+              "manageable",
+              "security",
+              "fewPlayers"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "noRescue"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "decade",
+              "errors",
+              "bestGuess",
+              "circle",
+              "liberty",
+              "risks",
+              "manageable",
+              "security",
+              "dismissal",
+              "builders",
+              "noRescue"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

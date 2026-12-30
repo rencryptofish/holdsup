@@ -1,0 +1,356 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+      "answer_sha256": "24e0beae98c564fd6a61785f6a9260f855ba96a356577a569fefa6414ed694e4",
+      "answer": {
+        "interpretation": "Aschenbrenner asks readers to take the San Francisco circle seriously because the consequences of even approximate accuracy would be enormous, and its early view of the buildout, past successes and hands-on expertise each give a reason to listen. The analysts and pundits illustrate how much others may be missing, while the concession about future accuracy limits what the track record establishes without defeating the case for attention.",
+        "graph": {
+          "thesis": "attention",
+          "claims": {
+            "early": {
+              "quote": {
+                "$span": [
+                  73,
+                  119
+                ]
+              }
+            },
+            "clusters": {
+              "quote": {
+                "$span": [
+                  120,
+                  260
+                ]
+              }
+            },
+            "plans": {
+              "quote": {
+                "$span": [
+                  261,
+                  323
+                ]
+              }
+            },
+            "scramble": {
+              "quote": {
+                "$span": [
+                  324,
+                  500
+                ]
+              }
+            },
+            "mobilization": {
+              "quote": {
+                "$span": [
+                  501,
+                  627
+                ]
+              }
+            },
+            "grid": {
+              "quote": {
+                "$span": [
+                  628,
+                  825
+                ]
+              }
+            },
+            "race": {
+              "quote": {
+                "$span": [
+                  826,
+                  849
+                ]
+              }
+            },
+            "reasoning": {
+              "quote": {
+                "$span": [
+                  850,
+                  901
+                ]
+              }
+            },
+            "graduates": {
+              "quote": {
+                "$span": [
+                  902,
+                  965
+                ]
+              }
+            },
+            "superintelligence": {
+              "quote": {
+                "$span": [
+                  966,
+                  1090
+                ]
+              }
+            },
+            "security": {
+              "quote": {
+                "$span": [
+                  1091,
+                  1217
+                ]
+              }
+            },
+            "rivalry": {
+              "quote": {
+                "$span": [
+                  1218,
+                  1309
+                ]
+              }
+            },
+            "gap": {
+              "quote": {
+                "$span": [
+                  1310,
+                  1407
+                ]
+              }
+            },
+            "peak": {
+              "quote": {
+                "$span": [
+                  1408,
+                  1468
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "nextword": {
+              "quote": {
+                "$span": [
+                  1469,
+                  1563
+                ]
+              }
+            },
+            "ceiling": {
+              "quote": {
+                "$span": [
+                  1564,
+                  1673
+                ]
+              }
+            },
+            "circle": {
+              "quote": {
+                "$span": [
+                  1711,
+                  1845
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "record": {
+              "quote": {
+                "$span": [
+                  1922,
+                  2085
+                ]
+              }
+            },
+            "builders": {
+              "quote": {
+                "$span": [
+                  2167,
+                  2282
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  2413,
+                  2494
+                ]
+              }
+            },
+            "attention": {
+              "origin": "reconstructed",
+              "proposition": "The outlook of the small San Francisco and AI-lab circle deserves serious attention now."
+            }
+          },
+          "steps": {
+            "scale": {
+              "premises": [
+                "clusters",
+                "plans"
+              ],
+              "conclusion": "mobilization"
+            },
+            "procurement": {
+              "premises": [
+                "clusters",
+                "scramble"
+              ],
+              "conclusion": "mobilization"
+            },
+            "buildout": {
+              "premises": [
+                "mobilization"
+              ],
+              "conclusion": "grid"
+            },
+            "competition": {
+              "premises": [
+                "mobilization",
+                "reasoning"
+              ],
+              "conclusion": "race"
+            },
+            "analystMiss": {
+              "premises": [
+                "peak",
+                "grid"
+              ],
+              "conclusion": "gap"
+            },
+            "punditView": {
+              "premises": [
+                "nextword"
+              ],
+              "conclusion": "ceiling"
+            },
+            "capabilityMiss": {
+              "premises": [
+                "ceiling",
+                "superintelligence"
+              ],
+              "conclusion": "gap"
+            },
+            "securityMiss": {
+              "premises": [
+                "ceiling",
+                "security"
+              ],
+              "conclusion": "gap"
+            },
+            "visibleLead": {
+              "premises": [
+                "clusters",
+                "race",
+                "gap"
+              ],
+              "conclusion": "early"
+            },
+            "insiderLead": {
+              "premises": [
+                "circle"
+              ],
+              "conclusion": "early"
+            },
+            "rapidChange": {
+              "premises": [
+                "graduates",
+                "superintelligence"
+              ],
+              "conclusion": "stakes"
+            },
+            "geopolitics": {
+              "premises": [
+                "security",
+                "rivalry"
+              ],
+              "conclusion": "stakes"
+            },
+            "advanceWarning": {
+              "premises": [
+                "early",
+                "stakes"
+              ],
+              "conclusion": "attention"
+            },
+            "pastAccuracy": {
+              "premises": [
+                "record",
+                "stakes"
+              ],
+              "conclusion": "attention"
+            },
+            "firsthandExpertise": {
+              "premises": [
+                "builders",
+                "stakes"
+              ],
+              "conclusion": "attention"
+            }
+          },
+          "objections": {}
+        },
+        "tests": [
+          {
+            "grants": [
+              "clusters",
+              "scramble",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "clusters",
+              "reasoning",
+              "peak",
+              "graduates",
+              "superintelligence",
+              "mobilization"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "circle",
+              "security",
+              "rivalry"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "record",
+              "builders"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "record",
+              "stakes"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "builders",
+              "stakes"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

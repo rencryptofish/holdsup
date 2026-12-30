@@ -1,0 +1,2232 @@
+{
+  "source_sha256": "1b3bdd22f8238f66a495449e65c6cdc3d61ee430777cf406db6148e3adefc952",
+  "requests": {
+    "D": {
+      "prompt_sha256": "e744862174a04e22da067e0fdf86a1de867648ab57306565bafe1eb6f6731a21",
+      "answer_sha256": "0193c18549281f24d40ef631517e71fe460f4b2f93069929dff66f2c3ae82ce1",
+      "answer": {
+        "interpretation": "The author argues that we must confront the possibility of superintelligence because millions of fast, skilled AI researchers could compress a decade of algorithmic gains into a year, bringing extraordinary military power and a risk of losing control. Human supervision could delay full automation, while limited compute and diminishing returns challenge the subsequent speedup, and the author’s warning still applies on a slower path to superintelligence.",
+        "graph": {
+          "thesis": "confront",
+          "claims": {
+            "confront": {
+              "quote": {
+                "$span": [
+                  38514,
+                  38722
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "possible": {
+              "quote": {
+                "$span": [
+                  50899,
+                  50929
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "labViews": {
+              "quote": {
+                "$span": [
+                  50777,
+                  50881
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "pastDoubts": {
+              "quote": {
+                "$span": [
+                  50268,
+                  50446
+                ]
+              }
+            },
+            "nearBomb": {
+              "quote": {
+                "$span": [
+                  50591,
+                  50673
+                ]
+              }
+            },
+            "parallel": {
+              "quote": {
+                "$span": [
+                  49443,
+                  49653
+                ]
+              }
+            },
+            "danger": {
+              "quote": {
+                "$span": [
+                  49207,
+                  49376
+                ]
+              }
+            },
+            "powerRisk": {
+              "quote": {
+                "$span": [
+                  297,
+                  360
+                ]
+              }
+            },
+            "fast": {
+              "quote": {
+                "$span": [
+                  38293,
+                  38482
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "year": {
+              "quote": {
+                "$span": [
+                  12228,
+                  12336
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "slower": {
+              "quote": {
+                "$span": [
+                  2269,
+                  2484
+                ]
+              }
+            },
+            "exceed": {
+              "quote": {
+                "$span": [
+                  1978,
+                  2113
+                ]
+              }
+            },
+            "go": {
+              "quote": {
+                "$span": [
+                  1712,
+                  1925
+                ]
+              }
+            },
+            "noCeiling": {
+              "quote": {
+                "$span": [
+                  62,
+                  100
+                ]
+              }
+            },
+            "virtual": {
+              "quote": {
+                "$span": [
+                  5293,
+                  5507
+                ]
+              }
+            },
+            "cycle": {
+              "quote": {
+                "$span": [
+                  5508,
+                  5735
+                ]
+              }
+            },
+            "simpleWins": {
+              "quote": {
+                "$span": [
+                  5913,
+                  6229
+                ]
+              }
+            },
+            "extrapolate": {
+              "quote": {
+                "$span": [
+                  5736,
+                  5912
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "automate": {
+              "quote": {
+                "$span": [
+                  6230,
+                  6259
+                ]
+              }
+            },
+            "needOnlyAI": {
+              "quote": {
+                "$span": [
+                  4825,
+                  4879
+                ]
+              }
+            },
+            "wideTask": {
+              "quote": {
+                "$span": [
+                  4880,
+                  4980
+                ]
+              }
+            },
+            "robotTask": {
+              "quote": {
+                "$span": [
+                  4981,
+                  5106
+                ]
+              }
+            },
+            "wetLab": {
+              "quote": {
+                "$span": [
+                  5107,
+                  5207
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "feedback": {
+              "quote": {
+                "$span": [
+                  6260,
+                  6344
+                ]
+              }
+            },
+            "training": {
+              "quote": {
+                "$span": [
+                  6514,
+                  6627
+                ]
+              }
+            },
+            "inference": {
+              "quote": {
+                "$span": [
+                  6628,
+                  6673
+                ]
+              }
+            },
+            "fleet": {
+              "quote": {
+                "$span": [
+                  6448,
+                  6513
+                ]
+              }
+            },
+            "oldCost": {
+              "quote": {
+                "$span": [
+                  51921,
+                  52154
+                ]
+              }
+            },
+            "scaling": {
+              "quote": {
+                "$span": [
+                  52444,
+                  52611
+                ]
+              }
+            },
+            "halfGains": {
+              "quote": {
+                "$span": [
+                  52612,
+                  52813
+                ]
+              }
+            },
+            "transfer": {
+              "quote": {
+                "$span": [
+                  52986,
+                  53093
+                ]
+              }
+            },
+            "extra": {
+              "quote": {
+                "$span": [
+                  53094,
+                  53198
+                ]
+              }
+            },
+            "costs": {
+              "quote": {
+                "$span": [
+                  53199,
+                  53325
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "price": {
+              "quote": {
+                "$span": [
+                  53493,
+                  53530
+                ]
+              }
+            },
+            "gpuHour": {
+              "quote": {
+                "$span": [
+                  53531,
+                  53642
+                ]
+              }
+            },
+            "throughput": {
+              "quote": {
+                "$span": [
+                  53643,
+                  53802
+                ]
+              }
+            },
+            "thinkRate": {
+              "quote": {
+                "$span": [
+                  53803,
+                  53903
+                ]
+              }
+            },
+            "equivalents": {
+              "quote": {
+                "$span": [
+                  53904,
+                  54061
+                ]
+              }
+            },
+            "reserve": {
+              "quote": {
+                "$span": [
+                  7200,
+                  7291
+                ]
+              }
+            },
+            "available": {
+              "quote": {
+                "$span": [
+                  54062,
+                  54173
+                ]
+              }
+            },
+            "millions": {
+              "quote": {
+                "$span": [
+                  6711,
+                  6862
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "tiling": {
+              "quote": {
+                "$span": [
+                  54339,
+                  54571
+                ]
+              }
+            },
+            "initial": {
+              "quote": {
+                "$span": [
+                  54572,
+                  54664
+                ]
+              }
+            },
+            "trade": {
+              "quote": {
+                "$span": [
+                  54665,
+                  54795
+                ]
+              }
+            },
+            "flash": {
+              "quote": {
+                "$span": [
+                  8061,
+                  8243
+                ]
+              }
+            },
+            "speedups": {
+              "quote": {
+                "$span": [
+                  8244,
+                  8406
+                ]
+              }
+            },
+            "fastCopies": {
+              "quote": {
+                "$span": [
+                  8407,
+                  8549
+                ]
+              }
+            },
+            "effort": {
+              "quote": {
+                "$span": [
+                  8615,
+                  8778
+                ]
+              }
+            },
+            "reading": {
+              "quote": {
+                "$span": [
+                  10021,
+                  10282
+                ]
+              }
+            },
+            "intuition": {
+              "quote": {
+                "$span": [
+                  10283,
+                  10356
+                ]
+              }
+            },
+            "checking": {
+              "quote": {
+                "$span": [
+                  10357,
+                  10565
+                ]
+              }
+            },
+            "clone": {
+              "quote": {
+                "$span": [
+                  10772,
+                  10847
+                ]
+              }
+            },
+            "collab": {
+              "quote": {
+                "$span": [
+                  10989,
+                  11212
+                ]
+              }
+            },
+            "advantage": {
+              "quote": {
+                "$span": [
+                  29901,
+                  30034
+                ]
+              }
+            },
+            "better": {
+              "quote": {
+                "$span": [
+                  11213,
+                  11408
+                ]
+              }
+            },
+            "trend": {
+              "quote": {
+                "$span": [
+                  9014,
+                  9307
+                ]
+              }
+            },
+            "decade": {
+              "quote": {
+                "$span": [
+                  11712,
+                  11858
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "five": {
+              "quote": {
+                "$span": [
+                  3265,
+                  3382
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "jump": {
+              "quote": {
+                "$span": [
+                  11996,
+                  12156
+                ]
+              }
+            },
+            "super": {
+              "quote": {
+                "$span": [
+                  3383,
+                  3484
+                ]
+              }
+            },
+            "needsCompute": {
+              "quote": {
+                "$span": [
+                  17548,
+                  17686
+                ]
+              }
+            },
+            "fixed": {
+              "quote": {
+                "$span": [
+                  17687,
+                  17883
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "limited": {
+              "quote": {
+                "$span": [
+                  22972,
+                  23133
+                ]
+              }
+            },
+            "scaleTests": {
+              "quote": {
+                "$span": [
+                  18314,
+                  18426
+                ]
+              }
+            },
+            "small": {
+              "quote": {
+                "$span": [
+                  18582,
+                  18855
+                ]
+              }
+            },
+            "skip": {
+              "quote": {
+                "$span": [
+                  18940,
+                  19275
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "cheap": {
+              "quote": {
+                "$span": [
+                  19276,
+                  19404
+                ]
+              }
+            },
+            "reinvest": {
+              "quote": {
+                "$span": [
+                  19657,
+                  19746
+                ]
+              }
+            },
+            "inferenceWins": {
+              "quote": {
+                "$span": [
+                  19747,
+                  19957
+                ]
+              }
+            },
+            "moreTrials": {
+              "quote": {
+                "$span": [
+                  19958,
+                  20124
+                ]
+              }
+            },
+            "savings": {
+              "quote": {
+                "$span": [
+                  21200,
+                  21466
+                ]
+              }
+            },
+            "efficient": {
+              "quote": {
+                "$span": [
+                  20798,
+                  20855
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "tenfold": {
+              "quote": {
+                "$span": [
+                  23134,
+                  23424
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "academics": {
+              "quote": {
+                "$span": [
+                  23588,
+                  23943
+                ]
+              }
+            },
+            "labs": {
+              "quote": {
+                "$span": [
+                  23944,
+                  24095
+                ]
+              }
+            },
+            "bradbury": {
+              "quote": {
+                "$span": [
+                  24096,
+                  24227
+                ]
+              }
+            },
+            "quality": {
+              "quote": {
+                "$span": [
+                  24244,
+                  24382
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "topics": {
+              "quote": {
+                "$span": [
+                  24584,
+                  24727
+                ]
+              }
+            },
+            "access": {
+              "quote": {
+                "$span": [
+                  24869,
+                  25085
+                ]
+              }
+            },
+            "unlikeAI": {
+              "quote": {
+                "$span": [
+                  25320,
+                  25593
+                ]
+              }
+            },
+            "otherLab": {
+              "quote": {
+                "$span": [
+                  25594,
+                  25812
+                ]
+              }
+            },
+            "months": {
+              "quote": {
+                "$span": [
+                  27198,
+                  27356
+                ]
+              }
+            },
+            "batch": {
+              "quote": {
+                "$span": [
+                  27357,
+                  27518
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "spend": {
+              "quote": {
+                "$span": [
+                  27930,
+                  28047
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "partial": {
+              "quote": {
+                "$span": [
+                  14448,
+                  14658
+                ]
+              }
+            },
+            "uneven": {
+              "quote": {
+                "$span": [
+                  29441,
+                  29795
+                ]
+              }
+            },
+            "tail": {
+              "quote": {
+                "$span": [
+                  29168,
+                  29440
+                ]
+              }
+            },
+            "delay": {
+              "quote": {
+                "$span": [
+                  14835,
+                  14938
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "finish": {
+              "quote": {
+                "$span": [
+                  30269,
+                  30580
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "interim": {
+              "quote": {
+                "$span": [
+                  30893,
+                  31062
+                ]
+              }
+            },
+            "cap": {
+              "quote": {
+                "$span": [
+                  31291,
+                  31375
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "absurd": {
+              "quote": {
+                "$span": [
+                  55115,
+                  55296
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "headroom": {
+              "quote": {
+                "$span": [
+                  31624,
+                  31831
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "adaptive": {
+              "quote": {
+                "$span": [
+                  32377,
+                  32557
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "untapped": {
+              "quote": {
+                "$span": [
+                  31832,
+                  32077
+                ]
+              }
+            },
+            "brains": {
+              "quote": {
+                "$span": [
+                  33008,
+                  33255
+                ]
+              }
+            },
+            "harder": {
+              "quote": {
+                "$span": [
+                  33540,
+                  33629
+                ]
+              }
+            },
+            "maintain": {
+              "quote": {
+                "$span": [
+                  33690,
+                  33807
+                ]
+              }
+            },
+            "fizzle": {
+              "quote": {
+                "$span": [
+                  33808,
+                  33985
+                ]
+              }
+            },
+            "hundred": {
+              "quote": {
+                "$span": [
+                  34675,
+                  34799
+                ]
+              }
+            },
+            "staff": {
+              "quote": {
+                "$span": [
+                  34800,
+                  34921
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "sustained": {
+              "quote": {
+                "$span": [
+                  35061,
+                  35113
+                ]
+              }
+            },
+            "excess": {
+              "quote": {
+                "$span": [
+                  35114,
+                  35305
+                ]
+              }
+            },
+            "returns": {
+              "quote": {
+                "$span": [
+                  35917,
+                  36162
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "models": {
+              "quote": {
+                "$span": [
+                  37666,
+                  37863
+                ]
+              }
+            },
+            "burst": {
+              "quote": {
+                "$span": [
+                  36652,
+                  36959
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "enough": {
+              "quote": {
+                "$span": [
+                  36379,
+                  36550
+                ]
+              }
+            },
+            "billions": {
+              "quote": {
+                "$span": [
+                  38862,
+                  39059
+                ]
+              }
+            },
+            "qualitative": {
+              "quote": {
+                "$span": [
+                  39602,
+                  39677
+                ]
+              }
+            },
+            "science": {
+              "quote": {
+                "$span": [
+                  42356,
+                  42494
+                ]
+              }
+            },
+            "broaden": {
+              "quote": {
+                "$span": [
+                  47787,
+                  47929
+                ]
+              }
+            },
+            "cognitive": {
+              "quote": {
+                "$span": [
+                  41279,
+                  41528
+                ]
+              }
+            },
+            "robotBrake": {
+              "quote": {
+                "$span": [
+                  46427,
+                  46596
+                ]
+              }
+            },
+            "hardware": {
+              "quote": {
+                "$span": [
+                  46687,
+                  46797
+                ]
+              }
+            },
+            "data": {
+              "quote": {
+                "$span": [
+                  46949,
+                  47147
+                ]
+              }
+            },
+            "ml": {
+              "quote": {
+                "$span": [
+                  46798,
+                  46864
+                ]
+              }
+            },
+            "solve": {
+              "quote": {
+                "$span": [
+                  47202,
+                  47458
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "shortLag": {
+              "quote": {
+                "$span": [
+                  47459,
+                  47786
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "factory": {
+              "quote": {
+                "$span": [
+                  41782,
+                  41904
+                ]
+              }
+            },
+            "labor": {
+              "quote": {
+                "$span": [
+                  55723,
+                  55890
+                ]
+              }
+            },
+            "replicate": {
+              "quote": {
+                "$span": [
+                  55891,
+                  56094
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "growth": {
+              "quote": {
+                "$span": [
+                  42830,
+                  43061
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "friction": {
+              "quote": {
+                "$span": [
+                  43512,
+                  43928
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "sectors": {
+              "quote": {
+                "$span": [
+                  43929,
+                  44091
+                ]
+              }
+            },
+            "military": {
+              "quote": {
+                "$span": [
+                  4606,
+                  4716
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "digital": {
+              "quote": {
+                "$span": [
+                  44713,
+                  44849
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "seize": {
+              "quote": {
+                "$span": [
+                  45541,
+                  45665
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "conquests": {
+              "quote": {
+                "$span": [
+                  45991,
+                  46218
+                ]
+              }
+            },
+            "edge": {
+              "quote": {
+                "$span": [
+                  46219,
+                  46381
+                ]
+              }
+            },
+            "control": {
+              "quote": {
+                "$span": [
+                  48502,
+                  48635
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "handoff": {
+              "quote": {
+                "$span": [
+                  48930,
+                  49017
+                ]
+              }
+            },
+            "littleTime": {
+              "quote": {
+                "$span": [
+                  49018,
+                  49107
+                ]
+              }
+            },
+            "block": {
+              "origin": "reconstructed",
+              "proposition": "Waiting on experiments would keep even a vast automated research workforce from achieving a tenfold speedup."
+            },
+            "ceiling": {
+              "quote": {
+                "$span": [
+                  15252,
+                  15373
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "value": {
+              "quote": {
+                "$span": [
+                  13960,
+                  14144
+                ]
+              }
+            },
+            "stock": {
+              "quote": {
+                "$span": [
+                  18256,
+                  18313
+                ]
+              }
+            },
+            "scopeBarrier": {
+              "origin": "reconstructed",
+              "proposition": "Transformative feedback would have to wait until AI could handle the difficult physical tasks too."
+            },
+            "requiresTime": {
+              "origin": "reconstructed",
+              "proposition": "Months-long training runs would prevent the rapid conversion of algorithmic gains into more capable models."
+            },
+            "partialSlow": {
+              "origin": "reconstructed",
+              "proposition": "Dependence on human researchers could hold down the rate of progress for many years after initial AGI."
+            },
+            "years": {
+              "quote": {
+                "$span": [
+                  38005,
+                  38221
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "byStages": {
+              "quote": {
+                "$span": [
+                  14939,
+                  15251
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "near": {
+              "quote": {
+                "$span": [
+                  49377,
+                  49442
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "soonRisk": {
+              "quote": {
+                "$span": [
+                  48022,
+                  48140
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "early": {
+              "quote": {
+                "$span": [
+                  48309,
+                  48501
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "inferenceCost": {
+              "quote": {
+                "$span": [
+                  52814,
+                  52985
+                ]
+              }
+            }
+          },
+          "steps": {
+            "warning": {
+              "premises": [
+                "possible",
+                "powerRisk"
+              ],
+              "conclusion": "confront"
+            },
+            "historicalWarning": {
+              "premises": [
+                "possible",
+                "parallel"
+              ],
+              "conclusion": "confront"
+            },
+            "nuclearExample": {
+              "premises": [
+                "pastDoubts",
+                "nearBomb"
+              ],
+              "conclusion": "parallel"
+            },
+            "byScientists": {
+              "premises": [
+                "labViews"
+              ],
+              "conclusion": "possible"
+            },
+            "byExplosion": {
+              "premises": [
+                "fast"
+              ],
+              "conclusion": "possible"
+            },
+            "byEarlyJump": {
+              "premises": [
+                "year"
+              ],
+              "conclusion": "possible"
+            },
+            "byContinuation": {
+              "premises": [
+                "exceed"
+              ],
+              "conclusion": "possible"
+            },
+            "goAnalogy": {
+              "premises": [
+                "go"
+              ],
+              "conclusion": "noCeiling"
+            },
+            "moreScaling": {
+              "premises": [
+                "noCeiling",
+                "slower"
+              ],
+              "conclusion": "exceed"
+            },
+            "workPattern": {
+              "premises": [
+                "cycle",
+                "simpleWins"
+              ],
+              "conclusion": "extrapolate"
+            },
+            "remoteWork": {
+              "premises": [
+                "virtual",
+                "extrapolate"
+              ],
+              "conclusion": "automate"
+            },
+            "physicalIssue": {
+              "premises": [
+                "robotTask"
+              ],
+              "conclusion": "wideTask"
+            },
+            "labIssue": {
+              "premises": [
+                "wetLab"
+              ],
+              "conclusion": "wideTask"
+            },
+            "narrowScope": {
+              "premises": [
+                "virtual"
+              ],
+              "conclusion": "needOnlyAI"
+            },
+            "startLoop": {
+              "premises": [
+                "automate",
+                "better"
+              ],
+              "conclusion": "feedback"
+            },
+            "researchImproves": {
+              "premises": [
+                "automate",
+                "trend"
+              ],
+              "conclusion": "better"
+            },
+            "fleetScale": {
+              "premises": [
+                "training",
+                "inference"
+              ],
+              "conclusion": "fleet"
+            },
+            "priceHistory": {
+              "premises": [
+                "oldCost"
+              ],
+              "conclusion": "costs"
+            },
+            "offset": {
+              "premises": [
+                "inferenceCost",
+                "transfer",
+                "extra"
+              ],
+              "conclusion": "costs"
+            },
+            "tokens": {
+              "premises": [
+                "fleet",
+                "price",
+                "gpuHour",
+                "costs"
+              ],
+              "conclusion": "throughput"
+            },
+            "convert": {
+              "premises": [
+                "throughput",
+                "thinkRate"
+              ],
+              "conclusion": "equivalents"
+            },
+            "split": {
+              "premises": [
+                "equivalents",
+                "reserve"
+              ],
+              "conclusion": "available"
+            },
+            "copies": {
+              "premises": [
+                "available",
+                "automate"
+              ],
+              "conclusion": "millions"
+            },
+            "serial": {
+              "premises": [
+                "millions",
+                "initial",
+                "tiling"
+              ],
+              "conclusion": "trade"
+            },
+            "algorithm": {
+              "premises": [
+                "flash",
+                "millions"
+              ],
+              "conclusion": "speedups"
+            },
+            "combine": {
+              "premises": [
+                "speedups",
+                "millions"
+              ],
+              "conclusion": "fastCopies"
+            },
+            "parallelEffort": {
+              "premises": [
+                "millions"
+              ],
+              "conclusion": "effort"
+            },
+            "serialEffort": {
+              "premises": [
+                "trade"
+              ],
+              "conclusion": "effort"
+            },
+            "bothEffort": {
+              "premises": [
+                "fastCopies"
+              ],
+              "conclusion": "effort"
+            },
+            "learn": {
+              "premises": [
+                "reading"
+              ],
+              "conclusion": "intuition"
+            },
+            "expertise": {
+              "premises": [
+                "intuition"
+              ],
+              "conclusion": "advantage"
+            },
+            "engineer": {
+              "premises": [
+                "checking"
+              ],
+              "conclusion": "advantage"
+            },
+            "coordination": {
+              "premises": [
+                "collab",
+                "clone"
+              ],
+              "conclusion": "advantage"
+            },
+            "unevenSkills": {
+              "premises": [
+                "uneven"
+              ],
+              "conclusion": "advantage"
+            },
+            "compress": {
+              "premises": [
+                "effort",
+                "advantage",
+                "feedback"
+              ],
+              "conclusion": "decade"
+            },
+            "computeRoute": {
+              "premises": [
+                "tenfold"
+              ],
+              "conclusion": "decade"
+            },
+            "estimate": {
+              "premises": [
+                "trend",
+                "decade"
+              ],
+              "conclusion": "five"
+            },
+            "compare": {
+              "premises": [
+                "jump",
+                "five",
+                "automate"
+              ],
+              "conclusion": "super"
+            },
+            "pace": {
+              "premises": [
+                "five",
+                "super"
+              ],
+              "conclusion": "fast"
+            },
+            "firstYear": {
+              "premises": [
+                "fast",
+                "extrapolate"
+              ],
+              "conclusion": "year"
+            },
+            "broadObjection": {
+              "premises": [
+                "wideTask"
+              ],
+              "conclusion": "scopeBarrier"
+            },
+            "constraint": {
+              "premises": [
+                "fixed",
+                "needsCompute"
+              ],
+              "conclusion": "limited"
+            },
+            "computeFear": {
+              "premises": [
+                "limited"
+              ],
+              "conclusion": "block"
+            },
+            "doMore": {
+              "premises": [
+                "scaleTests",
+                "small"
+              ],
+              "conclusion": "stock"
+            },
+            "lowCost": {
+              "premises": [
+                "cheap"
+              ],
+              "conclusion": "stock"
+            },
+            "rerun": {
+              "premises": [
+                "inferenceWins",
+                "speedups"
+              ],
+              "conclusion": "moreTrials"
+            },
+            "growBudget": {
+              "premises": [
+                "moreTrials"
+              ],
+              "conclusion": "reinvest",
+              "warrant_quote": {
+                "$span": [
+                  20662,
+                  20797
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "saveTrials": {
+              "premises": [
+                "checking",
+                "intuition",
+                "savings"
+              ],
+              "conclusion": "efficient"
+            },
+            "useBudget": {
+              "premises": [
+                "efficient",
+                "stock"
+              ],
+              "conclusion": "tenfold"
+            },
+            "triage": {
+              "premises": [
+                "efficient",
+                "skip"
+              ],
+              "conclusion": "tenfold"
+            },
+            "feedbackBudget": {
+              "premises": [
+                "advantage",
+                "reinvest"
+              ],
+              "conclusion": "tenfold"
+            },
+            "differences": {
+              "premises": [
+                "value",
+                "advantage"
+              ],
+              "conclusion": "tenfold"
+            },
+            "academicEvidence": {
+              "premises": [
+                "academics",
+                "labs"
+              ],
+              "conclusion": "bradbury"
+            },
+            "rivalSites": {
+              "premises": [
+                "bradbury"
+              ],
+              "conclusion": "block"
+            },
+            "trainingTime": {
+              "premises": [
+                "months"
+              ],
+              "conclusion": "requiresTime"
+            },
+            "lastSkills": {
+              "premises": [
+                "uneven"
+              ],
+              "conclusion": "tail"
+            },
+            "partialRisk": {
+              "premises": [
+                "tail",
+                "partial"
+              ],
+              "conclusion": "partialSlow",
+              "warrant_origin": "stated",
+              "warrant_quote": {
+                "$span": [
+                  14233,
+                  14447
+                ]
+              }
+            },
+            "stepUp": {
+              "premises": [
+                "interim"
+              ],
+              "conclusion": "finish"
+            },
+            "softStart": {
+              "premises": [
+                "partial",
+                "tail",
+                "finish"
+              ],
+              "conclusion": "delay"
+            },
+            "laterStart": {
+              "premises": [
+                "delay"
+              ],
+              "conclusion": "years"
+            },
+            "timeline": {
+              "premises": [
+                "years",
+                "interim",
+                "fast"
+              ],
+              "conclusion": "byStages"
+            },
+            "bound": {
+              "premises": [
+                "absurd"
+              ],
+              "conclusion": "cap"
+            },
+            "smallMargin": {
+              "premises": [
+                "cap"
+              ],
+              "conclusion": "ceiling"
+            },
+            "roomFromPast": {
+              "premises": [
+                "trend"
+              ],
+              "conclusion": "headroom"
+            },
+            "roomFromDesign": {
+              "premises": [
+                "untapped"
+              ],
+              "conclusion": "headroom"
+            },
+            "roomFromBrain": {
+              "premises": [
+                "brains"
+              ],
+              "conclusion": "headroom"
+            },
+            "lowHanging": {
+              "premises": [
+                "simpleWins",
+                "adaptive"
+              ],
+              "conclusion": "untapped"
+            },
+            "slowIdeas": {
+              "premises": [
+                "harder"
+              ],
+              "conclusion": "maintain"
+            },
+            "lossOfSteam": {
+              "premises": [
+                "harder"
+              ],
+              "conclusion": "fizzle"
+            },
+            "fourYears": {
+              "premises": [
+                "trend"
+              ],
+              "conclusion": "hundred"
+            },
+            "compareEffort": {
+              "premises": [
+                "hundred",
+                "staff",
+                "sustained",
+                "effort"
+              ],
+              "conclusion": "excess"
+            },
+            "curve": {
+              "premises": [
+                "hundred",
+                "staff",
+                "sustained"
+              ],
+              "conclusion": "returns"
+            },
+            "otherEstimate": {
+              "premises": [
+                "models"
+              ],
+              "conclusion": "returns"
+            },
+            "oneTime": {
+              "premises": [
+                "effort",
+                "advantage"
+              ],
+              "conclusion": "burst"
+            },
+            "level": {
+              "premises": [
+                "burst"
+              ],
+              "conclusion": "enough"
+            },
+            "intellect": {
+              "premises": [
+                "super"
+              ],
+              "conclusion": "qualitative"
+            },
+            "generalize": {
+              "premises": [
+                "billions",
+                "qualitative"
+              ],
+              "conclusion": "science"
+            },
+            "spread": {
+              "premises": [
+                "science"
+              ],
+              "conclusion": "broaden"
+            },
+            "extend": {
+              "premises": [
+                "better",
+                "qualitative"
+              ],
+              "conclusion": "cognitive"
+            },
+            "hardwareReady": {
+              "premises": [
+                "hardware",
+                "data"
+              ],
+              "conclusion": "ml"
+            },
+            "robots": {
+              "premises": [
+                "ml",
+                "millions",
+                "advantage"
+              ],
+              "conclusion": "solve"
+            },
+            "robotDelay": {
+              "premises": [
+                "solve"
+              ],
+              "conclusion": "shortLag"
+            },
+            "factories": {
+              "premises": [
+                "solve",
+                "cognitive"
+              ],
+              "conclusion": "factory"
+            },
+            "laborConstraint": {
+              "premises": [
+                "factory",
+                "labor"
+              ],
+              "conclusion": "replicate"
+            },
+            "industry": {
+              "premises": [
+                "replicate",
+                "broaden"
+              ],
+              "conclusion": "growth"
+            },
+            "unrestricted": {
+              "premises": [
+                "replicate"
+              ],
+              "conclusion": "sectors"
+            },
+            "byWar": {
+              "premises": [
+                "broaden"
+              ],
+              "conclusion": "military",
+              "warrant_origin": "stated",
+              "warrant_quote": {
+                "$span": [
+                  44850,
+                  45040
+                ]
+              }
+            },
+            "byMind": {
+              "premises": [
+                "digital"
+              ],
+              "conclusion": "military"
+            },
+            "superiority": {
+              "premises": [
+                "conquests"
+              ],
+              "conclusion": "edge"
+            },
+            "powerShift": {
+              "premises": [
+                "military"
+              ],
+              "conclusion": "seize"
+            },
+            "byHistory": {
+              "premises": [
+                "qualitative",
+                "edge"
+              ],
+              "conclusion": "seize"
+            },
+            "socialPower": {
+              "premises": [
+                "seize"
+              ],
+              "conclusion": "powerRisk"
+            },
+            "destruction": {
+              "premises": [
+                "military"
+              ],
+              "conclusion": "powerRisk"
+            },
+            "speedOfChange": {
+              "premises": [
+                "fast",
+                "broaden"
+              ],
+              "conclusion": "littleTime"
+            },
+            "runSystems": {
+              "premises": [
+                "military",
+                "growth"
+              ],
+              "conclusion": "handoff"
+            },
+            "reliance": {
+              "premises": [
+                "handoff",
+                "littleTime"
+              ],
+              "conclusion": "control"
+            },
+            "transition": {
+              "premises": [
+                "control"
+              ],
+              "conclusion": "danger"
+            },
+            "pressure": {
+              "premises": [
+                "littleTime",
+                "military"
+              ],
+              "conclusion": "danger"
+            },
+            "risk": {
+              "premises": [
+                "danger"
+              ],
+              "conclusion": "powerRisk"
+            },
+            "factoryBoom": {
+              "premises": [
+                "sectors"
+              ],
+              "conclusion": "broaden"
+            },
+            "costArithmetic": {
+              "premises": [
+                "scaling",
+                "halfGains"
+              ],
+              "conclusion": "inferenceCost"
+            },
+            "arrival": {
+              "premises": [
+                "byStages",
+                "danger"
+              ],
+              "conclusion": "near"
+            },
+            "soon": {
+              "premises": [
+                "near"
+              ],
+              "conclusion": "soonRisk"
+            },
+            "urgent": {
+              "premises": [
+                "soonRisk"
+              ],
+              "conclusion": "confront"
+            },
+            "immediate": {
+              "premises": [
+                "year",
+                "qualitative"
+              ],
+              "conclusion": "early"
+            },
+            "reach": {
+              "premises": [
+                "early",
+                "danger",
+                "extrapolate"
+              ],
+              "conclusion": "near"
+            }
+          },
+          "objections": {
+            "scopeAnswer": {
+              "by": "needOnlyAI",
+              "kind": "undercut",
+              "target": "broadObjection"
+            },
+            "scopeLimit": {
+              "by": "scopeBarrier",
+              "kind": "undercut",
+              "target": "startLoop"
+            },
+            "computeLimit": {
+              "by": "block",
+              "kind": "undercut",
+              "target": "compress"
+            },
+            "computeAnswer": {
+              "by": "tenfold",
+              "kind": "rebut",
+              "target": "block"
+            },
+            "fewer": {
+              "by": "quality",
+              "kind": "undercut",
+              "target": "academicEvidence"
+            },
+            "focus": {
+              "by": "topics",
+              "kind": "undercut",
+              "target": "academicEvidence"
+            },
+            "knowHow": {
+              "by": "access",
+              "kind": "undercut",
+              "target": "academicEvidence"
+            },
+            "comparison": {
+              "by": "unlikeAI",
+              "kind": "undercut",
+              "target": "rivalSites"
+            },
+            "labContrast": {
+              "by": "otherLab",
+              "kind": "undercut",
+              "target": "academicEvidence"
+            },
+            "trainingLimit": {
+              "by": "requiresTime",
+              "kind": "undercut",
+              "target": "pace"
+            },
+            "bundle": {
+              "by": "batch",
+              "kind": "undercut",
+              "target": "trainingTime"
+            },
+            "shorten": {
+              "by": "spend",
+              "kind": "undercut",
+              "target": "trainingTime"
+            },
+            "copilots": {
+              "by": "partialSlow",
+              "kind": "undercut",
+              "target": "firstYear"
+            },
+            "longTailAnswer": {
+              "by": "finish",
+              "kind": "rebut",
+              "target": "partialSlow"
+            },
+            "limitGain": {
+              "by": "ceiling",
+              "kind": "undercut",
+              "target": "estimate"
+            },
+            "answerCap": {
+              "by": "headroom",
+              "kind": "rebut",
+              "target": "ceiling"
+            },
+            "noAcceleration": {
+              "by": "maintain",
+              "kind": "rebut",
+              "target": "decade"
+            },
+            "noSurge": {
+              "by": "fizzle",
+              "kind": "undercut",
+              "target": "estimate"
+            },
+            "answerPace": {
+              "by": "excess",
+              "kind": "rebut",
+              "target": "maintain"
+            },
+            "answerCurve": {
+              "by": "returns",
+              "kind": "rebut",
+              "target": "fizzle"
+            },
+            "answerLevel": {
+              "by": "enough",
+              "kind": "undercut",
+              "target": "lossOfSteam"
+            },
+            "slowPhysical": {
+              "by": "robotBrake",
+              "kind": "undercut",
+              "target": "factories"
+            },
+            "replyRobot": {
+              "by": "shortLag",
+              "kind": "rebut",
+              "target": "robotBrake"
+            },
+            "delayGDP": {
+              "by": "friction",
+              "kind": "undercut",
+              "target": "industry"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "jump",
+              "automate",
+              "control"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "limited",
+              "tenfold"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "staff",
+              "sustained"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "effort",
+              "advantage",
+              "feedback",
+              "trend",
+              "jump",
+              "automate",
+              "control",
+              "harder",
+              "go",
+              "slower"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,773 @@
+{
+  "A": {
+    "duty/stakes": {
+      "target": "duty",
+      "condition": null
+    },
+    "duty/uncertain": {
+      "target": "duty",
+      "condition": "errors",
+      "support_ancestor": true,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "aware",
+              "builders",
+              "errors",
+              "fewPlayers",
+              "leaders",
+              "liberty",
+              "manageable",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "circle",
+                "control",
+                "duty",
+                "fewPlayers",
+                "labs",
+                "lead",
+                "leaders",
+                "liberty",
+                "livePossibility",
+                "manageable",
+                "noRescue",
+                "power",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "applyTenets",
+                "callToDuty",
+                "combineTenets",
+                "defendFreedom",
+                "domesticScale",
+                "existentialStakes",
+                "expertJudgment",
+                "identifyPlayers",
+                "nationalPriority",
+                "politicalStakes",
+                "prepare",
+                "presentBurden",
+                "recognizeRisks",
+                "secureInfrastructure",
+                "strategicPower",
+                "thinLeadership"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "aware",
+              "builders",
+              "fewPlayers",
+              "leaders",
+              "liberty",
+              "manageable",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "circle",
+                "control",
+                "duty",
+                "fewPlayers",
+                "labs",
+                "lead",
+                "leaders",
+                "liberty",
+                "livePossibility",
+                "manageable",
+                "noRescue",
+                "power",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "applyTenets",
+                "callToDuty",
+                "combineTenets",
+                "defendFreedom",
+                "domesticScale",
+                "existentialStakes",
+                "expertJudgment",
+                "identifyPlayers",
+                "nationalPriority",
+                "politicalStakes",
+                "prepare",
+                "presentBurden",
+                "recognizeRisks",
+                "secureInfrastructure",
+                "strategicPower",
+                "thinLeadership"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "aware",
+              "builders",
+              "errors",
+              "fewPlayers",
+              "leaders",
+              "liberty",
+              "manageable",
+              "weapon"
+            ],
+            "steps": [
+              "callToDuty",
+              "combineTenets",
+              "defendFreedom",
+              "existentialStakes",
+              "expertJudgment",
+              "identifyPlayers",
+              "prepare",
+              "presentBurden",
+              "recognizeRisks",
+              "strategicPower",
+              "thinLeadership"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "circle",
+                "duty",
+                "fewPlayers",
+                "lead",
+                "leaders",
+                "liberty",
+                "livePossibility",
+                "manageable",
+                "noRescue",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "callToDuty",
+                "combineTenets",
+                "defendFreedom",
+                "existentialStakes",
+                "expertJudgment",
+                "identifyPlayers",
+                "prepare",
+                "presentBurden",
+                "recognizeRisks",
+                "strategicPower",
+                "thinLeadership"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "aware",
+              "builders",
+              "fewPlayers",
+              "leaders",
+              "liberty",
+              "manageable",
+              "weapon"
+            ],
+            "steps": [
+              "callToDuty",
+              "combineTenets",
+              "defendFreedom",
+              "existentialStakes",
+              "expertJudgment",
+              "identifyPlayers",
+              "prepare",
+              "presentBurden",
+              "recognizeRisks",
+              "strategicPower",
+              "thinLeadership"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "circle",
+                "duty",
+                "fewPlayers",
+                "lead",
+                "leaders",
+                "liberty",
+                "livePossibility",
+                "manageable",
+                "noRescue",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "callToDuty",
+                "combineTenets",
+                "defendFreedom",
+                "existentialStakes",
+                "expertJudgment",
+                "identifyPlayers",
+                "prepare",
+                "presentBurden",
+                "recognizeRisks",
+                "strategicPower",
+                "thinLeadership"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "B": {
+    "duty/stakes": {
+      "target": "duty",
+      "condition": null
+    },
+    "duty/uncertain": {
+      "target": "duty",
+      "condition": "errors",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "awareness",
+              "builders",
+              "errors",
+              "liberty",
+              "manageable",
+              "network",
+              "progress",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "awareness",
+                "builders",
+                "circle",
+                "continueAI",
+                "control",
+                "duty",
+                "labs",
+                "lead",
+                "liberty",
+                "live",
+                "manageable",
+                "network",
+                "noTeam",
+                "power",
+                "progress",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "burden",
+                "call",
+                "danger",
+                "defendLiberty",
+                "domesticBuild",
+                "expertView",
+                "humanFuture",
+                "insiders",
+                "labObligations",
+                "military",
+                "noPause",
+                "noReserve",
+                "preparation",
+                "program",
+                "safeguard"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "awareness",
+              "builders",
+              "liberty",
+              "manageable",
+              "network",
+              "progress",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "awareness",
+                "builders",
+                "circle",
+                "continueAI",
+                "control",
+                "duty",
+                "labs",
+                "lead",
+                "liberty",
+                "live",
+                "manageable",
+                "network",
+                "noTeam",
+                "power",
+                "progress",
+                "realism",
+                "responsibility",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "burden",
+                "call",
+                "danger",
+                "defendLiberty",
+                "domesticBuild",
+                "expertView",
+                "humanFuture",
+                "insiders",
+                "labObligations",
+                "military",
+                "noPause",
+                "noReserve",
+                "preparation",
+                "program",
+                "safeguard"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "awareness",
+              "builders",
+              "chatbots",
+              "convergence",
+              "doomerFlaws",
+              "errors",
+              "liberty",
+              "network",
+              "weapon"
+            ],
+            "steps": [
+              "bothCamps",
+              "burden",
+              "call",
+              "danger",
+              "denyAdvance",
+              "evaluateDoom",
+              "expertView",
+              "humanFuture",
+              "insiders",
+              "noReserve",
+              "thirdWay"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "awareness",
+                "builders",
+                "chatbots",
+                "circle",
+                "convergence",
+                "doomerFlaws",
+                "duty",
+                "liberty",
+                "live",
+                "network",
+                "noTeam",
+                "polarization",
+                "realism",
+                "rejectDoom",
+                "responsibility",
+                "risks",
+                "stagnation",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "bothCamps",
+                "burden",
+                "call",
+                "danger",
+                "denyAdvance",
+                "evaluateDoom",
+                "expertView",
+                "humanFuture",
+                "insiders",
+                "noReserve",
+                "thirdWay"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "awareness",
+              "builders",
+              "chatbots",
+              "convergence",
+              "doomerFlaws",
+              "liberty",
+              "network",
+              "weapon"
+            ],
+            "steps": [
+              "bothCamps",
+              "burden",
+              "call",
+              "danger",
+              "denyAdvance",
+              "evaluateDoom",
+              "expertView",
+              "humanFuture",
+              "insiders",
+              "noReserve",
+              "thirdWay"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "awareness",
+                "builders",
+                "chatbots",
+                "circle",
+                "convergence",
+                "doomerFlaws",
+                "duty",
+                "liberty",
+                "live",
+                "network",
+                "noTeam",
+                "polarization",
+                "realism",
+                "rejectDoom",
+                "responsibility",
+                "risks",
+                "stagnation",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "bothCamps",
+                "burden",
+                "call",
+                "danger",
+                "denyAdvance",
+                "evaluateDoom",
+                "expertView",
+                "humanFuture",
+                "insiders",
+                "noReserve",
+                "thirdWay"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "C": {
+    "duty/stakes": {
+      "target": "duty",
+      "condition": null
+    },
+    "duty/uncertain": {
+      "target": "duty",
+      "condition": "errors",
+      "support_ancestor": false,
+      "fixed": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "aware",
+              "builders",
+              "errors",
+              "liberty",
+              "manageable",
+              "network",
+              "risks",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "control",
+                "duty",
+                "fate",
+                "labs",
+                "lead",
+                "liberty",
+                "live",
+                "manageable",
+                "network",
+                "noRescue",
+                "peers",
+                "power",
+                "realism",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "call",
+                "consequences",
+                "domesticBuild",
+                "freedom",
+                "insiderAssessment",
+                "participants",
+                "preparation",
+                "priorities",
+                "program",
+                "protect",
+                "responsibility",
+                "smallCircle",
+                "strategic"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "aware",
+              "builders",
+              "liberty",
+              "manageable",
+              "network",
+              "risks",
+              "weapon"
+            ],
+            "steps": "all",
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "control",
+                "duty",
+                "fate",
+                "labs",
+                "lead",
+                "liberty",
+                "live",
+                "manageable",
+                "network",
+                "noRescue",
+                "peers",
+                "power",
+                "realism",
+                "risks",
+                "security",
+                "seriousness",
+                "stakes",
+                "weapon"
+              ],
+              "steps": [
+                "call",
+                "consequences",
+                "domesticBuild",
+                "freedom",
+                "insiderAssessment",
+                "participants",
+                "preparation",
+                "priorities",
+                "program",
+                "protect",
+                "responsibility",
+                "smallCircle",
+                "strategic"
+              ]
+            }
+          }
+        }
+      },
+      "optional": {
+        "coverage": "can_be_absent",
+        "witnesses": {
+          "in": {
+            "grants": [
+              "aware",
+              "builders",
+              "convergence",
+              "doomerFaults",
+              "errors",
+              "funding",
+              "liberty",
+              "network",
+              "risks"
+            ],
+            "steps": [
+              "call",
+              "consequences",
+              "hypocrisy",
+              "insiderAssessment",
+              "participants",
+              "polarization",
+              "policyFailure",
+              "responsibility",
+              "smallCircle",
+              "thirdWay"
+            ],
+            "condition_status": "conditional",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "convergence",
+                "doomerFaults",
+                "duty",
+                "fate",
+                "funding",
+                "liberty",
+                "live",
+                "network",
+                "noRescue",
+                "peers",
+                "poles",
+                "realism",
+                "rejectPause",
+                "risks",
+                "sham",
+                "stakes"
+              ],
+              "steps": [
+                "call",
+                "consequences",
+                "hypocrisy",
+                "insiderAssessment",
+                "participants",
+                "polarization",
+                "policyFailure",
+                "responsibility",
+                "smallCircle",
+                "thirdWay"
+              ]
+            }
+          },
+          "out": {
+            "grants": [
+              "aware",
+              "builders",
+              "convergence",
+              "doomerFaults",
+              "funding",
+              "liberty",
+              "network",
+              "risks"
+            ],
+            "steps": [
+              "call",
+              "consequences",
+              "hypocrisy",
+              "insiderAssessment",
+              "participants",
+              "polarization",
+              "policyFailure",
+              "responsibility",
+              "smallCircle",
+              "thirdWay"
+            ],
+            "condition_status": "unsupported",
+            "target_status": "conditional",
+            "support": {
+              "claims": [
+                "aware",
+                "builders",
+                "convergence",
+                "doomerFaults",
+                "duty",
+                "fate",
+                "funding",
+                "liberty",
+                "live",
+                "network",
+                "noRescue",
+                "peers",
+                "poles",
+                "realism",
+                "rejectPause",
+                "risks",
+                "sham",
+                "stakes"
+              ],
+              "steps": [
+                "call",
+                "consequences",
+                "hypocrisy",
+                "insiderAssessment",
+                "participants",
+                "polarization",
+                "policyFailure",
+                "responsibility",
+                "smallCircle",
+                "thirdWay"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "source_sha256": "a63012434fd13696623f83aa6dc5ded4aaa77073ee68ea297de120eae1d88fdf",
+  "requests": {
+    "D": {
+      "prompt_sha256": "c42dac0c7933b0bc106e716d4018933bc447449cb60240ed9b24b7300887a8e3",
+      "answer_sha256": "b7ca72001168a81ed410c7b2d0b060cabcb368ccb51e8cea69cf375f3ebf6370",
+      "answer": {
+        "interpretation": "Aschenbrenner pairs escalating compute plans and procurement with progress in reasoning to identify an AGI race, then contrasts mainstream expectations with the local builders’ record and firsthand knowledge to argue that their forecasts merit attention. The mainstream views illustrate the perception gap, while uncertainty about future predictions limits the inference from past success alone and leaves the builders’ direct experience and the conditional stakes intact.",
+        "graph": {
+          "thesis": "warning",
+          "claims": {
+            "early": {
+              "quote": {
+                "$span": [
+                  73,
+                  119
+                ]
+              }
+            },
+            "clusters": {
+              "quote": {
+                "$span": [
+                  120,
+                  260
+                ]
+              }
+            },
+            "budgets": {
+              "quote": {
+                "$span": [
+                  261,
+                  323
+                ]
+              }
+            },
+            "procurement": {
+              "quote": {
+                "$span": [
+                  324,
+                  500
+                ]
+              }
+            },
+            "mobilization": {
+              "quote": {
+                "$span": [
+                  501,
+                  627
+                ]
+              }
+            },
+            "buildout": {
+              "quote": {
+                "$span": [
+                  628,
+                  825
+                ]
+              }
+            },
+            "race": {
+              "quote": {
+                "$span": [
+                  826,
+                  849
+                ]
+              }
+            },
+            "reasoning": {
+              "quote": {
+                "$span": [
+                  850,
+                  901
+                ]
+              }
+            },
+            "graduates": {
+              "quote": {
+                "$span": [
+                  902,
+                  965
+                ]
+              }
+            },
+            "superintelligence": {
+              "quote": {
+                "$span": [
+                  966,
+                  1090
+                ]
+              }
+            },
+            "project": {
+              "quote": {
+                "$span": [
+                  1091,
+                  1217
+                ]
+              }
+            },
+            "conflict": {
+              "quote": {
+                "$span": [
+                  1218,
+                  1309
+                ]
+              }
+            },
+            "blind": {
+              "quote": {
+                "$span": [
+                  1310,
+                  1407
+                ]
+              }
+            },
+            "analysts": {
+              "quote": {
+                "$span": [
+                  1408,
+                  1468
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "pundits": {
+              "quote": {
+                "$span": [
+                  1469,
+                  1563
+                ]
+              }
+            },
+            "hype": {
+              "quote": {
+                "$span": [
+                  1564,
+                  1673
+                ]
+              }
+            },
+            "insiders": {
+              "quote": {
+                "$span": [
+                  1711,
+                  1845
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "record": {
+              "quote": {
+                "$span": [
+                  1922,
+                  2085
+                ]
+              }
+            },
+            "uncertainty": {
+              "quote": {
+                "$span": [
+                  2086,
+                  2166
+                ]
+              }
+            },
+            "builders": {
+              "quote": {
+                "$span": [
+                  2167,
+                  2282
+                ]
+              }
+            },
+            "stakes": {
+              "quote": {
+                "$span": [
+                  2413,
+                  2494
+                ]
+              }
+            },
+            "warning": {
+              "origin": "reconstructed",
+              "proposition": "The San Francisco AI insiders’ warning of an extraordinary decade from an AGI race already under way deserves serious attention."
+            }
+          },
+          "steps": {
+            "industrialPlans": {
+              "premises": [
+                "clusters",
+                "budgets",
+                "procurement"
+              ],
+              "conclusion": "mobilization"
+            },
+            "powerDemand": {
+              "premises": [
+                "mobilization"
+              ],
+              "conclusion": "buildout"
+            },
+            "raceUnderway": {
+              "premises": [
+                "mobilization",
+                "reasoning"
+              ],
+              "conclusion": "race"
+            },
+            "extrapolate": {
+              "premises": [
+                "reasoning",
+                "graduates",
+                "buildout"
+              ],
+              "conclusion": "superintelligence"
+            },
+            "securityResponse": {
+              "premises": [
+                "race",
+                "superintelligence"
+              ],
+              "conclusion": "project"
+            },
+            "industrialStakes": {
+              "premises": [
+                "buildout"
+              ],
+              "conclusion": "stakes"
+            },
+            "technicalStakes": {
+              "premises": [
+                "superintelligence"
+              ],
+              "conclusion": "stakes"
+            },
+            "nationalStakes": {
+              "premises": [
+                "project"
+              ],
+              "conclusion": "stakes"
+            },
+            "internationalStakes": {
+              "premises": [
+                "conflict"
+              ],
+              "conclusion": "stakes"
+            },
+            "dismissal": {
+              "premises": [
+                "pundits"
+              ],
+              "conclusion": "hype"
+            },
+            "marketBlindness": {
+              "premises": [
+                "analysts"
+              ],
+              "conclusion": "blind"
+            },
+            "publicBlindness": {
+              "premises": [
+                "hype"
+              ],
+              "conclusion": "blind"
+            },
+            "pastForesight": {
+              "premises": [
+                "insiders",
+                "blind",
+                "record"
+              ],
+              "conclusion": "early"
+            },
+            "firsthandKnowledge": {
+              "premises": [
+                "insiders",
+                "blind",
+                "builders"
+              ],
+              "conclusion": "early"
+            },
+            "takeSeriously": {
+              "premises": [
+                "race",
+                "early",
+                "stakes"
+              ],
+              "conclusion": "warning"
+            }
+          },
+          "objections": {
+            "uncertainTransfer": {
+              "by": "uncertainty",
+              "kind": "undercut",
+              "target": "pastForesight"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "procurement",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "clusters",
+              "budgets",
+              "reasoning",
+              "insiders",
+              "analysts",
+              "record"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "record",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "pundits",
+              "conflict",
+              "uncertainty",
+              "builders"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "race",
+              "insiders",
+              "builders",
+              "stakes"
+            ],
+            "expected": "unsupported"
+          }
+        ]
+      }
+    }
+  }
+}

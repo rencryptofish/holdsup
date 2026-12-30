@@ -1,0 +1,1523 @@
+{
+  "source_sha256": "8304e7c742e7335a6a414ed8da8d4439c02cff7018cc90c9615916cf98900838",
+  "requests": {
+    "D": {
+      "prompt_sha256": "ab654ad22efe1e3e66c11a3a2542d72874b912e5a316f295e2dc7458a4630f81",
+      "answer_sha256": "b1f761f4b451b29bcc8ddf24bcaa730a1ed70055c29b861f8e490065600dd212",
+      "answer": {
+        "interpretation": "The author argues that growth in training compute and algorithmic efficiency could repeat the GPT-2 to GPT-4 leap and bring expert ability by 2027, while better context, sustained reasoning and computer use would let models put that ability to work as AI researchers. Data scarcity challenges the inference from scale to capability, the expert-chatbot alternative challenges autonomy, and the addendum answers the timing objection by comparing how much effective compute different decades can add.",
+        "graph": {
+          "thesis": "researcher",
+          "claims": {
+            "researcher": {
+              "quote": {
+                "$span": [
+                  1467,
+                  1600
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "experts": {
+              "quote": {
+                "$span": [
+                  43799,
+                  43890
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "coworker": {
+              "quote": {
+                "$span": [
+                  34599,
+                  34709
+                ]
+              }
+            },
+            "next_jump": {
+              "quote": {
+                "$span": [
+                  42580,
+                  42722
+                ]
+              }
+            },
+            "past_jump": {
+              "quote": {
+                "$span": [
+                  77,
+                  163
+                ]
+              }
+            },
+            "past_scale": {
+              "quote": {
+                "$span": [
+                  42723,
+                  42901
+                ]
+              }
+            },
+            "next_scale": {
+              "quote": {
+                "$span": [
+                  42902,
+                  43191
+                ]
+              }
+            },
+            "scaling": {
+              "quote": {
+                "$span": [
+                  12066,
+                  12142
+                ]
+              }
+            },
+            "early_limits": {
+              "quote": {
+                "$span": [
+                  4961,
+                  5130
+                ]
+              }
+            },
+            "gpt4_range": {
+              "quote": {
+                "$span": [
+                  567,
+                  728
+                ]
+              }
+            },
+            "exam_scores": {
+              "quote": {
+                "$span": [
+                  7719,
+                  7820
+                ]
+              }
+            },
+            "contamination": {
+              "origin": "reconstructed",
+              "proposition": "GPT-4’s test scores may reflect exposure to the tests in training."
+            },
+            "clean_tests": {
+              "quote": {
+                "$span": [
+                  51440,
+                  51487
+                ]
+              }
+            },
+            "audit": {
+              "quote": {
+                "$span": [
+                  51623,
+                  51797
+                ]
+              }
+            },
+            "eval_care": {
+              "quote": {
+                "$span": [
+                  51488,
+                  51622
+                ]
+              }
+            },
+            "uneven": {
+              "quote": {
+                "$span": [
+                  7821,
+                  7972
+                ]
+              }
+            },
+            "constraints": {
+              "quote": {
+                "$span": [
+                  7973,
+                  8109
+                ]
+              }
+            },
+            "bad_analogy": {
+              "origin": "reconstructed",
+              "proposition": "Uneven performance makes school-level comparisons a poor guide to future professional competence."
+            },
+            "remaining_limits": {
+              "quote": {
+                "$span": [
+                  33561,
+                  33611
+                ]
+              }
+            },
+            "no_memory": {
+              "quote": {
+                "$span": [
+                  33625,
+                  33658
+                ]
+              }
+            },
+            "short_turns": {
+              "quote": {
+                "$span": [
+                  33908,
+                  34155
+                ]
+              }
+            },
+            "few_tools": {
+              "quote": {
+                "$span": [
+                  33659,
+                  33727
+                ]
+              }
+            },
+            "long_record": {
+              "quote": {
+                "$span": [
+                  53283,
+                  53523
+                ]
+              }
+            },
+            "downstream": {
+              "quote": {
+                "$span": [
+                  53524,
+                  53697
+                ]
+              }
+            },
+            "code_scaling": {
+              "quote": {
+                "$span": [
+                  53761,
+                  53940
+                ]
+              }
+            },
+            "metric_choice": {
+              "quote": {
+                "$span": [
+                  53941,
+                  54120
+                ]
+              }
+            },
+            "silence": {
+              "quote": {
+                "$span": [
+                  2802,
+                  3002
+                ]
+              }
+            },
+            "trend_break": {
+              "quote": {
+                "$span": [
+                  44892,
+                  44990
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "failed_predictions": {
+              "quote": {
+                "$span": [
+                  11032,
+                  11165
+                ]
+              }
+            },
+            "math_surprise": {
+              "quote": {
+                "$span": [
+                  10801,
+                  11031
+                ]
+              }
+            },
+            "past_walls": {
+              "quote": {
+                "$span": [
+                  52557,
+                  52690
+                ]
+              }
+            },
+            "raw_past": {
+              "quote": {
+                "$span": [
+                  14826,
+                  14931
+                ]
+              }
+            },
+            "algo_past": {
+              "quote": {
+                "$span": [
+                  20489,
+                  20610
+                ]
+              }
+            },
+            "raw_future": {
+              "quote": {
+                "$span": [
+                  15607,
+                  15968
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "algo_future": {
+              "quote": {
+                "$span": [
+                  21176,
+                  21352
+                ]
+              }
+            },
+            "compute_trend": {
+              "quote": {
+                "$span": [
+                  15007,
+                  15247
+                ]
+              }
+            },
+            "investment": {
+              "quote": {
+                "$span": [
+                  15536,
+                  15606
+                ]
+              }
+            },
+            "orders": {
+              "quote": {
+                "$span": [
+                  15469,
+                  15535
+                ]
+              }
+            },
+            "compute_overhang": {
+              "quote": {
+                "$span": [
+                  15325,
+                  15468
+                ]
+              }
+            },
+            "early_compute": {
+              "quote": {
+                "$span": [
+                  14465,
+                  14636
+                ]
+              }
+            },
+            "lm_trend": {
+              "quote": {
+                "$span": [
+                  18678,
+                  18856
+                ]
+              }
+            },
+            "vision_trend": {
+              "quote": {
+                "$span": [
+                  17861,
+                  18123
+                ]
+              }
+            },
+            "algo_trend": {
+              "quote": {
+                "$span": [
+                  17554,
+                  17677
+                ]
+              }
+            },
+            "math_efficiency": {
+              "quote": {
+                "$span": [
+                  16508,
+                  16585
+                ]
+              }
+            },
+            "inference_progress": {
+              "quote": {
+                "$span": [
+                  16664,
+                  16933
+                ]
+              }
+            },
+            "timing": {
+              "quote": {
+                "$span": [
+                  57894,
+                  58149
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "same_cost": {
+              "quote": {
+                "$span": [
+                  19395,
+                  19513
+                ]
+              }
+            },
+            "price_estimate": {
+              "quote": {
+                "$span": [
+                  19514,
+                  19731
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "parameters": {
+              "quote": {
+                "$span": [
+                  56307,
+                  56404
+                ]
+              }
+            },
+            "token_cost": {
+              "quote": {
+                "$span": [
+                  56405,
+                  56494
+                ]
+              }
+            },
+            "proxy_limits": {
+              "quote": {
+                "$span": [
+                  56765,
+                  56993
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "chinchilla": {
+              "quote": {
+                "$span": [
+                  20062,
+                  20125
+                ]
+              }
+            },
+            "architecture": {
+              "quote": {
+                "$span": [
+                  20126,
+                  20323
+                ]
+              }
+            },
+            "research_effort": {
+              "quote": {
+                "$span": [
+                  20780,
+                  20964
+                ]
+              }
+            },
+            "efficiency_forecast": {
+              "quote": {
+                "$span": [
+                  20611,
+                  20779
+                ]
+              }
+            },
+            "breakthroughs": {
+              "quote": {
+                "$span": [
+                  21068,
+                  21175
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "data_risk": {
+              "quote": {
+                "$span": [
+                  44634,
+                  44779
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "finite_web": {
+              "quote": {
+                "$span": [
+                  21624,
+                  21684
+                ]
+              }
+            },
+            "training_tokens": {
+              "quote": {
+                "$span": [
+                  21685,
+                  21738
+                ]
+              }
+            },
+            "usable_web": {
+              "quote": {
+                "$span": [
+                  21739,
+                  21998
+                ]
+              }
+            },
+            "repetition": {
+              "quote": {
+                "$span": [
+                  22154,
+                  22366
+                ]
+              }
+            },
+            "solve_data": {
+              "quote": {
+                "$span": [
+                  25272,
+                  25412
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "data_outlook": {
+              "quote": {
+                "$span": [
+                  26984,
+                  27164
+                ]
+              },
+              "meaning": {
+                "modality": "plausible"
+              }
+            },
+            "better_data": {
+              "quote": {
+                "$span": [
+                  25413,
+                  25548
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "poor_quality": {
+              "quote": {
+                "$span": [
+                  25709,
+                  25900
+                ]
+              }
+            },
+            "curated_training": {
+              "quote": {
+                "$span": [
+                  25901,
+                  26032
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "data_effort": {
+              "quote": {
+                "$span": [
+                  24932,
+                  25079
+                ]
+              }
+            },
+            "sample_gains": {
+              "quote": {
+                "$span": [
+                  23357,
+                  23597
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "skimming": {
+              "quote": {
+                "$span": [
+                  23667,
+                  23822
+                ]
+              }
+            },
+            "active_study": {
+              "quote": {
+                "$span": [
+                  23823,
+                  24236
+                ]
+              }
+            },
+            "practice_methods": {
+              "quote": {
+                "$span": [
+                  24531,
+                  24774
+                ]
+              }
+            },
+            "imitation": {
+              "quote": {
+                "$span": [
+                  26188,
+                  26266
+                ]
+              }
+            },
+            "selfplay": {
+              "quote": {
+                "$span": [
+                  26294,
+                  26353
+                ]
+              }
+            },
+            "superhuman": {
+              "quote": {
+                "$span": [
+                  26354,
+                  26522
+                ]
+              }
+            },
+            "insider": {
+              "quote": {
+                "$span": [
+                  22990,
+                  23264
+                ]
+              }
+            },
+            "experiments": {
+              "quote": {
+                "$span": [
+                  22886,
+                  22989
+                ]
+              }
+            },
+            "past_unlocks": {
+              "quote": {
+                "$span": [
+                  32847,
+                  33081
+                ]
+              }
+            },
+            "rlhf": {
+              "quote": {
+                "$span": [
+                  29642,
+                  29816
+                ]
+              }
+            },
+            "scratchpad": {
+              "quote": {
+                "$span": [
+                  29855,
+                  29997
+                ]
+              }
+            },
+            "survey": {
+              "quote": {
+                "$span": [
+                  32200,
+                  32397
+                ]
+              }
+            },
+            "agent_results": {
+              "quote": {
+                "$span": [
+                  32398,
+                  32731
+                ]
+              }
+            },
+            "onboarding": {
+              "quote": {
+                "$span": [
+                  35336,
+                  35463
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "missing_context": {
+              "quote": {
+                "$span": [
+                  34901,
+                  35237
+                ]
+              }
+            },
+            "long_context": {
+              "quote": {
+                "$span": [
+                  30758,
+                  30868
+                ]
+              }
+            },
+            "context_learning": {
+              "quote": {
+                "$span": [
+                  31467,
+                  31681
+                ]
+              }
+            },
+            "computer": {
+              "quote": {
+                "$span": [
+                  40117,
+                  40354
+                ]
+              }
+            },
+            "tools": {
+              "quote": {
+                "$span": [
+                  30643,
+                  30741
+                ]
+              }
+            },
+            "long_work": {
+              "quote": {
+                "$span": [
+                  38731,
+                  39092
+                ]
+              }
+            },
+            "outer_loop": {
+              "quote": {
+                "$span": [
+                  38169,
+                  38276
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "planning": {
+              "quote": {
+                "$span": [
+                  38277,
+                  38456
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "latent_skills": {
+              "quote": {
+                "$span": [
+                  38457,
+                  38593
+                ]
+              }
+            },
+            "scaffold": {
+              "quote": {
+                "$span": [
+                  30321,
+                  30490
+                ]
+              }
+            },
+            "time_gain": {
+              "quote": {
+                "$span": [
+                  37619,
+                  37799
+                ]
+              }
+            },
+            "short_reasoning": {
+              "quote": {
+                "$span": [
+                  36581,
+                  36846
+                ]
+              }
+            },
+            "work_horizon": {
+              "quote": {
+                "$span": [
+                  35738,
+                  35859
+                ]
+              }
+            },
+            "time_analogy": {
+              "quote": {
+                "$span": [
+                  37358,
+                  37509
+                ]
+              }
+            },
+            "hex": {
+              "quote": {
+                "$span": [
+                  39494,
+                  39651
+                ]
+              }
+            },
+            "search": {
+              "quote": {
+                "$span": [
+                  39345,
+                  39493
+                ]
+              }
+            },
+            "test_compute": {
+              "quote": {
+                "$span": [
+                  39652,
+                  39872
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "chat_only": {
+              "quote": {
+                "$span": [
+                  44780,
+                  44891
+                ]
+              },
+              "meaning": {
+                "modality": "possible"
+              }
+            },
+            "generation_limit": {
+              "quote": {
+                "$span": [
+                  37884,
+                  38083
+                ]
+              }
+            },
+            "old_prior": {
+              "quote": {
+                "$span": [
+                  47688,
+                  47852
+                ]
+              }
+            },
+            "special_decade": {
+              "quote": {
+                "$span": [
+                  47504,
+                  47687
+                ]
+              }
+            },
+            "scale_prior": {
+              "quote": {
+                "$span": [
+                  47853,
+                  48009
+                ]
+              }
+            },
+            "modal_year": {
+              "quote": {
+                "$span": [
+                  50354,
+                  50593
+                ]
+              },
+              "meaning": {
+                "modality": "certain"
+              }
+            },
+            "fast_decade": {
+              "quote": {
+                "$span": [
+                  48120,
+                  48200
+                ]
+              }
+            },
+            "slow_later": {
+              "quote": {
+                "$span": [
+                  48298,
+                  48450
+                ]
+              }
+            },
+            "spending_ceiling": {
+              "quote": {
+                "$span": [
+                  48689,
+                  48859
+                ]
+              }
+            },
+            "huge_clusters": {
+              "quote": {
+                "$span": [
+                  48541,
+                  48688
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "chip_ceiling": {
+              "quote": {
+                "$span": [
+                  49286,
+                  49450
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "rd_ceiling": {
+              "quote": {
+                "$span": [
+                  49707,
+                  50009
+                ]
+              },
+              "meaning": {
+                "modality": "likely"
+              }
+            },
+            "unequal_rates": {
+              "quote": {
+                "$span": [
+                  50148,
+                  50274
+                ]
+              }
+            }
+          },
+          "steps": {
+            "automate_research": {
+              "premises": [
+                "experts",
+                "coworker"
+              ],
+              "conclusion": "researcher"
+            },
+            "extend_ability": {
+              "premises": [
+                "past_jump",
+                "next_jump"
+              ],
+              "conclusion": "experts"
+            },
+            "compare_periods": {
+              "premises": [
+                "past_scale",
+                "next_scale"
+              ],
+              "conclusion": "next_jump",
+              "warrant_quote": {
+                "$span": [
+                  12143,
+                  12237
+                ]
+              },
+              "warrant_origin": "stated",
+              "backing": [
+                "scaling"
+              ]
+            },
+            "compare_tasks": {
+              "premises": [
+                "early_limits",
+                "gpt4_range"
+              ],
+              "conclusion": "past_jump"
+            },
+            "compare_exams": {
+              "premises": [
+                "early_limits",
+                "exam_scores"
+              ],
+              "conclusion": "past_jump"
+            },
+            "external_check": {
+              "premises": [
+                "audit"
+              ],
+              "conclusion": "clean_tests"
+            },
+            "internal_check": {
+              "premises": [
+                "eval_care"
+              ],
+              "conclusion": "clean_tests"
+            },
+            "doubt_analogy": {
+              "premises": [
+                "uneven"
+              ],
+              "conclusion": "bad_analogy"
+            },
+            "attribute_limits": {
+              "premises": [
+                "past_unlocks",
+                "remaining_limits"
+              ],
+              "conclusion": "constraints"
+            },
+            "identify_limits": {
+              "premises": [
+                "no_memory",
+                "short_turns",
+                "few_tools"
+              ],
+              "conclusion": "remaining_limits"
+            },
+            "coding_curve": {
+              "premises": [
+                "code_scaling"
+              ],
+              "conclusion": "downstream"
+            },
+            "metric_study": {
+              "premises": [
+                "metric_choice"
+              ],
+              "conclusion": "downstream"
+            },
+            "establish_scaling": {
+              "premises": [
+                "long_record",
+                "downstream"
+              ],
+              "conclusion": "scaling"
+            },
+            "infer_wall": {
+              "premises": [
+                "silence"
+              ],
+              "conclusion": "trend_break"
+            },
+            "track_record": {
+              "premises": [
+                "math_surprise",
+                "past_walls"
+              ],
+              "conclusion": "failed_predictions"
+            },
+            "add_past": {
+              "premises": [
+                "raw_past",
+                "algo_past",
+                "past_unlocks"
+              ],
+              "conclusion": "past_scale"
+            },
+            "add_future": {
+              "premises": [
+                "raw_future",
+                "algo_future",
+                "coworker"
+              ],
+              "conclusion": "next_scale"
+            },
+            "orders_signal": {
+              "premises": [
+                "orders"
+              ],
+              "conclusion": "investment"
+            },
+            "project_clusters": {
+              "premises": [
+                "compute_trend",
+                "compute_overhang",
+                "investment"
+              ],
+              "conclusion": "raw_future"
+            },
+            "normalize_growth": {
+              "premises": [
+                "early_compute",
+                "compute_trend"
+              ],
+              "conclusion": "compute_overhang"
+            },
+            "infer_efficiency_trend": {
+              "premises": [
+                "vision_trend",
+                "lm_trend"
+              ],
+              "conclusion": "algo_trend"
+            },
+            "evidence_of_progress": {
+              "premises": [
+                "math_efficiency"
+              ],
+              "conclusion": "inference_progress"
+            },
+            "recent_progress": {
+              "premises": [
+                "algo_past",
+                "inference_progress",
+                "research_effort"
+              ],
+              "conclusion": "efficiency_forecast"
+            },
+            "estimate_training": {
+              "premises": [
+                "lm_trend",
+                "timing"
+              ],
+              "conclusion": "algo_past"
+            },
+            "infer_from_price": {
+              "premises": [
+                "same_cost"
+              ],
+              "conclusion": "price_estimate",
+              "warrant_quote": {
+                "$span": [
+                  56495,
+                  56638
+                ]
+              },
+              "warrant_origin": "stated",
+              "backing": [
+                "parameters",
+                "token_cost"
+              ]
+            },
+            "combine_estimates": {
+              "premises": [
+                "price_estimate",
+                "chinchilla",
+                "architecture"
+              ],
+              "conclusion": "algo_past"
+            },
+            "extend_efficiency": {
+              "premises": [
+                "algo_trend",
+                "research_effort"
+              ],
+              "conclusion": "efficiency_forecast"
+            },
+            "bound_efficiency": {
+              "premises": [
+                "efficiency_forecast",
+                "breakthroughs",
+                "research_effort"
+              ],
+              "conclusion": "algo_future"
+            },
+            "compare_tokens": {
+              "premises": [
+                "training_tokens",
+                "usable_web"
+              ],
+              "conclusion": "finite_web"
+            },
+            "infer_stall": {
+              "premises": [
+                "finite_web",
+                "repetition"
+              ],
+              "conclusion": "data_risk"
+            },
+            "improve_data": {
+              "premises": [
+                "poor_quality",
+                "curated_training"
+              ],
+              "conclusion": "better_data"
+            },
+            "balance_data": {
+              "premises": [
+                "data_effort",
+                "sample_gains",
+                "better_data"
+              ],
+              "conclusion": "data_outlook"
+            },
+            "learn_by_practice": {
+              "premises": [
+                "skimming",
+                "active_study",
+                "practice_methods"
+              ],
+              "conclusion": "sample_gains"
+            },
+            "go_precedent": {
+              "premises": [
+                "imitation",
+                "selfplay",
+                "superhuman",
+                "practice_methods"
+              ],
+              "conclusion": "sample_gains"
+            },
+            "expect_solution": {
+              "premises": [
+                "data_effort",
+                "sample_gains",
+                "failed_predictions"
+              ],
+              "conclusion": "solve_data",
+              "warrant_quote": {
+                "$span": [
+                  25080,
+                  25271
+                ]
+              },
+              "warrant_origin": "stated"
+            },
+            "lab_outlook": {
+              "premises": [
+                "experiments",
+                "insider"
+              ],
+              "conclusion": "solve_data"
+            },
+            "survey_gains": {
+              "premises": [
+                "survey"
+              ],
+              "conclusion": "past_unlocks"
+            },
+            "demonstrated_gains": {
+              "premises": [
+                "rlhf",
+                "scratchpad",
+                "agent_results"
+              ],
+              "conclusion": "past_unlocks"
+            },
+            "supply_context": {
+              "premises": [
+                "missing_context",
+                "long_context",
+                "context_learning"
+              ],
+              "conclusion": "onboarding"
+            },
+            "extend_tools": {
+              "premises": [
+                "tools"
+              ],
+              "conclusion": "computer"
+            },
+            "train_control": {
+              "premises": [
+                "latent_skills",
+                "planning"
+              ],
+              "conclusion": "outer_loop"
+            },
+            "evidence_of_skills": {
+              "premises": [
+                "scaffold",
+                "agent_results"
+              ],
+              "conclusion": "latent_skills"
+            },
+            "duration_gap": {
+              "premises": [
+                "short_reasoning",
+                "work_horizon",
+                "time_analogy"
+              ],
+              "conclusion": "time_gain"
+            },
+            "transfer_hex": {
+              "premises": [
+                "search",
+                "hex"
+              ],
+              "conclusion": "test_compute"
+            },
+            "compute_value": {
+              "premises": [
+                "test_compute"
+              ],
+              "conclusion": "time_gain"
+            },
+            "sustain_projects": {
+              "premises": [
+                "outer_loop",
+                "time_gain"
+              ],
+              "conclusion": "long_work"
+            },
+            "combine_skills": {
+              "premises": [
+                "onboarding",
+                "long_work",
+                "computer",
+                "past_unlocks"
+              ],
+              "conclusion": "coworker"
+            },
+            "fear_short_outputs": {
+              "premises": [
+                "generation_limit"
+              ],
+              "conclusion": "chat_only"
+            },
+            "spread_dates": {
+              "premises": [
+                "special_decade"
+              ],
+              "conclusion": "old_prior"
+            },
+            "limits_to_growth": {
+              "premises": [
+                "huge_clusters",
+                "spending_ceiling",
+                "chip_ceiling",
+                "rd_ceiling"
+              ],
+              "conclusion": "slow_later"
+            },
+            "contrast_rates": {
+              "premises": [
+                "fast_decade",
+                "slow_later"
+              ],
+              "conclusion": "unequal_rates"
+            },
+            "locate_mode": {
+              "premises": [
+                "scale_prior",
+                "unequal_rates"
+              ],
+              "conclusion": "modal_year"
+            }
+          },
+          "objections": {
+            "memorized_scores": {
+              "by": "contamination",
+              "kind": "undercut",
+              "target": "compare_exams"
+            },
+            "answer_leakage": {
+              "by": "clean_tests",
+              "kind": "rebut",
+              "target": "contamination"
+            },
+            "uneven_analogy": {
+              "by": "bad_analogy",
+              "kind": "undercut",
+              "target": "extend_ability"
+            },
+            "explain_unevenness": {
+              "by": "constraints",
+              "kind": "undercut",
+              "target": "doubt_analogy"
+            },
+            "break_extrapolation": {
+              "by": "trend_break",
+              "kind": "undercut",
+              "target": "compare_periods"
+            },
+            "question_stagnation": {
+              "by": "failed_predictions",
+              "kind": "undercut",
+              "target": "infer_wall"
+            },
+            "imperfect_proxy": {
+              "by": "proxy_limits",
+              "kind": "undercut",
+              "target": "infer_from_price"
+            },
+            "data_bottleneck": {
+              "by": "data_risk",
+              "kind": "undercut",
+              "target": "compare_periods"
+            },
+            "answer_stall": {
+              "by": "solve_data",
+              "kind": "rebut",
+              "target": "data_risk"
+            },
+            "escape_scarcity": {
+              "by": "data_outlook",
+              "kind": "undercut",
+              "target": "infer_stall"
+            },
+            "no_agent": {
+              "by": "chat_only",
+              "kind": "rebut",
+              "target": "coworker"
+            },
+            "teach_correction": {
+              "by": "outer_loop",
+              "kind": "undercut",
+              "target": "fear_short_outputs"
+            },
+            "doubt_timing": {
+              "by": "old_prior",
+              "kind": "undercut",
+              "target": "extend_ability"
+            },
+            "answer_prior": {
+              "by": "modal_year",
+              "kind": "rebut",
+              "target": "old_prior"
+            }
+          }
+        },
+        "tests": [
+          {
+            "grants": [
+              "experts"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "experts",
+              "coworker"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "experts",
+              "coworker",
+              "generation_limit"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "experts",
+              "coworker",
+              "generation_limit",
+              "latent_skills",
+              "planning"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "past_jump",
+              "raw_past",
+              "algo_past",
+              "past_unlocks",
+              "raw_future",
+              "algo_future",
+              "coworker",
+              "scaling"
+            ],
+            "expected": "conditional"
+          },
+          {
+            "grants": [
+              "past_jump",
+              "raw_past",
+              "algo_past",
+              "past_unlocks",
+              "raw_future",
+              "algo_future",
+              "coworker",
+              "scaling",
+              "finite_web",
+              "repetition"
+            ],
+            "expected": "unsupported"
+          },
+          {
+            "grants": [
+              "past_jump",
+              "raw_past",
+              "algo_past",
+              "past_unlocks",
+              "raw_future",
+              "algo_future",
+              "coworker",
+              "scaling",
+              "finite_web",
+              "repetition",
+              "experiments",
+              "insider"
+            ],
+            "expected": "conditional"
+          }
+        ]
+      }
+    }
+  }
+}

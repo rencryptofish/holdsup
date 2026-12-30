@@ -1,0 +1,4064 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "15ab2f2b81702d492855f7e7cc9b683d6b7282c90fe9c55fe85f9a12085e00bc",
+          "answer_sha256": "8d2bb49f7f88611f5279a558576764a04647ceff370e1de49491a1dd0c5cf19a"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "humanJudgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "dangerousPeriod",
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod",
+              "humanJudgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "dangerousPeriod",
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ]
+          },
+          {
+            "grants": [
+              "currentSuccess",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "currentSuccess",
+              "dangerousPeriod"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that empirical methods could align the first somewhat-superhuman AI researchers well enough to entrust them with further alignment work, yet oversight could fail just as the stakes soar and labs remain unprepared. Automated help challenges the inference from time pressure to danger, but the author questions whether such research will be honest or keep pace and stresses that humans must still make costly decisions.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "empiricalWins": "unsupported",
+              "firstFailure": "unsupported",
+              "handoff": "unsupported",
+              "littleTime": "unsupported",
+              "nearGap": "unsupported",
+              "pressure": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "littleTime",
+              "firstFailure",
+              "pressure"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "empiricalWins": "unsupported",
+              "firstFailure": "unsupported",
+              "littleTime": "unsupported",
+              "nearGap": "unsupported",
+              "pressure": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "canAutomate": "conditional",
+              "empiricalWins": "unsupported",
+              "firstFailure": "unsupported",
+              "handoff": "unsupported",
+              "littleTime": "unsupported",
+              "nearGap": "unsupported",
+              "pressure": "unsupported",
+              "researchArmy": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "humanJudgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "canAutomate": "conditional",
+              "empiricalWins": "unsupported",
+              "firstFailure": "unsupported",
+              "handoff": "unsupported",
+              "humanJudgment": "unsupported",
+              "littleTime": "unsupported",
+              "nearGap": "unsupported",
+              "pressure": "unsupported",
+              "researchArmy": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "dangerousPeriod",
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "canAutomate": "conditional",
+              "competence": "unsupported",
+              "dangerousPeriod": "unsupported",
+              "empiricalWins": "unsupported",
+              "firstFailure": "conditional",
+              "handoff": "unsupported",
+              "littleTime": "conditional",
+              "nearGap": "unsupported",
+              "noTradeoffs": "unsupported",
+              "pressure": "conditional",
+              "researchArmy": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "nearGap",
+              "empiricalWins",
+              "handoff",
+              "littleTime",
+              "firstFailure",
+              "pressure",
+              "canAutomate",
+              "researchArmy",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod",
+              "humanJudgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "dangerousPeriod",
+              "empiricalWins",
+              "firstFailure",
+              "handoff",
+              "littleTime"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "canAutomate": "conditional",
+              "competence": "conditional",
+              "dangerousPeriod": "conditional",
+              "empiricalWins": "unsupported",
+              "firstFailure": "conditional",
+              "handoff": "unsupported",
+              "humanJudgment": "conditional",
+              "littleTime": "conditional",
+              "nearGap": "unsupported",
+              "noTradeoffs": "conditional",
+              "pressure": "conditional",
+              "researchArmy": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "currentSuccess",
+              "competence",
+              "noTradeoffs",
+              "dangerousPeriod"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "competence",
+              "currentSuccess",
+              "dangerousPeriod"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "competence": "unsupported",
+              "currentSuccess": "unsupported",
+              "dangerousPeriod": "unsupported",
+              "noTradeoffs": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "outlook",
+      "counts": {
+        "claims": 126,
+        "steps": 101,
+        "objections": 11,
+        "stated": 122,
+        "explicit_rules": 1,
+        "modality": 26
+      },
+      "location": {
+        "unique": 122,
+        "reconstructed": 4
+      },
+      "flagged": {
+        "solvable": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "basicConstraints": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "businessModel": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "benign": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "evaluation": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "quantity": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "oversightLimit": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "reasonAloud": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "rationalization": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "preserve": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "simpleSolution": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "dangerousPeriod": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "effort": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "outlook",
+        "unreviewed": "unsupported",
+        "roots": [
+          "agentTrend",
+          "ambiguous",
+          "avoidGaming",
+          "basicConstraints",
+          "benign",
+          "bugCheck",
+          "businessModel",
+          "canAutomate",
+          "changedMethods",
+          "chatbotIntuition",
+          "complexity",
+          "conceptLimit",
+          "deploymentRisk",
+          "evasion",
+          "expertCost",
+          "exploration",
+          "exposure",
+          "failures",
+          "fast",
+          "feedback",
+          "fewResearchers",
+          "hiddenBehavior",
+          "hiddenThought",
+          "humanJudgment",
+          "innerAccess",
+          "inspectReasoning",
+          "isolate",
+          "languageTransfer",
+          "metricsGap",
+          "nearGap",
+          "noLabels",
+          "noTradeoffs",
+          "opaqueConcepts",
+          "paperCheck",
+          "preserve",
+          "pressure",
+          "rationalization",
+          "reasonAloud",
+          "researchArmy",
+          "scale",
+          "simpleSolution",
+          "steering",
+          "targetedResults",
+          "uneven",
+          "unprotected",
+          "valuesSeparate",
+          "weakSupervision"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "agentTrend",
+          "alien",
+          "ambiguous",
+          "analogy",
+          "assisted",
+          "avoidGaming",
+          "basicConstraints",
+          "benign",
+          "breakdown",
+          "bugCheck",
+          "businessModel",
+          "businessRisk",
+          "canAutomate",
+          "cannotPenalize",
+          "catastrophe",
+          "changedMethods",
+          "competence",
+          "complexity",
+          "compute",
+          "conceptLimit",
+          "contain",
+          "control",
+          "costs",
+          "currentSuccess",
+          "dangerousPeriod",
+          "decisive",
+          "delayRL",
+          "deploymentRisk",
+          "derailment",
+          "detection",
+          "detector",
+          "earlyPlan",
+          "earlyStrength",
+          "effort",
+          "empiricalWins",
+          "evaluation",
+          "expertCost",
+          "expertLimit",
+          "experts",
+          "exploration",
+          "exposure",
+          "failures",
+          "fast",
+          "feedback",
+          "fewResearchers",
+          "firstFailure",
+          "fruit",
+          "guarantees",
+          "handoff",
+          "hardTransfer",
+          "hiddenBehavior",
+          "highConfidence",
+          "humanInsufficient",
+          "humanJudgment",
+          "improveTransfer",
+          "innerAccess",
+          "inspectReasoning",
+          "interpretability",
+          "isolate",
+          "iterative",
+          "languageTransfer",
+          "layers",
+          "limits",
+          "littleTime",
+          "longRun",
+          "luck",
+          "margin",
+          "measurement",
+          "metricsGap",
+          "monitor",
+          "nearGap",
+          "needAutomation",
+          "noCommand",
+          "noDirect",
+          "noGambling",
+          "noGuarantees",
+          "noTradeoffs",
+          "ousting",
+          "outlook",
+          "oversightLimit",
+          "paceDoubt",
+          "paperCheck",
+          "preserve",
+          "pressure",
+          "quantity",
+          "rapidBreak",
+          "reasonAloud",
+          "redTeam",
+          "relax",
+          "researchArmy",
+          "riskierMethods",
+          "scale",
+          "selection",
+          "seriousDecision",
+          "seriousRisk",
+          "solvable",
+          "stagedPlan",
+          "stakesJump",
+          "steering",
+          "stumble",
+          "successor",
+          "targetedResults",
+          "technicalNeed",
+          "test",
+          "training",
+          "trialError",
+          "trustDependence",
+          "trustDoubt",
+          "uncertainty",
+          "uneven",
+          "unprotected",
+          "unsolved",
+          "valuesSeparate",
+          "weakSupervision"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "agentTrend",
+              "ambiguous",
+              "avoidGaming",
+              "basicConstraints",
+              "benign",
+              "bugCheck",
+              "businessModel",
+              "canAutomate",
+              "changedMethods",
+              "complexity",
+              "conceptLimit",
+              "deploymentRisk",
+              "expertCost",
+              "exploration",
+              "exposure",
+              "failures",
+              "fast",
+              "feedback",
+              "fewResearchers",
+              "hiddenBehavior",
+              "humanJudgment",
+              "innerAccess",
+              "inspectReasoning",
+              "isolate",
+              "languageTransfer",
+              "metricsGap",
+              "nearGap",
+              "noTradeoffs",
+              "paperCheck",
+              "preserve",
+              "pressure",
+              "reasonAloud",
+              "researchArmy",
+              "scale",
+              "steering",
+              "targetedResults",
+              "uneven",
+              "unprotected",
+              "valuesSeparate",
+              "weakSupervision"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "limitsOfPrecedent",
+              "notInterchangeable",
+              "differentRates",
+              "unverifiedHelp"
+            ]
+          },
+          "all": {
+            "grants": [
+              "agentTrend",
+              "ambiguous",
+              "avoidGaming",
+              "basicConstraints",
+              "benign",
+              "bugCheck",
+              "businessModel",
+              "canAutomate",
+              "changedMethods",
+              "chatbotIntuition",
+              "complexity",
+              "conceptLimit",
+              "deploymentRisk",
+              "evasion",
+              "expertCost",
+              "exploration",
+              "exposure",
+              "failures",
+              "fast",
+              "feedback",
+              "fewResearchers",
+              "hiddenBehavior",
+              "hiddenThought",
+              "humanJudgment",
+              "innerAccess",
+              "inspectReasoning",
+              "isolate",
+              "languageTransfer",
+              "metricsGap",
+              "nearGap",
+              "noLabels",
+              "noTradeoffs",
+              "opaqueConcepts",
+              "paperCheck",
+              "preserve",
+              "pressure",
+              "rationalization",
+              "reasonAloud",
+              "researchArmy",
+              "scale",
+              "simpleSolution",
+              "steering",
+              "targetedResults",
+              "uneven",
+              "unprotected",
+              "valuesSeparate",
+              "weakSupervision"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "difficulty",
+              "unfaithful",
+              "otherSolution",
+              "limitsOfPrecedent",
+              "notInterchangeable",
+              "differentRates",
+              "unverifiedHelp",
+              "imperfectSecurity"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "agentTrend",
+              "ambiguous",
+              "avoidGaming",
+              "basicConstraints",
+              "benign",
+              "bugCheck",
+              "businessModel",
+              "canAutomate",
+              "changedMethods",
+              "chatbotIntuition",
+              "complexity",
+              "conceptLimit",
+              "deploymentRisk",
+              "evasion",
+              "expertCost",
+              "exploration",
+              "exposure",
+              "failures",
+              "fast",
+              "feedback",
+              "fewResearchers",
+              "hiddenBehavior",
+              "hiddenThought",
+              "humanJudgment",
+              "innerAccess",
+              "inspectReasoning",
+              "isolate",
+              "languageTransfer",
+              "metricsGap",
+              "nearGap",
+              "noLabels",
+              "noTradeoffs",
+              "opaqueConcepts",
+              "paperCheck",
+              "preserve",
+              "pressure",
+              "rationalization",
+              "reasonAloud",
+              "researchArmy",
+              "scale",
+              "simpleSolution",
+              "steering",
+              "targetedResults",
+              "uneven",
+              "unprotected",
+              "valuesSeparate",
+              "weakSupervision"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "difficulty",
+              "unfaithful",
+              "otherSolution",
+              "limitsOfPrecedent",
+              "notInterchangeable",
+              "differentRates",
+              "unverifiedHelp",
+              "imperfectSecurity"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "agentTrend",
+          "basicConstraints",
+          "businessModel",
+          "complexity",
+          "exploration",
+          "exposure",
+          "fast",
+          "feedback",
+          "pressure",
+          "steering"
+        ],
+        "path": {
+          "claims": [
+            "agentTrend",
+            "analogy",
+            "basicConstraints",
+            "breakdown",
+            "businessModel",
+            "businessRisk",
+            "cannotPenalize",
+            "catastrophe",
+            "complexity",
+            "currentSuccess",
+            "derailment",
+            "exploration",
+            "exposure",
+            "fast",
+            "feedback",
+            "firstFailure",
+            "iterative",
+            "littleTime",
+            "longRun",
+            "noGuarantees",
+            "ousting",
+            "outlook",
+            "pressure",
+            "rapidBreak",
+            "selection",
+            "seriousRisk",
+            "solvable",
+            "stakesJump",
+            "steering",
+            "trialError",
+            "trustDependence",
+            "unsolved"
+          ],
+          "steps": [
+            "businessExample",
+            "compressedStakes",
+            "compressedTransition",
+            "criticalFailures",
+            "dangerousStrategies",
+            "gradualScience",
+            "iterativeProspect",
+            "lossOfControl",
+            "lostVisibility",
+            "missedViolations",
+            "missingSafeguards",
+            "noControlYet",
+            "noIteration",
+            "noPresumption",
+            "noWarning",
+            "raterGap",
+            "reinforcement",
+            "repeatSuccess",
+            "rushRisk",
+            "strategies",
+            "systemicDanger",
+            "twoJudgments",
+            "workingExample"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "agentTrend",
+            "basicConstraints",
+            "businessModel",
+            "exploration",
+            "exposure",
+            "fast",
+            "feedback",
+            "steering"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "businessExample",
+          "compressedStakes",
+          "compressedTransition",
+          "dangerousStrategies",
+          "gradualScience",
+          "iterativeProspect",
+          "missedViolations",
+          "missingSafeguards",
+          "noControlYet",
+          "noIteration",
+          "noWarning",
+          "raterGap",
+          "reinforcement",
+          "repeatSuccess",
+          "rushRisk",
+          "strategies",
+          "twoJudgments",
+          "workingExample"
+        ],
+        "critical_across_roots": [
+          "businessExample",
+          "compressedStakes",
+          "compressedTransition",
+          "dangerousStrategies",
+          "missedViolations",
+          "missingSafeguards",
+          "noControlYet",
+          "noIteration",
+          "reinforcement",
+          "strategies",
+          "twoJudgments",
+          "workingExample"
+        ]
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "15ab2f2b81702d492855f7e7cc9b683d6b7282c90fe9c55fe85f9a12085e00bc",
+          "answer_sha256": "e795798e06bdea999cf9c0022544aed1e0eb51e280879137277c0448fd34c5de"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "solvable",
+              "danger"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "danger",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "danger"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "danger"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "severe",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe",
+              "automate",
+              "researchers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "severe",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "abruptLoss",
+              "abruptStakes",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers",
+              "pressure",
+              "metrics"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "abruptLoss",
+              "abruptStakes",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "manageable",
+              "flagBug",
+              "languages",
+              "outLoud",
+              "faithfulness",
+              "postHoc",
+              "uneven",
+              "hardProblems",
+              "alien",
+              "automate",
+              "researchers",
+              "noGambling",
+              "failures",
+              "catastrophe",
+              "airgap",
+              "monitoring",
+              "unprepared",
+              "rapid"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "catastrophe",
+              "hardProblems",
+              "noGambling"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that superalignment is solvable because complementary methods could make the first somewhat-superhuman researchers trustworthy enough to help align their successors, yet a rapid transition could outrun both human supervision and the institutions responsible for safety. The author answers reassurance drawn from chatbots by pointing to agents trained through reinforcement learning, and answers the hope that automation will buy enough time by questioning whether automated safety research will be honest and keep pace.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "solvable",
+              "danger"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "danger",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "danger": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "danger"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "danger"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "danger": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "severe",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "criticalSystems": "unsupported",
+              "humanRatings": "unsupported",
+              "opaqueWork": "unsupported",
+              "rapid": "unsupported",
+              "severe": "unsupported",
+              "solvable": "unsupported",
+              "steering": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "rapid",
+              "steering",
+              "humanRatings",
+              "opaqueWork",
+              "criticalSystems",
+              "severe",
+              "automate",
+              "researchers"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "severe",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "automate": "conditional",
+              "criticalSystems": "unsupported",
+              "humanRatings": "unsupported",
+              "opaqueWork": "unsupported",
+              "rapid": "unsupported",
+              "researchers": "conditional",
+              "severe": "unsupported",
+              "solvable": "unsupported",
+              "steering": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "abruptLoss",
+              "abruptStakes",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "abruptLoss": "unsupported",
+              "abruptStakes": "unsupported",
+              "automate": "conditional",
+              "researchers": "conditional",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "abruptLoss",
+              "abruptStakes",
+              "automate",
+              "researchers",
+              "pressure",
+              "metrics"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "abruptLoss",
+              "abruptStakes",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "abruptLoss": "unsupported",
+              "abruptStakes": "unsupported",
+              "automate": "conditional",
+              "metrics": "unsupported",
+              "pressure": "unsupported",
+              "researchers": "conditional",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "manageable",
+              "flagBug",
+              "languages",
+              "outLoud",
+              "faithfulness",
+              "postHoc",
+              "uneven",
+              "hardProblems",
+              "alien",
+              "automate",
+              "researchers",
+              "noGambling",
+              "failures",
+              "catastrophe",
+              "airgap",
+              "monitoring",
+              "unprepared",
+              "rapid"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "catastrophe",
+              "hardProblems",
+              "noGambling"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "airgap": "unsupported",
+              "alien": "unsupported",
+              "automate": "unsupported",
+              "catastrophe": "unsupported",
+              "failures": "unsupported",
+              "faithfulness": "unsupported",
+              "flagBug": "unsupported",
+              "hardProblems": "unsupported",
+              "languages": "unsupported",
+              "manageable": "unsupported",
+              "monitoring": "unsupported",
+              "noGambling": "unsupported",
+              "outLoud": "unsupported",
+              "postHoc": "conditional",
+              "rapid": "unsupported",
+              "researchers": "unsupported",
+              "uneven": "unsupported",
+              "unprepared": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "superalignment",
+      "counts": {
+        "claims": 105,
+        "steps": 76,
+        "objections": 6,
+        "stated": 99,
+        "explicit_rules": 3,
+        "modality": 19
+      },
+      "location": {
+        "unique": 99,
+        "reconstructed": 6
+      },
+      "flagged": {
+        "solvable": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "benign": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "evaluation": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "quantity": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "hardProblems": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "outLoud": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "postHoc": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "faithfulness": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "alien": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "effort": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "superalignment",
+        "unreviewed": "unsupported",
+        "roots": [
+          "agents",
+          "airgap",
+          "alien",
+          "automate",
+          "benign",
+          "capLimits",
+          "chatbots",
+          "criticalSystems",
+          "evade",
+          "expertRaters",
+          "failures",
+          "faithfulness",
+          "fewResearchers",
+          "flagBug",
+          "humanDecisions",
+          "humanRatings",
+          "internalThought",
+          "labRecord",
+          "languages",
+          "manageable",
+          "metrics",
+          "monitoring",
+          "noGuarantee",
+          "opaqueWork",
+          "outLoud",
+          "paper",
+          "partialTransfer",
+          "postHoc",
+          "pressure",
+          "probeLimits",
+          "profit",
+          "qualityLimit",
+          "rapid",
+          "researchers",
+          "reviewLimit",
+          "risingCost",
+          "search",
+          "sleeper",
+          "smallStudy",
+          "steering",
+          "targeted",
+          "trainingLimits",
+          "uneven",
+          "unprepared",
+          "warningSigns"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "abruptLoss",
+          "abruptStakes",
+          "agents",
+          "airgap",
+          "alien",
+          "assisted",
+          "automate",
+          "automationNeeded",
+          "benign",
+          "beyondExperts",
+          "breakdown",
+          "capLimits",
+          "catastrophe",
+          "competence",
+          "compute",
+          "confidence",
+          "contain",
+          "criticalSystems",
+          "danger",
+          "defaultPlan",
+          "defense",
+          "directGap",
+          "doubtReports",
+          "earlyChecks",
+          "earlyPlan",
+          "earlyStrength",
+          "effort",
+          "evade",
+          "evaluation",
+          "expertChecks",
+          "expertRaters",
+          "extrapolation",
+          "failures",
+          "faithfulness",
+          "fewResearchers",
+          "firstFailure",
+          "flagBug",
+          "generalize",
+          "guarantees",
+          "handoff",
+          "hardProblems",
+          "humanDecisions",
+          "humanInsufficient",
+          "humanRatings",
+          "improveTransfer",
+          "internalThought",
+          "iterative",
+          "labRecord",
+          "languages",
+          "learnedBehavior",
+          "lieDetection",
+          "littleTime",
+          "luck",
+          "manageable",
+          "margin",
+          "measurementScience",
+          "metrics",
+          "monitoring",
+          "noGambling",
+          "noGuarantee",
+          "obedience",
+          "opaqueWork",
+          "outLoud",
+          "paper",
+          "partialTransfer",
+          "pressure",
+          "probeLimits",
+          "profit",
+          "qualityLimit",
+          "quantitativeChecks",
+          "quantity",
+          "raceBias",
+          "rapid",
+          "relaxSlowly",
+          "researchers",
+          "reviewLimit",
+          "risingCost",
+          "search",
+          "selection",
+          "severe",
+          "sleeper",
+          "smallStudy",
+          "solvable",
+          "spotFailure",
+          "steering",
+          "stressTest",
+          "stumble",
+          "successor",
+          "successorPossible",
+          "superalignment",
+          "takeover",
+          "targeted",
+          "trainingLimits",
+          "trust",
+          "uncertain",
+          "uneven",
+          "unprepared",
+          "unsolved",
+          "warningSigns",
+          "weakLeadership",
+          "worksToday"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "agents",
+              "airgap",
+              "alien",
+              "automate",
+              "benign",
+              "capLimits",
+              "criticalSystems",
+              "evade",
+              "expertRaters",
+              "failures",
+              "faithfulness",
+              "fewResearchers",
+              "flagBug",
+              "humanDecisions",
+              "humanRatings",
+              "internalThought",
+              "labRecord",
+              "languages",
+              "manageable",
+              "metrics",
+              "monitoring",
+              "noGuarantee",
+              "opaqueWork",
+              "outLoud",
+              "paper",
+              "partialTransfer",
+              "pressure",
+              "probeLimits",
+              "profit",
+              "qualityLimit",
+              "rapid",
+              "researchers",
+              "reviewLimit",
+              "risingCost",
+              "search",
+              "sleeper",
+              "smallStudy",
+              "steering",
+              "targeted",
+              "trainingLimits",
+              "uneven",
+              "unprepared",
+              "warningSigns"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "paceReply",
+              "trustReply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "agents",
+              "airgap",
+              "alien",
+              "automate",
+              "benign",
+              "capLimits",
+              "chatbots",
+              "criticalSystems",
+              "evade",
+              "expertRaters",
+              "failures",
+              "faithfulness",
+              "fewResearchers",
+              "flagBug",
+              "humanDecisions",
+              "humanRatings",
+              "internalThought",
+              "labRecord",
+              "languages",
+              "manageable",
+              "metrics",
+              "monitoring",
+              "noGuarantee",
+              "opaqueWork",
+              "outLoud",
+              "paper",
+              "partialTransfer",
+              "postHoc",
+              "pressure",
+              "probeLimits",
+              "profit",
+              "qualityLimit",
+              "rapid",
+              "researchers",
+              "reviewLimit",
+              "risingCost",
+              "search",
+              "sleeper",
+              "smallStudy",
+              "steering",
+              "targeted",
+              "trainingLimits",
+              "uneven",
+              "unprepared",
+              "warningSigns"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "rationalizations",
+              "paceReply",
+              "trustReply"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "agents",
+              "airgap",
+              "alien",
+              "automate",
+              "benign",
+              "capLimits",
+              "chatbots",
+              "criticalSystems",
+              "evade",
+              "expertRaters",
+              "failures",
+              "faithfulness",
+              "fewResearchers",
+              "flagBug",
+              "humanDecisions",
+              "humanRatings",
+              "internalThought",
+              "labRecord",
+              "languages",
+              "manageable",
+              "metrics",
+              "monitoring",
+              "noGuarantee",
+              "opaqueWork",
+              "outLoud",
+              "paper",
+              "partialTransfer",
+              "postHoc",
+              "pressure",
+              "probeLimits",
+              "profit",
+              "qualityLimit",
+              "rapid",
+              "researchers",
+              "reviewLimit",
+              "risingCost",
+              "search",
+              "sleeper",
+              "smallStudy",
+              "steering",
+              "targeted",
+              "trainingLimits",
+              "uneven",
+              "unprepared",
+              "warningSigns"
+            ],
+            "status": "conditional",
+            "objections": [
+              "differentSystems",
+              "rationalizations",
+              "paceReply",
+              "trustReply"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "agents",
+          "criticalSystems",
+          "flagBug",
+          "humanRatings",
+          "languages",
+          "manageable",
+          "opaqueWork",
+          "outLoud",
+          "profit",
+          "rapid",
+          "search",
+          "steering"
+        ],
+        "path": {
+          "claims": [
+            "abruptLoss",
+            "abruptStakes",
+            "agents",
+            "assisted",
+            "breakdown",
+            "catastrophe",
+            "criticalSystems",
+            "danger",
+            "earlyChecks",
+            "earlyPlan",
+            "firstFailure",
+            "flagBug",
+            "generalize",
+            "humanRatings",
+            "languages",
+            "learnedBehavior",
+            "littleTime",
+            "manageable",
+            "obedience",
+            "opaqueWork",
+            "outLoud",
+            "profit",
+            "quantitativeChecks",
+            "quantity",
+            "rapid",
+            "search",
+            "selection",
+            "severe",
+            "solvable",
+            "spotFailure",
+            "steering",
+            "successorPossible",
+            "superalignment",
+            "takeover",
+            "trust",
+            "worksToday"
+          ],
+          "steps": [
+            "cannotAudit",
+            "cannotJudge",
+            "combineBets",
+            "compressedTransition",
+            "critiques",
+            "currentSuccess",
+            "dangerousAccess",
+            "extendReach",
+            "helpForExperts",
+            "incentives",
+            "inspectReasoning",
+            "learnDeception",
+            "lossOfControl",
+            "lossOfSupervision",
+            "lostIterations",
+            "noWarning",
+            "observedTransfer",
+            "precedent",
+            "readThoughts",
+            "rewardStrategies",
+            "stakesRise",
+            "systemicHarm",
+            "technicalCase",
+            "twoJudgments",
+            "unreliableControl"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "agents",
+            "criticalSystems",
+            "manageable",
+            "profit",
+            "rapid",
+            "search"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "cannotJudge",
+          "combineBets",
+          "compressedTransition",
+          "critiques",
+          "currentSuccess",
+          "extendReach",
+          "helpForExperts",
+          "incentives",
+          "inspectReasoning",
+          "learnDeception",
+          "lossOfSupervision",
+          "lostIterations",
+          "noWarning",
+          "observedTransfer",
+          "precedent",
+          "readThoughts",
+          "rewardStrategies",
+          "stakesRise",
+          "technicalCase",
+          "twoJudgments"
+        ],
+        "critical_across_roots": [
+          "combineBets",
+          "incentives",
+          "learnDeception",
+          "rewardStrategies",
+          "twoJudgments"
+        ]
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "15ab2f2b81702d492855f7e7cc9b683d6b7282c90fe9c55fe85f9a12085e00bc",
+          "answer_sha256": "66c9eced3a6296fc81603f7c08279d443f9b9ea3ecd414d50e918c82913dbf00"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "littleTime",
+              "serious",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "leverage"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "blind",
+              "leverage",
+              "littleTime",
+              "serious",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "automationRelief"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "automationRelief",
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "automationRelief",
+              "judgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "automationRelief",
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ]
+          },
+          {
+            "grants": [
+              "danger",
+              "humanLimit",
+              "firstStage",
+              "automate",
+              "leverage"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "automate",
+              "danger",
+              "firstStage",
+              "humanLimit",
+              "leverage"
+            ]
+          },
+          {
+            "grants": [
+              "danger",
+              "humanLimit",
+              "automate",
+              "leverage"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "automate",
+              "danger",
+              "humanLimit",
+              "leverage"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that aligning early AI researchers could put a solution to superalignment within reach, yet labs lack the defenses and decision-making capacity to manage a rapid loss of human oversight just as failures could become catastrophic. Doubts about automated researchers’ honesty and speed challenge the inference that labs can leave safety decisions to them, while allowing that their research could be indispensable.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "blind": "unsupported",
+              "littleTime": "unsupported",
+              "serious": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "littleTime",
+              "serious",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "littleTime": "unsupported",
+              "serious": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "leverage"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "blind",
+              "leverage",
+              "littleTime",
+              "serious",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "blind": "unsupported",
+              "leverage": "conditional",
+              "littleTime": "unsupported",
+              "serious": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "automationRelief"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "automationRelief",
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "automationRelief": "conditional",
+              "blind": "unsupported",
+              "littleTime": "unsupported",
+              "serious": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "solvable",
+              "littleTime",
+              "serious",
+              "blind",
+              "automationRelief",
+              "judgment"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "automationRelief",
+              "blind",
+              "littleTime",
+              "serious",
+              "solvable"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "automationRelief": "conditional",
+              "blind": "unsupported",
+              "judgment": "unsupported",
+              "littleTime": "unsupported",
+              "serious": "unsupported",
+              "solvable": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "danger",
+              "humanLimit",
+              "firstStage",
+              "automate",
+              "leverage"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "automate",
+              "danger",
+              "firstStage",
+              "humanLimit",
+              "leverage"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "automate": "unsupported",
+              "danger": "unsupported",
+              "firstStage": "unsupported",
+              "humanLimit": "unsupported",
+              "leverage": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "danger",
+              "humanLimit",
+              "automate",
+              "leverage"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "automate",
+              "danger",
+              "humanLimit",
+              "leverage"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "automate": "unsupported",
+              "danger": "unsupported",
+              "humanLimit": "unsupported",
+              "leverage": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "outlook",
+      "counts": {
+        "claims": 124,
+        "steps": 105,
+        "objections": 12,
+        "stated": 119,
+        "explicit_rules": 2,
+        "modality": 29
+      },
+      "location": {
+        "unique": 119,
+        "reconstructed": 5
+      },
+      "flagged": {
+        "solvable": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "benign": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "volume": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "beyondReview": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "earlyThought": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "posthoc": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "preserve": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "simple": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "highStakes": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "effort": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "easierCheck": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "outlook",
+        "unreviewed": "unsupported",
+        "roots": [
+          "agents",
+          "airgap",
+          "available",
+          "avoidEvasion",
+          "benign",
+          "bypass",
+          "cautionFuture",
+          "chatbot",
+          "complexity",
+          "conceptLimit",
+          "concepts",
+          "critical",
+          "defenseGap",
+          "earlyThought",
+          "experts",
+          "few",
+          "fullAccess",
+          "incentives",
+          "innovation",
+          "internal",
+          "interventions",
+          "iterative",
+          "judgment",
+          "longHorizon",
+          "metrics",
+          "millions",
+          "noLabels",
+          "paper",
+          "pointedBug",
+          "posthoc",
+          "preserve",
+          "profit",
+          "rapid",
+          "readMinds",
+          "reluctance",
+          "reviewLimit",
+          "rlhf",
+          "scale",
+          "sideLimits",
+          "simple",
+          "sleeper",
+          "smallerGap",
+          "spiky",
+          "steering",
+          "transfer",
+          "trial",
+          "volatile",
+          "weakStrong"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "agents",
+          "airgap",
+          "alien",
+          "analogy",
+          "assisted",
+          "assurance",
+          "automate",
+          "available",
+          "avoidEvasion",
+          "benign",
+          "blind",
+          "breakdown",
+          "bypass",
+          "catastrophe",
+          "competence",
+          "complexity",
+          "compute",
+          "contain",
+          "controlGap",
+          "critical",
+          "critiques",
+          "danger",
+          "defenseGap",
+          "deployment",
+          "detection",
+          "detector",
+          "directLimit",
+          "disobedience",
+          "earlyScience",
+          "earlyStrength",
+          "earlyThought",
+          "effort",
+          "empirical",
+          "expertLimit",
+          "expertReview",
+          "experts",
+          "failures",
+          "fastStakes",
+          "few",
+          "firstFailure",
+          "firstStage",
+          "fullAccess",
+          "governanceGap",
+          "highStakes",
+          "humanLimit",
+          "incentives",
+          "innovation",
+          "internal",
+          "interpret",
+          "interventions",
+          "isolate",
+          "iterative",
+          "judgment",
+          "layers",
+          "leverage",
+          "limits",
+          "littleTime",
+          "longHorizon",
+          "luck",
+          "margin",
+          "metrics",
+          "millions",
+          "monitor",
+          "monologue",
+          "nextScale",
+          "noGamble",
+          "noGuarantee",
+          "outlook",
+          "oversightGain",
+          "paceRisk",
+          "paper",
+          "pointedBug",
+          "predictTransfer",
+          "preserve",
+          "profit",
+          "qualitative",
+          "rapid",
+          "readMinds",
+          "relax",
+          "reluctance",
+          "researchNow",
+          "restrictions",
+          "reviewLimit",
+          "rlhf",
+          "scale",
+          "serious",
+          "shortWindow",
+          "sideLimits",
+          "sleeper",
+          "smallerGap",
+          "solvable",
+          "spiky",
+          "stages",
+          "steering",
+          "stress",
+          "stumble",
+          "success",
+          "successor",
+          "takeover",
+          "tradeoffs",
+          "trainRisk",
+          "transfer",
+          "trial",
+          "trustRisk",
+          "uncertainty",
+          "unclear",
+          "unpredictable",
+          "unsolved",
+          "useResearchers",
+          "volatile",
+          "volume",
+          "weakStrong"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "agents",
+              "airgap",
+              "available",
+              "avoidEvasion",
+              "benign",
+              "bypass",
+              "complexity",
+              "critical",
+              "defenseGap",
+              "earlyThought",
+              "experts",
+              "few",
+              "fullAccess",
+              "incentives",
+              "innovation",
+              "internal",
+              "interventions",
+              "iterative",
+              "judgment",
+              "longHorizon",
+              "metrics",
+              "millions",
+              "paper",
+              "pointedBug",
+              "preserve",
+              "profit",
+              "rapid",
+              "readMinds",
+              "reluctance",
+              "reviewLimit",
+              "rlhf",
+              "scale",
+              "sideLimits",
+              "sleeper",
+              "smallerGap",
+              "spiky",
+              "steering",
+              "transfer",
+              "trial",
+              "volatile",
+              "weakStrong"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "untrustedHelp",
+              "fallingBehind",
+              "humanDecisions",
+              "securityLimit"
+            ]
+          },
+          "all": {
+            "grants": [
+              "agents",
+              "airgap",
+              "available",
+              "avoidEvasion",
+              "benign",
+              "bypass",
+              "cautionFuture",
+              "chatbot",
+              "complexity",
+              "conceptLimit",
+              "concepts",
+              "critical",
+              "defenseGap",
+              "earlyThought",
+              "experts",
+              "few",
+              "fullAccess",
+              "incentives",
+              "innovation",
+              "internal",
+              "interventions",
+              "iterative",
+              "judgment",
+              "longHorizon",
+              "metrics",
+              "millions",
+              "noLabels",
+              "paper",
+              "pointedBug",
+              "posthoc",
+              "preserve",
+              "profit",
+              "rapid",
+              "readMinds",
+              "reluctance",
+              "reviewLimit",
+              "rlhf",
+              "scale",
+              "sideLimits",
+              "simple",
+              "sleeper",
+              "smallerGap",
+              "spiky",
+              "steering",
+              "transfer",
+              "trial",
+              "volatile",
+              "weakStrong"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "intractable",
+              "unfaithful",
+              "simpleAlternative",
+              "noExtrapolation",
+              "oversightCeiling",
+              "untrustedHelp",
+              "fallingBehind",
+              "humanDecisions",
+              "securityLimit"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "agents",
+              "airgap",
+              "available",
+              "avoidEvasion",
+              "benign",
+              "bypass",
+              "cautionFuture",
+              "chatbot",
+              "complexity",
+              "conceptLimit",
+              "concepts",
+              "critical",
+              "defenseGap",
+              "earlyThought",
+              "experts",
+              "few",
+              "fullAccess",
+              "incentives",
+              "innovation",
+              "internal",
+              "interventions",
+              "iterative",
+              "judgment",
+              "longHorizon",
+              "metrics",
+              "millions",
+              "noLabels",
+              "paper",
+              "pointedBug",
+              "posthoc",
+              "preserve",
+              "profit",
+              "rapid",
+              "readMinds",
+              "reluctance",
+              "reviewLimit",
+              "rlhf",
+              "scale",
+              "sideLimits",
+              "simple",
+              "sleeper",
+              "smallerGap",
+              "spiky",
+              "steering",
+              "transfer",
+              "trial",
+              "volatile",
+              "weakStrong"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "intractable",
+              "unfaithful",
+              "simpleAlternative",
+              "noExtrapolation",
+              "oversightCeiling",
+              "untrustedHelp",
+              "fallingBehind",
+              "humanDecisions",
+              "securityLimit"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "agents",
+          "complexity",
+          "incentives",
+          "iterative",
+          "profit",
+          "rapid",
+          "rlhf",
+          "steering",
+          "trial"
+        ],
+        "path": {
+          "claims": [
+            "agents",
+            "analogy",
+            "blind",
+            "breakdown",
+            "complexity",
+            "danger",
+            "incentives",
+            "iterative",
+            "littleTime",
+            "outlook",
+            "profit",
+            "rapid",
+            "rlhf",
+            "serious",
+            "shortWindow",
+            "solvable",
+            "steering",
+            "success",
+            "trial",
+            "unpredictable"
+          ],
+          "steps": [
+            "abrupt",
+            "agentLearning",
+            "balance",
+            "dependent",
+            "learnDeception",
+            "lostTime",
+            "noIteration",
+            "precedent",
+            "scientificRoute",
+            "steerNow",
+            "unrateable"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "agents",
+            "incentives",
+            "profit",
+            "rapid",
+            "rlhf",
+            "steering",
+            "trial"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "abrupt",
+          "agentLearning",
+          "balance",
+          "dependent",
+          "learnDeception",
+          "lostTime",
+          "noIteration",
+          "precedent",
+          "scientificRoute",
+          "steerNow",
+          "unrateable"
+        ],
+        "critical_across_roots": [
+          "abrupt",
+          "agentLearning",
+          "balance",
+          "learnDeception",
+          "noIteration",
+          "steerNow"
+        ]
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "5b25d50b36915f62f54fe8f64471c555ef0f9a9f7c418d413efe491a9232f158",
+          "answer_sha256": "b855dca460ad3f389a0cd87cce89709ef27d8d87427891db0bcbe0ed5f69e09e"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "0d021ca154ca985c85d77c43a7ba7779f8022528fd15d2198b8b994542ce8da8",
+          "answer_sha256": "1968231e484502d46e955e7ff615ef38541d6cefbb4090101e806c6594104882"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "thesis",
+      "counts": {
+        "claims": 240,
+        "steps": 214,
+        "objections": 24,
+        "stated": 237,
+        "explicit_rules": 0,
+        "modality": 3
+      },
+      "location": {
+        "unique": 237,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "riskRank": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "outlook": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "business": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "want": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "benign": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "local": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "alienRule": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "solvable": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "usefulCot": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "Check the wording of the retained condition."
+          }
+        ],
+        "goalFix": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "school": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "science": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "easier": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "quantity": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "hard": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "A question may have been read as an assertion."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "blackBox": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "unfaithful": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "preserve": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          }
+        ],
+        "bound": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "honesty": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "different": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "broad": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "stakes": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          }
+        ],
+        "observe": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "Check the wording of the retained condition."
+          }
+        ],
+        "concert": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "helpers": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "terrible": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "schmidt": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "access",
+        "active",
+        "aim",
+        "analogy",
+        "analogyLab",
+        "assignment",
+        "audience",
+        "automate",
+        "billions",
+        "blackBox",
+        "broad",
+        "careful",
+        "chat",
+        "commercial",
+        "concepts",
+        "cowen",
+        "deploy",
+        "exfil",
+        "external",
+        "features",
+        "field",
+        "focus",
+        "focusTech",
+        "graphic",
+        "harden",
+        "help",
+        "honestTest",
+        "honesty",
+        "isolate",
+        "job",
+        "letter",
+        "loop",
+        "many",
+        "map",
+        "mechanism",
+        "misuse",
+        "moonshot",
+        "moreWays",
+        "nanda",
+        "needSkills",
+        "nervous",
+        "noFeature",
+        "olah",
+        "options",
+        "otherConcept",
+        "others",
+        "paths",
+        "pause",
+        "politics",
+        "progress",
+        "purpose",
+        "rank",
+        "raw",
+        "regimes",
+        "relax",
+        "reverse",
+        "riskFocus",
+        "riskPower",
+        "riskRank",
+        "sae",
+        "saeUse",
+        "school",
+        "sell",
+        "service",
+        "stance",
+        "unusable",
+        "want",
+        "wild"
+      ],
+      "stress": {
+        "target": "thesis",
+        "unreviewed": "unsupported",
+        "roots": [
+          "access",
+          "active",
+          "agents",
+          "analogy",
+          "analogyLab",
+          "assignment",
+          "audience",
+          "aware",
+          "benignGen",
+          "bias",
+          "billions",
+          "blackBox",
+          "broad",
+          "bypass",
+          "canAuto",
+          "ccs",
+          "chatbot",
+          "check",
+          "code",
+          "complex",
+          "concepts",
+          "consistency",
+          "cowen",
+          "critical",
+          "decade",
+          "detect",
+          "drift",
+          "earlyCot",
+          "exfil",
+          "expert",
+          "external",
+          "extrapolate",
+          "features",
+          "feedback",
+          "few",
+          "flags",
+          "goalFix",
+          "graphic",
+          "guard",
+          "helpers",
+          "hidden",
+          "iterative",
+          "job",
+          "labels",
+          "labs",
+          "letter",
+          "lie",
+          "limit",
+          "loop",
+          "metricGap",
+          "million",
+          "millions",
+          "moonshot",
+          "moreWays",
+          "nanda",
+          "narrow",
+          "nervous",
+          "olah",
+          "options",
+          "others",
+          "pace",
+          "paper",
+          "paperPay",
+          "paths",
+          "pause",
+          "people",
+          "politics",
+          "possible",
+          "preserve",
+          "pressure",
+          "progress",
+          "purpose",
+          "quality",
+          "rank",
+          "rapid",
+          "raw",
+          "regimes",
+          "rep",
+          "results",
+          "rl",
+          "rome",
+          "saeUse",
+          "salient",
+          "scale",
+          "scene",
+          "schmidt",
+          "school",
+          "select",
+          "sleepers",
+          "spiky",
+          "stance",
+          "study",
+          "target",
+          "undo",
+          "uneven",
+          "unfaithful",
+          "unready",
+          "unsure",
+          "unusable",
+          "usefulCot",
+          "values",
+          "vast",
+          "works"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "agents",
+          "airgap",
+          "alien",
+          "alienRule",
+          "ambiguity",
+          "assist",
+          "auto",
+          "avoid",
+          "aware",
+          "backdoor",
+          "basics",
+          "benign",
+          "benignGen",
+          "bets",
+          "bound",
+          "breaks",
+          "business",
+          "canAuto",
+          "cannotRate",
+          "cap",
+          "catch",
+          "ccs",
+          "chatbot",
+          "cheap",
+          "check",
+          "code",
+          "command",
+          "complex",
+          "compute",
+          "concert",
+          "control",
+          "core",
+          "costly",
+          "critical",
+          "critique",
+          "damage",
+          "decade",
+          "decisive",
+          "default",
+          "detect",
+          "detector",
+          "different",
+          "early",
+          "earlyCot",
+          "easier",
+          "effort",
+          "end",
+          "expense",
+          "expert",
+          "fail",
+          "fastLoss",
+          "fastRisk",
+          "favorable",
+          "feasible",
+          "feedback",
+          "few",
+          "firstCot",
+          "firstRisk",
+          "flags",
+          "fraud",
+          "fruit",
+          "goal",
+          "guarantees",
+          "guard",
+          "handoff",
+          "hard",
+          "helpers",
+          "hidden",
+          "honest",
+          "hope",
+          "infancy",
+          "inspect",
+          "interpret",
+          "iterative",
+          "labs",
+          "launch",
+          "layers",
+          "lie",
+          "littleTime",
+          "local",
+          "luck",
+          "manage",
+          "margin",
+          "measure",
+          "methods",
+          "metricGap",
+          "million",
+          "millions",
+          "miss",
+          "monitor",
+          "monologue",
+          "more",
+          "muddle",
+          "narrow",
+          "new",
+          "next",
+          "noDirect",
+          "nudge",
+          "obed",
+          "observe",
+          "only",
+          "opaque",
+          "open",
+          "outlook",
+          "pace",
+          "paper",
+          "paperPay",
+          "partial",
+          "pay",
+          "people",
+          "possible",
+          "precedent",
+          "precommit",
+          "prefs",
+          "preserve",
+          "pressure",
+          "priority",
+          "qualitative",
+          "quality",
+          "quantity",
+          "rails",
+          "rapid",
+          "redTeam",
+          "reinforced",
+          "reliance",
+          "rep",
+          "results",
+          "retain",
+          "revolt",
+          "risky",
+          "rl",
+          "rome",
+          "salient",
+          "scale",
+          "scene",
+          "schmidt",
+          "science",
+          "secure",
+          "select",
+          "serious",
+          "sleepers",
+          "solvable",
+          "spiky",
+          "spikyStart",
+          "stage",
+          "stakes",
+          "steer",
+          "stress",
+          "study",
+          "stumble",
+          "success",
+          "successor",
+          "systemic",
+          "target",
+          "teams",
+          "tense",
+          "terrible",
+          "thesis",
+          "tolerate",
+          "top",
+          "train",
+          "transition",
+          "trust",
+          "unclear",
+          "undo",
+          "uneven",
+          "unknown",
+          "unpredictable",
+          "unready",
+          "unsure",
+          "usefulCot",
+          "values",
+          "vast",
+          "war",
+          "warnings",
+          "works"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "agents",
+              "aware",
+              "benignGen",
+              "canAuto",
+              "ccs",
+              "chatbot",
+              "check",
+              "code",
+              "complex",
+              "critical",
+              "decade",
+              "detect",
+              "earlyCot",
+              "expert",
+              "feedback",
+              "few",
+              "flags",
+              "guard",
+              "helpers",
+              "hidden",
+              "iterative",
+              "labs",
+              "lie",
+              "metricGap",
+              "million",
+              "millions",
+              "narrow",
+              "pace",
+              "paper",
+              "paperPay",
+              "people",
+              "possible",
+              "preserve",
+              "pressure",
+              "quality",
+              "rapid",
+              "rep",
+              "results",
+              "rl",
+              "rome",
+              "salient",
+              "scale",
+              "scene",
+              "schmidt",
+              "select",
+              "sleepers",
+              "spiky",
+              "study",
+              "target",
+              "undo",
+              "uneven",
+              "unready",
+              "unsure",
+              "usefulCot",
+              "values",
+              "vast",
+              "works"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "badGoals",
+              "riskReply",
+              "typeLimit",
+              "smallTeam",
+              "badPlan",
+              "unsafeTeam",
+              "race",
+              "metricProblem",
+              "cannotDelegate",
+              "plannedDiff",
+              "difference"
+            ]
+          },
+          "all": {
+            "grants": [
+              "access",
+              "active",
+              "agents",
+              "analogy",
+              "analogyLab",
+              "assignment",
+              "audience",
+              "aware",
+              "benignGen",
+              "bias",
+              "billions",
+              "blackBox",
+              "broad",
+              "bypass",
+              "canAuto",
+              "ccs",
+              "chatbot",
+              "check",
+              "code",
+              "complex",
+              "concepts",
+              "consistency",
+              "cowen",
+              "critical",
+              "decade",
+              "detect",
+              "drift",
+              "earlyCot",
+              "exfil",
+              "expert",
+              "external",
+              "extrapolate",
+              "features",
+              "feedback",
+              "few",
+              "flags",
+              "goalFix",
+              "graphic",
+              "guard",
+              "helpers",
+              "hidden",
+              "iterative",
+              "job",
+              "labels",
+              "labs",
+              "letter",
+              "lie",
+              "limit",
+              "loop",
+              "metricGap",
+              "million",
+              "millions",
+              "moonshot",
+              "moreWays",
+              "nanda",
+              "narrow",
+              "nervous",
+              "olah",
+              "options",
+              "others",
+              "pace",
+              "paper",
+              "paperPay",
+              "paths",
+              "pause",
+              "people",
+              "politics",
+              "possible",
+              "preserve",
+              "pressure",
+              "progress",
+              "purpose",
+              "quality",
+              "rank",
+              "rapid",
+              "raw",
+              "regimes",
+              "rep",
+              "results",
+              "rl",
+              "rome",
+              "saeUse",
+              "salient",
+              "scale",
+              "scene",
+              "schmidt",
+              "school",
+              "select",
+              "sleepers",
+              "spiky",
+              "stance",
+              "study",
+              "target",
+              "undo",
+              "uneven",
+              "unfaithful",
+              "unready",
+              "unsure",
+              "unusable",
+              "usefulCot",
+              "values",
+              "vast",
+              "works"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "badGoals",
+              "riskReply",
+              "scrutiny",
+              "typeLimit",
+              "researchBias",
+              "scope",
+              "featureLimit",
+              "consistencyReply",
+              "language",
+              "fiction",
+              "hardCot",
+              "smallTeam",
+              "silver",
+              "badPlan",
+              "unsafeTeam",
+              "race",
+              "metricProblem",
+              "cannotDelegate",
+              "generalCaution",
+              "plannedDiff",
+              "difference",
+              "evade"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "access",
+              "active",
+              "agents",
+              "analogy",
+              "analogyLab",
+              "assignment",
+              "audience",
+              "aware",
+              "benignGen",
+              "bias",
+              "billions",
+              "blackBox",
+              "broad",
+              "bypass",
+              "canAuto",
+              "ccs",
+              "chatbot",
+              "check",
+              "code",
+              "complex",
+              "concepts",
+              "consistency",
+              "cowen",
+              "critical",
+              "decade",
+              "detect",
+              "drift",
+              "earlyCot",
+              "exfil",
+              "expert",
+              "external",
+              "extrapolate",
+              "features",
+              "feedback",
+              "few",
+              "goalFix",
+              "graphic",
+              "guard",
+              "helpers",
+              "hidden",
+              "iterative",
+              "job",
+              "labels",
+              "labs",
+              "letter",
+              "lie",
+              "limit",
+              "loop",
+              "metricGap",
+              "million",
+              "millions",
+              "moonshot",
+              "moreWays",
+              "nanda",
+              "narrow",
+              "nervous",
+              "olah",
+              "options",
+              "others",
+              "paper",
+              "paperPay",
+              "paths",
+              "pause",
+              "people",
+              "politics",
+              "possible",
+              "preserve",
+              "pressure",
+              "progress",
+              "purpose",
+              "quality",
+              "rapid",
+              "raw",
+              "regimes",
+              "rep",
+              "results",
+              "rl",
+              "rome",
+              "saeUse",
+              "salient",
+              "scale",
+              "scene",
+              "schmidt",
+              "school",
+              "select",
+              "sleepers",
+              "spiky",
+              "stance",
+              "study",
+              "target",
+              "undo",
+              "uneven",
+              "unfaithful",
+              "unready",
+              "unsure",
+              "unusable",
+              "usefulCot",
+              "values",
+              "vast",
+              "works"
+            ],
+            "status": "conditional",
+            "objections": [
+              "agentReply",
+              "badGoals",
+              "riskReply",
+              "scrutiny",
+              "typeLimit",
+              "researchBias",
+              "scope",
+              "featureLimit",
+              "consistencyReply",
+              "language",
+              "fiction",
+              "hardCot",
+              "smallTeam",
+              "silver",
+              "badPlan",
+              "unsafeTeam",
+              "race",
+              "metricProblem",
+              "cannotDelegate",
+              "generalCaution",
+              "plannedDiff",
+              "difference",
+              "evade"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "complex",
+          "feedback",
+          "scene"
+        ],
+        "path": {
+          "claims": [
+            "basics",
+            "complex",
+            "feedback",
+            "handoff",
+            "miss",
+            "opaque",
+            "precedent",
+            "prefs",
+            "rails",
+            "reliance",
+            "scene",
+            "solvable",
+            "steer",
+            "success",
+            "thesis",
+            "trust",
+            "warnings"
+          ],
+          "steps": [
+            "blindRisk",
+            "complexity",
+            "depend",
+            "good",
+            "hand",
+            "handover",
+            "learn",
+            "limits",
+            "noControl",
+            "noSanction",
+            "prior",
+            "steerWorks",
+            "steering",
+            "whole"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "blindRisk",
+          "complexity",
+          "depend",
+          "good",
+          "hand",
+          "handover",
+          "learn",
+          "limits",
+          "noControl",
+          "noSanction",
+          "prior",
+          "steerWorks",
+          "steering",
+          "whole"
+        ],
+        "critical_across_roots": [
+          "whole"
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "180eba491f16ee9a7ab6a8ed216a5822b3aaeaa61aceab3cd22b7eaf77c3b8a3",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 122,
+          "right": 99,
+          "common": 93,
+          "union": 128
+        },
+        "arcs": {
+          "left": 161,
+          "right": 117,
+          "common": 77,
+          "union": 201
+        },
+        "groups": {
+          "left": 95,
+          "right": 65,
+          "common": 30,
+          "union": 130
+        },
+        "shared_endpoints": {
+          "left": 100,
+          "right": 109,
+          "common": 77,
+          "union": 132
+        },
+        "same_thesis_span": true
+      },
+      "A/C": {
+        "spans": {
+          "left": 122,
+          "right": 119,
+          "common": 112,
+          "union": 129
+        },
+        "arcs": {
+          "left": 161,
+          "right": 156,
+          "common": 102,
+          "union": 215
+        },
+        "groups": {
+          "left": 95,
+          "right": 96,
+          "common": 39,
+          "union": 152
+        },
+        "shared_endpoints": {
+          "left": 135,
+          "right": 139,
+          "common": 102,
+          "union": 172
+        },
+        "same_thesis_span": true
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 122,
+          "right": 237,
+          "common": 120,
+          "union": 239
+        },
+        "arcs": {
+          "left": 161,
+          "right": 319,
+          "common": 92,
+          "union": 388
+        },
+        "groups": {
+          "left": 95,
+          "right": 211,
+          "common": 32,
+          "union": 274
+        },
+        "shared_endpoints": {
+          "left": 154,
+          "right": 148,
+          "common": 92,
+          "union": 210
+        },
+        "same_thesis_span": true
+      },
+      "B/C": {
+        "spans": {
+          "left": 99,
+          "right": 119,
+          "common": 92,
+          "union": 126
+        },
+        "arcs": {
+          "left": 117,
+          "right": 156,
+          "common": 70,
+          "union": 203
+        },
+        "groups": {
+          "left": 65,
+          "right": 96,
+          "common": 26,
+          "union": 135
+        },
+        "shared_endpoints": {
+          "left": 108,
+          "right": 98,
+          "common": 70,
+          "union": 136
+        },
+        "same_thesis_span": true
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 99,
+          "right": 237,
+          "common": 97,
+          "union": 239
+        },
+        "arcs": {
+          "left": 117,
+          "right": 319,
+          "common": 61,
+          "union": 375
+        },
+        "groups": {
+          "left": 65,
+          "right": 211,
+          "common": 18,
+          "union": 258
+        },
+        "shared_endpoints": {
+          "left": 111,
+          "right": 92,
+          "common": 61,
+          "union": 142
+        },
+        "same_thesis_span": true
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 119,
+          "right": 237,
+          "common": 117,
+          "union": 239
+        },
+        "arcs": {
+          "left": 156,
+          "right": 319,
+          "common": 91,
+          "union": 384
+        },
+        "groups": {
+          "left": 96,
+          "right": 211,
+          "common": 32,
+          "union": 275
+        },
+        "shared_endpoints": {
+          "left": 149,
+          "right": 140,
+          "common": 91,
+          "union": 198
+        },
+        "same_thesis_span": true
+      }
+    },
+    "rule_changes": [
+      {
+        "warrant_in": "A",
+        "premise_in": "dependencies",
+        "warrant_step": "reinforcement",
+        "premise_step": "reward",
+        "premise_claim": "works",
+        "start": 40474,
+        "end": 40525
+      },
+      {
+        "warrant_in": "B",
+        "premise_in": "A",
+        "warrant_step": "readThoughts",
+        "premise_step": "inspectTranscript",
+        "premise_claim": "inspectReasoning",
+        "start": 22636,
+        "end": 22787
+      },
+      {
+        "warrant_in": "B",
+        "premise_in": "A",
+        "warrant_step": "checkedThoughts",
+        "premise_step": "checkTranscript",
+        "premise_claim": "inspectReasoning",
+        "start": 22636,
+        "end": 22787
+      },
+      {
+        "warrant_in": "B",
+        "premise_in": "dependencies",
+        "warrant_step": "rewardStrategies",
+        "premise_step": "reward",
+        "premise_claim": "works",
+        "start": 40474,
+        "end": 40525
+      }
+    ]
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "pages": {
+    "intro": {
+      "fallback": true,
+      "isolated_pass": [
+        "aware",
+        "peak"
+      ],
+      "rejected": {
+        "legacy": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        }
+      }
+    },
+    "I": {
+      "fallback": true,
+      "isolated_pass": [
+        "c102e",
+        "c115b",
+        "c141a",
+        "c149a",
+        "c162e",
+        "c166b",
+        "c166d",
+        "c168e",
+        "c177a",
+        "c180c",
+        "c207f",
+        "c215bc",
+        "c228d",
+        "c229",
+        "c2a",
+        "c37cd",
+        "c53b",
+        "c64",
+        "c68c",
+        "c77b",
+        "c8a",
+        "c94a"
+      ],
+      "rejected": {
+        "c151c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c166c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c147a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c166e": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c84d": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c168f": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c153d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c168c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c168d": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c24": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c40b": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c207c": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c211b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c87b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c219a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c101c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c96e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c96a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c141b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c178d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c179b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c176b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        }
+      }
+    },
+    "II": {
+      "fallback": true,
+      "isolated_pass": [
+        "c101a",
+        "c101b",
+        "c103b",
+        "c109a",
+        "c120b",
+        "c121c",
+        "c123b",
+        "c12b",
+        "c133b",
+        "c135b",
+        "c135f",
+        "c144b",
+        "c147a",
+        "c149c",
+        "c149e",
+        "c152c",
+        "c160b",
+        "c17d",
+        "c20d",
+        "c37c",
+        "c50a",
+        "c53c",
+        "c55a",
+        "c6b",
+        "c73b",
+        "c74b",
+        "c79a",
+        "c80a",
+        "c82a"
+      ],
+      "rejected": {
+        "c15a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c19d": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c25a": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c39a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c41a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c44c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c45c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c49b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c54e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c57c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c59b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c64a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c64b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c74a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c81a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c88a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c90b": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c90e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c106c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c107a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c109b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c109c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c123c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c123d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c134b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c140b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c141a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        },
+        "c149b": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        }
+      }
+    },
+    "IIIa": {
+      "fallback": true,
+      "isolated_pass": [
+        "c101c",
+        "c114b",
+        "c117a",
+        "c120a",
+        "c123b",
+        "c124a",
+        "c126a",
+        "c128b",
+        "c33d",
+        "c34a",
+        "c35b",
+        "c39b",
+        "c44f",
+        "c45d",
+        "c46c",
+        "c47a",
+        "c47b",
+        "c47c",
+        "c53a",
+        "c72d",
+        "c72f",
+        "c73d",
+        "c84a",
+        "c98a",
+        "c98b",
+        "c99e"
+      ],
+      "rejected": {
+        "c8a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c33b": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c33e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c45a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c49b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c65a": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c101e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        }
+      }
+    },
+    "IIIb": {
+      "fallback": true,
+      "isolated_pass": [
+        "crash",
+        "expert",
+        "few",
+        "fleets",
+        "hire",
+        "now",
+        "parity",
+        "scenario",
+        "selfplay",
+        "vulnerable",
+        "win",
+        "worse",
+        "worth"
+      ],
+      "rejected": {
+        "sprint": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "existing metadata",
+            "cue count"
+          ]
+        },
+        "paradigm": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "supply": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "existing metadata"
+          ]
+        },
+        "competitive": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "reprieve": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "commercial": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "outbuild": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "existing metadata"
+          ]
+        },
+        "caution": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "contentious": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "counter": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count",
+            "negation"
+          ]
+        }
+      }
+    },
+    "IIIc": {
+      "fallback": true,
+      "isolated_pass": [
+        "alien",
+        "bypass",
+        "damage",
+        "drift",
+        "expense",
+        "features",
+        "few",
+        "firstRisk",
+        "only",
+        "rails",
+        "salient",
+        "spiky",
+        "spikyStart",
+        "stumble",
+        "tense",
+        "thesis"
+      ],
+      "rejected": {
+        "audience": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "riskRank": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "benign": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "serious": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "local": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "systemic": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "rapid": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "hidden": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "goalFix": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "uneven": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "school": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "honest": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "preserve": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "risky": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "retain": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "moreWays": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "isolate": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "regimes": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "concepts": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        }
+      }
+    },
+    "IIId": {
+      "fallback": true,
+      "isolated_pass": [
+        "c13d",
+        "c19a",
+        "c25a",
+        "c36c",
+        "c39a",
+        "c43e",
+        "c58a",
+        "c58b",
+        "c60b",
+        "c61b",
+        "c62c",
+        "c65b",
+        "c65g",
+        "c68b",
+        "c77c",
+        "c81a",
+        "c82d"
+      ],
+      "rejected": {
+        "c22c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c27a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c27b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c34d": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c42d": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c44a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c50a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c55c": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c58c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c59c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c65d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c65f": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c68c": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        }
+      }
+    },
+    "IV": {
+      "fallback": true,
+      "isolated_pass": [
+        "c18b",
+        "c18e",
+        "c21d",
+        "c21e",
+        "c21f",
+        "c21g",
+        "c33c",
+        "c47c",
+        "c48b",
+        "c51a",
+        "c52b",
+        "c62c",
+        "c66a",
+        "c67a"
+      ],
+      "rejected": {
+        "c18d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c21b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c28c": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c35a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        },
+        "c37a": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c53b": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c60b": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "c65a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c71a": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c72d": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c72e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        },
+        "c81e": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "negation"
+          ]
+        }
+      }
+    },
+    "V": {
+      "fallback": true,
+      "isolated_pass": [
+        "errors",
+        "few",
+        "scenario"
+      ],
+      "rejected": {
+        "crazy": {
+          "error": "the proposed degree of certainty needs an unambiguous quote",
+          "flags": [
+            "grounding or format"
+          ]
+        },
+        "know": {
+          "error": "expected one unqualified, matching degree of certainty",
+          "flags": [
+            "cue count"
+          ]
+        }
+      }
+    }
+  },
+  "counts": {
+    "fallbacks": 9,
+    "passed": 142,
+    "rejected": 114,
+    "cue count": 51,
+    "negation": 45,
+    "grounding or format": 23,
+    "existing metadata": 3
+  }
+}

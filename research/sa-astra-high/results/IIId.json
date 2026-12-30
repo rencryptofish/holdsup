@@ -1,0 +1,3823 @@
+{
+  "readings": {
+    "A": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "4095c10a07faafc2ab12a309ef8ff7f7819dcad46bbfcafed1aea90a094494f6",
+          "answer_sha256": "8e6b58f2688911b645c1c18d6776cc292419f87e955e584d23c7eaad0a6ceb69"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ]
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ]
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill",
+              "localSkill",
+              "recipe",
+              "transfer"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "localSkill",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ]
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill",
+              "restart"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ]
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "noMargin",
+              "retreat"
+            ]
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat",
+              "treaty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "noMargin",
+              "retreat"
+            ]
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat",
+              "treaty",
+              "acceleration",
+              "breakout",
+              "assured",
+              "crash"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "acceleration",
+              "breakout",
+              "noMargin",
+              "retreat"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that US-led democracies must prevail both to prevent a credible authoritarian rival from turning a decisive military advantage into lasting control and to buy time for safety work and secure nonproliferation. I read training with stolen algorithms and copying the trained system as alternative Chinese routes, and the treaty objection as a proposal to dispense with a lead during a close race, distinct from the author's proposed bargain once a winner is clear.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "correction": "unsupported",
+              "dominance": "unsupported",
+              "insecure": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "plan": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "correction": "unsupported",
+              "dominance": "unsupported",
+              "insecure": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "plan": "unsupported",
+              "trainingSkill": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill",
+              "localSkill",
+              "recipe",
+              "transfer"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "localSkill",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "correction": "unsupported",
+              "dominance": "unsupported",
+              "insecure": "unsupported",
+              "localSkill": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "unsupported",
+              "plan": "unsupported",
+              "recipe": "unsupported",
+              "trainingSkill": "conditional",
+              "transfer": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "outbuild",
+              "insecure",
+              "plan",
+              "dominance",
+              "lockIn",
+              "correction",
+              "trainingSkill",
+              "restart"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "correction",
+              "dominance",
+              "lockIn",
+              "outbuild",
+              "plan"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "correction": "unsupported",
+              "dominance": "unsupported",
+              "insecure": "unsupported",
+              "lockIn": "unsupported",
+              "outbuild": "conditional",
+              "plan": "unsupported",
+              "restart": "unsupported",
+              "trainingSkill": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "noMargin",
+              "retreat"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "noMargin": "unsupported",
+              "retreat": "unsupported",
+              "technical": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat",
+              "treaty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "noMargin",
+              "retreat"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "noMargin": "unsupported",
+              "retreat": "unsupported",
+              "technical": "unsupported",
+              "treaty": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "technical",
+              "noMargin",
+              "retreat",
+              "treaty",
+              "acceleration",
+              "breakout",
+              "assured",
+              "crash"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "acceleration",
+              "breakout",
+              "noMargin",
+              "retreat"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "acceleration": "unsupported",
+              "assured": "unsupported",
+              "breakout": "unsupported",
+              "crash": "unsupported",
+              "noMargin": "unsupported",
+              "retreat": "unsupported",
+              "technical": "unsupported",
+              "treaty": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "prevail",
+      "counts": {
+        "claims": 141,
+        "steps": 97,
+        "objections": 17,
+        "stated": 138,
+        "explicit_rules": 1,
+        "modality": 36
+      },
+      "location": {
+        "unique": 138,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "gulfParity": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "frictions": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "usInvestment": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "controls": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "chipPremium": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "powerBinds": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "trainingSkill": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "lessCaution": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "mismanagement": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "historyOfBelief": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "restraint": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "safest": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "war": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "consumerApps",
+        "cooperate",
+        "currentLead",
+        "defense",
+        "defensePartners",
+        "domesticCompute",
+        "guardRecipe",
+        "guardWeights",
+        "homeClusters",
+        "keepLead",
+        "lockLabs",
+        "militaryUse",
+        "nationalDanger",
+        "nationalPeril",
+        "preserve",
+        "protectAdvantage",
+        "security",
+        "usLead"
+      ],
+      "stress": {
+        "target": "prevail",
+        "unreviewed": "unsupported",
+        "roots": [
+          "a100",
+          "algorithmShare",
+          "ascend",
+          "assured",
+          "automation",
+          "capabilityGap",
+          "ccpRecord",
+          "cheating",
+          "chipPremium",
+          "coldWar",
+          "confrontation",
+          "consumerApps",
+          "controls",
+          "copiedModels",
+          "crash",
+          "delays",
+          "earlyEdge",
+          "electricity",
+          "fabShare",
+          "fabrication",
+          "frictions",
+          "google",
+          "gpuShare",
+          "gulfOutcome",
+          "gulfParity",
+          "gulfTechnology",
+          "historyOfBelief",
+          "incentives",
+          "insecure",
+          "interception",
+          "lessCaution",
+          "littleInnovation",
+          "mismanagement",
+          "newWeapons",
+          "notice",
+          "nuclearModel",
+          "obedience",
+          "policing",
+          "powerBinds",
+          "preeminence",
+          "prevalence",
+          "proliferation",
+          "reallocate",
+          "recipe",
+          "researchers",
+          "restart",
+          "restraint",
+          "sabotage",
+          "sensors",
+          "taiwan",
+          "technical",
+          "temptation",
+          "trainingSkill",
+          "transfer",
+          "treaty",
+          "tyranny",
+          "uncertainty",
+          "usInvestment",
+          "weaponsHistory",
+          "window",
+          "yieldDoubt"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "a100",
+          "acceleration",
+          "affordable",
+          "algorithmTheft",
+          "americanRole",
+          "armsSpread",
+          "ascend",
+          "assured",
+          "authoritarianUse",
+          "automation",
+          "bargain",
+          "breakout",
+          "build",
+          "capabilityGap",
+          "cheating",
+          "coldWar",
+          "competitive",
+          "confrontation",
+          "correction",
+          "crash",
+          "delays",
+          "destruction",
+          "deterrenceShifts",
+          "deterrent",
+          "dominance",
+          "earlyEdge",
+          "effort",
+          "electricity",
+          "exchange",
+          "fabrication",
+          "firstStrike",
+          "fragility",
+          "growth",
+          "gulfLesson",
+          "gulfOutcome",
+          "gulfParity",
+          "gulfTechnology",
+          "historyOfBelief",
+          "incentives",
+          "insecure",
+          "interception",
+          "leadership",
+          "lessCaution",
+          "lockIn",
+          "loss",
+          "massDeath",
+          "materiel",
+          "militaryDecades",
+          "modestEnough",
+          "months",
+          "newWeapons",
+          "noMargin",
+          "notice",
+          "nuclearModel",
+          "obedience",
+          "outbuild",
+          "outclassed",
+          "plan",
+          "policing",
+          "power",
+          "powerBinds",
+          "preeminence",
+          "prevail",
+          "prevalence",
+          "proliferation",
+          "pyrrhic",
+          "raceDifficulty",
+          "reallocate",
+          "recognition",
+          "researchers",
+          "restart",
+          "retreat",
+          "rival",
+          "rogues",
+          "rush",
+          "sabotage",
+          "safest",
+          "safetyMargin",
+          "scale",
+          "scienceCapacity",
+          "sensors",
+          "sevenEnough",
+          "sharedStakes",
+          "shortLead",
+          "slim",
+          "slowdown",
+          "survival",
+          "taiwan",
+          "technical",
+          "time",
+          "trainRoute",
+          "trend",
+          "tyranny",
+          "uncertainty",
+          "unstable",
+          "volatile",
+          "war",
+          "weaponsHistory",
+          "weights",
+          "window"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "a100",
+              "ascend",
+              "assured",
+              "automation",
+              "capabilityGap",
+              "cheating",
+              "coldWar",
+              "confrontation",
+              "crash",
+              "delays",
+              "earlyEdge",
+              "electricity",
+              "fabrication",
+              "gulfOutcome",
+              "gulfParity",
+              "gulfTechnology",
+              "historyOfBelief",
+              "incentives",
+              "insecure",
+              "interception",
+              "lessCaution",
+              "newWeapons",
+              "notice",
+              "nuclearModel",
+              "obedience",
+              "policing",
+              "powerBinds",
+              "preeminence",
+              "prevalence",
+              "proliferation",
+              "reallocate",
+              "researchers",
+              "restart",
+              "sabotage",
+              "sensors",
+              "taiwan",
+              "technical",
+              "tyranny",
+              "uncertainty",
+              "weaponsHistory",
+              "window"
+            ],
+            "status": "conditional",
+            "objections": [
+              "politicalReply",
+              "pastDictators",
+              "breakoutReply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "a100",
+              "algorithmShare",
+              "ascend",
+              "assured",
+              "automation",
+              "capabilityGap",
+              "ccpRecord",
+              "cheating",
+              "chipPremium",
+              "coldWar",
+              "confrontation",
+              "consumerApps",
+              "controls",
+              "copiedModels",
+              "crash",
+              "delays",
+              "earlyEdge",
+              "electricity",
+              "fabShare",
+              "fabrication",
+              "frictions",
+              "google",
+              "gpuShare",
+              "gulfOutcome",
+              "gulfParity",
+              "gulfTechnology",
+              "historyOfBelief",
+              "incentives",
+              "insecure",
+              "interception",
+              "lessCaution",
+              "littleInnovation",
+              "mismanagement",
+              "newWeapons",
+              "notice",
+              "nuclearModel",
+              "obedience",
+              "policing",
+              "powerBinds",
+              "preeminence",
+              "prevalence",
+              "proliferation",
+              "reallocate",
+              "recipe",
+              "researchers",
+              "restart",
+              "restraint",
+              "sabotage",
+              "sensors",
+              "taiwan",
+              "technical",
+              "temptation",
+              "trainingSkill",
+              "transfer",
+              "treaty",
+              "tyranny",
+              "uncertainty",
+              "usInvestment",
+              "weaponsHistory",
+              "window",
+              "yieldDoubt"
+            ],
+            "status": "conditional",
+            "objections": [
+              "slowProgress",
+              "lateStarter",
+              "yieldLimit",
+              "costReply",
+              "knowHow",
+              "politicalReply",
+              "pastConduct",
+              "pastDictators",
+              "powerTempts",
+              "breakoutReply"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "a100",
+              "algorithmShare",
+              "ascend",
+              "assured",
+              "automation",
+              "capabilityGap",
+              "ccpRecord",
+              "cheating",
+              "chipPremium",
+              "coldWar",
+              "confrontation",
+              "consumerApps",
+              "controls",
+              "copiedModels",
+              "crash",
+              "delays",
+              "earlyEdge",
+              "electricity",
+              "fabShare",
+              "fabrication",
+              "frictions",
+              "google",
+              "gpuShare",
+              "gulfOutcome",
+              "gulfParity",
+              "gulfTechnology",
+              "historyOfBelief",
+              "incentives",
+              "insecure",
+              "interception",
+              "lessCaution",
+              "littleInnovation",
+              "mismanagement",
+              "newWeapons",
+              "notice",
+              "nuclearModel",
+              "obedience",
+              "policing",
+              "powerBinds",
+              "preeminence",
+              "prevalence",
+              "proliferation",
+              "reallocate",
+              "recipe",
+              "researchers",
+              "restart",
+              "restraint",
+              "sabotage",
+              "sensors",
+              "taiwan",
+              "technical",
+              "temptation",
+              "trainingSkill",
+              "transfer",
+              "treaty",
+              "tyranny",
+              "uncertainty",
+              "usInvestment",
+              "weaponsHistory",
+              "window",
+              "yieldDoubt"
+            ],
+            "status": "conditional",
+            "objections": [
+              "slowProgress",
+              "lateStarter",
+              "yieldLimit",
+              "costReply",
+              "knowHow",
+              "politicalReply",
+              "pastConduct",
+              "pastDictators",
+              "powerTempts",
+              "breakoutReply"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "capabilityGap",
+          "insecure",
+          "lessCaution",
+          "restart",
+          "technical"
+        ],
+        "path": {
+          "claims": [
+            "capabilityGap",
+            "insecure",
+            "lessCaution",
+            "noMargin",
+            "prevail",
+            "pyrrhic",
+            "raceDifficulty",
+            "restart",
+            "retreat",
+            "rush",
+            "safest",
+            "safetyMargin",
+            "slowdown",
+            "technical",
+            "time",
+            "weights"
+          ],
+          "steps": [
+            "alignmentMargin",
+            "catastrophe",
+            "controlRisk",
+            "fearOfOvertake",
+            "loseMargin",
+            "protection",
+            "safeControl",
+            "safetyCase",
+            "spendLead",
+            "stealWeights",
+            "timeForSafety"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "alignmentMargin",
+          "catastrophe",
+          "controlRisk",
+          "fearOfOvertake",
+          "loseMargin",
+          "protection",
+          "safeControl",
+          "safetyCase",
+          "spendLead",
+          "stealWeights",
+          "timeForSafety"
+        ],
+        "critical_across_roots": []
+      }
+    },
+    "B": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "4095c10a07faafc2ab12a309ef8ff7f7819dcad46bbfcafed1aea90a094494f6",
+          "answer_sha256": "1d9518347dca870648d8b6c68146add58a1d1c5c099314182c4e5ac3bca91e2c"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ]
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ]
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck",
+              "tracking",
+              "disableForces"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ]
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck",
+              "dominance"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "dominance",
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ]
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ]
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin",
+              "earlyTreaty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ]
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin",
+              "earlyTreaty",
+              "sharedStakes",
+              "monthsMatter"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that the US and its democratic allies must prevail both to protect political freedom against a competitive authoritarian rival and to leave time for safety work and secure nonproliferation. China could combine industrial scale with stolen algorithms or bypass training by stealing weights, while the objection to relying on a treaty concerns a close race, before a clear lead gives the US bargaining power.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "lockIn": "unsupported",
+              "outclassed": "unsupported",
+              "pluralism": "unsupported",
+              "preeminence": "unsupported",
+              "rival": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "lockIn": "unsupported",
+              "nuclearCheck": "conditional",
+              "outclassed": "unsupported",
+              "pluralism": "unsupported",
+              "preeminence": "unsupported",
+              "rival": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck",
+              "tracking",
+              "disableForces"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "disableForces": "unsupported",
+              "lockIn": "unsupported",
+              "nuclearCheck": "conditional",
+              "outclassed": "unsupported",
+              "pluralism": "unsupported",
+              "preeminence": "unsupported",
+              "rival": "unsupported",
+              "tracking": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "outclassed",
+              "rival",
+              "lockIn",
+              "preeminence",
+              "pluralism",
+              "nuclearCheck",
+              "dominance"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "dominance",
+              "lockIn",
+              "outclassed",
+              "pluralism",
+              "rival"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "dominance": "unsupported",
+              "lockIn": "unsupported",
+              "nuclearCheck": "conditional",
+              "outclassed": "conditional",
+              "pluralism": "unsupported",
+              "preeminence": "unsupported",
+              "rival": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "controlRisk": "unsupported",
+              "headlong": "unsupported",
+              "margin": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin",
+              "earlyTreaty"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "controlRisk": "unsupported",
+              "earlyTreaty": "conditional",
+              "headlong": "unsupported",
+              "margin": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "controlRisk",
+              "headlong",
+              "margin",
+              "earlyTreaty",
+              "sharedStakes",
+              "monthsMatter"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "headlong",
+              "margin"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "controlRisk": "unsupported",
+              "earlyTreaty": "conditional",
+              "headlong": "unsupported",
+              "margin": "unsupported",
+              "monthsMatter": "unsupported",
+              "sharedStakes": "unsupported"
+            }
+          }
+        ]
+      },
+      "thesis": "prevail",
+      "counts": {
+        "claims": 133,
+        "steps": 89,
+        "objections": 23,
+        "stated": 126,
+        "explicit_rules": 1,
+        "modality": 34
+      },
+      "location": {
+        "unique": 126,
+        "reconstructed": 7
+      },
+      "flagged": {
+        "forceBalance": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "frictions": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "usAhead": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "chipControls": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "costPenalty": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "powerBottleneck": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "ccpFailure": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "reversals": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "uncertainIntent": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "restraint": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "safest": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "worldWar": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "apps",
+        "buildAtHome",
+        "closingWindow",
+        "cooperate",
+        "currentLead",
+        "defense",
+        "domesticBuild",
+        "existingAdvantage",
+        "firstStrike",
+        "guardAlgorithms",
+        "guardWeights",
+        "instability",
+        "intensifyConflict",
+        "keepAdvantage",
+        "militaryUse",
+        "nationalSecurity",
+        "partner",
+        "retain",
+        "riskGlobalWar",
+        "secureLabs",
+        "securityCrisis",
+        "securityThreat",
+        "strikePressure",
+        "taiwan",
+        "tensions",
+        "warRisk",
+        "window",
+        "worldWar"
+      ],
+      "stress": {
+        "target": "prevail",
+        "unreviewed": "unsupported",
+        "roots": [
+          "algorithmShare",
+          "apps",
+          "ascend",
+          "assuredRetaliation",
+          "automation",
+          "bargain",
+          "benchmark",
+          "ccpFailure",
+          "chipControls",
+          "coldWar",
+          "controlRisk",
+          "copying",
+          "costPenalty",
+          "crashProgram",
+          "dedicateFabs",
+          "destructionTrend",
+          "disableForces",
+          "domesticChips",
+          "earlyTreaty",
+          "fabShare",
+          "fallibility",
+          "forceBalance",
+          "frictions",
+          "generation",
+          "google",
+          "gpuShare",
+          "labExposure",
+          "monthsMatter",
+          "notice",
+          "nuclearCheck",
+          "obedience",
+          "partyRecord",
+          "pastTyranny",
+          "permitting",
+          "powerBottleneck",
+          "precedent",
+          "preeminence",
+          "recipe",
+          "restraint",
+          "reversals",
+          "rout",
+          "scientists",
+          "sharedStakes",
+          "stableExample",
+          "surveillance",
+          "tacitBarrier",
+          "taiwan",
+          "techGap",
+          "tensions",
+          "tracking",
+          "transfer",
+          "uncertainIntent",
+          "usAhead",
+          "westernInnovation",
+          "yiLag",
+          "yieldDoubt"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "acceleration",
+          "ampleCompute",
+          "ascend",
+          "automation",
+          "bargain",
+          "benchmark",
+          "capabilityGap",
+          "coldWar",
+          "competitive",
+          "conquest",
+          "controlRisk",
+          "copyAlgorithms",
+          "copyWeights",
+          "deal",
+          "dedicateFabs",
+          "destructionTrend",
+          "disableForces",
+          "domesticChips",
+          "dominance",
+          "enforce",
+          "enoughNode",
+          "fallibility",
+          "forceBalance",
+          "freedomAtStake",
+          "generation",
+          "gulfLesson",
+          "headlong",
+          "industrialGrowth",
+          "labExposure",
+          "largeScale",
+          "lockIn",
+          "margin",
+          "massDeath",
+          "materiel",
+          "militaryDecades",
+          "mobilize",
+          "monthsMatter",
+          "narrowVictory",
+          "needLead",
+          "newDangers",
+          "noRoom",
+          "notice",
+          "nuclearEdge",
+          "obedience",
+          "outbuild",
+          "outclassed",
+          "ownExplosion",
+          "permitting",
+          "planForEffort",
+          "pluralism",
+          "powerBottleneck",
+          "precedent",
+          "preeminence",
+          "prevail",
+          "recognizeStakes",
+          "reversals",
+          "riskAll",
+          "rival",
+          "rout",
+          "safest",
+          "scientists",
+          "shortLead",
+          "slowDown",
+          "spread",
+          "surveillance",
+          "techGap",
+          "timing",
+          "tracking",
+          "trainRoute",
+          "trendContinues",
+          "usNecessary",
+          "volatile"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "ascend",
+              "automation",
+              "bargain",
+              "benchmark",
+              "coldWar",
+              "controlRisk",
+              "dedicateFabs",
+              "destructionTrend",
+              "disableForces",
+              "domesticChips",
+              "fallibility",
+              "forceBalance",
+              "generation",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "obedience",
+              "permitting",
+              "powerBottleneck",
+              "precedent",
+              "preeminence",
+              "reversals",
+              "rout",
+              "scientists",
+              "surveillance",
+              "techGap",
+              "tracking"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerLimits",
+              "preemptReply",
+              "defenseReply",
+              "loseAdvantage",
+              "bypassAdvantage",
+              "answerFailure"
+            ]
+          },
+          "all": {
+            "grants": [
+              "algorithmShare",
+              "apps",
+              "ascend",
+              "assuredRetaliation",
+              "automation",
+              "bargain",
+              "benchmark",
+              "ccpFailure",
+              "chipControls",
+              "coldWar",
+              "controlRisk",
+              "copying",
+              "costPenalty",
+              "crashProgram",
+              "dedicateFabs",
+              "destructionTrend",
+              "disableForces",
+              "domesticChips",
+              "earlyTreaty",
+              "fabShare",
+              "fallibility",
+              "forceBalance",
+              "frictions",
+              "generation",
+              "google",
+              "gpuShare",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "nuclearCheck",
+              "obedience",
+              "partyRecord",
+              "pastTyranny",
+              "permitting",
+              "powerBottleneck",
+              "precedent",
+              "preeminence",
+              "recipe",
+              "restraint",
+              "reversals",
+              "rout",
+              "scientists",
+              "sharedStakes",
+              "stableExample",
+              "surveillance",
+              "tacitBarrier",
+              "taiwan",
+              "techGap",
+              "tensions",
+              "tracking",
+              "transfer",
+              "uncertainIntent",
+              "usAhead",
+              "westernInnovation",
+              "yiLag",
+              "yieldDoubt"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerLimits",
+              "preemptReply",
+              "defenseReply",
+              "challengeTrend",
+              "questionVolume",
+              "limitPenalty",
+              "answerTacit",
+              "loseAdvantage",
+              "bypassAdvantage",
+              "answerFailure",
+              "answerByHistory",
+              "answerByConduct",
+              "noAssurance",
+              "answerTreaty"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "algorithmShare",
+              "apps",
+              "ascend",
+              "assuredRetaliation",
+              "automation",
+              "bargain",
+              "benchmark",
+              "ccpFailure",
+              "chipControls",
+              "coldWar",
+              "controlRisk",
+              "copying",
+              "costPenalty",
+              "crashProgram",
+              "dedicateFabs",
+              "destructionTrend",
+              "disableForces",
+              "domesticChips",
+              "fabShare",
+              "fallibility",
+              "forceBalance",
+              "frictions",
+              "generation",
+              "google",
+              "gpuShare",
+              "labExposure",
+              "monthsMatter",
+              "notice",
+              "obedience",
+              "partyRecord",
+              "pastTyranny",
+              "permitting",
+              "powerBottleneck",
+              "precedent",
+              "preeminence",
+              "recipe",
+              "restraint",
+              "reversals",
+              "rout",
+              "scientists",
+              "sharedStakes",
+              "stableExample",
+              "surveillance",
+              "tacitBarrier",
+              "taiwan",
+              "techGap",
+              "tensions",
+              "tracking",
+              "transfer",
+              "uncertainIntent",
+              "usAhead",
+              "westernInnovation",
+              "yiLag",
+              "yieldDoubt"
+            ],
+            "status": "conditional",
+            "objections": [
+              "answerLimits",
+              "preemptReply",
+              "defenseReply",
+              "challengeTrend",
+              "questionVolume",
+              "limitPenalty",
+              "answerTacit",
+              "loseAdvantage",
+              "bypassAdvantage",
+              "answerFailure",
+              "answerByHistory",
+              "answerByConduct",
+              "noAssurance",
+              "answerTreaty"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "controlRisk",
+          "labExposure",
+          "monthsMatter",
+          "notice",
+          "scientists"
+        ],
+        "path": {
+          "claims": [
+            "acceleration",
+            "capabilityGap",
+            "competitive",
+            "controlRisk",
+            "copyWeights",
+            "headlong",
+            "labExposure",
+            "margin",
+            "militaryDecades",
+            "mobilize",
+            "monthsMatter",
+            "needLead",
+            "noRoom",
+            "notice",
+            "ownExplosion",
+            "planForEffort",
+            "prevail",
+            "recognizeStakes",
+            "rival",
+            "safest",
+            "scientists",
+            "slowDown"
+          ],
+          "steps": [
+            "allowPause",
+            "applyResearch",
+            "assumeEffort",
+            "awaken",
+            "buyTime",
+            "bypassTraining",
+            "compareMargins",
+            "expectEffort",
+            "favorStableLead",
+            "loseTime",
+            "protectSafety",
+            "restartResearch",
+            "rush",
+            "scaleResearch",
+            "sizeGap",
+            "takeSeriously",
+            "takeWeights"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "labExposure",
+            "scientists"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "allowPause",
+          "applyResearch",
+          "assumeEffort",
+          "awaken",
+          "buyTime",
+          "bypassTraining",
+          "compareMargins",
+          "expectEffort",
+          "favorStableLead",
+          "loseTime",
+          "protectSafety",
+          "restartResearch",
+          "rush",
+          "scaleResearch",
+          "sizeGap",
+          "takeSeriously",
+          "takeWeights"
+        ],
+        "critical_across_roots": [
+          "scaleResearch"
+        ]
+      }
+    },
+    "C": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "4095c10a07faafc2ab12a309ef8ff7f7819dcad46bbfcafed1aea90a094494f6",
+          "answer_sha256": "996fbc46d434f1c0bb658faa9245ae1cb2b94977851ce9d3540e39122615db58"
+        }
+      ],
+      "selected": "D",
+      "consistent": true,
+      "draft": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism"
+            ]
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "insecure"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "authoritarianPower",
+              "planForRace",
+              "pluralism"
+            ]
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ]
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier",
+              "experience",
+              "recipe",
+              "transfer"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "experience",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ]
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier",
+              "ownExplosion"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ]
+          },
+          {
+            "grants": [
+              "controlProblem",
+              "noMargin",
+              "buyTime",
+              "treatyOption"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "buyTime",
+              "noMargin"
+            ]
+          },
+          {
+            "grants": [
+              "controlProblem",
+              "noMargin",
+              "buyTime",
+              "treatyOption",
+              "months",
+              "stakesKnown"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "buyTime",
+              "noMargin"
+            ]
+          }
+        ]
+      },
+      "interpretation": "The author argues that the United States and its democratic allies must prevail because a competitive China could turn military dominance into lasting authoritarian control, and because a substantial lead would give democracies time for safety work and leverage to limit proliferation. The tacit knowledge objection challenges the use of stolen algorithms, leaving the separate route of copying trained weights open, and the author’s breakout argument concerns a treaty between close rivals before a clear leader can offer a deal.",
+      "tests": {
+        "issues": [],
+        "checks": [
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "authoritarianPower": "unsupported",
+              "build": "unsupported",
+              "insecure": "unsupported",
+              "planForRace": "unsupported",
+              "pluralism": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "insecure"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "authoritarianPower",
+              "planForRace",
+              "pluralism"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "authoritarianPower": "unsupported",
+              "insecure": "unsupported",
+              "planForRace": "unsupported",
+              "pluralism": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "authoritarianPower": "unsupported",
+              "build": "unsupported",
+              "insecure": "unsupported",
+              "planForRace": "unsupported",
+              "pluralism": "unsupported",
+              "tacitBarrier": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier",
+              "experience",
+              "recipe",
+              "transfer"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "experience",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "authoritarianPower": "unsupported",
+              "build": "unsupported",
+              "experience": "unsupported",
+              "insecure": "unsupported",
+              "planForRace": "unsupported",
+              "pluralism": "unsupported",
+              "recipe": "unsupported",
+              "tacitBarrier": "conditional",
+              "transfer": "unsupported"
+            }
+          },
+          {
+            "grants": [
+              "pluralism",
+              "authoritarianPower",
+              "planForRace",
+              "build",
+              "insecure",
+              "tacitBarrier",
+              "ownExplosion"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "authoritarianPower",
+              "build",
+              "planForRace",
+              "pluralism",
+              "tacitBarrier"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "authoritarianPower": "unsupported",
+              "build": "conditional",
+              "insecure": "unsupported",
+              "ownExplosion": "unsupported",
+              "planForRace": "unsupported",
+              "pluralism": "unsupported",
+              "tacitBarrier": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "controlProblem",
+              "noMargin",
+              "buyTime",
+              "treatyOption"
+            ],
+            "expected": "unsupported",
+            "observed": "unsupported",
+            "intermediate": [
+              "buyTime",
+              "noMargin"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "buyTime": "unsupported",
+              "controlProblem": "unsupported",
+              "noMargin": "unsupported",
+              "treatyOption": "conditional"
+            }
+          },
+          {
+            "grants": [
+              "controlProblem",
+              "noMargin",
+              "buyTime",
+              "treatyOption",
+              "months",
+              "stakesKnown"
+            ],
+            "expected": "conditional",
+            "observed": "conditional",
+            "intermediate": [
+              "buyTime",
+              "noMargin"
+            ],
+            "without_intermediate": "unsupported",
+            "withdrawals": {
+              "buyTime": "unsupported",
+              "controlProblem": "unsupported",
+              "months": "unsupported",
+              "noMargin": "unsupported",
+              "stakesKnown": "unsupported",
+              "treatyOption": "conditional"
+            }
+          }
+        ]
+      },
+      "thesis": "prevail",
+      "counts": {
+        "claims": 121,
+        "steps": 75,
+        "objections": 16,
+        "stated": 116,
+        "explicit_rules": 1,
+        "modality": 37
+      },
+      "location": {
+        "unique": 116,
+        "reconstructed": 5
+      },
+      "flagged": {
+        "entrenched": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "frictions": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "startingLead": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "exportControls": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "powerLimit": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "experienceNeeded": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "selfRestraint": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "unknownIntent": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "responsible": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "changingBeliefs": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "safest": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [],
+      "stress": {
+        "target": "prevail",
+        "unreviewed": "unsupported",
+        "roots": [
+          "algorithmsMatter",
+          "automation",
+          "changingBeliefs",
+          "chipProof",
+          "coldWar",
+          "controlProblem",
+          "crashProgram",
+          "destructionTrend",
+          "detection",
+          "effort",
+          "electricity",
+          "entrenched",
+          "experienceNeeded",
+          "exportControls",
+          "fabShare",
+          "fewBreakthroughs",
+          "frictions",
+          "gpuShare",
+          "imitation",
+          "insecure",
+          "interception",
+          "lag",
+          "lateEntry",
+          "mad",
+          "months",
+          "obedience",
+          "ownExplosion",
+          "permits",
+          "policing",
+          "powerLimit",
+          "precedent",
+          "preeminence",
+          "priceGap",
+          "recipe",
+          "record",
+          "redirect",
+          "researchers",
+          "responsible",
+          "rout",
+          "sabotage",
+          "scaleDoubt",
+          "selfRestraint",
+          "signals",
+          "stakesKnown",
+          "startingLead",
+          "technologyGap",
+          "temptation",
+          "tensions",
+          "transfer",
+          "treatyOption",
+          "twoYears",
+          "tyrants",
+          "uncertainValues",
+          "unknownIntent"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "acceleration",
+          "advantage",
+          "authoritarianPower",
+          "automation",
+          "awakening",
+          "bargaining",
+          "briefLead",
+          "build",
+          "buildAndSteal",
+          "buyTime",
+          "changingBeliefs",
+          "chipProof",
+          "coldWar",
+          "continueTrend",
+          "controlProblem",
+          "copyWeights",
+          "costBuffer",
+          "deal",
+          "destructionTrend",
+          "detection",
+          "deterrenceShifts",
+          "diffusion",
+          "dominance",
+          "effort",
+          "electricity",
+          "enforcement",
+          "entrenched",
+          "fabShare",
+          "gpuShare",
+          "growth",
+          "gulfLesson",
+          "insecure",
+          "instability",
+          "interception",
+          "leadership",
+          "lockIn",
+          "loss",
+          "margin",
+          "massDeath",
+          "materiel",
+          "militaryDecades",
+          "modestGains",
+          "months",
+          "nationalSecurity",
+          "newWeapons",
+          "noMargin",
+          "nuclearEdge",
+          "obedience",
+          "olderNode",
+          "outclassed",
+          "ownChips",
+          "ownExplosion",
+          "path",
+          "permits",
+          "planForRace",
+          "pluralism",
+          "policing",
+          "powerLimit",
+          "precedent",
+          "preeminence",
+          "prevail",
+          "priceGap",
+          "pyrrhic",
+          "rapidChange",
+          "researchPower",
+          "researchers",
+          "rival",
+          "rogues",
+          "rout",
+          "sabotage",
+          "safest",
+          "shortWindow",
+          "signals",
+          "slowdown",
+          "sprint",
+          "strike",
+          "survival",
+          "technologyGap",
+          "tensions",
+          "theft",
+          "turnover",
+          "twoYears",
+          "uncertainValues"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "automation",
+              "changingBeliefs",
+              "chipProof",
+              "coldWar",
+              "controlProblem",
+              "destructionTrend",
+              "detection",
+              "effort",
+              "electricity",
+              "entrenched",
+              "fabShare",
+              "gpuShare",
+              "insecure",
+              "interception",
+              "months",
+              "obedience",
+              "ownExplosion",
+              "permits",
+              "policing",
+              "powerLimit",
+              "precedent",
+              "preeminence",
+              "priceGap",
+              "researchers",
+              "rout",
+              "sabotage",
+              "signals",
+              "technologyGap",
+              "tensions",
+              "twoYears",
+              "uncertainValues"
+            ],
+            "status": "conditional",
+            "objections": [
+              "mobilizationReply"
+            ]
+          },
+          "all": {
+            "grants": [
+              "algorithmsMatter",
+              "automation",
+              "changingBeliefs",
+              "chipProof",
+              "coldWar",
+              "controlProblem",
+              "crashProgram",
+              "destructionTrend",
+              "detection",
+              "effort",
+              "electricity",
+              "entrenched",
+              "experienceNeeded",
+              "exportControls",
+              "fabShare",
+              "fewBreakthroughs",
+              "frictions",
+              "gpuShare",
+              "imitation",
+              "insecure",
+              "interception",
+              "lag",
+              "lateEntry",
+              "mad",
+              "months",
+              "obedience",
+              "ownExplosion",
+              "permits",
+              "policing",
+              "powerLimit",
+              "precedent",
+              "preeminence",
+              "priceGap",
+              "recipe",
+              "record",
+              "redirect",
+              "researchers",
+              "responsible",
+              "rout",
+              "sabotage",
+              "scaleDoubt",
+              "selfRestraint",
+              "signals",
+              "stakesKnown",
+              "startingLead",
+              "technologyGap",
+              "temptation",
+              "tensions",
+              "transfer",
+              "treatyOption",
+              "twoYears",
+              "tyrants",
+              "uncertainValues",
+              "unknownIntent"
+            ],
+            "status": "conditional",
+            "objections": [
+              "uncertainPace",
+              "pastIsLimited",
+              "scaleReply",
+              "tacitReply",
+              "mobilizationReply",
+              "partyRecord",
+              "pastDictators",
+              "temptingPower",
+              "treatyReply"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "algorithmsMatter",
+              "automation",
+              "changingBeliefs",
+              "chipProof",
+              "coldWar",
+              "controlProblem",
+              "crashProgram",
+              "destructionTrend",
+              "detection",
+              "effort",
+              "electricity",
+              "entrenched",
+              "experienceNeeded",
+              "exportControls",
+              "fabShare",
+              "fewBreakthroughs",
+              "frictions",
+              "gpuShare",
+              "imitation",
+              "insecure",
+              "interception",
+              "lag",
+              "lateEntry",
+              "mad",
+              "months",
+              "obedience",
+              "ownExplosion",
+              "permits",
+              "policing",
+              "powerLimit",
+              "precedent",
+              "preeminence",
+              "priceGap",
+              "recipe",
+              "record",
+              "redirect",
+              "researchers",
+              "responsible",
+              "rout",
+              "sabotage",
+              "scaleDoubt",
+              "selfRestraint",
+              "signals",
+              "stakesKnown",
+              "startingLead",
+              "technologyGap",
+              "temptation",
+              "tensions",
+              "transfer",
+              "twoYears",
+              "tyrants",
+              "uncertainValues",
+              "unknownIntent"
+            ],
+            "status": "conditional",
+            "objections": [
+              "uncertainPace",
+              "pastIsLimited",
+              "scaleReply",
+              "tacitReply",
+              "mobilizationReply",
+              "partyRecord",
+              "pastDictators",
+              "temptingPower",
+              "treatyReply"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "automation",
+          "changingBeliefs",
+          "detection",
+          "effort",
+          "insecure",
+          "interception",
+          "ownExplosion",
+          "preeminence",
+          "sabotage",
+          "signals",
+          "uncertainValues"
+        ],
+        "path": {
+          "claims": [
+            "advantage",
+            "automation",
+            "awakening",
+            "changingBeliefs",
+            "copyWeights",
+            "detection",
+            "dominance",
+            "effort",
+            "growth",
+            "insecure",
+            "interception",
+            "loss",
+            "materiel",
+            "nationalSecurity",
+            "nuclearEdge",
+            "outclassed",
+            "ownExplosion",
+            "path",
+            "planForRace",
+            "pluralism",
+            "preeminence",
+            "prevail",
+            "rival",
+            "sabotage",
+            "signals",
+            "uncertainValues"
+          ],
+          "steps": [
+            "bothAdvantages",
+            "directTheft",
+            "expandOutput",
+            "fallibilism",
+            "includeNukes",
+            "industrialEdge",
+            "lossOfPreeminence",
+            "massProduction",
+            "nationalStakes",
+            "noticeStakes",
+            "planPrudently",
+            "preserveFreedom",
+            "removeDeterrent",
+            "seriousThreat",
+            "skipTraining"
+          ]
+        },
+        "mandatory": {
+          "on": [
+            "automation",
+            "detection",
+            "effort",
+            "insecure",
+            "interception",
+            "sabotage",
+            "signals"
+          ],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "bothAdvantages",
+          "directTheft",
+          "expandOutput",
+          "fallibilism",
+          "includeNukes",
+          "industrialEdge",
+          "lossOfPreeminence",
+          "massProduction",
+          "nationalStakes",
+          "noticeStakes",
+          "planPrudently",
+          "preserveFreedom",
+          "removeDeterrent",
+          "seriousThreat",
+          "skipTraining"
+        ],
+        "critical_across_roots": [
+          "bothAdvantages",
+          "expandOutput",
+          "includeNukes",
+          "noticeStakes",
+          "planPrudently",
+          "removeDeterrent",
+          "seriousThreat"
+        ]
+      }
+    },
+    "dependencies": {
+      "calls": [
+        {
+          "task": "D",
+          "error": null,
+          "prompt_sha256": "588f401adaade99b29969fadaeaea43d87a2bd23139a614a63e037e64700da99",
+          "answer_sha256": "228095f46ebf13f061df9e0a8ed1bc7b0762837ee0389f77d4d2e9c2b21c0b75"
+        },
+        {
+          "task": "M",
+          "error": "expected one unqualified, matching degree of certainty",
+          "prompt_sha256": "cb12570faadeca33d315ae0435af5be77fc753813c53d7f8c3595f499c558ac9",
+          "answer_sha256": "2e3ab50e7f04e3f1552212e9a1341b8c5d1ebba5b79664b747167d17ae150045"
+        }
+      ],
+      "selected": "M",
+      "certainty_changes": [],
+      "thesis": "c55a",
+      "counts": {
+        "claims": 219,
+        "steps": 186,
+        "objections": 21,
+        "stated": 216,
+        "explicit_rules": 0,
+        "modality": 1
+      },
+      "location": {
+        "unique": 216,
+        "reconstructed": 3
+      },
+      "flagged": {
+        "c3a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c15c": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c18a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          }
+        ],
+        "c23a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c34d": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c35a": [
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c42d": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          }
+        ],
+        "c43a": [
+          {
+            "field": "modality",
+            "severity": "review",
+            "reason": "Check the uncertainty outside the selected span."
+          },
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c44a": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c51a": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "c51b": [
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          }
+        ],
+        "c54a": [
+          {
+            "field": "quantifier",
+            "severity": "review",
+            "reason": "Check the quantifier outside the selected span."
+          },
+          {
+            "field": "attribution",
+            "severity": "review",
+            "reason": "A reported assertion may have been read as an event."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c55c": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c68c": [
+          {
+            "field": "polarity",
+            "severity": "review",
+            "reason": "Check the scope of a nearby negation."
+          },
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c71b": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ],
+        "c74d": [
+          {
+            "field": "period",
+            "severity": "review",
+            "reason": "Check the time restriction outside the selected span."
+          },
+          {
+            "field": "condition",
+            "severity": "review",
+            "reason": "The surrounding passage has a condition or exception missing from the reading."
+          }
+        ],
+        "c83d": [
+          {
+            "field": "context",
+            "severity": "review",
+            "reason": "Check the adjacent qualification or exception."
+          }
+        ]
+      },
+      "withheld": [],
+      "edits": [],
+      "detached": [
+        "c11a",
+        "c11b",
+        "c13a",
+        "c15b",
+        "c19b",
+        "c20a",
+        "c20b",
+        "c22e",
+        "c25f",
+        "c29a",
+        "c37b",
+        "c3a",
+        "c3b",
+        "c51a",
+        "c51c",
+        "c52c",
+        "c53d",
+        "c53e",
+        "c54a",
+        "c65b",
+        "c68a",
+        "c68b",
+        "c70a",
+        "c70b",
+        "c71a",
+        "c71b",
+        "c71c",
+        "c72b",
+        "c72c",
+        "c72d",
+        "c72e",
+        "c72f",
+        "c72g",
+        "c72h",
+        "c73a",
+        "c73b",
+        "c73c",
+        "c73d",
+        "c73g",
+        "c74a",
+        "c74b",
+        "c74c",
+        "c74d",
+        "c7a",
+        "c84a",
+        "c89a",
+        "c8a",
+        "c90a",
+        "c90b",
+        "c9a",
+        "c9b",
+        "cprior",
+        "csite",
+        "s1",
+        "s10",
+        "s100",
+        "s11",
+        "s147",
+        "s148",
+        "s158",
+        "s159",
+        "s16",
+        "s160",
+        "s164",
+        "s165",
+        "s166",
+        "s167",
+        "s168",
+        "s169",
+        "s170",
+        "s171",
+        "s172",
+        "s173",
+        "s174",
+        "s175",
+        "s176",
+        "s177",
+        "s178",
+        "s179",
+        "s180",
+        "s181",
+        "s182",
+        "s183",
+        "s184",
+        "s185",
+        "s186",
+        "s32",
+        "s34",
+        "s35",
+        "s9",
+        "s94",
+        "s95",
+        "s97",
+        "s98",
+        "s99"
+      ],
+      "stress": {
+        "target": "c55a",
+        "unreviewed": "unsupported",
+        "roots": [
+          "c11b",
+          "c13a",
+          "c13b",
+          "c15b",
+          "c15c",
+          "c16b",
+          "c16c",
+          "c18a",
+          "c20a",
+          "c22b",
+          "c23a",
+          "c25b",
+          "c25c",
+          "c25f",
+          "c27b",
+          "c29e",
+          "c30b",
+          "c32d",
+          "c35a",
+          "c36a",
+          "c36b",
+          "c37b",
+          "c39a",
+          "c39b",
+          "c3b",
+          "c41a",
+          "c42c",
+          "c43a",
+          "c43c",
+          "c44a",
+          "c45b",
+          "c48c",
+          "c49a",
+          "c51b",
+          "c52b",
+          "c53c",
+          "c53e",
+          "c54a",
+          "c54b",
+          "c55b",
+          "c55c",
+          "c57a",
+          "c58a",
+          "c58b",
+          "c58c",
+          "c59a",
+          "c60a",
+          "c60d",
+          "c61a",
+          "c62a",
+          "c62h",
+          "c63c",
+          "c66a",
+          "c67b",
+          "c71b",
+          "c72g",
+          "c73b",
+          "c73c",
+          "c73d",
+          "c74a",
+          "c74b",
+          "c75a",
+          "c76a",
+          "c77a",
+          "c77b",
+          "c78a",
+          "c79a",
+          "c80a",
+          "c80b",
+          "c81a",
+          "c82b",
+          "c82c",
+          "c83d",
+          "c83f",
+          "c83g",
+          "c84a",
+          "c85b",
+          "c86b",
+          "c86c",
+          "c87b",
+          "c89a",
+          "cclimate",
+          "cprior",
+          "csite"
+        ],
+        "withheld_roots": [],
+        "withheld_steps": [],
+        "possible_support": [
+          "c12a",
+          "c13b",
+          "c13c",
+          "c13d",
+          "c15a",
+          "c15c",
+          "c16a",
+          "c16b",
+          "c16c",
+          "c17a",
+          "c18a",
+          "c19a",
+          "c21a",
+          "c21b",
+          "c22b",
+          "c22c",
+          "c22d",
+          "c23b",
+          "c23c",
+          "c23d",
+          "c25a",
+          "c25b",
+          "c25c",
+          "c25d",
+          "c26b",
+          "c26c",
+          "c27a",
+          "c27b",
+          "c2a",
+          "c30b",
+          "c30c",
+          "c32a",
+          "c32c",
+          "c32d",
+          "c32e",
+          "c33b",
+          "c34a",
+          "c34b",
+          "c34c",
+          "c35a",
+          "c35c",
+          "c36a",
+          "c36b",
+          "c36c",
+          "c37a",
+          "c39b",
+          "c41a",
+          "c41b",
+          "c42a",
+          "c42b",
+          "c42c",
+          "c42d",
+          "c43a",
+          "c43b",
+          "c43c",
+          "c43e",
+          "c45a",
+          "c45b",
+          "c45c",
+          "c46a",
+          "c48a",
+          "c48b",
+          "c48c",
+          "c49a",
+          "c50a",
+          "c50b",
+          "c51b",
+          "c51d",
+          "c52a",
+          "c52b",
+          "c53a",
+          "c54b",
+          "c55a",
+          "c55b",
+          "c55e",
+          "c57a",
+          "c57b",
+          "c57c",
+          "c58a",
+          "c58b",
+          "c58c",
+          "c58d",
+          "c59a",
+          "c59b",
+          "c59c",
+          "c60a",
+          "c60b",
+          "c60d",
+          "c61a",
+          "c61b",
+          "c62c",
+          "c62d",
+          "c62e",
+          "c62f",
+          "c62h",
+          "c63a",
+          "c63b",
+          "c63c",
+          "c64a",
+          "c65a",
+          "c65c",
+          "c65d",
+          "c65e",
+          "c65f",
+          "c65g",
+          "c66a",
+          "c66b",
+          "c67a",
+          "c67b",
+          "c67c",
+          "c68c",
+          "c77a",
+          "c77b",
+          "c77c",
+          "c79a",
+          "c7b",
+          "c7c",
+          "c7d",
+          "c7e",
+          "c80a",
+          "c80b",
+          "c82a",
+          "c82b",
+          "c82c",
+          "c82d",
+          "c82e",
+          "c85b",
+          "c85c",
+          "c85d",
+          "c86a",
+          "c86b",
+          "c86c",
+          "c87a",
+          "c87b",
+          "c88b",
+          "c8b",
+          "c8c",
+          "c8d",
+          "cclimate"
+        ],
+        "settings": {
+          "grounds": {
+            "grants": [
+              "c13b",
+              "c15c",
+              "c16b",
+              "c16c",
+              "c18a",
+              "c22b",
+              "c25b",
+              "c25c",
+              "c27b",
+              "c30b",
+              "c32d",
+              "c35a",
+              "c36a",
+              "c36b",
+              "c39b",
+              "c41a",
+              "c42c",
+              "c43a",
+              "c43c",
+              "c45b",
+              "c48c",
+              "c49a",
+              "c51b",
+              "c52b",
+              "c54b",
+              "c55b",
+              "c57a",
+              "c58a",
+              "c58b",
+              "c58c",
+              "c59a",
+              "c60a",
+              "c60d",
+              "c61a",
+              "c62h",
+              "c63c",
+              "c66a",
+              "c67b",
+              "c77a",
+              "c77b",
+              "c79a",
+              "c80a",
+              "c80b",
+              "c82b",
+              "c82c",
+              "c85b",
+              "c86b",
+              "c86c",
+              "c87b",
+              "cclimate"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o5",
+              "o7",
+              "o8",
+              "o12",
+              "o13",
+              "o14",
+              "o15",
+              "o17",
+              "o19",
+              "o21"
+            ]
+          },
+          "all": {
+            "grants": [
+              "c11b",
+              "c13a",
+              "c13b",
+              "c15b",
+              "c15c",
+              "c16b",
+              "c16c",
+              "c18a",
+              "c20a",
+              "c22b",
+              "c23a",
+              "c25b",
+              "c25c",
+              "c25f",
+              "c27b",
+              "c29e",
+              "c30b",
+              "c32d",
+              "c35a",
+              "c36a",
+              "c36b",
+              "c37b",
+              "c39a",
+              "c39b",
+              "c3b",
+              "c41a",
+              "c42c",
+              "c43a",
+              "c43c",
+              "c44a",
+              "c45b",
+              "c48c",
+              "c49a",
+              "c51b",
+              "c52b",
+              "c53c",
+              "c53e",
+              "c54a",
+              "c54b",
+              "c55b",
+              "c55c",
+              "c57a",
+              "c58a",
+              "c58b",
+              "c58c",
+              "c59a",
+              "c60a",
+              "c60d",
+              "c61a",
+              "c62a",
+              "c62h",
+              "c63c",
+              "c66a",
+              "c67b",
+              "c71b",
+              "c72g",
+              "c73b",
+              "c73c",
+              "c73d",
+              "c74a",
+              "c74b",
+              "c75a",
+              "c76a",
+              "c77a",
+              "c77b",
+              "c78a",
+              "c79a",
+              "c80a",
+              "c80b",
+              "c81a",
+              "c82b",
+              "c82c",
+              "c83d",
+              "c83f",
+              "c83g",
+              "c84a",
+              "c85b",
+              "c86b",
+              "c86c",
+              "c87b",
+              "c89a",
+              "cclimate",
+              "cprior",
+              "csite"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o1",
+              "o2",
+              "o3",
+              "o4",
+              "o5",
+              "o6",
+              "o8",
+              "o9",
+              "o11",
+              "o12",
+              "o13",
+              "o15",
+              "o17",
+              "o19",
+              "o21"
+            ]
+          },
+          "stated": {
+            "grants": [
+              "c11b",
+              "c13a",
+              "c13b",
+              "c15b",
+              "c15c",
+              "c16b",
+              "c16c",
+              "c18a",
+              "c20a",
+              "c22b",
+              "c23a",
+              "c25b",
+              "c25c",
+              "c25f",
+              "c27b",
+              "c29e",
+              "c30b",
+              "c32d",
+              "c35a",
+              "c36a",
+              "c36b",
+              "c37b",
+              "c39a",
+              "c39b",
+              "c3b",
+              "c41a",
+              "c42c",
+              "c43a",
+              "c43c",
+              "c44a",
+              "c45b",
+              "c48c",
+              "c49a",
+              "c51b",
+              "c52b",
+              "c53c",
+              "c53e",
+              "c54a",
+              "c54b",
+              "c55b",
+              "c55c",
+              "c57a",
+              "c58a",
+              "c58b",
+              "c58c",
+              "c59a",
+              "c60a",
+              "c60d",
+              "c61a",
+              "c62a",
+              "c62h",
+              "c63c",
+              "c66a",
+              "c67b",
+              "c71b",
+              "c72g",
+              "c73b",
+              "c73c",
+              "c73d",
+              "c74a",
+              "c74b",
+              "c75a",
+              "c76a",
+              "c77a",
+              "c77b",
+              "c78a",
+              "c79a",
+              "c80a",
+              "c80b",
+              "c81a",
+              "c82b",
+              "c82c",
+              "c83d",
+              "c83f",
+              "c83g",
+              "c84a",
+              "c85b",
+              "c86b",
+              "c86c",
+              "c87b",
+              "c89a"
+            ],
+            "status": "conditional",
+            "objections": [
+              "o1",
+              "o2",
+              "o3",
+              "o4",
+              "o5",
+              "o6",
+              "o8",
+              "o9",
+              "o11",
+              "o12",
+              "o13",
+              "o15",
+              "o17",
+              "o19",
+              "o21"
+            ]
+          }
+        },
+        "coverage": "some",
+        "possible_labels": [
+          "in",
+          "out"
+        ],
+        "minimum": [
+          "c22b",
+          "c27b",
+          "c55b"
+        ],
+        "path": {
+          "claims": [
+            "c22b",
+            "c22c",
+            "c27a",
+            "c27b",
+            "c2a",
+            "c55a",
+            "c55b",
+            "c55e",
+            "c7b"
+          ],
+          "steps": [
+            "s107",
+            "s108",
+            "s14",
+            "s29",
+            "s31",
+            "s33"
+          ]
+        },
+        "mandatory": {
+          "on": [],
+          "off": []
+        },
+        "critical_in_minimum": [
+          "s107",
+          "s108",
+          "s14",
+          "s29",
+          "s31",
+          "s33"
+        ],
+        "critical_across_roots": []
+      }
+    }
+  },
+  "comparison": {
+    "checked_panel": {
+      "revision": "69bd8b02df33063e6991a72b6aac88c31aec95a36845acb040d3f76a0b270cda",
+      "selected": null,
+      "selections": {},
+      "issues": [
+        "B: check source spans, speakers and claim meanings against A",
+        "C: check source spans, speakers and claim meanings against A"
+      ],
+      "differences": [],
+      "interventions": 0,
+      "sampled": false
+    },
+    "pairs": {
+      "A/B": {
+        "spans": {
+          "left": 138,
+          "right": 126,
+          "common": 119,
+          "union": 145
+        },
+        "arcs": {
+          "left": 155,
+          "right": 138,
+          "common": 91,
+          "union": 202
+        },
+        "groups": {
+          "left": 94,
+          "right": 84,
+          "common": 38,
+          "union": 140
+        },
+        "shared_endpoints": {
+          "left": 117,
+          "right": 129,
+          "common": 91,
+          "union": 155
+        },
+        "same_thesis_span": true
+      },
+      "A/C": {
+        "spans": {
+          "left": 138,
+          "right": 116,
+          "common": 113,
+          "union": 141
+        },
+        "arcs": {
+          "left": 155,
+          "right": 123,
+          "common": 89,
+          "union": 189
+        },
+        "groups": {
+          "left": 94,
+          "right": 70,
+          "common": 39,
+          "union": 125
+        },
+        "shared_endpoints": {
+          "left": 111,
+          "right": 117,
+          "common": 89,
+          "union": 139
+        },
+        "same_thesis_span": true
+      },
+      "A/dependencies": {
+        "spans": {
+          "left": 138,
+          "right": 216,
+          "common": 135,
+          "union": 219
+        },
+        "arcs": {
+          "left": 155,
+          "right": 276,
+          "common": 96,
+          "union": 335
+        },
+        "groups": {
+          "left": 94,
+          "right": 183,
+          "common": 43,
+          "union": 234
+        },
+        "shared_endpoints": {
+          "left": 149,
+          "right": 151,
+          "common": 96,
+          "union": 204
+        },
+        "same_thesis_span": true
+      },
+      "B/C": {
+        "spans": {
+          "left": 126,
+          "right": 116,
+          "common": 107,
+          "union": 135
+        },
+        "arcs": {
+          "left": 138,
+          "right": 123,
+          "common": 84,
+          "union": 177
+        },
+        "groups": {
+          "left": 84,
+          "right": 70,
+          "common": 33,
+          "union": 121
+        },
+        "shared_endpoints": {
+          "left": 108,
+          "right": 105,
+          "common": 84,
+          "union": 129
+        },
+        "same_thesis_span": true
+      },
+      "B/dependencies": {
+        "spans": {
+          "left": 126,
+          "right": 216,
+          "common": 124,
+          "union": 218
+        },
+        "arcs": {
+          "left": 138,
+          "right": 276,
+          "common": 92,
+          "union": 322
+        },
+        "groups": {
+          "left": 84,
+          "right": 183,
+          "common": 34,
+          "union": 233
+        },
+        "shared_endpoints": {
+          "left": 133,
+          "right": 125,
+          "common": 92,
+          "union": 166
+        },
+        "same_thesis_span": true
+      },
+      "C/dependencies": {
+        "spans": {
+          "left": 116,
+          "right": 216,
+          "common": 115,
+          "union": 217
+        },
+        "arcs": {
+          "left": 123,
+          "right": 276,
+          "common": 83,
+          "union": 316
+        },
+        "groups": {
+          "left": 70,
+          "right": 183,
+          "common": 37,
+          "union": 216
+        },
+        "shared_endpoints": {
+          "left": 122,
+          "right": 119,
+          "common": 83,
+          "union": 158
+        },
+        "same_thesis_span": true
+      }
+    },
+    "rule_changes": []
+  }
+}
